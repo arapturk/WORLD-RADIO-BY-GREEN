@@ -1,0 +1,58 @@
+name: Green Radyo APK
+
+on:
+  push:
+    paths:
+      - "green-radyo-app.zip"   # zip yüklenince otomatik derlenir
+  workflow_dispatch:            # Actions sekmesinden elle de derlenebilir
+
+permissions:
+  contents: write
+
+concurrency:
+  group: green-radyo-apk
+  cancel-in-progress: true
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Uygulama kodunu aç
+        run: |
+          rm -rf android
+          mkdir android
+          unzip -q green-radyo-app.zip -d android
+          ls android
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: APK derle
+        working-directory: android/GreenRadyo
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: APK'yı yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/GreenRadyo/app/build/outputs/apk/release/app-release.apk GreenRadyo.apk
+          NOT="Green Radyo sürüm 1.0.${{ github.run_number }} ($(date -u +'%Y-%m-%d %H:%M') UTC). Telefona ve Android TV'ye kurulabilir."
+          if ! gh release view green-radyo >/dev/null 2>&1; then
+            gh release create green-radyo --title "Green Radyo" --notes "$NOT" --latest
+          fi
+          gh release edit green-radyo --notes "$NOT"
+          gh release upload green-radyo GreenRadyo.apk --clobber
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GreenRadyo-apk
+          path: GreenRadyo.apk
