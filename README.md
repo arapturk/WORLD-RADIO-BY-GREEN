@@ -15,9 +15,18 @@ Listelerdeki her link **doğrudan ses yayınıdır** (Icecast/SHOUTcast MP3 veya
 - HLS (parça parça gelen m3u8) yayınlar
 - Kodeği MP3/AAC olmayan veya bilinmeyen yayınlar (OGG, OPUS, FLAC, WMA...)
 
-Günlük otomatik güncellemede her yayına ayrıca bağlanılıp sunucunun gerçekten
-`audio/mpeg` (MP3) veya `audio/aac` (AAC) ses gönderdiği test edilir.
-Yönlendirme (redirect) yapan linklerin yerine son, doğrudan adres yazılır.
+Günlük otomatik güncellemede her yayına ayrıca bağlanılır:
+
+- Gerçekten MP3/AAC ses geliyorsa ✅ listeye girer.
+- Playlist, HLS, web sayfası, OGG geliyorsa ya da link silinmişse (404) ❌ elenir.
+- Bağlanılamıyorsa (zaman aşımı, 403...) listede **tutulur**. Büyük Türk radyoları
+  (Number1, Kral, Power...) yurt dışı bağlantıları engeller; GitHub'ın sunucuları
+  ABD'de olduğu için bağlanamaz ama Türkiye'den sorunsuz çalışırlar.
+
+Linkler her zaman radyonun kalıcı adresidir; birkaç dakikada süresi dolan
+jetonlu (token) adresler yazılmaz.
+
+Aradığın bir radyo listede yoksa `data/elenenler.txt` dosyasında adını ara, neden girmediği yazar.
 
 
 
@@ -28,6 +37,7 @@ Yönlendirme (redirect) yapan linklerin yerine son, doğrudan adres yazılır.
 | `ulkeler/TR_Turkiye.txt` | Her ülke için ayrı TXT (DE_Germany.txt, AZ_Azerbaijan.txt ...) |
 | `tum_ulkeler.txt` | Bütün ülkelerin radyoları tek dosyada |
 | `LISTE.md` | Ülke ülke istasyon sayıları ve dosya linkleri |
+| `data/elenenler.txt` | Listeye girmeyen radyolar ve **neden** girmedikleri |
 | `data/radyolar.json` / `.csv` | Ad, link, ülke, dil, tür, bitrate, logo... |
 
 Radyosu olan **bütün ülkeler** için otomatik dosya oluşur.

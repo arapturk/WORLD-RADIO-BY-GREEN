@@ -36,6 +36,7 @@ import shutil
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -161,35 +162,69 @@ def liste_linki_mi(url):
     return yol.endswith(LISTE_UZANTILARI)
 
 
+def url_adaylari(h):
+    """
+    Denenecek yayın adresleri, öncelik sırasıyla.
+    Önce radyonun kendi adresi (url) gelir: url_resolved bazen süresi dakikalar
+    içinde dolan jetonlu (token) bir adres olur, kalıcı link olarak işe yaramaz.
+    Çalma listesi (.m3u/.pls) uzantılı adresler aday olamaz.
+    """
+    adaylar = []
+    for alan in ("url", "url_resolved"):
+        u = temiz_metin(h.get(alan))
+        if u.lower().startswith(("http://", "https://")) and not liste_linki_mi(u) and u not in adaylar:
+            adaylar.append(u)
+    return adaylar
+
+
 def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
-    """Kayıtları sadeleştirir; bozukları, m3u/HLS linklerini ve tekrarları ayıklar."""
+    """
+    Kayıtları sadeleştirir; bozukları, m3u/HLS linklerini ve tekrarları ayıklar.
+    Dönüş: (kabul_edilenler, elenenler)
+    """
     kodekler = kodekler or set(VARSAYILAN_KODEKLER.split(","))
     en_iyi = {}  # url -> (oy, kayıt)
+    elenen = []
+
     for h in ham_liste:
-        if not bozuklari_dahil_et and sayi(h.get("lastcheckok")) != 1:
-            continue
-        if sayi(h.get("hls")) == 1:  # HLS (m3u8 parça parça) yayın: alma
-            continue
-        codec = kodek_adi(h.get("codec"))
-        if codec not in kodekler:  # sadece MP3 / AAC (bilinmeyenler de alınmaz)
-            continue
-        url = temiz_metin(h.get("url_resolved") or h.get("url"))
-        if not url.lower().startswith(("http://", "https://")):
-            continue
-        if liste_linki_mi(url):
-            continue
         ad = temiz_metin(h.get("name"))
+        codec = kodek_adi(h.get("codec"))
+        ozet = {
+            "ad": ad,
+            "ulke_kodu": (temiz_metin(h.get("countrycode")).upper() or "XX")[:2],
+            "ulke": temiz_metin(h.get("country")) or "Bilinmeyen",
+            "codec": codec or "?",
+            "url": temiz_metin(h.get("url_resolved") or h.get("url")),
+        }
+
+        def ele(sebep):
+            elenen.append(dict(ozet, sebep=sebep))
+
         if not ad:
+            continue
+        if not bozuklari_dahil_et and sayi(h.get("lastcheckok")) != 1:
+            ele("Radio Browser son kontrolde çalışmıyor")
+            continue
+        if sayi(h.get("hls")) == 1:
+            ele("HLS (m3u8) yayın")
+            continue
+        if codec not in kodekler:
+            ele(f"kodek MP3/AAC değil ({codec or 'bilinmiyor'})")
+            continue
+        adaylar = url_adaylari(h)
+        if not adaylar:
+            ele("sadece .m3u/.pls liste linki var")
             continue
         bitrate = sayi(h.get("bitrate"))
         if min_bitrate and bitrate and bitrate < min_bitrate:
+            ele(f"bitrate düşük ({bitrate})")
             continue
 
         kayit = {
             "ad": ad,
-            "url": url,
-            "ulke_kodu": (temiz_metin(h.get("countrycode")).upper() or "XX")[:2],
-            "ulke": temiz_metin(h.get("country")) or "Bilinmeyen",
+            "url": adaylar[0],
+            "ulke_kodu": ozet["ulke_kodu"],
+            "ulke": ozet["ulke"],
             "bolge": temiz_metin(h.get("state")),
             "dil": temiz_metin(h.get("language")),
             "etiketler": temiz_metin(h.get("tags")),
@@ -198,58 +233,109 @@ def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
             "web_sitesi": temiz_metin(h.get("homepage")),
             "logo": temiz_metin(h.get("favicon")),
             "id": temiz_metin(h.get("stationuuid")),
+            "_adaylar": adaylar,
         }
-        anahtar = url.lower().rstrip("/")
+        anahtar = kayit["url"].lower().rstrip("/")
         oy = sayi(h.get("votes"))
         if anahtar not in en_iyi or oy > en_iyi[anahtar][0]:
             en_iyi[anahtar] = (oy, kayit)
 
     liste = [k for _, k in en_iyi.values()]
     liste.sort(key=lambda k: (k["ulke_kodu"], dogal_sira(k["ad"]), k["url"]))
-    return liste
+    return liste, elenen
 
 
 # ------------------------------------------------- İsteğe bağlı kontrol -----
 
-def yayin_kontrol(url, timeout=8):
+LISTE_TURLERI = ("application/vnd.apple.mpegurl", "application/x-mpegurl", "audio/x-mpegurl",
+                 "audio/mpegurl", "audio/x-scpls", "application/pls", "video/x-ms-asf",
+                 "application/xspf")
+
+
+def ses_verisi_mi(b):
+    """İlk baytlar MP3 ya da AAC (ADTS) ses verisine benziyor mu?"""
+    if b.startswith(b"ID3"):
+        return True
+    senkron = 0
+    for i in range(len(b) - 1):
+        if b[i] == 0xFF and (b[i + 1] & 0xE0) == 0xE0:
+            senkron += 1
+            if senkron >= 3:
+                return True
+    return False
+
+
+def yayin_kontrol(url, timeout=10):
     """
-    Yayına bağlanır. Dönüş: (çalışıyor_mu, son_url)
-    - Yönlendirme sonrası adres .m3u/.m3u8/.pls olursa reddeder
-    - Sunucu Content-Type olarak MP3/AAC ses bildirmiyorsa reddeder
-      (playlist, HLS, HTML hata sayfası vb. elenir)
-    - Gerçekten ses verisi geldiğini görmek için birkaç KB okur
+    Yayına bağlanıp ne geldiğine bakar. Dönüş: (durum, açıklama)
+      "ok"       -> doğrudan MP3/AAC ses geliyor
+      "ret"      -> kesin sorun: playlist/HLS/HTML/OGG geliyor ya da link silinmiş (404)
+      "belirsiz" -> bağlanılamadı (zaman aşımı, 403, SSL...). Çoğu zaman radyo
+                    yurt dışı bağlantıları engellediği içindir; Türkiye'den çalışır.
+                    Radio Browser çalışıyor dediği için bunlar listede TUTULUR.
     """
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Icy-MetaData": "0"})
         with urllib.request.urlopen(req, timeout=timeout) as yanit:
             son_url = yanit.geturl()
-            if yanit.status >= 400 or liste_linki_mi(son_url):
-                return False, url
+            if liste_linki_mi(son_url):
+                return "ret", "liste linkine yönleniyor (.m3u/.pls)"
             tur = (yanit.headers.get("Content-Type") or "").split(";")[0].strip().lower()
-            if not tur.startswith(MP3_TURLERI + AAC_TURLERI):
-                return False, url
+            if tur.startswith(LISTE_TURLERI):
+                return "ret", f"playlist/HLS veriyor ({tur})"
             veri = yanit.read(4096)
-            if len(veri) < 1024 or veri.lstrip().startswith((b"#EXTM3U", b"[playlist]", b"<")):
-                return False, url
-            return True, son_url
+            bas = veri.lstrip()[:16].lower()
+            if bas.startswith((b"#extm3u", b"[playlist]", b"http://", b"https://")):
+                return "ret", "içerik playlist"
+            if bas.startswith((b"<", b"{")):
+                return "ret", f"ses yerine web sayfası geliyor ({tur or '?'})"
+            if veri.startswith(b"OggS") or veri[4:8] == b"ftyp":
+                return "ret", "ses OGG/MP4 kapsayıcı, MP3/AAC değil"
+            if tur.startswith(MP3_TURLERI + AAC_TURLERI) or ses_verisi_mi(veri):
+                return "ok", ""
+            return "ret", f"MP3/AAC ses gelmiyor ({tur or 'tür yok'})"
     except http.client.BadStatusLine as hata:
-        # Eski SHOUTcast sunucuları "ICY 200 OK" döner; bunlar doğrudan MP3/AAC yayındır
-        return "ICY" in str(hata), url
-    except Exception:
-        return False, url
+        if "ICY" in str(hata):  # eski SHOUTcast: "ICY 200 OK" -> doğrudan MP3/AAC
+            return "ok", ""
+        return "belirsiz", "sunucu yanıtı okunamadı"
+    except urllib.error.HTTPError as hata:
+        if hata.code in (404, 410):
+            return "ret", f"link silinmiş (HTTP {hata.code})"
+        return "belirsiz", f"HTTP {hata.code}"
+    except Exception as hata:
+        return "belirsiz", type(hata).__name__
 
 
 def kontrol_et(liste, is_parcacigi=64):
+    """Her istasyonun adreslerini dener. Dönüş: (kalanlar, elenenler)"""
     print(f"> {len(liste)} yayın tek tek kontrol ediliyor (biraz sürebilir)...")
+
+    def dene(k):
+        ilk_sonuc = None
+        for u in k["_adaylar"]:
+            durum, aciklama = yayin_kontrol(u)
+            if durum == "ok":
+                return "ok", u, ""
+            if ilk_sonuc is None or (ilk_sonuc[0] == "ret" and durum == "belirsiz"):
+                ilk_sonuc = (durum, u, aciklama)
+        return ilk_sonuc
+
     with ThreadPoolExecutor(max_workers=is_parcacigi) as havuz:
-        sonuclar = list(havuz.map(lambda k: yayin_kontrol(k["url"]), liste))
-    calisan = []
-    for k, (ok, son_url) in zip(liste, sonuclar):
-        if ok:
-            k["url"] = son_url  # yönlendirme varsa son (doğrudan) adresi yaz
-            calisan.append(k)
-    print(f"  {len(calisan)} çalışıyor, {len(liste) - len(calisan)} elendi")
-    return calisan
+        sonuclar = list(havuz.map(dene, liste))
+
+    kalan, elenen = [], []
+    sayac = Counter()
+    for k, (durum, u, aciklama) in zip(liste, sonuclar):
+        sayac[durum] += 1
+        if durum == "ret":
+            elenen.append({"ad": k["ad"], "ulke_kodu": k["ulke_kodu"], "ulke": k["ulke"],
+                           "codec": k["codec"], "url": u, "sebep": "kontrol: " + aciklama})
+        else:
+            k["url"] = u  # çalışan aday (yönlendirme varsa bile ORİJİNAL adres yazılır)
+            kalan.append(k)
+    print(f"  {sayac['ok']} doğrulandı, {sayac['belirsiz']} bağlanılamadı ama tutuldu "
+          f"(muhtemelen yurt dışı engeli), {sayac['ret']} elendi")
+    return kalan, elenen
 
 
 # ------------------------------------------------------------- Çıktılar -----
@@ -301,7 +387,7 @@ def raw_link(goreli_yol):
     return f"https://raw.githubusercontent.com/{repo}/{dal}/{goreli_yol}"
 
 
-def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False):
+def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()):
     ulke_klasoru = os.path.join(klasor, "ulkeler")
     veri = os.path.join(klasor, "data")
     pl = os.path.join(klasor, "playlists")
@@ -310,6 +396,9 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False):
     shutil.rmtree(pl, ignore_errors=True)
     os.makedirs(ulke_klasoru, exist_ok=True)
     os.makedirs(veri, exist_ok=True)
+
+    for k in liste:
+        k.pop("_adaylar", None)
 
     gruplar = defaultdict(list)
     for k in liste:
@@ -355,7 +444,12 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False):
         yazici.writeheader()
         yazici.writerows(liste)
 
-    # 5) LISTE.md — ülke tablosu ve linkler
+    # 5) Elenenler raporu: hangi radyo neden listeye girmedi
+    elenenler = sorted(elenenler, key=lambda e: (e["ulke"].casefold(), dogal_sira(e["ad"])))
+    txt_yaz(os.path.join(veri, "elenenler.txt"),
+            [" | ".join([e["ulke"], e["ad"].replace("|", "/"), e["sebep"], e["url"]]) for e in elenenler])
+
+    # 6) LISTE.md — ülke tablosu ve linkler
     satirlar = [
         "# Dünya Radyoları — Ülke Listesi",
         "",
@@ -406,11 +500,12 @@ def main():
     print(f"  Ham kayıt: {len(ham)}")
 
     kodekler = {kodek_adi(k) for k in a.kodekler.split(",") if k.strip()}
-    liste = duzenle(ham, a.min_bitrate, a.bozuklar_dahil, kodekler)
+    liste, elenenler = duzenle(ham, a.min_bitrate, a.bozuklar_dahil, kodekler)
     print(f"  Temizlenmiş (sadece {', '.join(sorted(kodekler))}, m3u/HLS yok, tekrarsız): {len(liste)}")
 
     if a.kontrol:
-        liste = kontrol_et(liste)
+        liste, kontrol_elenen = kontrol_et(liste)
+        elenenler.extend(kontrol_elenen)
         # yönlendirmeyle aynı adrese düşenleri tekrar ayıkla
         goruldu, tekil = set(), []
         for k in liste:
@@ -424,7 +519,7 @@ def main():
         print("! Hiç istasyon bulunamadı, dosyalar değiştirilmedi.")
         sys.exit(1)
 
-    ulke_sayisi = ciktilari_yaz(liste, a.cikti, a.txt_bicim, a.m3u)
+    ulke_sayisi = ciktilari_yaz(liste, a.cikti, a.txt_bicim, a.m3u, elenenler)
     print(f"✓ Bitti: {len(liste)} istasyon, {ulke_sayisi} ülke yazıldı.")
 
 
