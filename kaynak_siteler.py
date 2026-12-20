@@ -1,6 +1,6 @@
 """
-kaynaklar.txt'deki web sitelerini tarar, sayfalarda geçen DOĞRUDAN MP3/AAC
-yayın linklerini bulur.
+kaynaklar.txt'deki web sitelerini ve M3U listelerini (ör. GitHub'daki radyo
+listeleri) tarar, içlerindeki DOĞRUDAN MP3/AAC yayın linklerini bulur.
 
 - Sitenin robots.txt kurallarına uyulur. Bot girişini yasaklayan site atlanır
   (sebebi kayıtlara yazılır).
@@ -81,7 +81,60 @@ def _baslik(sayfa, site_adi):
     return "" if b.lower() in (site_adi.lower(), site_adi.split(".")[0].lower()) else b
 
 
+def github_raw(url):
+    """github.com/.../blob/... adresini doğrudan dosya (raw) adresine çevirir."""
+    m = re.match(r"https?://github\.com/([^/]+)/([^/]+)/blob/(.+)", url)
+    if m:
+        return f"https://raw.githubusercontent.com/{m.group(1)}/{m.group(2)}/{m.group(3)}"
+    return url
+
+
+def m3u_coz(metin):
+    """M3U listesinden (ad, link) çiftlerini çıkarır."""
+    ciftler, ad = [], ""
+    for satir in metin.splitlines():
+        satir = satir.strip()
+        if satir.upper().startswith("#EXTINF"):
+            ad = satir.rsplit(",", 1)[-1].strip() if "," in satir else ""
+            ad = re.split(r"\s+\|\s+", ad)[0]  # "Radyo Adı | Pop" -> "Radyo Adı"
+        elif satir.lower().startswith(("http://", "https://")):
+            ciftler.append((ad, satir))
+            ad = ""
+    return ciftler
+
+
+def m3u_tara(url, kontrol_fonksiyonu, kayit=print):
+    """Bir M3U listesini (ör. GitHub'daki radyo listeleri) okuyup çalışan MP3/AAC yayınları alır."""
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as y:
+        metin = y.read(20_000_000).decode("utf-8", "replace")
+    ciftler = [(ad, link) for ad, link in m3u_coz(metin) if not _ATLA.search(link)]
+    gorulen, tekil = set(), []
+    for ad, link in ciftler:
+        if link not in gorulen:
+            gorulen.add(link)
+            tekil.append((ad, link))
+    kayit(f"  {url}: listede {len(tekil)} link var, test ediliyor...")
+    if not tekil:
+        return [], "listede doğrudan yayın linki yok (hepsi m3u8/pls ya da boş)"
+    with ThreadPoolExecutor(max_workers=32) as havuz:
+        sonuclar = list(havuz.map(lambda c: kontrol_fonksiyonu(c[1]), tekil))
+    bulunan = [(ad or urllib.parse.urlparse(link).netloc, link)
+               for (ad, link), (durum, _) in zip(tekil, sonuclar) if durum == "ok"]
+    kayit(f"  {len(bulunan)} çalışan MP3/AAC yayın alındı")
+    return bulunan, ""
+
+
+def m3u_mu(url):
+    return bool(re.search(r"\.m3u8?(\?|$)", url, re.I)) or "raw.githubusercontent.com" in url
+
+
 def site_tara(baslangic, kontrol_fonksiyonu, kayit=print):
+    # GitHub/M3U listesi verildiyse site gezilmez, liste doğrudan okunur
+    baslangic = github_raw(baslangic)
+    if m3u_mu(baslangic):
+        return m3u_tara(baslangic, kontrol_fonksiyonu, kayit)
+
     """
     Bir siteyi tarar. Dönüş: [(radyo_adı, yayın_linki), ...]
     kontrol_fonksiyonu(url) -> ("ok"|"ret"|"belirsiz", açıklama)

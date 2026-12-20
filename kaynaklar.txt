@@ -1,13 +1,17 @@
 # ============================================================================
 #  KAYNAKLAR — radyo yayın linki aranacak web siteleri
 # ============================================================================
-#  Her satıra BİR web sitesi yaz. Her güncellemede bu siteler taranır,
+#  Her satıra BİR web sitesi ya da M3U listesi yaz. Her güncellemede bu siteler taranır,
 #  sayfalarda geçen doğrudan MP3/AAC yayın linkleri bulunup test edilir.
 #  Sonuçlar: kaynaklar/<site>.txt   Özet: kaynaklar/_DURUM.txt
 #
 #  İstersen sonuna | ile ülke kodu ekle; bulunanlar o ülkenin listesine de girer
 #  (Türkiye ise ulusal / il dosyalarına da dağıtılır):
 #     https://ornek-radyo-sitesi.com | TR
+#
+#  GitHub'daki radyo listeleri (.m3u) de kaynak olabilir. GitHub'da dosyayı açıp
+#  adres çubuğundaki linki yapıştırman yeterli (github.com/.../blob/... de olur):
+#     https://github.com/kullanici/depo/blob/main/Radyo.m3u | TR
 #
 #  Bilmen gerekenler:
 #  - Siteler robots.txt kurallarına göre taranır; botları yasaklayan site atlanır.
@@ -20,4 +24,6 @@ https://akouradio.com
 https://fmstream.org
 https://fmstream.org/index.php
 
-
+# GitHub'daki Türk radyo listeleri (çalışan MP3/AAC olanlar Türkiye'ye eklenir)
+https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u | TR
+https://github.com/netgate41/medya/blob/main/Radyo.m3u | TR
