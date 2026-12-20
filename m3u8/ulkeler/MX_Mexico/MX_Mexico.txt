@@ -1,0 +1,35 @@
+90.5 Imagen Radio (CDMX) - 90.5 FM - XEDA-FM - Grupo Imagen - Ciudad de México | https://mdstrm.com/audio/64a44d807cb6630627ab0c82/live.m3u8
+101.1 Exa FM (Monclova) - 101.1 FM - XHWGR-FM - NRT México - Monclova, Coahuila | https://radio.nrt-environment.com/hls/exa101/exa.m3u8
+104.1 Grupo Fórmula (CDMX) - 104.1 FM - XEDF-FM - Grupo Fórmula - Ciudad de México | https://mdstrm.com/audio/61e1dfd2658baf082814e25d/live.m3u8
+104.5 Radio Latina (Tijuana) - 104.5 FM - XHLTN-FM - Grupo Imagen - Tijuana, Baja California | https://mdstrm.com/audio/698f8c71e9899b0d0ceab9c0/live.m3u8
+970 Grupo Fórmula (CDMX) - 970 AM - XERFR-AM - Grupo Fórmula - Ciudad de México | http://mdstrm.com/audio/61e1e0125e404b0836c1e402/live.m3u8
+1470 Grupo Fórmula (CDMX) - 1470 AM - XEAI-AM - Grupo Fórmula - Ciudad de México | https://mdstrm.com/audio/602196cd0607850695f31cd8/live.m3u8
+1500 Grupo Fórmula (CDMX) - 1500 AM - XEDF-AM - Grupo Fórmula - Ciudad de México | https://mdstrm.com/audio/61e1e00417181d3a42851257/live.m3u8
+1650 Radio Congreso (CDMX) - 1650 AM - XECPCM-AM - Congreso General de los Estados Unidos Mexicanos - Ciudad de México | https://ccstreaming.packet.mx/LiveApp/streams/Radio_kd5oiNTTWO0gEOFc23dr762145.m3u8
++Exclusively Charlie Puth | https://nl4.mystreaming.net/er-app/charlieputh/playlist.m3u8
+BBC RADIO 1 UK: The biggest new pop and all-day vibes. Londres, Inglaterra | http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_one.m3u8
+BBC RADIO 1XTRA UK: Amplifying black music & culture. Londres, Inglaterra | https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_1xtra.m3u8
+Digital 101.5 FM | https://live.amperwave.net/manifest/rcomm-xhavofmaac-hlsc4.m3u8?source=v7player&user-id=ecee90d54151
+Digital 101.5 FM Reynosa/RGV | https://live.amperwave.net/manifest/rcomm-xhavofmaac-hlsc4.m3u8?source=v7player
+Flow: Reguetón & Pop Latino | https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR26_S01AAC.m3u8
+IMAGEN RADIO 90.5 FM: Poniendo a México en la misma sintonía | http://mdstrm.com/audio/64a44d807cb6630627ab0c82/live.m3u8
+La Caliente 107.1 Monclova | https://radio.nrt-environment.com/hls/lacaliente1071/aac_hifi.m3u8
+La Lupe (Reynosa) - 89.1 FM - XHCAO-FM - Radio United - Reynosa, Tamaulipas | https://live.amperwave.net/manifest/rcomm-xhcaofmaac-hlsc4.m3u8
+LOKURA FM 104.5 (Colima) - 104.5 FM - XHTTT-FM - Capital Media - Colima, Colima | https://mdstrm.com/audio/6939d9771e27fe9d27f16c59/live.m3u8
+Lokura FM Grupera Apatzingán 99.1 FM | https://mdstrm.com/audio/6938ba4cb3f122ba064ba446/live.m3u8
+Lokura FM Grupera Chilpancingo 97.1 FM | https://mdstrm.com/audio/6938a4c076757faf73182a48/live.m3u8
+Lokura FM Grupera Ixtapan De La Sal 99.5 FM | https://mdstrm.com/audio/6939db1296af1fbe55715ce1/live.m3u8
+Lokura FM Grupera Xalapa 103.3 FM | https://mdstrm.com/audio/6939cb632ce0a0291e827788/live.m3u8
+Lokura FM Pop Tepic 92.1 FM | https://mdstrm.com/audio/69399a21aefb340e3c47ecea/live.m3u8
+Lokura FM Rock Ciudad De México 830 AM | https://mdstrm.com/audio/69373baa6d5fd824ec8440c5/live.m3u8
+Lokura FM Rock Puerto Vallarta 105.9 FM | https://mdstrm.com/audio/6939c6af9de3b0bee0aedc71/live.m3u8
+Lokura FM Rock Querétaro 104.9 FM | https://mdstrm.com/audio/69399586d3f19db9bddb587e/live.m3u8
+Love FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo RADIO SA - Veracruz, Veracruz | https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8
+Maxima 96.3 FM Hermosillo | https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/66ad356de8f3b93d2da94362/playlist.m3u8
+MIXIA FM México | https://mixiafm.floot.app/_cdn/senal/mixia-fm-mx.m3u8
+MÁXIMA 88.5 (Veracruz) - 88.5 FM - XHIL-FM - Grupo RADIOSA - Veracruz, Veracruz | https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/66a0112844d3c94ecf11dd96/playlist.m3u8
+Puebla FM (Teziutlán) | https://5d0d1d7a6be9e.streamlock.net/setteziutlan/radio/playlist.m3u8
+Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México | https://mdstrm.com/audio/6102ce7ef33d0b0830ec3adc/live.m3u8
+Radio Fórmula - 970 AM - XERFR-AM - Grupo Fórmula - Ciudad de México | https://mdstrm.com/audio/61e1e0125e404b0836c1e402/live.m3u8
+Radio Querétaro | https://59d39900ebfb8.streamlock.net/rytqroradio2/rytqroradio2/playlist.m3u8
+Ultra 90.1 FM reynosa/RGV | https://live.amperwave.net/manifest/rcomm-xhrysfmaac-hlsc4.m3u8?source=v7player

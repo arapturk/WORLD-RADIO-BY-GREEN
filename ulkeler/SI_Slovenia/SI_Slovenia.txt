@@ -1,0 +1,132 @@
+AKTUAL KUM | http://stream.radioaktual.si/AktualK
+Ambiland | https://radio.ambiland.space/live.mp3?src=radio-browser
+Ambiland Spatial | https://radio.ambiland.space/spatial.mp3?src=radio-browser
+Ars Tretji program | http://mp3.rtvslo.si/ars
+bAm BaM RADIO - All shades of house | https://stream.laidbackvib.es/bambam-320.mp3
+Best FM Ljubljana | https://live.radio.si/BestFM
+Bumradio.live | https://cast4.my-control-panel.com/proxy/ekogeado/stream
+Capital Radio SL | http://live.capitalradio.sl/
+CYBER RUSH MUSIC | https://radio.sonicpanel.ro:8116/stream
+ENTER.RADIO | https://stream.nextmedia.si/proxy/enter_1?mp=/enter
+FRAJER RADIO | https://stream.nextmedia.si/proxy/frajer_1?mp=/frajer?uid=frjweb;
+Hit Radio Center (Ljubljana - 102.4MHz) | http://stream3.radiocenter.si:8000/;center/1
+Hitradio Center | http://stream2.radiocenter.si:8058/stream
+Hitradio Center | http://stream3.radiocenter.si:8000/center
+Hitradio center 80's | http://stream3.radiocenter.si:8064/;stream/1
+Hitradio center fresh pop | http://stream3.radiocenter.si:8058/;stream/1
+Hitradio center latin | http://stream3.radiocenter.si:8200/;stream/1
+Hitradio center love | http://stream3.radiocenter.si:8060/;stream/1
+Hitradio center megamix | http://stream3.radiocenter.si:8066/;stream/1
+Hitradio center rock | http://stream.rockradio.si:9034/;stream/1
+Hitradio center top 100 | http://stream3.radiocenter.si:9020/;stream/1
+Hitradio center yu | http://stream3.radiocenter.si:8100/;stream/1
+Kaef FM | https://stream.kaef.fun/stream
+Koroški radio | https://live.radio.si/Koroski
+MARŠ 95,9 MHz | http://frekvenca.eu:8000/radiomars.mp3
+Muravidéki Magyar Rádió | http://mp3.rtvslo.si/mmr
+Primorski val | https://altair.streamerr.co/stream/primorskival
+Radio1 | https://live.radio1.si/Radio80
+Radio 1 | http://live.radio.si/Radio1
+Radio 1 80-a | http://live.radio1.si/Radio80
+Radio 1 - Maribor (107.9MHz) | https://live.radio1.si/Radio1
+Radio 1 Koroska | https://live.radio1.si/Radio1KOR
+Radio 1 Rock | https://live.radio.si/Radio1Rock?t=1776880155210
+Radio 2 | http://live.radio2.si/Radio2?1448457274706.mo3
+Radio 2 | http://live.radio2.si/Radio2?1448457274706.mp3
+Radio 94 | http://77.38.12.198:8000/radio94
+Radio Aktual | https://live.radio.si/Aktual
+Radio Antena | http://live.radioantena.si/Antena
+Radio Antena (105.2MHz) | https://live.radio.si/Antena
+Radio ARS | https://mp3.rtvslo.si/ars
+Radio Brežice Eu | https://stream.radiojar.com/a62vxp5uvueuv
+Radio Capodistria | http://mp3.rtvslo.si/capo
+Radio Capris | https://stream.exit.si/live
+Radio Capris 80 | http://stream02.exit.si:8000/80?
+Radio Capris 90 DANCE | http://stream02.exit.si:8000/MEGAMIX?
+Radio Capris 90 POP | http://stream02.exit.si:8000/90?
+Radio Capris Club | https://stream.exit.si/CLUB
+Radio Capris Dalmacija | http://stream02.exit.si:8000/DALMACIJA?
+Radio Capris EX - YU | http://stream02.exit.si:8000/EXYU?
+Radio Capris ITALIA | http://stream02.exit.si:8000/ITA?
+Radio Capris LOVE | http://stream02.exit.si:8000/LOVE?
+Radio Capris Number 1's | http://stream02.exit.si:8000/NO1?
+Radio Capris POLETJE | http://stream02.exit.si:8000/POLETJE?
+Radio Capris Rock | http://stream02.exit.si:8000/ROCK?
+Radio Capris SLO | http://stream02.exit.si:8000/SLO?
+Radio Celje | https://stream.rgl.si/Celje
+Radio Center 80s | http://stream2.radioekspres.si:8064/stream
+Radio City | https://stream1.radiocity.si/CityMp3128.mp3
+Radio City (Maribor) 100.6 FM | http://82.149.22.34:8000/CityMp364mono.mp3
+Radio City MB | http://82.149.22.34:8000/CityMp3128.mp3
+Radio Ekspres SI | http://145.14.14.93:8016/stream/1/
+Radio Expres | http://stream2.radioekspres.si:8016/stream?type=http&nocache=138
+Radio Fantasy | https://live.radio.si/Fantasy
+Radio Gorenc | http://stream.radiogorenc.si:8000/radiogorenc.mp3
+Radio Jugoslavija | https://s5.radio.co/s5f6124412/listen
+Radio Klopotec | https://listen.radioking.com/radio/284119/stream/330022
+Radio Koper | http://mp3.rtvslo.si/rakp
+Radio KRka | https://live.radio.si/Krka
+Radio Maribor | https://mp3.rtvslo.si/rmb
+Radio Maxi | http://live2.infonetmedia.si:8000/Maxi
+Radio Maxi | https://live.radio.si/Maxi?t=1722577989752
+Radio METEOR .si | https://stream.radiometeor.si/listen/meteor/live.mp3
+Radio MIR Slovenija | https://listen.radioking.com/radio/84823/stream/123070
+Radio Mister Deejay | http://stream.mister-deejay.com:9008/;
+Radio MMR | https://mp3.rtvslo.si/mmr
+Radio Murski Val | https://stream.murskival.si/
+radio nula 2 | http://streaming.radionula.com:8800/channel2
+Radio NULA - Classics | https://strm.radionula.com/classics
+Radio NULA Beatz | https://strm.radionula.com/lounge
+Radio Nula Classics | http://streaming.radionula.com:8800/classics
+radio nula lounge | http://streaming.radionula.com:8800/lounge
+Radio Nula Organic | https://strm.radionula.com/channel2
+Radio Ognjišče | https://live.radio.si/ognjisce.mp3
+Radio Ognjišče - mp3 stream | http://live.ognjisce.si/ognjisce.mp3
+Radio Prlek | http://86.61.68.81:8000/;stream.nsv&type=mp3
+Radio Prvi | http://mp3.rtvslo.si/ra1
+Radio Ptuj | https://live.radio.si/Ptuj
+Radio Put Srece | https://solid55.streamupsolutions.com/proxy/jtnpkssu/stream
+Radio robin | https://live.radio.si/Robin
+Radio Rogla | http://193.105.67.24:8010/;?type=http&nocache=3804
+Radio Roška | http://stream.zeno.fm/q7300aptbwzuv
+Radio Salomon | http://84.52.138.44/Salomon
+Radio Si | https://mp3.rtvslo.si/rsi
+Radio Si - Radio Slovenija International | http://mp3.rtvslo.si/rsi
+Radio Sloven'c | http://89.142.192.172/live
+Radio Slovenija 1 | https://mp3.rtvslo.si/prvi
+Radio Sora | http://radio-sora.si:8000/radio-sora.mp3
+Radio Sraka | http://193.105.67.24:8006/
+Radio Student | http://kruljo.radiostudent.si:8000/ehiq
+Radio Student | https://kruljo.radiostudent.si:8001/hiq
+Radio Terminal | https://air.radioterminal.si/live
+Radio Tomi | http://93.103.130.12:8080/tomi.mp3
+Radio Triglav | http://live.radiotriglav.si/Triglav
+Radio Veseljak | http://195.95.158.131:9060/
+Radio Veseljak-Pumpa | http://live.radio.si/VeseljakPumpa
+Radio Zeleni | https://jurepeterka.radioca.st/
+Radio Zica | http://live.1chi.si/zica
+Radio Štajerski val | https://stream.stajerskival.si:8443/live
+Radio Študent | http://kruljo.radiostudent.si:8000/hiq
+Radio Študent | http://kruljo.radiostudent.si:8000/loq
+Retro Radio | https://zvok.ragla.si/gr
+Retro Radio | https://zvok.ragla.si/gr?1670057106819
+Rock Maribor | http://live.rockmaribor.si/RockMB
+Rock Maribor | https://live.radio.si/RockMB?t=1732114443550
+Rock Radio | http://stream3.radiocenter.si:9032/;
+Rock Radio | https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock;
+Rock Radio Best Ballads SLO | https://stream.nextmedia.si/proxy/rocks_1?mp=/stream
+Rock radio classics | https://stream.nextmedia.si/proxy/rocks_3
+Rock Radio Classics | https://stream.nextmedia.si/proxy/rocks_3?mp=/rock?uid=rrweb
+Rock Radio Classics SLO | https://stream.nextmedia.si/proxy/rocks_3?mp=/stream
+Rock Radio Hard & Heavy SLO | https://stream.nextmedia.si/proxy/rocks_2?mp=/stream
+ROCK RADIO SI | http://stream.rockradio.si:9034/;
+Rock Radio SLO | https://stream.nextmedia.si/proxy/rockr2_2?mp=/stream
+Rock Radio Slovenia | https://stream.nextmedia.si/proxy/rockr1_1?mp=/rock
+Rádio Timea | http://evcast.mediacp.eu:1480/stream
+STREET SOUL MUSIC | https://radio.sonicpanel.ro/8142/stream
+Toti Radio | https://live.radio.si/Toti
+Toti Radio | https://live.radio.si/Toti?t=1722581297315
+Univox | https://solid33.streamupsolutions.com/proxy/vtmpasiq?mp=/stream
+Val202 | http://mp3.rtvslo.si:8000/val202
+Val 202 | http://mp3.rtvslo.si/val202
+Zeleni val | https://jurepeterka.radioca.st/stream

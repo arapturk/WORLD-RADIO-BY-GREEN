@@ -331,7 +331,7 @@ MEGASITE | https://stream.netradyom.com/listen/megasite/radio.mp3
 Mekke Fm | https://radyodinle.cansuyufm.com/17175/stream;
 MELODİ RADYO | https://radyomelodi.80.yayin.com.tr/
 MERKEZ FM SAMSUN TURKEY | http://uydu.radyotvyayini.com:8016/
-Metro FM | http://25643.live.streamtheworld.com/METRO_FMAAC_SC
+Metro FM | http://22193.live.streamtheworld.com/METRO_FMAAC_SC
 Metro fm turkey | https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?
 Mihr Radio Ankara | https://radio.mihr.com/radio/8020/radyoankara
 Mio Radio | https://s2.myradiostream.com/13662/;?type=http&nocache=1769756485?0.283950275860107
@@ -635,7 +635,6 @@ Radyo Trio | https://radyotrio.radyotvonline.net/radyotrio
 Radyo Tulu | http://yayin2.canliyayin.org:8248/;*.mp3
 RADYO TUTKAL | http://kesintisizyayin.com:1656/;?type=mp3stream
 Radyo Tutkal | https://live.radyositesihazir.com/8034/stream
-Radyo Vatan | http://95.0.173.195:9002/vatan
 Radyo Venüs | https://stream2.rtvtakip.com:7005/;stream.mp3
 Radyo Viva | http://46.20.3.231:80/;?type=mp3
 Radyo Viva | http://46.20.3.231:80/;?type=mp3?

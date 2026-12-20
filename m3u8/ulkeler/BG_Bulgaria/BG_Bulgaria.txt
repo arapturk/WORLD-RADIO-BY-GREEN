@@ -1,0 +1,14 @@
+Art Berry Music | https://stream.artberry.eu/public/stream8434/index.m3u8
+BNR - Hristo Botev | https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+Deep House Radio | https://home.radionrg.com/hls/deephouse/live.m3u8
+House Music Radio | https://home.radionrg.com/hls/housemusic/live.m3u8
+Radio Magic Fm | https://bss1.neterra.tv/magicfm/magicfm.m3u8
+Radio NRG | https://home.radionrg.com/hls/live/live.m3u8
+Radio The Voice | https://bss1.neterra.tv/thevoicefm/thevoicefm.m3u8
+Radio Veselina Bulgaria | https://bss1.neterra.tv/veselina/veselina.m3u8
+Radio Vitosha | https://bss1.neterra.tv/vitosha/vitosha.m3u8
+The Vibe Radio | https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
+БНР Радио Русе 98.6 FM | https://e106-ts.cdn.bg/regstations/fls/Shumen.stream/chunklist.m3u8
+Радио БНР програма Хоризонт Русе 103.0 FM | https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8
+Радио БНР програма Христо Ботев Русе 95.7 FM | https://e106-ts.cdn.bg/regstations/fls/HrBotev.stream/chunklist.m3u8
+Радио Веселина Русе 93.1 FM | https://bss1.neterra.tv/veselina/stream_0.m3u8

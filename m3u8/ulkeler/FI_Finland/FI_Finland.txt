@@ -1,0 +1,24 @@
+Aito Iskelmä | https://aud-stream-aitoiskelma.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Classic Hits | https://aud-stream-classichits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Easy Hits | https://aud-stream-easyhits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Groove FM | https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Groove FM | https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist.m3u8
+Happy Holidays! (Jouluradio) | https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8
+HitMix | https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Jouluradio | https://aud-stream-jouluradio01.nm-elemental.nelonenmedia.fi/master.m3u8
+Kantriradio | https://aud-stream-kantriradio.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Kauneimmat joululaulut | https://aud-stream-jouluradio03.nm-elemental.nelonenmedia.fi/master.m3u8
+Loop | https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Navahang TV | https://hls.navahang.live/hls/stream.m3u8
+PopJoulu (Jouluradio) | https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8
+Radio Kaleva | https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
+Radio Rock | https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Radio Rock | https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8
+Radio Rock Classics | https://ext-stream-pl01.nm-elemental.nelonenmedia.fi/HEC/index.m3u8
+Radio Rock Lite | https://ext-stream-pl02.nm-elemental.nelonenmedia.fi/HEI/index.m3u8
+Radio Rock Metal | https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f08900cb040536f41dd5f29b64e7b/ext-stream-pl03/5f01c140-d4e5-497b-a0ad-18b71ff4d83d/0.m3u8
+Radio SuomiPop | https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+Radio Suomipop | https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist.m3u8?rp_source=1
+Rouhea Joulu | https://aud-stream-jouluradio06.nm-elemental.nelonenmedia.fi/master.m3u8
+Yle Klassinen (HLS) | https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8
+Yle Radio Suomi Kajaani | https://yleradiolive5.akamaized.net/hls/live/20000882/ylers-kajaani/256/variant.m3u8

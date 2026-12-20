@@ -1,0 +1,46 @@
+AAAudio | https://rocket.streamradio.fr:8008/
+Angelina | https://listen.radioking.com/radio/543839/stream/602933
+Antena Mais | https://sp0.redeaudio.com/8084/stream
+Antenna Web Lussemburgo | https://tinyurl.com/Antenna-Web-Lussemburgo
+Braintrip Radio | https://stream.laut.fm/braintrip-radio
+Country Radio Gilsdorf 103.9 | http://streaming.aoip.international:8000/cr-gilsdorf
+dimension brasilien netzwerk live | https://stream2.svrdedicado.org/8182/stream
+Eldoradio | http://81.92.238.33/
+ELDORADIO - Alternative Channel | http://sc.bce.lu/eldoalt
+ELDORADIO - Chill Channel | http://sc.bce.lu/eldochill
+FCE Continuo | https://listen.radioking.com/radio/551009/stream/610262
+FCE-CONTINUO Webradio | https://www.radioking.com/play/fce-continuo
+Free Radio Luxembourg | https://listen.radioking.com/radio/66160/stream/137599
+Free Radio Luxembourg FRL | https://www.radioking.com/play/rfm-luxembourg/137599
+Generation Dance Radio | http://generationdance.lu/radio/8030/hd
+Generation Dance Radio | http://generationdance.lu/radio/8030/mobile
+Groovetime | http://kotdt.com:8000/groovetime
+JOKE FM | https://stream.bigfm.de/jokefm/mp3-128/jokefm
+L'essentiel | https://n08-eu1.rcs.revma.com/rfwscbz9tepwv
+Luxembourg Global Radio | https://radio.globalradio.lu:8000/radio.mp3
+New-Poetry-Pops | https://stream10.vestaradio.com/New-Poetry-Pops
+Ni Haody | https://stream.laut.fm/ni_haody
+Panachee | https://stream.laut.fm/panachee
+Radio 100,7 | http://100komma7.cast.addradio.de/100komma7/live/mp3/128/stream.mp3
+Radio 100komma7 | http://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3
+Radio 100komma7 | https://stream.100komma7.lu/100komma7/live/mp3/128/stream.mp3
+Radio Belle Vallée | https://stream.rbv.lu/index.html
+Radio C Luxembourg | https://edge01.streamonkey.net/radioc-live
+Radio Cor Dos Teus Olhos | https://sslradio.servsonic.com/8008/stream
+Radio Diddeleng | https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3
+Radio Gutt Laun | https://streams.radio.co/sa631ff66a/listen
+Radio Jeansgeneration | https://listen.radioking.com/radio/301645/stream/348328
+Radio Lusa | https://sp0.redeaudio.com/8232/stream
+Radio Lux | https://lux.stream.laut.fm/lux
+Radio Peiteng on Air | http://stream.peitengonair.lu:9000/live
+Radio Puls Luxembourg | https://uk1.listen2myradio.com:2199/listen.php?port=8312&type=s2&mount=/stream
+Radio RADIJACIJA | https://a12.asurahosting.com/listen/radio_radijacija/radio.mp3
+RadioPuls | https://cmr-hosting.com/8312/stream
+Reddrockradio | https://stream.laut.fm/reddrock
+RTL Die besten Hits aller Zeiten | http://stream.rtlradio.de/rtl-de-beste-hits/aac-64
+RTL Gold | https://shoutcast.rtl.lu/rtlgold
+RTL Radio - Deutschlands Hit-Radio | http://stream.rtlradio.de/rtl-de-national/mp3-192/
+RTL Radio - Die besten Hits aller Zeiten | http://stream.rtlradio.de/rtl-de-beste-hits/mp3-192
+RTL Radio Letzebuerg | http://sc-rtllive.newmedia.lu/
+RTL Schlagerliebe | http://stream.rtlradio.de/schlagerliebe/mp3-192/
+RTL Today | https://shoutcast.rtl.lu/rtltodayradio

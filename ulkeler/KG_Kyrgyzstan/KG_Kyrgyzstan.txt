@@ -1,0 +1,8 @@
+Coldstar Radio (high quality) | https://ice.coldstar.online/high.mp3
+Coldstar Radio (low quality) | https://ice.coldstar.online/low.mp3
+Europa Plus Kyrgyzstan | https://cdn.radioplayer.kg:8443/europa64
+Hit FM | https://cdn.radioplayer.kg:8443/hitfm64
+Биринчи Radio | https://liveradio.utrk.kg/1radio
+Кыргызстан Обондору (Kyrgyzstan Obondoru) | https://cdn.radioplayer.kg:8443/obondoru64
+Радио Тумар FM (Radio Tumar FM) | https://radio.tumar.fm:8005/stream
+Сүйүнчү FM (Suiunchu FM) | https://cdn.radioplayer.kg:8443/suiunchu64

@@ -1,0 +1,6 @@
+CRI Nairobi FM91.9 | https://sk.cri.cn/kenya.m3u8
+Hot 96 FM | https://hot96-atunwadigital.streamguys1.com/hot96/playlist.m3u8
+Inooro FM | https://inoorofm-atunwadigital.streamguys1.com/inoorofm/playlist.m3u8
+Nuru Naiangaze Radio (Kenya) | https://a2.asurahosting.com/hls/nuru_naiangaze_radio/live.m3u8
+Radio Citizen | https://radiocitizen-atunwadigital.streamguys1.com/radiocitizen/playlist.m3u8
+Ramogi FM | https://ramogifm-atunwadigital.streamguys1.com/ramogifm/playlist.m3u8

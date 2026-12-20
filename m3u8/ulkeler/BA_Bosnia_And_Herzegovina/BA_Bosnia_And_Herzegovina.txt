@@ -1,0 +1,23 @@
+BH Radio 1 | https://webtvstream.bhtelecom.ba/bh_radio1.m3u8
+Federalni Radio | https://webtvstream.bhtelecom.ba/radio_fbih.m3u8
+Imperia Radio | https://webtvstream.bhtelecom.ba/imperia_radio.m3u8
+Moj Radio | https://webtvstream.bhtelecom.ba/moj_radio.m3u8
+Novi Radio Bihać | https://webtvstream.bhtelecom.ba/novi_radio_bihac.m3u8
+Radio 7 Tuzla | https://webtvstream.bhtelecom.ba/radio_7_tuzla.m3u8
+Radio ASK Ilidža | https://webtvstream.bhtelecom.ba/radio_ask.m3u8
+Radio BA | https://webtvstream.bhtelecom.ba/radio_ba.m3u8
+Radio Bosanska Krupa | https://webtvstream.bhtelecom.ba/radio_bosanska_krupa.m3u8
+Radio Bosanski Petrovac | https://webtvstream.bhtelecom.ba/radio_bosanski_petrovac.m3u8
+Radio Feral Kalesija | https://webtvstream.bhtelecom.ba/radio_feral_kalesija.m3u8
+Radio Goražde | https://webtvstream.bhtelecom.ba/radio_gorazde.m3u8
+Radio Gradačac | https://webtvstream.bhtelecom.ba/radio_gradacac.m3u8
+Radio Gračanica | https://webtvstream.bhtelecom.ba/radio_gracanica.m3u8
+Radio HIT FM | https://webtvstream.bhtelecom.ba/radio_hit_fm.m3u8
+Radio Konjic | https://webtvstream.bhtelecom.ba/radio_konjic.m3u8
+Radio Prača | https://webtvstream.bhtelecom.ba/radio_praca.m3u8
+Radio RTRS | https://webtvstream.bhtelecom.ba/radio_rtrs.m3u8
+Radio TK | https://webtvstream.bhtelecom.ba/radio_tk.m3u8
+Radio USK | https://webtvstream.bhtelecom.ba/radio_usk.m3u8
+Radio Usora | https://webtvstream.bhtelecom.ba/radio_usora.m3u8
+Radio Valentino | https://webtvstream.bhtelecom.ba/radio_valentino.m3u8
+Radio Vogošća | https://webtvstream.bhtelecom.ba/radio_vogosca.m3u8

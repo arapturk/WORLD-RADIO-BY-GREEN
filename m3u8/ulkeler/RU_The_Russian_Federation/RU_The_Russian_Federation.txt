@@ -1,0 +1,30 @@
+Avtoradio - Moscow (stream 2) | https://hls-01-gpm.hostingradio.ru/avtoradio495/playlist.m3u8
+Avtoradio - Saratov | https://hls-01-gpm.hostingradio.ru/avtoradio8452/64/playlist.m3u8
+Comedy Radio Irkutsk | https://hls-01-gpm.hostingradio.ru/comedyradio7/playlist.m3u8
+DanceHits80 | http://dancehits80.denvs.ru:8080/index.m3u8
+Deti.FM - Radio for Kids (Moscow) | https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
+DFM Emotion 98.3 | https://turbo-stream.ru/t/gta-emotion-98-3/256k.m3u8
+DFM Flash FM | https://turbo-stream.ru/t/gta-flash-fm/256k.m3u8
+Dfm Hands Up | https://hls-01-dfm.hostingradio.ru/handsup/playlist.m3u8?n=d2b9415be72edcb20ce0
+DFM PIONEER | https://hls-01-dfm.hostingradio.ru/pioneer/playlist.m3u8
+Europa Plus 128aac | http://hls-02-europaplus.emgsound.ru/11/128/playlist.m3u8
+Europa Plus K-Pop | https://hls-01-europaplus-kpop.emgsound.ru/europaplus-kpop/112/playlist.m3u8
+EuropaPplus Fresh | http://hls-01-fresh.emgsound.ru//9//playlist.m3u8
+Gangsta Deep by DFM.ru | https://hls-01-dfm.hostingradio.ru/gangstadeep/playlist.m3u8
+MoyChay | https://r.moychay.ru/radio.m3u8
+Radio Grozny | https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8
+Radio RBC — Moscow | https://hls-01-rbc.hostingradio.ru/rbc-fed0/playlist.m3u8
+Radio Record Disco Funk | https://hls-01-radiorecord.hostingradio.ru/record-discofunk/112/playlist.m3u8
+RCMdeep | https://h.getradio.me/rcmdeep/hls.m3u8
+RT Español | https://rt-esp.rttv.com/dvr/rtesp/playlist_64Kb.m3u8
+Shanson TV / Шансон ТВ | https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
+soundpark deep | https://h.getradio.me/spdeep/hls.m3u8
+Super Радио | https://stream.salyutfm.ru:8080/hls/channel_4/playlist.m3u8
+Svoe Fm | https://h.getradio.me/svoefm/hls.m3u8
+Three Angels TV | http://hls.tv.3angels.ru/stream/HQ.m3u8
+Европа Плюс Великий Новгород 103.2 FM | http://hls-01-regions.emgsound.ru/11_vnovgorod/playlist.m3u8
+Музыка2 International | http://kino-1.catcast.tv/content/37742/index.m3u8
+Радио 7 Великий Новгород 99.4 FM | http://hls-01-regions.emgsound.ru/13_vnovgorod/playlist.m3u8
+Ретро FM 70 | https://hls-01-retro70.emgsound.ru/1/128/playlist.m3u8
+Ретро FM 90e (Retro FM) | https://hls-01-retro90.emgsound.ru/3/playlist.m3u8
+Ретро ФМ Великий Новгород 101.8 FM | http://hls-01-regions.emgsound.ru/12_vnovgorod/playlist.m3u8

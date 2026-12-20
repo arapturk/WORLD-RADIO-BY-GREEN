@@ -1,0 +1,49 @@
+Aire de Santa Fe | https://mdstrm.com/audio/68c2de25a9416a333d960bb5/live.m3u8
+Ciudadano News | https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/ciudadano/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+CN Radio Rosario 88.1 FM | https://stmv7.voxtvhd.com.br/elsignofish/elsignofish/playlist.m3u8
+El Destape Radio | https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8
+FM Horizonte (revival 101.9) | https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+FutuRock | https://mdstrm.com/audio/5d9d019112cbbb45d6a50960/live.m3u8
+Futurock FM | https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8
+Good Radio 101.1 FM | https://streamyes.alsolnet.com/goodradio/live/chunklist_w1834119375.m3u8
+Lider 104.3 | https://stream.arcast.tv:8443/lidersanjuan/lidersanjuan.stream/playlist.m3u8
+Master 89.9 | https://videostream.shockmedia.com.ar/hls/masterfm/masterfm.m3u8
+Master FM 89.9 | https://videostream.shockmedia.com.ar:19360/masterfm/masterfm.m3u8
+MIXIA FM Argentina | https://mixiafm.floot.app/_cdn/senal/mixia-fm-ar.m3u8
+Palacio Libertad (radio online) | https://radio-ar1.cdnrad.com/hls/ministerio-de-cultura/aac.m3u8
+Pop Radio 101.5 | https://popradio.stweb.tv/popradio/live/chunks.m3u8
+Pop Radio. FM 101.5. Ciudad de Bs. As. Version 3 | https://popradio.stweb.tv/popradio/live/playlist.m3u8
+Radio 2 | https://g2.vxral-slo.transport.edge-access.net/nx-beta/nx.hor.livetx.01/60a2b24baf8c7e00145e64e1_240p/index.m3u8
+Radio 10 | https://d1.stweb.tv/radio10/live/chunks.m3u8
+Radio 10 | https://radio10.stweb.tv/radio10/live/chunks.m3u8
+Radio 10 | https://radio10.stweb.tv/radio10/live/playlist.m3u8
+Radio Casilda FM 91.1 | https://tecnica.nuevomundotv.com.ar:446/hls/radiocasilda_720p1900kbs/index.m3u8
+Radio City FM 107.1 | https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/playlist.m3u8
+Radio City juy | https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/chunklist_w1831978817.m3u8
+Radio Con Vos 89.9 | https://server1.stweb.tv/rcvos/live/playlist.m3u8
+Radio Del Sol Formosa | https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8
+Radio Disney Costa Rica | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_CRI_SJ_ADP.m3u8
+Radio Disney Panamá | https://live-us.streann.tech/disneypanama/disneypanama/playlist.m3u8
+Radio EduNeu 4: Rock & Pop de Argentina | https://radio.eduneu.eu/hls/radio4/live.m3u8
+Radio Fiesta 97.1 Jujuy | https://5cd577a3dd8ec.streamlock.net/radiofiesta/live_1/playlist.m3u8
+Radio Horizonte FM 101.9 | https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/index1-edge.m3u8?ndvc=0&sid=ba5t1l1xb31025697742658986019c401
+Radio Jai 96.3 | https://vivo.solumedia.com:19360/jaitv/jaitv.m3u8
+Radio La Popu San Juan | https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8
+Radio LED (LED.FM) | https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8
+Radio Mega | https://mega.stweb.tv/mega983/live/playlist.m3u8
+Radio Mitre Jujuy 106.3 FM | https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8
+Radio Panorama | https://stream.arcast.com.ar/radio/sgodelestero.stream/playlist.m3u8
+Radio Perfil | https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/perfil/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+Radio Perfil 1190 AM | https://jireh-1-hls-audio-ar-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/perfil/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+Radio Power FM | https://live2.tensila.com/1-1-1.power-tv/hls/live/mystream.m3u8
+Radio Power Max 104.5 | https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
+Radio Top Resistencia | https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8
+Radio Vale 97.5 | https://vale.stweb.tv/vale/live/playlist.m3u8
+RadioOne | https://one.stweb.tv/one/live/playlist.m3u8
+RCK La Rocka 89.5 | https://live-ar1.cdnrad.com/hls/la-rocka-fm/live.m3u8
+Sol Play 91.5 FM | https://stream.arcast.tv:8443/fmsol/fmsol.stream/playlist.m3u8
+Studio 92 | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/live.m3u8
+Urbana Play 104.3 (10-2026) | https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8
+Vale 97.1 | http://vale.stweb.tv:1935/vale/live/playlist.m3u8
+Vale 97.5 | https://vale.stweb.tv/vale/live/chunks.m3u8
+Wox radio Rosario 88.3 FM | https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8

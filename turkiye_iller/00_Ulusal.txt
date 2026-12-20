@@ -34,7 +34,7 @@ KRAL TÜRK FM | https://live.radyositesihazir.com/8032/stream
 LALEGÜL FM | https://icecast.netmedya.net/lalegulfm
 Lig Radyo | https://ligradyo.radyotvonline.net/ligradyo
 literal | https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac
-Metro FM | http://25643.live.streamtheworld.com/METRO_FMAAC_SC
+Metro FM | http://22193.live.streamtheworld.com/METRO_FMAAC_SC
 Metro fm turkey | https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?
 Moral FM | https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwY2ZpcXdka29iYXZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik1kcEtfTUtQUm5xS3N4Mk8yXzl5YnciLCJpYXQiOjE3MzEyNzQ1ODIsImV4cCI6MTczMTI3NDY0Mn0.0eDtTzJb2qydtHkWls4Op4nmAZvg_Q9AyObMw0XOy50
 Mydonose Türk | https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3

@@ -1,0 +1,4 @@
+CYBC 1 | https://r1.cloudskep.com/cybcr/cybc1/playlist.m3u8
+CYBC 3 | https://r1.cloudskep.com/cybcr/cybc3/playlist.m3u8
+Love FM | http://eradio.networksolutions.com.cy:1935/LoveRadio/Loveradio.stream/playlist.m3u8
+Σπορ FM 95.0 | http://eradio.networksolutions.com.cy:1935/SportFM/SportFM.stream/playlist.m3u8

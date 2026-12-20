@@ -1,0 +1,3 @@
+Asyil FM | http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FMAAC_SC
+Kristal FM | https://play.thestreamtech.com:7038/
+KRISTALfm | https://play.thestreamtech.com:7038/index.html

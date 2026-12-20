@@ -1,0 +1,5 @@
+Midwest Radio | https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.m3u8
+Near FM (webcam) | https://vdo.ssl-stream.com:3550/live/nearfmlive.m3u8
+Radio Ajay | https://ajayradio.com/stream/radioajay.m3u8
+Raidió na Gaeltachta | https://liveaudio.rte.ie/hls-radio/rnag/chunklist.m3u8
+RTÉ 2FM | https://liveaudio.rte.ie/hls-radio/2fm/chunklist.m3u8

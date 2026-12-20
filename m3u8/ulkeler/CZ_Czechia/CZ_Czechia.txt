@@ -1,0 +1,8 @@
+JČ1 - Televize jižní Čechy | https://stream.jc1.cz/hls/jc1.m3u8
+MOBILE ONE | https://mobile-one-audio-staging.up.railway.app/live/mobile-one/index.m3u8
+MUSIC BOX CLASSIC | https://dash2.antik.sk/live/mb_classic/index.m3u8
+Plzeň TV | https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
+Óčko | http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
+Óčko Expres | http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_lq.m3u8
+Крым.Реалии | https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8
+Свобода | https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8

@@ -1,0 +1,122 @@
+Basso | https://stream-redirect.bauermedia.fi/basso/bassoradio_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Christmas FM Non-stop! | https://xmas-node1.zip.wf/live.aac
+Doubleclap Radio | https://s3.radio.co/scfd7273b2/listen
+DOUBLECLAP RADIO | https://s3.radio.co/scfd7273b2/low
+Fin Est FM | https://shoutcast.finestfm.fi/;
+Finest Fm | http://212.47.220.188:8000/listen.mp3
+FinnRadio | https://servidor39-5.brlogic.com:7076/live
+FugeFM | https://streaming.broadcast.radio/fugefm
+Hamsi FM | http://radyo.hamsi.fm:8050/stream.nsv
+HaulFM | https://stream.haul.fm/haulmpfm.mp3
+HYPR demoscene radio | https://hypr.website/hypr.mp3
+Järviradio | https://jarviradio.radiotaajuus.fi:9000/jr
+Järviradio Puhe | https://jarviradio.radiotaajuus.fi:9000/jrpuhe
+Kaaos Radio 24h Chill | http://stream.kaaosradio.fi:8000/chill
+Kaaos Radio Chiptune | http://stream.kaaosradio.fi:8000/chip
+Kaaos Radio Techno Electro | http://stream.kaaosradio.fi:8000/stream2
+Kaaosradio - 24h | http://stream.kaaosradio.fi:8000/stream
+Kaaosradio Chiptune | https://kaaosradio.fi:8001/chip
+Karjalainen Syke | https://radio.diks.fi/karjalainensyke
+Kasari | https://stream-redirect.bauermedia.fi/kasari/kasari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Kerhoradio | https://c40.radioboss.fm:8056/stream
+Kesäseuraradio | https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b
+Kiss | https://stream-redirect.bauermedia.fi/kiss/kiss_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+LBC | http://ice-sov.musicradio.com/LBCLondon
+MOI Web Radio | https://everestcast.streams.ovh/MOIWebRadio
+NinjaBox 24/7 | https://djuplink.com/ninjabox.mp3
+Nostalgia | https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+NRJ | https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Pride Radio | https://streaming.radioplay.fi/fi_pride_128.mp3
+Radio 316 | https://live.radio316.fi/listen/radio316/radio.mp3
+Radio 957 | https://stream-redirect.bauermedia.fi/radio957/radio957_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Radio Auran Aallot | https://streaming.radioplay.fi/fi_auranaallot_128.mp3
+Radio Boofi | https://radio.iranian.fi/listen/vip/radio.mp3
+Radio City | https://stream-redirect.bauermedia.fi/radiocity/radiocity_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Radio City | https://streaming.radioplay.fi/fi_radiocity_128.mp3
+Radio City Kiekkoradio | https://wr2.downtime.fi/kiekko.mp3
+Radio Classic | https://streaming.radioplay.fi/fi_classic_128.mp3
+Radio Dei | http://isojako.radiodei.fi:8000/yleisohjelma
+Radio Dei Helsinki | http://isojako.radiodei.fi:8000/helsinki
+Radio Dei Kajaani | https://stream.dei.fi:8443/kajaani
+Radio Dei Kemi | http://isojako.radiodei.fi:8000/tornio
+Radio Dei Kokkola | http://isojako.radiodei.fi:8000/kruunupyy
+Radio Dei Kristiinankaupunki | http://isojako.radiodei.fi:8000/kristiinankaupunki
+Radio Dei Lahti | https://stream.dei.fi:8443/lahti
+Radio Dei Oulu | http://isojako.radiodei.fi:8000/oulu
+Radio Dei Pohjanmaa | http://isojako.radiodei.fi:8000/lapua
+Radio Dei Rovaniemi | http://isojako.radiodei.fi:8000/rovaniemi
+Radio Dei Turku ja Eurajoki | http://isojako.radiodei.fi:8000/turkueurajoki
+Radio Hear | http://hear.fi:8000/hear.mp3
+Radio Helsinki | https://stream.radiohelsinki.fi/stream
+Radio Helsinki 98,5 Mhz | https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797751171&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
+Radio KAAKKO | http://wr2.downtime.fi/kaakko.aac
+Radio Kaakko | https://wr2.downtime.fi/kaakko.mp3
+Radio Kempele | https://listen.radioking.com/radio/283663/stream/329548
+Radio Keskisuomalainen | https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
+Radio Mega | https://streaming.radioplay.fi/fi_radiomega_128.mp3
+Radio Moreeni | https://moreenistream.tuni.fi/moreeni.mp3
+Radio Musa | http://n09.radiojar.com/n6yg5q0z8vzuv.m4a
+Radio Nostalgia | https://streaming.radioplay.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_ukrp&aw_0_req.userConsentV2=~TCSTRING~&rp_source=1&aw_0_1st.skey=1770708690
+Radio Nova | http://live-bauerfi.sharp-stream.com/fi_radionova_64.aac?direct=true&aw_0_1st.playerid=BMUK_inpage_html5&aw_0_1st.skey=1784119314&aw_0_1st.bauer_loggedin=true
+Radio Nova | https://stream-redirect.bauermedia.fi/radionova/radionova_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Radio Patmos | http://s3.yesstreaming.net:7011/radio
+Radio Patmos | https://s3.yesstreaming.net:7011/radio
+Radio Pori | https://stream-redirect.bauermedia.fi/radiopori/radiopori_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Radio Ramona | https://stream.protonbroadcast.com:8443/ramona.mp3
+Radio Sandels | https://radiosandels.radiotaajuus.fi:9050/radio
+Radio Santa Claus | https://streaming.radiostreamlive.com/radiosantaclaus_devices
+Radio Smeagol | https://radio-smeagol.top/live.mp3
+Radio SUN | http://st.downtime.fi/sun.mp3
+Radio Sun | https://st.downtime.fi/sun.mp3
+Radio SuomiRock | https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true
+Radio Tempo | https://cast.radiotempo.fi/radiotempo
+Radio Tuottaja1 | https://kaupunkiradio.radiotaajuus.fi:9013/radio
+Radio Vaasa | https://stream.protonbroadcast.com:8443/radiovaasa.mp3
+Radio Voima | https://cast2.radiovoima.fi/voima.mp3
+Radio W&M | https://stream.zeno.fm/qgeotx9vzpluv
+RadioSE.fi | https://wr2.downtime.fi/kaakko.aac
+Radioverkko | http://kuuntele.radioverkko.fi:8000/live
+ReggaeNord | https://a10.asurahosting.com:7700/radio.mp3
+REPLAY NEWS - Suomi | https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
+Roll FM | http://stream.rollfm.fi/
+RollFM | https://rollfm.online/
+Rondo Classic Klasu | http://iradio.fi:8000/klasu-hi.mp3
+RQL | https://a8.asurahosting.com:8140/radio.mp3
+Savon Aallot | https://cast.savonaallot.fi/savonaallot
+Sea fm | http://s3.myradiostream.com:4976/stream
+Sea FM | https://s3.myradiostream.com/4976/listen.mp3
+Sea FM Radio | http://s3.myradiostream.com:4976/;
+SuomiRap | https://suomirap-redirect.vercel.app/api/suomirap
+Sveriges Radio - SR Sisuradio | https://live1.sr.se/finska-aac-320
+Tampereen Kiakkoradio: Tappara | https://st.downtime.fi/kiakko-tappara.aac
+Tekoälyradio | https://streaming.radioplay.fi/fi_tekoalyradio_128.mp3
+TOP51 | https://stream-redirect.bauermedia.fi/top51/top51_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Utajärven seurakunnan Kirkkoradio | https://listen.radioking.com/radio/486611/stream/543311
+Vömba FM | https://c4.radioboss.fm:18123/live
+Yle Klassinen | https://icecast.live.yle.fi/radio/YleKlassinen/icecast.audio
+Yle Radio 1 Hifi | http://icecast.live.yle.fi/radio/YleRadio1Hifi/icecast.audio
+Yle Radio Suomi - Pori | https://icecast.live.yle.fi/radio/YlePori/icecast.audio
+Yle radio Suomi Etelä-pohjanmaa | https://icecast.live.yle.fi/radio/YleSeinajoki/icecast.audio
+YLE Radio Suomi Hämeenlinna | https://icecast.live.yle.fi/radio/YleHameenlinna/icecast.audio
+Yle radio Suomi Pohjanmaa | https://icecast.live.yle.fi/radio/YlePohjanmaa/icecast.audio
+Yle Radio Suomi, Helsinki | http://icecast.live.yle.fi/radio/YleRS/icecast.audio
+Yle Radio Suomi, Joensuu | https://icecast.live.yle.fi/radio/YleJoensuu/icecast.audio
+YLE radio Suomi, Jyväskylä | https://icecast.live.yle.fi/radio/YleJKL/icecast.audio
+Yle Radio Suomi, Kotka | https://icecast.live.yle.fi/radio/YleKotka/icecast.audio
+Yle Radio Suomi, Kuopio | https://icecast.live.yle.fi/radio/YleKuopio/icecast.audio
+Yle Radio Suomi, Mikkeli | https://icecast.live.yle.fi/radio/YleMikkeli/icecast.audio
+Yle Radio Suomi, Oulu Radio | http://icecast.live.yle.fi/radio/YleOulu/icecast.audio
+Yle Radio Suomi, Rovaniemi | https://icecast.live.yle.fi/radio/YleRovaniemi/icecast.audio
+Yle Radio Suomi, Turku | http://icecast.live.yle.fi/radio/YleTurku/icecast.audio
+Yle radio Vega Östnyland | https://icecast.live.yle.fi/radio/YleVegaOstnyland/icecast.audio
+Yle Sámi Radio | http://icecast.live.yle.fi/radio/YleSami/icecast.audio
+Yle Vega Västnyland | https://icecast.live.yle.fi/radio/YleVegaVastnyland/icecast.audio
+Yle Vega Åboland | http://icecast.live.yle.fi/radio/YleVegaAboland/icecast.audio
+Yle Vega Österbotten | https://icecast.live.yle.fi/radio/YleVegaOsterbotten/icecast.audio
+YLE X3M | http://icecast.live.yle.fi/radio/YleX3M/icecast.audio
+YleRadioSuomiLahti | https://icecast.live.yle.fi/radio/YleLahti/icecast.audio
+YleRadioSuomiTampere | https://icecast.live.yle.fi/radio/YleTampere/icecast.audio
+YleX | http://icecast.live.yle.fi/radio/YleX/icecast.audio
+YleX | https://icecast.live.yle.fi/radio/YleX/icecast.audio
+Ysäri | https://stream-redirect.bauermedia.fi/ysari/ysari_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+Ysäri | https://stream-redirect.bauermedia.fi/ysari/ysari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein

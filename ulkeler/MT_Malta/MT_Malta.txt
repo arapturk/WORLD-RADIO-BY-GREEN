@@ -1,0 +1,27 @@
+89.7 Bay | https://stream.v3.network/proxy/897bay/stream.mp3
+African Media Association Malta Radio | https://stream.zeno.fm/bg2zy31banzuv
+AIR AI Radio | https://listentoair.live/stream
+Antenna Web Għajnsielem | https://malta.radioantennaweb.com/Ghajnsielem
+Antenna Web La Valletta | https://malta.radioantennaweb.com/LaValletta
+AW Malta | https://malta.radioantennaweb.com/Valletta
+Bay 89.7 | https://stream.v3.network/proxy/897bay/stream.mp3?_=1
+Bay Easy 100.2 | https://stream.v3.network/proxy/easy/stream.mp3
+Calypso Radio | https://s4.radio.co/sf3aa4c25a/listen
+Christmas Radio Malta | http://philae.shoutca.st:8402/stream?type=http&nocache=165
+GrungIn Radio | https://stream.grunginradio.com/listen/grunginradio/robbagrezza/macina.mp3
+Magic | https://s46.myradiostream.com:6076/stream
+Malta Sunshine Radio | https://stream.zeno.fm/14gzk46p7yzuv
+Malta's Lite Radio | http://s3.voscast.com:9258/default
+MALTIN BISS | https://s4.voscast.com:8837/default
+Mediterranea Radio | https://stream2.xdevel.com/audio6s194-49/stream/icecast.audio
+One Radio | http://s10.voscast.com:8202/stream
+Radio 105 | https://radio105-radio105network.radioca.st/
+RADIO Patata | https://radiopatata.stream.laut.fm/radiopatata
+Radju Lehen il-Belt | https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351=
+Radju Luminaria | https://az.wannastream.com/radio/8000/radjuluminaria
+Radju Malta | https://s38.myradiostream.com:6982/
+Radju Maria Malta | http://dreamsiteradiocp.com:8102/
+Radju Marija | https://dreamsiteradiocp2.com/proxy/rmmalta2?mp=/stream
+RADJU MARIJA MALTA | http://dreamsiteradiocp.com:8102/stream
+RTK Radio | https://s2.radio.co/s955b1ced9/listen
+YouGo Radio | https://listen.radioking.com/radio/425008/stream/478492

@@ -1,0 +1,144 @@
+3CatInfo (ràdio) en directe | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8
+7TV CADIZ | https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
+[REE] Radio Exterior de España | https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8
+Aragon Play | https://eu.mdstrm.com/audio/69934495897db8e420c636a4/live.m3u8
+Aragon Play | https://eu.mdstrm.com/audio/699349982b90ae14fd23be88/live.m3u8
+Aragon Play | https://eu.mdstrm.com/audio/699349cc460ec30e4113f42c/live.m3u8
+betevé en directe | https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
+Cadena100 | https://cadena100-cope.flumotion.com/playlist.m3u8
+Cadena 100 Barcelona | https://cadena100bcn-cope.flumotion.com/playlist.m3u8
+Canal Málaga RTV | https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8
+Canal Sur Noticias Andalucia | https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+Capital Radio Madrid | https://mdstrm.com/audio/67d2a8685ae4234de49e40f6/live.m3u8?_=1748201428470&dnt=true&player=67bf8d9eb8fdbbe59cb3dc1e&uid=ZGjN46saKhxpR9l4R89Rah2jvFyKlii2&sid=Ylu5J6JhzLU9YYjHNlrKub2B78xqLdvG&pid=FM2735sWw0sy8ShSstpnBPcUEKzC3DWC&an=lightning-player&at=web-app&av=v1.0.19&sc=0&ds=67bf8b74ff9cc60dd3e575b4&ref=www.capitalradio.es&res=1600x900
+Capital Radio Valencia | https://mdstrm.com/audio/67e287c809f9212593c3a7c5/live.m3u8
+Catalunya Música | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8
+Catalunya Ràdio | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/bitrate_1.m3u8
+Catalunya Ràdio Exclusiu | https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8
+DABClassic Radio | https://studio.dabclassic.com/hls/dabclassic/live.m3u8
+EITB Euskal Kantak | http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
+EITB Musika | https://multimedia.eitb.eus/live-content/eitbmusika-hls/master.m3u8
+El Toro TV | https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8
+Lancelot Medios | https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8
+MIXIA FM España | https://mixiafm.floot.app/_cdn/senal/mixia-fm-es.m3u8
+NEGOCIOS.COM | https://streaming013.gestec-video.com/hls/negociostv.m3u8
+Onca Cero Alzira | https://atres-live.ondacero.es/live/delegaciones/oc/alzira/master.m3u8
+Onda Cero (Eventos 1) | https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8
+Onda Cero A Coruña | https://radio-atres-live.ondacero.es/api/livestream-redirect/OCAAC.m3u8
+Onda Cero Albacete | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALBACETEAAC.m3u8
+Onda Cero Alcalá de Henares | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALCALAAAC.m3u8
+Onda Cero Alcázar de San Juan | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALCAZARAAC.m3u8
+Onda Cero Algeciras | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALGECIRASAAC.m3u8
+Onda Cero Alicante | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALICANTEAAC.m3u8
+Onda CERO ALMERIA 1341 OM | https://atres-live.ondacero.es/live/delegaciones/oc/almeria/bitrate_1.m3u8
+Onda Cero Almería | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALMERIAAAC.m3u8
+Onda Cero Alzira | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALZIRAAAC.m3u8
+Onda Cero Badajoz | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BADAJOZAAC.m3u8
+Onda Cero Barcelona | https://atres-live.ondacero.es/live/delegaciones/oc/barcelona/bitrate_1.m3u8
+Onda Cero Barcelona | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BARCELONAAAC.m3u8
+Onda Cero Baza | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BAZAAAC.m3u8
+Onda Cero Bilbao | https://atres-live.ondacero.es/live/delegaciones/oc/bilbao/bitrate_1.m3u8
+Onda Cero Burgos | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BURGOSAAC.m3u8
+Onda Cero Cangas del Narcea | https://atres-live.ondacero.es/live/delegaciones/oc/cangasdenarcea/master.m3u8
+Onda Cero Cartagena | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CARTAGENAAAC.m3u8
+Onda Cero Castellón | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CASTELLONAAC.m3u8
+Onda Cero Ceuta | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CEUTAAAC.m3u8
+Onda Cero Ciudad Real | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CIUDAD_REALAAC.m3u8
+Onda Cero Cuenca | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CUENCAAAC.m3u8
+Onda Cero Cáceres | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CACERESAAC.m3u8
+Onda Cero Cádiz | https://atres-live.ondacero.es/live/delegaciones/oc/cadiz/master.m3u8
+Onda Cero Córdoba | https://atres-live.ondacero.es/live/delegaciones/oc/cordoba/master.m3u8
+Onda Cero El Ejido | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_EL_EJIDOAAC.m3u8
+Onda Cero Elche | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ELCHEAAC.m3u8
+Onda Cero Gijón | https://atres-live.ondacero.es/live/delegaciones/oc/gijon/bitrate_1.m3u8
+Onda Cero Granada | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_GRANADAAAC.m3u8
+Onda Cero Guadalajara | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_GUADALAJARAAAC.m3u8
+Onda Cero Huesca | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_HUESCAAAC.m3u8
+Onda Cero Ibiza y Formentera | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_IBIZAAAC.m3u8
+Onda Cero Infiesto | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_INFIESTOAAC.m3u8
+Onda Cero Jaén | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_JAENAAC.m3u8
+Onda Cero Jerez de la Frontera | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_JEREZAAC.m3u8
+Onda Cero La Rioja | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LOGRONOAAC.m3u8
+Onda Cero Las Palmas | https://atres-live.ondacero.es/live/delegaciones/oc/laspalmas/
+Onda Cero León | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LEONAAC.m3u8
+Onda Cero Lleida | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LLEIDAAAC.m3u8
+Onda Cero Luarca | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LUARCAAAC.m3u8
+Onda Cero Lugo | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_LUGOAAC.m3u8
+Onda Cero Madrid | https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8
+Onda Cero Madrid Sur | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MADRID_SURAAC.m3u8
+Onda Cero Malaga | https://atres-live.ondacero.es/live/delegaciones/oc/malaga/master.m3u8
+Onda Cero Mallorca | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8
+Onda Cero Marbella | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MARBELLAAAC.m3u8
+Onda Cero Marina Baixa | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VILLAJOYOSAAAC.m3u8
+Onda Cero Menorca | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MENORCAAAC.m3u8
+Onda Cero Monforte de Lemos | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MONFORTEAAC.m3u8
+Onda Cero Motril | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MOTRILAAC.m3u8
+Onda Cero Murcia | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MURCIAAAC.m3u8
+Onda Cero Más + | https://agregadores-atres-live.atresmedia.com/tunein/live/ondaceroeventos1/bitrate_1.m3u8
+Onda Cero Mérida | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MERIDAAAC.m3u8
+Onda Cero Ourense | https://atres-live.ondacero.es/live/delegaciones/oc/ourense/master.m3u8
+Onda Cero Oviedo | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_OVIEDOAAC.m3u8
+Onda Cero Palencia | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PALENCIAAAC.m3u8
+Onda Cero Pamplona | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PAMPLONAAAC.m3u8
+Onda Cero Pontevedra | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PONTEVEDRAAAC.m3u8
+Onda Cero Puertollano | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PUERTOLLANOAAC.m3u8
+Onda Cero Sagunto | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SAGUNTOAAC.m3u8
+Onda Cero Salamanca | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SALAMANCAAAC.m3u8
+Onda Cero San Sebastián | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SSEBASTIANAAC.m3u8
+Onda Cero Santander | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SANTANDERAAC.m3u8
+Onda Cero Santiago | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SANTIAGOAAC.m3u8
+Onda Cero Santiago de Compostela | https://atres-live.ondacero.es/live/delegaciones/oc/santiago/master.m3u8
+Onda Cero Segovia | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SEGOVIAAAC.m3u8
+Onda Cero Sevilla | https://atres-live.ondacero.es/live/delegaciones/oc/sevilla/master.m3u8
+Onda Cero Sierra | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MADRIDSIERRAAAC.m3u8
+Onda Cero Talavera de la Reina | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TALAVERAAAC.m3u8
+Onda Cero Tarrragona | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TARRAGONAAAC.m3u8
+Onda Cero Tenerife | https://atres-live.ondacero.es/live/delegaciones/oc/tenerife/bitrate_1.m3u8
+Onda Cero Teruel | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TERUELAAC.m3u8
+Onda Cero Valdepeñas | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VALDEPENASAAC.m3u8
+Onda Cero Valencia | https://atres-live.ondacero.es/live/delegaciones/oc/valencia/master.m3u8
+Onda Cero Valladolid | https://atres-live.ondacero.es/live/delegaciones/oc/valladolid/master.m3u8
+Onda Cero Vega Baja | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TORREVIEJAAAC.m3u8
+Onda Cero Vigo | https://atres-live.ondacero.es/live/delegaciones/oc/vigo/master.m3u8
+Onda Cero Vilanova | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VILANOVAAAC.m3u8
+Onda Cero Vitoria | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VITORIAAAC.m3u8
+Onda Cero Yecla | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_YECLAAAC.m3u8
+Onda Cero Zamora | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ZAMORAAAC.m3u8
+Onda Cero Zaragoza | https://atres-live.ondacero.es/live/delegaciones/oc/zaragoza/bitrate_1.m3u8
+Onda Cádiz Radio | https://ondacadiztv.es:30443/ocr/directo_radio/playlist.m3u8
+Onda Regional de Murcia | https://crmlive.redctnet.es/liveedge/orm/orm/chunklist_w329392737.m3u8
+Onda Regional Musica (Murcia) | https://crmlive.redctnet.es/liveedge/orm/ormmusical/playlist.m3u8
+Onda Regional Música | https://crmlive.redctnet.es/liveedge/orm/ormmusical/chunklist_w835504041.m3u8
+Ondacero Badajo | https://atres-live.ondacero.es/live/delegaciones/oc/badajoz/bitrate_1.m3u8
+Ondacero Cartagena | https://atres-live.ondacero.es/live/delegaciones/oc/cartagena/bitrate_1.m3u8
+OndaCero Castellón | https://19993.live.streamtheworld.com/OC_CASTELLONAAC/HLS/playlist.m3u8
+Ondacero Granada | https://atres-live.ondacero.es/live/delegaciones/oc/granada/bitrate_1.m3u8
+OndaCero Mallorca | https://atres-live.ondacero.es/live/delegaciones/oc/mallorca/master.m3u8
+OndaCERO Murcia | https://28563.live.streamtheworld.com/OC_MURCIAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Amas-de-uno
+pp | https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/media_0.m3u8
+radio5 Melilla | https://rnelivestream.rtve.es/rne5/mel/master.m3u8
+Radio 5 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8
+Radio EduNeu 1: ElecrricCircus | https://radio.eduneu.eu/hls/radio1/live.m3u8
+Radio Galega | https://crtvg-radiogalega-hls.flumotion.cloud/chunklist.m3u8
+Radio Galega | https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
+Radio Galega Música | https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8
+Radio Marbella | https://streaming.rtvmarbella.tv/hls/streamingradio.m3u8
+Radio Marca Lanzarote | https://5c0956165db0b.streamlock.net/radio/marca.stream_aac/playlist.m3u8
+Radio Nacional Melilla | https://rnelivestream.rtve.es/rne1/mel/master.m3u8
+Radio Onda Cero Toledo | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TOLEDOAAC.m3u8
+Radio Picariña | https://crtvg-picarina-schlive.flumotion.cloud/crtvglive/smil:channel11PRG.smil/playlist.m3u8
+Radio Principau Asturies - RPA | https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/index.m3u8
+Radio Vitoria | https://multimedia.eitb.eus/live-content/radiovitoria-hls/bitrate_1.m3u8
+RN1 - Valencia | https://rnelivestream.rtve.es/rne1/val/128/seglist.m3u8
+RNE - Radio Clásica | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8
+RNE Radio 3 | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
+RNE Radio Nacional | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8
+RNE Ràdio 4 | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main_dvr.m3u8?hdnts=exp=1782392866~hmac=8ebec3f5f9443fbf60b0b65e094ee9e561e3dc720b976e24a3000d0a68687b14&idasset=1712438
+ROCK FM (España) | http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8
+Rock FM Barcelona | https://rockfm-barcelona.flumotion.com/playlist.m3u8
+RTVCE | https://5924d3ad0efcf.streamlock.net/ceutaradio/ceutaradiolive/playlist.m3u8
+Ràdio 4 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main.m3u8
+Son Galicia Radio | https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8
+TVLeganés | https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
+Xtra FM (North) | https://hls1.eu.peppermindmedia.com/xtrafm/north/XtraFMNorth.m3u8
+Xtra FM (South) | https://hls1.eu.peppermindmedia.com/xtrafm/south/XtraFMSouth.m3u8
+À Punt | https://fastly.live.brightcove.com/1854461588069069227/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NTQ0NjE1ODgwNjkwNjkyMjcifQ.RKqA-z0MRntFVph2G3tE9YzBp7vfdMXcynOKpyqvZTg/playlist-hls-dvr.m3u8

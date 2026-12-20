@@ -362,7 +362,6 @@ Radyo Trio | http://radyotrio.radyotvonline.net/radyotrio
 Radyo Trio | https://radyotrio.radyotvonline.net/radyotrio
 RADYO TUTKAL | http://kesintisizyayin.com:1656/;?type=mp3stream
 Radyo Tutkal | https://live.radyositesihazir.com/8034/stream
-Radyo Vatan | http://95.0.173.195:9002/vatan
 Radyo Yakamoz | http://live4.radyotvonline.com:6570/;?type=mp3
 Radyo Yakamoz | http://live4.radyotvonline.com:6570/;?type=mp3?
 RADYO YANKI | https://radyoyanki.ozelip.com:9918/

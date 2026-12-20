@@ -1,0 +1,15 @@
+13C | https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/5c915497c6fd7c085b29169d/playlist.m3u8
+13c Radio | https://mdstrm.com/audio/5c915497c6fd7c085b29169d/live.m3u8
+BeethovenFM | http://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8
+BeethovenFM | https://unlimited3-cl.dps.live/beethovenfm/go/audio/now/livestream1.m3u8
+Duna | https://hls-audio-cl-1-isp.dps.live/duna/gotardis/audio/now/livestream1.m3u8
+OZCILA Radio | https://radio.ozcila.com/vivo.m3u8
+Radio Agricultura | https://unlimited4-us.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8
+RADIO BEETHOVEN | https://unlimited5-us.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8
+Radio Candela | https://jireh-1-hls-audio-cl-isp.dps.live/hls-audio/716888c72e2079612211a7130f67a27d/candela/playlist/manifest/gotardisz/audio/now/livestream1.m3u8?dpssid=29655ee97d58fc6cbb68acea3ab0dbfc&sid=ba5t1l1xb21323264718688affc0e6864&ndvc=0
+Radio Favorita | https://zeus.miradio.pro/hls/favorita/live.m3u8
+Radio Paula | http://unlimited3-cl.dps.live/radiopaula/gotardis/audio/now/livestream1.m3u8
+Radio Pauta | https://unlimited5-us.dps.live/radiopauta/gotardis/audio/now/livestream1.m3u8
+Rockaxis Radio | https://cl-a9-p-e-pt11-audio.cdn.mdstrm.com/live-audio/5c0efabde4c87f3f2d3e8036/5de7fdb07e2fde0798203821/playlist.m3u8?aid=5c0efabde4c87f3f2d3e8036&pid=y17ljD0047v09HO15qERoDg1IHF4CMPc&sid=idOANFonoPKF755oWzoId1suQeSvQFai&uid=5bO0dwJoxlycdbJSRZf6jhlZ1cuSVVAK&es=cl-a9-p-e-pt11-audio.cdn.mdstrm.com&ote=1770300062726&ot=-zwH-pCa0tfwVqKtapOryA&proto=https&pz=us&cP=128000
+Tele13 Radio 103.3 | https://mdstrm.com/audio/5c915613519bce27671c4caa/live.m3u8
+UFRO Radio | https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8

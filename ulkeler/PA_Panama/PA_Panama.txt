@@ -1,0 +1,74 @@
+AL TOPE RADIO | https://server.laradio.online/proxy/edwin_chacon?mp=/stream
+AM Original 1180 Veraguas | http://rosetta.shoutca.st:9264/stream
+Antena 8 | https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC_SC
+Antena 8 100.1 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC.aac
+Antenna Web Panama | https://tinyurl.com/Antenna-Web-Panama
+Bautista | https://stream.zeno.fm/ptduhpdcd2zuv
+Beat Life Panama | https://cast4.asurahosting.com/proxy/ondabra2/stream
+Brava Radio 507 | https://laradiossl.online:10660/
+CHT FM 107.7 | https://radios.host-pa.com:8046/;
+Decadas Solo Baladas | https://stream.zeno.fm/5t7f63sd0rhvv
+Dinamix fm | https://jcbroadcast.org:8000/dinamixfm
+Dj. NuN Radio | https://servidor17.brlogic.com:7946/live
+Estereo Azul | https://playerservices.streamtheworld.com/api/livestream-redirect/ESTEREOAZULAAC_SC
+Estéreo Azul 100.9 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/ESTEREOAZULAAC.aac
+Fabulosa Estéreo 100.5 FM | https://www.streaming507.net:8130/stream
+Festival 1540 AM | http://streaming507.net:8128/stream
+FM99 | https://c34.radioboss.fm/stream/969
+FM Corazón 102.5 | https://sp4.colombiatelecom.com.co/8006/stream
+Fusion Music | https://stream.zeno.fm/idsj4jxw49ouv
+GSRN-F&S (Funk & Soul) | https://ams-pioneer02.dedicateware.com:1425/stream
+GSRN-Faithful (Gospel) | https://ams-pioneer02.dedicateware.com:1435/stream
+GSRN-Jazz | https://ams-pioneer02.dedicateware.com:1285/stream
+GSRN-Popular | https://ams-pioneer02.dedicateware.com:1445/stream
+HIT FM Latinoamerica | https://laradiossl.online:10429/
+Hola Panama | https://www.streaming507.net:8124/stream
+Hosanna Capital | https://radios.host-pa.com:8044/stream
+Hosanna Carismatica | https://radios.host-pa.com:8002/stream.mp3
+La Buena Radio Panama | https://stream.zeno.fm/qtmws4x8qmzuv
+LA EXITOSA 95.3 FM | https://stream.zeno.fm/nvpr0uec8e9uv
+La Ky 92.5 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/LAKY_PANAMAAAC_SC
+la mega | https://usest-sp1.golivestream.net/8022/stream
+LA TIPIK | https://stream.mixesurbanospty.com:8090/tipik.mp3
+Like 105.7 FM Panamá | https://usest-sp1.golivestream.net/8024/stream
+Los 40 Panamá | https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PANAAC_SC
+Los 40 Principales PA | https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PAN_SC
+Magic FM | https://laradio.stream/proxy/magicfm/stream
+Mia Panama | https://sonic.globalstream.pro/8036/stream
+Mixes Azuero Radio Panama | https://stream.zeno.fm/zpft5vns4tzuv
+MIXIA FM Latinoamérica (MP3) | https://www.mixiafm.com/_api/radio/mp3?ed=pa
+Musical Venture Radio | https://cast6.my-control-panel.com/proxy/musicalv/stream
+NSR LIVE | https://stream.nsrlive.vip/listen/nsrlive.vip/radio.mp3
+Okey 96.3 FM | https://icy.cloudrad.io/5b3fc6b1
+Omega Stereo | https://www.streaming507.net:8048/stream
+Original Stereo 90.7 FM | http://rosetta.shoutca.st:8931/;
+Original Stereo 90.7 FM | https://original.radioca.st/;
+Panama Hit Radio | https://www.streaming507.net:8024/stream
+Radio Adoración Internacional | https://studio20.radiolize.com/radio/8050/radio.mp3
+Radio Amor Panama | https://stream.zeno.fm/y2u27kg5138uv
+Radio Ancon | https://servidor40-3.brlogic.com:7074/live?source=website
+Radio Chiriqui | https://stream.zeno.fm/jdakxvgm30ptv
+Radio Cristiana Panamá | https://stream.zeno.fm/3a7ker5xcfhvv
+Radio Cristiana YouthForChrist | https://stream.zeno.fm/0vw3q18eytzuv
+Radio Hogar | https://www.streaming507.net:9222/stream
+RADIO MARIA PANAMA | http://dreamsiteradiocp.com:8082/stream
+RADIO MARIA PANAMA | https://dreamsiteradiocp2.com/proxy/rmpanama2?mp=/stream
+Radio Mia - Los Santos | https://sonic.globalstream.pro/8042/stream
+Radio Onda Éxitos Panamá | https://mediastreamm.com/8254/stream
+Radio Panama | https://streaming.radiopanama.com.pa/stream
+Radio Península | https://radio11.servidorderadio.net/8136/stream
+Radio Romántica Panamá | https://stream.zeno.fm/q84q9ffcswzuv
+Radio Sonora | https://s30.myradiostream.com:20827/stream
+Ritmo 890 Am | https://sonicpanel.tmcreativos.com/8046/stream
+Rumba FM | https://laradiossl.online:10355/;stream.nsv
+Rumba FM — La Potencia Típica de Panamá | https://sonic.sistemahost.es/8090/stream
+Stereo Fe Radio | https://www.streaming507.net:8016/stream
+Stereo Vida Panama | https://stream.zeno.fm/fz1rcfd1x1zuv
+Super Q Panama | https://sqserver.superqpanama.net:8005/superqpanama
+Top Radio | https://app.sonicpanelradio.com/8054/stream
+TropiQ | https://www.streaming507.net:8140/stream
+Ultra Stereo 98.9 FM | https://www.streaming507.net:8134/stream
+Vox Panamá Radio 103.5 FM | https://cast1.my-control-panel.com/proxy/voxlarad/stream
+Wakala Radio | https://wakalaradio.radioca.st/stream
+Wao | https://a.tunzilla.com/http://62.72.189.146:4441/stream/52/
+YXY | https://sp4.colombiatelecom.com.co:8006/stream

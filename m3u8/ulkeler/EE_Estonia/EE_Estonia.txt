@@ -1,0 +1,5 @@
+Kaguraadio | https://radio.vlevelscdn.net/radio/kaguraadio.stream/chunklist_w936127105.m3u8
+R2Extra - AltPop | https://live.err.ee/live/r2alt.m3u8?short=true
+R2Extra - Chill | https://sb.err.ee/live/r2chill.m3u8?short=true
+R2Extra - Rock | https://sb.err.ee/live/r2rock.m3u8
+R2Extra Pop | https://live.err.ee/live/r2pop.m3u8?short=true
