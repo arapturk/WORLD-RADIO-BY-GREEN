@@ -561,8 +561,9 @@ def buyuk_harf(ad, ulke_kodu):
         return " ".join(ad.upper().split())
     kelimeler = []
     for w in ad.split():
-        if w.lower().strip(".,!?'\"()-") in INGILIZCE:
-            kelimeler.append(w.upper())
+        ing = w.replace("İ", "I").replace("ı", "i").lower()
+        if ing.strip(".,!?'\"()-") in INGILIZCE:
+            kelimeler.append(ing.upper())
         else:
             kelimeler.append(w.replace("i", "İ").replace("ı", "I").upper())
     return " ".join(kelimeler)
