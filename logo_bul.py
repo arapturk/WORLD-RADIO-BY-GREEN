@@ -140,6 +140,21 @@ def logolari_tamamla(istasyonlar, onbellek_yolu, sure_siniri=900, is_parcacigi=3
             dolan += 1
     kayit(f"  {bulunan} sitede yeni logo bulundu, {dolan} radyonun logosu dolduruldu")
 
+    # Hâlâ logosu yoksa: sitenin simgesi (Google'ın simge servisi; küçük/eksikse uygulama harf logosu koyar)
+    sosyal = ("facebook.", "instagram.", "youtube.", "twitter.", "x.com", "tiktok.", "wordpress.com",
+              "blogspot.", "radio-browser", "radiobrowser", "shoutcast", "icecast", "zeno.fm", "tunein.",
+              "google.", "linktr.ee", "bit.ly", "spotify.")
+    simge = 0
+    for k in istasyonlar:
+        if k.get("logo"):
+            continue
+        host = urllib.parse.urlparse((k.get("web_sitesi") or "").strip()).netloc.lower()
+        if not host or any(x in host for x in sosyal):
+            continue
+        k["logo"] = "https://www.google.com/s2/favicons?sz=256&domain=" + host
+        simge += 1
+    kayit(f"  {simge} radyoya site simgesi eklendi")
+
     os.makedirs(os.path.dirname(onbellek_yolu), exist_ok=True)
     with open(onbellek_yolu, "w", encoding="utf-8") as f:
         json.dump(onbellek, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)

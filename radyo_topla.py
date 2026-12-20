@@ -510,6 +510,8 @@ def ad_anahtari(ad):
     kelimeler = []
     for w in s.split():
         w = re.sub(r"^(radyo|radio)(?=[a-z0-9])", "", w)
+        if len(w) > 6:
+            w = re.sub(r"(radyo|radio)$", "", w)
         if len(w) > 4:
             w = re.sub(r"fm$", "", w)
         if w and w not in _GURULTU:
@@ -571,22 +573,24 @@ def buyuk_harf(ad, ulke_kodu):
 
 def tekillestir(liste):
     """Aynı radyonun kopyalarını birleştirir: en iyi link ana link olur, diğerleri yedek."""
+    # Aynı ülkede aynı adlı radyolar tek radyo olur (konumları farklı yazılmış olsa bile)
     gruplar = defaultdict(list)
     for k in liste:
-        gruplar[(k["ulke_kodu"], ad_anahtari(k["ad"]), konum_anahtari(k))].append(k)
-
-    # Konumu boş olan kopyayı, aynı adlı tek konumlu gruba kat (ör. ili bulunamamış kopya)
-    for (ulke, anahtar, konum) in list(gruplar):
-        if konum not in ("",):
-            continue
-        digerleri = [g for g in gruplar if g[0] == ulke and g[1] == anahtar and g[2] != ""]
-        if len(digerleri) == 1:
-            gruplar[digerleri[0]].extend(gruplar.pop((ulke, anahtar, konum)))
+        gruplar[(k["ulke_kodu"], ad_anahtari(k["ad"]))].append(k)
 
     sonuc = []
     for kopyalar in gruplar.values():
         kopyalar.sort(key=_puan, reverse=True)
         ana = dict(kopyalar[0])
+        # Konumu bilinmiyorsa, konumu bilinen kopyadan al (en çok geçen konum)
+        if not konum_anahtari(ana):
+            konumlu = [k for k in kopyalar if konum_anahtari(k)]
+            if konumlu:
+                sik = Counter(konum_anahtari(k) for k in konumlu).most_common(1)[0][0]
+                ornek = next(k for k in konumlu if konum_anahtari(k) == sik)
+                for alan in ("bolge", "_elle_il", "etiketler"):
+                    if ornek.get(alan):
+                        ana[alan] = ornek[alan]
         ana["ad"] = buyuk_harf(_guzel_ad([k["ad"] for k in kopyalar]), ana["ulke_kodu"])
         if not ana.get("logo"):
             ana["logo"] = next((k["logo"] for k in kopyalar if k.get("logo")), "")
@@ -910,6 +914,21 @@ def api_yaz(klasor, liste, hls_liste):
     frekanslar = frekanslari_oku(os.path.join(kok, "frekanslar.txt"))
     ulkeler = defaultdict(list)
     ulke_adi = {}
+    # Bölge adlarının yazım farklarını birleştir: "berlin", "Berlin " -> "Berlin"
+    bolge_yazim = defaultdict(Counter)
+    for k in list(liste) + list(hls_liste):
+        b = temiz_metin(k.get("bolge", ""))
+        if b and k["ulke_kodu"] != "TR":
+            bolge_yazim[(k["ulke_kodu"], turkiye_iller.sadelestir(b))][b] += 1
+
+    def bolge_adi(k):
+        b = temiz_metin(k.get("bolge", ""))
+        if not b or k["ulke_kodu"] == "TR":
+            return ""
+        yazimlar = bolge_yazim[(k["ulke_kodu"], turkiye_iller.sadelestir(b))]
+        en_iyi = sorted(yazimlar, key=lambda a: (a.isupper() or a.islower(), -yazimlar[a]))[0]
+        return en_iyi if not en_iyi.islower() else en_iyi.title()
+
     hls_idler = {id(k) for k in hls_liste}
     for k in list(liste) + list(hls_liste):
         ulke_adi.setdefault(k["ulke_kodu"], k["ulke"])
@@ -919,6 +938,7 @@ def api_yaz(klasor, liste, hls_liste):
             "il": k.get("il", ""), "p": plaka.get(k.get("il", ""), 0),
             "tur": tur_bul(k), "konum": konum_yazisi(k, frekanslar)[0],
             "pop": sayi(k.get("populerlik")), "yedek": k.get("yedekler", []),
+            "b": bolge_adi(k),
         })
     ozet = []
     for kod, istasyonlar in ulkeler.items():
