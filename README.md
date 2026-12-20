@@ -52,6 +52,9 @@ kaynaklar/
 LISTE.md                         <- ülke ve il listesi, istasyon sayıları, linkler
 data/elenenler.txt               <- listeye girmeyenler ve NEDEN girmedikleri
 data/radyolar.json / .csv        <- tüm bilgiler
+m3u8/                            <- doğrudan MP3/AAC linki OLMAYAN radyolar (Number1, Kral...),
+  ulkeler/ turkiye_iller/          ana listelerle aynı düzende ama ayrı klasörde
+  tum_ulkeler.txt
 ```
 
 ### Türk radyoları nasıl ayrılıyor?
@@ -77,6 +80,16 @@ Yanlış gruba düşen bir radyoyu `ekstra_radyolar.txt`'ye ili (ya da `Ulusal`)
 TR | İstanbul | Radyo Adı | https://yayin-adresi/stream.mp3
 DE | Radyo Adı | https://yayin-adresi/live.aac
 ```
+
+### m3u8 (HLS) radyolar
+
+Bazı büyük radyolar (Number1, Kral FM, Kral Pop...) artık sadece m3u8 yayın yapıyor; doğrudan MP3/AAC linkleri yok.
+Bu radyolar **ana listelere karışmaz**, `m3u8/` klasöründe aynı düzende (ülke, ulusal, il il) ayrı tutulur.
+HLS'i iyi çalan oynatıcılarda (Green Radyo, VLC) kesintisiz çalarlar.
+
+- Aynı radyonun MP3/AAC linki varsa m3u8'i alınmaz (tekrar olmasın).
+- TV/video yayınları ve ölü m3u8'ler elenir.
+- `ekstra_radyolar.txt`'ye `.m3u8` link yazarsan o radyo otomatik `m3u8/` listelerine girer.
 
 ### Kaynak siteler
 

@@ -12,6 +12,8 @@ topluluk tarafından tutulan radyo veritabanı. API anahtarı gerekmez.
   turkiye_iller/99_Il_Belirsiz.txt  -> internet radyoları / ili anlaşılamayanlar
   tum_ulkeler.txt                   -> tüm ülkeler tek TXT (Ülke | Radyo Adı | link)
   data/elenenler.txt                -> listeye girmeyenler ve sebebi
+  m3u8/...                          -> doğrudan MP3/AAC linki olmayan (sadece m3u8) radyolar,
+                                       aynı düzende ayrı klasörde (Green Radyo bunları da çalar)
 
 Kendi eklediğin radyolar: ekstra_radyolar.txt (biçimi dosyanın içinde yazar)
 Taranacak web siteleri:   kaynaklar.txt (her satıra bir site) -> kaynaklar/<site>.txt
@@ -189,6 +191,20 @@ def url_adaylari(h):
     return adaylar
 
 
+def m3u8_mi(url):
+    return bool(re.search(r"\.m3u8(\?|$)", url or "", re.I))
+
+
+def hls_adaylari(h):
+    """m3u8 yayınlar için adaylar: önce radyonun kendi adresi, sonra çözülmüş adres."""
+    adaylar = []
+    for alan in ("url", "url_resolved"):
+        u = temiz_metin(h.get(alan))
+        if u.lower().startswith(("http://", "https://")) and u not in adaylar:
+            adaylar.append(u)
+    return adaylar
+
+
 def yakin_zamanda_calismis(h, gun=14):
     """Radio Browser'ın 'son başarılı kontrol' zamanı son N gün içinde mi?"""
     zaman = temiz_metin(h.get("lastcheckoktime_iso8601") or h.get("lastcheckoktime"))
@@ -236,13 +252,22 @@ def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
             if not yakin_zamanda_calismis(h, gun=14):
                 ele("Radio Browser'a göre uzun süredir çalışmıyor")
                 continue
-        if sayi(h.get("hls")) == 1:
-            ele("HLS (m3u8) yayın")
-            continue
-        if codec not in kodekler:
-            ele(f"kodek MP3/AAC değil ({codec or 'bilinmiyor'})")
-            continue
-        adaylar = url_adaylari(h)
+        hls = sayi(h.get("hls")) == 1 or any(
+            m3u8_mi(temiz_metin(h.get(a))) for a in ("url", "url_resolved"))
+        if hls:
+            # m3u8 (HLS) yayınlar ayrı listeye gider; video (TV) yayınları alınmaz
+            if re.search(r"H\.?264|H\.?265|HEVC|VP\d|VIDEO", codec):
+                ele(f"video yayını ({codec})")
+                continue
+            if codec not in kodekler and codec not in ("", "UNKNOWN"):
+                ele(f"kodek MP3/AAC değil ({codec})")
+                continue
+            adaylar = hls_adaylari(h)
+        else:
+            if codec not in kodekler:
+                ele(f"kodek MP3/AAC değil ({codec or 'bilinmiyor'})")
+                continue
+            adaylar = url_adaylari(h)
         if not adaylar:
             ele("sadece .m3u/.pls liste linki var")
             continue
@@ -266,6 +291,7 @@ def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
             "id": temiz_metin(h.get("stationuuid")),
             "_adaylar": adaylar,
             "_rb_bozuk": rb_bozuk,
+            "_hls": hls,
         }
         anahtar = kayit["url"].lower().rstrip("/")
         oy = sayi(h.get("votes"))
@@ -330,6 +356,14 @@ def yayin_kontrol(url, timeout=10):
         if "ICY" in str(hata):  # eski SHOUTcast: "ICY 200 OK" -> doğrudan MP3/AAC
             return "ok", ""
         return "belirsiz", "sunucu yanıtı okunamadı"
+    except Exception as hata:
+        return hata_sonucu(hata)
+
+
+def hata_sonucu(hata):
+    """Bağlantı hatasını yorumlar: kesin ölü mü (ret), yoksa engel olabilir mi (belirsiz)?"""
+    try:
+        raise hata
     except urllib.error.HTTPError as hata:
         if hata.code in (404, 410):
             return "ret", f"link silinmiş (HTTP {hata.code})"
@@ -338,11 +372,28 @@ def yayin_kontrol(url, timeout=10):
         # Sunucu adı hiç bulunamıyorsa (DNS) link kesin ölüdür; yurt dışı engeli böyle görünmez
         if isinstance(hata.reason, socket.gaierror):
             return "ret", "sunucu bulunamadı (adres artık yok)"
+        if isinstance(hata.reason, ConnectionRefusedError):
+            return "ret", "sunucu bağlantıyı reddediyor (yayın kapalı)"
         return "belirsiz", type(hata.reason).__name__
     except socket.gaierror:
         return "ret", "sunucu bulunamadı (adres artık yok)"
     except Exception as hata:
         return "belirsiz", type(hata).__name__
+
+
+def hls_kontrol(url, timeout=10):
+    """m3u8 yayını kontrol eder: gerçekten bir HLS listesi mi, ses mi (video/TV değil)?"""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=timeout) as yanit:
+            metin = yanit.read(65536).decode("utf-8", "replace")
+        if not metin.lstrip().startswith("#EXTM3U"):
+            return "ret", "m3u8 adresi liste döndürmüyor"
+        if "RESOLUTION=" in metin or re.search(r"avc1|hvc1|hev1", metin):
+            return "ret", "video yayını (TV), radyo değil"
+        return "ok", ""
+    except Exception as hata:
+        return hata_sonucu(hata)
 
 
 def kontrol_et(liste, is_parcacigi=64):
@@ -351,8 +402,9 @@ def kontrol_et(liste, is_parcacigi=64):
 
     def dene(k):
         ilk_sonuc = None
+        fonk = hls_kontrol if k.get("_hls") else yayin_kontrol
         for u in k["_adaylar"]:
-            durum, aciklama = yayin_kontrol(u)
+            durum, aciklama = fonk(u)
             if durum == "ok":
                 return "ok", u, ""
             if ilk_sonuc is None or (ilk_sonuc[0] == "ret" and durum == "belirsiz"):
@@ -411,6 +463,7 @@ def ekstra_oku(yol, ulkeler=None):
                 "bolge": parca[1] if len(parca) == 4 else "", "dil": "", "etiketler": "",
                 "codec": "?", "bitrate": 0, "web_sitesi": "", "logo": "", "id": f"ekstra-{no}",
                 "_adaylar": linkler, "_elle_il": parca[1] if len(parca) == 4 else "",
+                "_hls": m3u8_mi(linkler[0]),
             })
     print(f"  ekstra_radyolar.txt: {len(liste)} radyo eklendi")
     return liste
@@ -427,7 +480,7 @@ def birlestir(liste, ekstra):
         anahtar = e["url"].lower().rstrip("/")
         eski = sozluk.get(anahtar)
         if eski:  # Radio Browser'daki bilgileri (logo vb.) koru, adı/ili elle yazılandan al
-            eski.update(ad=e["ad"], _elle_il=e["_elle_il"])
+            eski.update(ad=e["ad"], _elle_il=e["_elle_il"], _hls=e["_hls"])
         else:
             sozluk[anahtar] = e
     sonuc = list(sozluk.values())
@@ -484,24 +537,12 @@ def raw_link(goreli_yol):
     return f"https://raw.githubusercontent.com/{repo}/{dal}/{goreli_yol}"
 
 
-def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=(), kaynak_sonuclari=()):
-    ulke_klasoru = os.path.join(klasor, "ulkeler")
-    il_klasoru = os.path.join(klasor, "turkiye_iller")
-    veri = os.path.join(klasor, "data")
-    pl = os.path.join(klasor, "playlists")
-    # Eski ülke dosyalarını temizle (istasyonu kalmayan ülkenin dosyası kalmasın)
-    shutil.rmtree(ulke_klasoru, ignore_errors=True)
-    shutil.rmtree(pl, ignore_errors=True)
-    shutil.rmtree(il_klasoru, ignore_errors=True)
-    kaynak_klasoru = os.path.join(klasor, "kaynaklar")
-    shutil.rmtree(kaynak_klasoru, ignore_errors=True)
-    os.makedirs(ulke_klasoru, exist_ok=True)
-    os.makedirs(veri, exist_ok=True)
-
-    # Türk radyolarının ilini bul
+def gruplari_hazirla(liste):
+    """Türk radyolarının ilini bulur, ülkelere ve illere göre gruplar."""
     for k in liste:
         k.pop("_adaylar", None)
         k.pop("_rb_bozuk", None)
+        k.pop("_hls", None)
         elle = k.pop("_elle_il", "")
         if k["ulke_kodu"] == "TR":
             tur, il = turkiye_iller.siniflandir(k["ad"], k["url"], k.get("bolge", ""),
@@ -514,27 +555,12 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()
     gruplar = defaultdict(list)
     for k in liste:
         gruplar[k["ulke_kodu"]].append(k)
-    ulke_adlari = {
-        kod: Counter(k["ulke"] for k in ist).most_common(1)[0][0]
-        for kod, ist in gruplar.items()
-    }
-    # Tüm kayıtlarda ülke adını tekleştir
+    ulke_adlari = {kod: Counter(k["ulke"] for k in ist).most_common(1)[0][0]
+                   for kod, ist in gruplar.items()}
     for k in liste:
         k["ulke"] = ulke_adlari[k["ulke_kodu"]]
-
-    # Ülke sırası: ülke adına göre alfabetik
     sira = sorted(gruplar, key=lambda c: (ulke_adlari[c].casefold(), c))
 
-    # 1) Her ülke kendi klasöründe:  ulkeler/TR_Turkiye/TR_Turkiye.txt
-    dosyalar = {}
-    for kod in sira:
-        ad = dosya_adi(kod, ulke_adlari[kod])
-        dosyalar[kod] = f"ulkeler/{ad}/{ad}.txt"
-        os.makedirs(os.path.join(ulke_klasoru, ad), exist_ok=True)
-        txt_yaz(os.path.join(klasor, dosyalar[kod]),
-                [txt_satiri(k, txt_bicim) for k in gruplar[kod]])
-
-    # 1b) Türkiye il il:  turkiye_iller/34_Istanbul.txt
     il_gruplari = defaultdict(list)
     il_gosterim = {turkiye_iller.ULUSAL_DOSYA: "🇹🇷 Ulusal",
                    turkiye_iller.BELIRSIZ_DOSYA: "İli belirsiz / internet radyosu"}
@@ -548,41 +574,111 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()
         else:
             dosya = turkiye_iller.BELIRSIZ_DOSYA
         il_gruplari[dosya].append(k)
-    if il_gruplari:
-        os.makedirs(il_klasoru, exist_ok=True)
-        for dosya, istasyonlar in il_gruplari.items():
-            txt_yaz(os.path.join(il_klasoru, f"{dosya}.txt"),
-                    [txt_satiri(k, txt_bicim) for k in istasyonlar])
     for k in liste:
         k.pop("_il", None)
+    return gruplar, ulke_adlari, sira, il_gruplari, il_gosterim
 
-    # 2) Tüm ülkeler tek TXT:  tum_ulkeler.txt
-    tum = []
+
+def listeleri_yaz(liste, klasor, alt, txt_bicim, m3u_de):
+    """
+    Ülke ve il listelerini yazar. alt="" -> ana klasör (MP3/AAC), alt="m3u8" -> m3u8/ klasörü.
+    Dönüş: LISTE.md için özet bilgiler.
+    """
+    kok = os.path.join(klasor, alt) if alt else klasor
+    onek = f"{alt}/" if alt else ""
+    for ad in ("ulkeler", "turkiye_iller", "playlists"):
+        shutil.rmtree(os.path.join(kok, ad), ignore_errors=True)
+    gruplar, ulke_adlari, sira, il_gruplari, il_gosterim = gruplari_hazirla(liste)
+    if not liste:
+        if alt:
+            shutil.rmtree(kok, ignore_errors=True)
+        return None
+    os.makedirs(os.path.join(kok, "ulkeler"), exist_ok=True)
+
+    # Her ülke kendi klasöründe:  ulkeler/TR_Turkiye/TR_Turkiye.txt
+    dosyalar = {}
     for kod in sira:
-        tum.extend(txt_satiri(k, txt_bicim, ulke_dahil=True) for k in gruplar[kod])
-    txt_yaz(os.path.join(klasor, "tum_ulkeler.txt"), tum)
+        ad = dosya_adi(kod, ulke_adlari[kod])
+        dosyalar[kod] = f"{onek}ulkeler/{ad}/{ad}.txt"
+        os.makedirs(os.path.join(kok, "ulkeler", ad), exist_ok=True)
+        txt_yaz(os.path.join(klasor, dosyalar[kod]), [txt_satiri(k, txt_bicim) for k in gruplar[kod]])
 
-    # 3) İsteğe bağlı M3U (--m3u)
+    # Türkiye: ulusal + il il
+    if il_gruplari:
+        os.makedirs(os.path.join(kok, "turkiye_iller"), exist_ok=True)
+        for dosya, istasyonlar in il_gruplari.items():
+            txt_yaz(os.path.join(kok, "turkiye_iller", f"{dosya}.txt"),
+                    [txt_satiri(k, txt_bicim) for k in istasyonlar])
+
+    # Tüm ülkeler tek dosyada
+    tum = [txt_satiri(k, txt_bicim, ulke_dahil=True) for kod in sira for k in gruplar[kod]]
+    txt_yaz(os.path.join(kok, "tum_ulkeler.txt"), tum)
+
     if m3u_de:
-        os.makedirs(os.path.join(pl, "ulkeler"), exist_ok=True)
-        m3u_yaz(os.path.join(pl, "tum_ulkeler.m3u"), [k for c in sira for k in gruplar[c]])
+        os.makedirs(os.path.join(kok, "playlists", "ulkeler"), exist_ok=True)
+        m3u_yaz(os.path.join(kok, "playlists", "tum_ulkeler.m3u"), [k for c in sira for k in gruplar[c]])
         for kod in sira:
-            m3u_yaz(os.path.join(pl, "ulkeler", f"{dosya_adi(kod, ulke_adlari[kod])}.m3u"), gruplar[kod])
+            m3u_yaz(os.path.join(kok, "playlists", "ulkeler", f"{dosya_adi(kod, ulke_adlari[kod])}.m3u"),
+                    gruplar[kod])
         if il_gruplari:
-            os.makedirs(os.path.join(pl, "turkiye_iller"), exist_ok=True)
+            os.makedirs(os.path.join(kok, "playlists", "turkiye_iller"), exist_ok=True)
             for dosya, istasyonlar in il_gruplari.items():
-                m3u_yaz(os.path.join(pl, "turkiye_iller", f"{dosya}.m3u"), istasyonlar)
+                m3u_yaz(os.path.join(kok, "playlists", "turkiye_iller", f"{dosya}.m3u"), istasyonlar)
 
-    # 4) Ham veri
-    with open(os.path.join(veri, "radyolar.json"), "w", encoding="utf-8") as f:
-        json.dump(liste, f, ensure_ascii=False, separators=(",", ":"))
+    return {"onek": onek, "gruplar": gruplar, "ulke_adlari": ulke_adlari, "sira": sira,
+            "dosyalar": dosyalar, "il_gruplari": il_gruplari, "il_gosterim": il_gosterim}
+
+
+def liste_md_bolumu(ozet, baslik, aciklama):
+    o, satirlar = ozet, []
+    toplam = sum(len(v) for v in o["gruplar"].values())
+    tum = f"{o['onek']}tum_ulkeler.txt"
+    satirlar += [f"## {baslik}", "", f"Toplam **{toplam}** istasyon, **{len(o['gruplar'])}** ülke. {aciklama}", "",
+                 f"Tüm ülkeler tek dosyada: [{tum}]({raw_link(tum) or tum})", ""]
+    il = o["il_gruplari"]
+    if il:
+        ozel = {turkiye_iller.ULUSAL_DOSYA, turkiye_iller.BELIRSIZ_DOSYA}
+        satirlar += [f"### Türkiye — Ulusal ve İl İl", "",
+                     f"Ulusal: **{len(il.get(turkiye_iller.ULUSAL_DOSYA, []))}** · "
+                     f"İllere ayrılan: **{sum(len(v) for d, v in il.items() if d not in ozel)}** radyo, "
+                     f"**{len([d for d in il if d not in ozel])}** il · "
+                     f"İli belirsiz: **{len(il.get(turkiye_iller.BELIRSIZ_DOSYA, []))}**", "",
+                     "| İl | İstasyon | Dosya |", "|---|---:|---|"]
+        for dosya in sorted(il):
+            yol = f"{o['onek']}turkiye_iller/{dosya}.txt"
+            satirlar.append(f"| {o['il_gosterim'][dosya]} | {len(il[dosya])} | [{dosya}.txt]({raw_link(yol) or yol}) |")
+        satirlar.append("")
+    satirlar += ["### Ülkeler", "", "| Kod | Ülke | İstasyon | Dosya |", "|---|---|---:|---|"]
+    for kod in o["sira"]:
+        yol = o["dosyalar"][kod]
+        satirlar.append(f"| {kod} | {o['ulke_adlari'][kod]} | {len(o['gruplar'][kod])} | "
+                        f"[{os.path.basename(yol)}]({raw_link(yol) or yol}) |")
+    return satirlar + [""]
+
+
+def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=(), kaynak_sonuclari=(),
+                  hls_liste=()):
+    veri = os.path.join(klasor, "data")
+    os.makedirs(veri, exist_ok=True)
+    kaynak_klasoru = os.path.join(klasor, "kaynaklar")
+    shutil.rmtree(kaynak_klasoru, ignore_errors=True)
+
+    # 1) MP3/AAC listeleri (ana klasör)  2) m3u8 listeleri (m3u8/ klasörü)
+    ozet = listeleri_yaz(liste, klasor, "", txt_bicim, m3u_de)
+    hls_liste = list(hls_liste)
+    hls_ozet = listeleri_yaz(hls_liste, klasor, "m3u8", txt_bicim, m3u_de)
+
+    # 3) Ham veri
+    for ad, l in (("radyolar", liste), ("radyolar_m3u8", hls_liste)):
+        with open(os.path.join(veri, f"{ad}.json"), "w", encoding="utf-8") as f:
+            json.dump(l, f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(veri, "radyolar.csv"), "w", encoding="utf-8-sig", newline="") as f:
         alanlar = list(liste[0].keys()) if liste else ["ad", "url"]
-        yazici = csv.DictWriter(f, fieldnames=alanlar)
+        yazici = csv.DictWriter(f, fieldnames=alanlar, extrasaction="ignore")
         yazici.writeheader()
         yazici.writerows(liste)
 
-    # 4b) Kaynak sitelerden bulunanlar:  kaynaklar/site.com.txt  +  kaynaklar/_DURUM.txt
+    # 4) Kaynak sitelerden bulunanlar:  kaynaklar/site.txt  +  kaynaklar/_DURUM.txt
     if kaynak_sonuclari:
         os.makedirs(kaynak_klasoru, exist_ok=True)
         durum = []
@@ -593,44 +689,23 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()
             durum.append(f"{site} | {len(bulunan)} yayın" + (f" | {notu}" if notu else ""))
         txt_yaz(os.path.join(kaynak_klasoru, "_DURUM.txt"), durum)
 
-    # 5) Elenenler raporu: hangi radyo neden listeye girmedi
+    # 5) Elenenler raporu
     elenenler = sorted(elenenler, key=lambda e: (e["ulke"].casefold(), dogal_sira(e["ad"])))
     txt_yaz(os.path.join(veri, "elenenler.txt"),
             [" | ".join([e["ulke"], e["ad"].replace("|", "/"), e["sebep"], e["url"]]) for e in elenenler])
 
-    # 6) LISTE.md — ülke tablosu ve linkler
-    satirlar = [
-        "# Dünya Radyoları — Ülke Listesi",
-        "",
-        f"Toplam **{len(liste)}** istasyon, **{len(gruplar)}** ülke. "
-        "Tüm linkler doğrudan MP3/AAC yayındır.",
-        "",
-        f"Tüm ülkeler tek dosyada: [tum_ulkeler.txt]({raw_link('tum_ulkeler.txt') or 'tum_ulkeler.txt'})",
-        "",
-        "| Kod | Ülke | İstasyon | Dosya |",
-        "|---|---|---:|---|",
-    ]
-    for kod in sira:
-        yol = dosyalar[kod]
-        link = raw_link(yol) or yol
-        satirlar.append(f"| {kod} | {ulke_adlari[kod]} | {len(gruplar[kod])} | "
-                        f"[{os.path.basename(yol)}]({link}) |")
-    if il_gruplari:
-        ozel = {turkiye_iller.ULUSAL_DOSYA, turkiye_iller.BELIRSIZ_DOSYA}
-        satirlar += ["", "## Türkiye — Ulusal ve İl İl", "",
-                     f"Ulusal: **{len(il_gruplari.get(turkiye_iller.ULUSAL_DOSYA, []))}** radyo · "
-                     f"İllere ayrılan: **{sum(len(v) for d, v in il_gruplari.items() if d not in ozel)}** radyo, "
-                     f"**{len([d for d in il_gruplari if d not in ozel])}** il · "
-                     f"İli belirsiz: **{len(il_gruplari.get(turkiye_iller.BELIRSIZ_DOSYA, []))}** radyo", "",
-                     "| İl | İstasyon | Dosya |", "|---|---:|---|"]
-        for dosya in sorted(il_gruplari):
-            yol = f"turkiye_iller/{dosya}.txt"
-            satirlar.append(f"| {il_gosterim[dosya]} | {len(il_gruplari[dosya])} | "
-                            f"[{dosya}.txt]({raw_link(yol) or yol}) |")
+    # 6) LISTE.md
+    satirlar = ["# Dünya Radyoları", ""]
+    if ozet:
+        satirlar += liste_md_bolumu(ozet, "MP3 / AAC Radyolar", "Tüm linkler doğrudan MP3/AAC yayındır.")
+    if hls_ozet:
+        satirlar += liste_md_bolumu(hls_ozet, "m3u8 (HLS) Radyolar",
+                                    "Doğrudan MP3/AAC linki olmayan radyolar. HLS destekleyen oynatıcılarda "
+                                    "(Green Radyo, VLC, ExoPlayer) çalar.")
     with open(os.path.join(klasor, "LISTE.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(satirlar) + "\n")
 
-    return len(gruplar)
+    return len(ozet["gruplar"]) if ozet else 0
 
 
 # ----------------------------------------------------------------- Ana ------
@@ -693,7 +768,12 @@ def main():
         for site_url, ulke_kodu in kaynaklar:
             if ulkeler and ulke_kodu and ulke_kodu not in ulkeler:
                 continue
-            site = urllib.parse.urlparse(site_url).netloc.replace("www.", "") or site_url
+            u = urllib.parse.urlparse(kaynak_siteler.github_raw(site_url))
+            site = u.netloc.replace("www.", "") or site_url
+            if kaynak_siteler.m3u_mu(kaynak_siteler.github_raw(site_url)):
+                # "raw.githubusercontent.com" yerine "kullanici_depo_dosya" gibi okunur ad
+                parca = [x for x in u.path.split("/") if x]
+                site = "_".join(parca[:2] + parca[-1:]) if len(parca) >= 3 else (parca[-1] if parca else site)
             try:
                 bulunan, notu = kaynak_siteler.site_tara(site_url, yayin_kontrol)
             except Exception as hata:
@@ -706,16 +786,23 @@ def main():
                         "ad": ad, "url": link, "ulke_kodu": ulke_kodu, "ulke": ulke_kodu,
                         "bolge": "", "dil": "", "etiketler": "", "codec": "?", "bitrate": 0,
                         "web_sitesi": site_url, "logo": "", "id": f"kaynak-{site}",
-                        "_adaylar": [link], "_elle_il": "",
+                        "_adaylar": [link], "_elle_il": "", "_hls": False,
                     })
         if eklenecek:
             liste = birlestir(liste, eklenecek)
+
+    # MP3/AAC ve m3u8 listelerini ayır. Aynı radyonun MP3/AAC'si varsa m3u8'ini alma.
+    hls_liste = [k for k in liste if k.get("_hls")]
+    liste = [k for k in liste if not k.get("_hls")]
+    var_olan = {(k["ulke_kodu"], turkiye_iller.sadelestir(k["ad"])) for k in liste}
+    hls_liste = [k for k in hls_liste if (k["ulke_kodu"], turkiye_iller.sadelestir(k["ad"])) not in var_olan]
+    print(f"  MP3/AAC: {len(liste)} · m3u8 (ayrı liste): {len(hls_liste)}")
 
     if not liste:
         print("! Hiç istasyon bulunamadı, dosyalar değiştirilmedi.")
         sys.exit(1)
 
-    ulke_sayisi = ciktilari_yaz(liste, a.cikti, a.txt_bicim, a.m3u, elenenler, kaynak_sonuclari)
+    ulke_sayisi = ciktilari_yaz(liste, a.cikti, a.txt_bicim, a.m3u, elenenler, kaynak_sonuclari, hls_liste)
     print(f"✓ Bitti: {len(liste)} istasyon, {ulke_sayisi} ülke yazıldı.")
 
 

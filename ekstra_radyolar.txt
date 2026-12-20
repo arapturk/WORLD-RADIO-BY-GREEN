@@ -25,9 +25,5 @@
 # ============================================================================
 
 # ---------------------------------------------------------------- Number1 ---
-# Radio Browser'da "bozuk" görünüyorlar (yurt dışı engeli). Kendi sitelerinde
-# yayınlanan AAC linkleri + eski alternatifler; ilk çalışan alınır.
-TR | Ulusal | Number1 FM | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1FMAAC.aac https://n10101m.mediatriple.net/numberone http://nr1digitalsc.radyotvonline.com/stream/264/
-TR | Ulusal | Number1 Türk FM | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_FMAAC.aac https://n10101m.mediatriple.net/numberoneturk http://nr1digitalsc.radyotvonline.com/stream/265/
-TR | Ulusal | Number1 Türk Slow | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_SLOWAAC.aac http://nr1digitalsc.radyotvonline.com/stream/226/
-TR | Ulusal | Number1 Türk 90'lar | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_90LARAAC.aac https://n10101m.mediatriple.net/numberone90s http://nr1digitalsc.radyotvonline.com/stream/229/
+# Number1 sadece m3u8 (HLS) yayın yapıyor -> m3u8/ listelerine girer.
+TR | Ulusal | Number1 Türk FM | https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
