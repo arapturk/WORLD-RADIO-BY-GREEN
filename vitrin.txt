@@ -1,0 +1,60 @@
+# ============================================================================
+#  VİTRİN — Green Radyo ana ekranındaki hatlar
+# ============================================================================
+#  [Hat Başlığı | kural]  satırıyla yeni hat başlar, altına radyo adlarını yaz.
+#  Önce yazdığın radyolar sırayla gelir; 10'a tamamlanmazsa kurala uyan
+#  en çok dinlenen radyolar eklenir.
+#
+#  Kurallar: populer, pop, arabesk, yabanci hit, slow, turku, rock, haber,
+#            dans, nostalji, dini, rap, caz, klasik, spor
+#  Kural yazmazsan sadece senin yazdığın radyolar görünür.
+#  Radyo adını listedeki gibi yazman yeterli (büyük/küçük harf önemli değil).
+# ============================================================================
+
+[Türkiye Top 10 | populer]
+Kral Pop
+Power Türk
+Number1 Türk FM
+Süper FM
+Joy Türk
+Kral FM
+Radyo Fenomen
+Alem FM
+Metro FM
+Virgin Radio Türkiye
+
+[Türkiye Pop | pop]
+Kral Pop
+Power Türk
+Number1 Türk FM
+Süper FM
+Joy Türk
+Radyo D
+Show Radyo
+Alem FM
+Pal Station
+Fenomen Türk
+
+[Türkiye Arabesk | arabesk]
+Kral FM
+Damar Türk FM
+Arabesk FM
+Radyo 7 Arabesk
+Ulusal Arabesk
+Radyo Tatlıses
+Gözyaşı FM
+Arabeskin Merkezi FM
+Damarın Merkezi Fm
+Kalp FM
+
+[Türkiye Yabancı | yabanci hit]
+Number1 FM
+Virgin Radio Türkiye
+Metro FM
+Joy FM
+Power FM
+Best of Number 1
+Fenomen Dans
+Power Dance
+Radyo Eksen
+Pop90

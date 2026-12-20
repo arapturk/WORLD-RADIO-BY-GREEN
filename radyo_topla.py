@@ -290,6 +290,7 @@ def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
             "web_sitesi": temiz_metin(h.get("homepage")),
             "logo": temiz_metin(h.get("favicon")),
             "id": temiz_metin(h.get("stationuuid")),
+            "populerlik": sayi(h.get("clickcount")) + sayi(h.get("votes")),
             "_adaylar": adaylar,
             "_rb_bozuk": rb_bozuk,
             "_hls": hls,
@@ -489,6 +490,215 @@ def birlestir(liste, ekstra):
     return sonuc
 
 
+# ------------------------------------------------ Tekilleştirme ve vitrin ---
+
+_GURULTU = {"radyo", "radio", "fm", "turkey", "turkiye", "tr", "the", "official", "resmi",
+            "canli", "live", "online", "hd", "web", "stream", "yayin", "dinle"}
+
+
+def ad_anahtari(ad):
+    """
+    Aynı radyonun farklı yazımlarını tek anahtara indirir:
+    'KRAL POP RADYO', 'Kral Pop', 'KralPop'  -> 'kralpop'
+    'Süper FM 99.9', 'Süper Fm'              -> 'super'
+    """
+    s = turkiye_iller.sadelestir(ad)
+    s = re.sub(r"\b(8[7-9]|9\d|10[0-8]) \d\b", " ", s)  # frekans (99.9)
+    kelimeler = []
+    for w in s.split():
+        w = re.sub(r"^(radyo|radio)(?=[a-z0-9])", "", w)
+        if len(w) > 4:
+            w = re.sub(r"fm$", "", w)
+        if w and w not in _GURULTU:
+            kelimeler.append(w)
+    anahtar = "".join(kelimeler)
+    return anahtar or s.replace(" ", "")
+
+
+def konum_anahtari(k):
+    if k["ulke_kodu"] == "TR":
+        tur, il = turkiye_iller.siniflandir(k["ad"], k["url"], k.get("bolge", ""),
+                                            k.get("etiketler", ""), k.get("_elle_il", ""))
+        return il[1] if il else ("Ulusal" if tur == "ulusal" else "")
+    return turkiye_iller.sadelestir(k.get("bolge", ""))
+
+
+def _puan(k):
+    return ((k.get("dogrulama") == "dogrulandi") * 10 ** 7
+            + bool(k.get("logo")) * 10 ** 6
+            + min(sayi(k.get("bitrate")), 320) * 1000
+            + min(sayi(k.get("populerlik")), 999))
+
+
+def _guzel_ad(adlar):
+    """Aynı radyonun adlarından en düzgün yazılanı seçer (TAMAMI BÜYÜK olmayan, en sık geçen)."""
+    sayac = Counter(adlar)
+
+    def anahtar(a):
+        kotu_yazim = bool(re.search(r"\b(Fm|fM|fm)\b", a))       # "Süper Fm" yerine "Süper FM"
+        bitisik = " " not in a.strip()                              # "KralPop" yerine "Kral Pop"
+        return (a.isupper(), kotu_yazim, bitisik, -sayac[a], len(a))
+    return sorted(sayac, key=anahtar)[0]
+
+
+def tekillestir(liste):
+    """Aynı radyonun kopyalarını birleştirir: en iyi link ana link olur, diğerleri yedek."""
+    gruplar = defaultdict(list)
+    for k in liste:
+        gruplar[(k["ulke_kodu"], ad_anahtari(k["ad"]), konum_anahtari(k))].append(k)
+
+    # Konumu boş olan kopyayı, aynı adlı tek konumlu gruba kat (ör. ili bulunamamış kopya)
+    for (ulke, anahtar, konum) in list(gruplar):
+        if konum not in ("",):
+            continue
+        digerleri = [g for g in gruplar if g[0] == ulke and g[1] == anahtar and g[2] != ""]
+        if len(digerleri) == 1:
+            gruplar[digerleri[0]].extend(gruplar.pop((ulke, anahtar, konum)))
+
+    sonuc = []
+    for kopyalar in gruplar.values():
+        kopyalar.sort(key=_puan, reverse=True)
+        ana = dict(kopyalar[0])
+        ana["ad"] = _guzel_ad([k["ad"] for k in kopyalar])
+        if not ana.get("logo"):
+            ana["logo"] = next((k["logo"] for k in kopyalar if k.get("logo")), "")
+        etiketler = []
+        for k in kopyalar:
+            for e in (k.get("etiketler") or "").split(","):
+                e = e.strip()
+                if e and e not in etiketler:
+                    etiketler.append(e)
+        ana["etiketler"] = ",".join(etiketler[:12])
+        ana["populerlik"] = sum(sayi(k.get("populerlik")) for k in kopyalar)
+        yedek = []
+        for k in kopyalar[1:]:
+            if k["url"] != ana["url"] and k["url"] not in yedek:
+                yedek.append(k["url"])
+        ana["yedekler"] = yedek[:4]
+        sonuc.append(ana)
+    sonuc.sort(key=lambda k: (k["ulke_kodu"], dogal_sira(k["ad"]), k["url"]))
+    return sonuc
+
+
+TURLER = [
+    ("Arabesk", ["arabesk", "damar", "fantezi", "gozyasi", "efkar"]),
+    ("Türkü", ["turku", "turkuler", "halk", "folk", "yoresel", "oyun havasi", "bozlak", "uzun hava"]),
+    ("Pop", ["pop"]),
+    ("Rock", ["rock", "metal", "alternative", "alternatif"]),
+    ("Haber", ["haber", "news", "gundem", "bloomberg", "habertürk", "ntv"]),
+    ("Spor", ["spor", "sport", "sports", "mac", "lig"]),
+    ("Dini", ["dini", "islam", "islamic", "kuran", "quran", "ilahi", "religious", "christian",
+              "meal", "mevlana", "hidayet", "diyanet", "nur", "mekke"]),
+    ("Klasik", ["klasik", "classical", "opera", "senfoni"]),
+    ("Caz", ["caz", "jazz", "blues", "soul"]),
+    ("Dans", ["dance", "dans", "electronic", "electro", "house", "techno", "club", "clubbin",
+              "edm", "trance", "deep"]),
+    ("Slow", ["slow", "akustik", "acoustic", "lounge", "chill", "romantik", "love", "ask"]),
+    ("Nostalji", ["nostalji", "90lar", "90s", "80s", "70s", "oldies", "retro", "gold", "45lik",
+                  "doksanlar", "eski"]),
+    ("Rap", ["rap", "hip hop", "hiphop", "rnb", "r b"]),
+    ("Sanat Müziği", ["sanat", "tsm", "fasil", "musiki"]),
+    ("Yabancı Hit", ["hits", "hit", "yabanci", "foreign", "top 40", "top40", "english", "international"]),
+]
+_TUR_DESEN = [(ad, re.compile(r"\b(" + "|".join(re.escape(turkiye_iller.sadelestir(k)) for k in kel) + r")\b"))
+              for ad, kel in TURLER]
+
+
+def tur_bul(k):
+    """Radyonun tarzı: etiketlerden ve adından (ör. 'Pop · Slow')."""
+    metin = turkiye_iller.sadelestir(k["ad"] + " " + (k.get("etiketler") or ""))
+    bulunan = [ad for ad, desen in _TUR_DESEN if desen.search(metin)]
+    return " · ".join(bulunan[:2])
+
+
+def frekanslari_oku(yol):
+    """frekanslar.txt: 'Radyo Adı | Şehir | 98.6 FM' -> {ad_anahtari: (şehir, frekans)}"""
+    sozluk = {}
+    if not os.path.exists(yol):
+        return sozluk
+    with open(yol, encoding="utf-8-sig") as f:
+        for satir in f:
+            satir = satir.strip()
+            if not satir or satir.startswith("#"):
+                continue
+            p = [temiz_metin(x) for x in satir.split("|")]
+            if len(p) >= 3 and p[0]:
+                sozluk[ad_anahtari(p[0])] = (p[1], p[2])
+    return sozluk
+
+
+def konum_yazisi(k, frekanslar):
+    """Radyo ekranındaki konum satırı: 'İstanbul · 98.6 FM', 'Muğla', 'Web Radyo'..."""
+    sehir, frekans = frekanslar.get(ad_anahtari(k["ad"]), ("", ""))
+    if not frekans:
+        m = re.search(r"\b(8[7-9]|9\d|10[0-8])[.,](\d)\b", k["ad"])
+        if m:
+            frekans = f"{m.group(1)}.{m.group(2)} FM"
+    il = k.get("il", "")
+    if not sehir:
+        if k["ulke_kodu"] == "TR":
+            sehir = il if il not in ("", "Ulusal") else ""
+        else:
+            sehir = k.get("bolge", "")
+    if frekans:
+        return f"{sehir} · {frekans}" if sehir else frekans, sehir, frekans
+    if k["ulke_kodu"] == "TR":
+        if il == "Ulusal":
+            return "Ulusal radyo", sehir, ""
+        if il == "":
+            return "Web Radyo", sehir, ""
+        return sehir, sehir, ""
+    return (sehir or k.get("ulke", "")), sehir, ""
+
+
+def vitrin_oku(yol):
+    """vitrin.txt: '[Hat Başlığı | kural]' satırı ve altında radyo adları."""
+    hatlar = []
+    if not os.path.exists(yol):
+        return hatlar
+    with open(yol, encoding="utf-8-sig") as f:
+        for satir in f:
+            satir = satir.strip()
+            if not satir or satir.startswith("#"):
+                continue
+            m = re.match(r"^\[(.+)\]$", satir)
+            if m:
+                parca = [temiz_metin(x) for x in m.group(1).split("|")]
+                hatlar.append({"baslik": parca[0], "kural": parca[1] if len(parca) > 1 else "", "adlar": []})
+            elif hatlar:
+                hatlar[-1]["adlar"].append(satir)
+    return hatlar
+
+
+def vitrin_olustur(hatlar, tr_istasyonlar, adet=10):
+    """Her hat: önce vitrin.txt'deki adlar, eksik kalırsa kurala uyan en popüler radyolar."""
+    anahtarla = {}
+    for s in sorted(tr_istasyonlar, key=lambda s: (s["hls"], -s.get("pop", 0))):
+        anahtarla.setdefault(ad_anahtari(s["ad"]), s)
+    sonuc = []
+    for hat in hatlar:
+        secilen, gorulen = [], set()
+        for ad in hat["adlar"]:
+            s = anahtarla.get(ad_anahtari(ad))
+            if s and s["url"] not in gorulen:
+                secilen.append(s)
+                gorulen.add(s["url"])
+        kural = turkiye_iller.sadelestir(hat["kural"])
+        if len(secilen) < adet and kural:
+            adaylar = [s for s in tr_istasyonlar if s["url"] not in gorulen]
+            if kural != "populer":
+                adaylar = [s for s in adaylar if kural in turkiye_iller.sadelestir(s.get("tur", ""))]
+            adaylar.sort(key=lambda s: (not s.get("logo"), s["hls"], -s.get("pop", 0)))
+            for s in adaylar:
+                if len(secilen) >= adet:
+                    break
+                secilen.append(s)
+                gorulen.add(s["url"])
+        if secilen:
+            sonuc.append({"baslik": hat["baslik"], "istasyonlar": secilen[:adet]})
+    return sonuc
+
+
 # ------------------------------------------------------------- Çıktılar -----
 
 def dosya_adi(kod, ulke):
@@ -668,6 +878,8 @@ def api_yaz(klasor, liste, hls_liste):
     shutil.rmtree(api, ignore_errors=True)
     os.makedirs(os.path.join(api, "ulke"), exist_ok=True)
     plaka = {il: p for p, il, _ in turkiye_iller.ILLER}
+    kok = os.path.dirname(os.path.abspath(__file__))
+    frekanslar = frekanslari_oku(os.path.join(kok, "frekanslar.txt"))
     ulkeler = defaultdict(list)
     ulke_adi = {}
     hls_idler = {id(k) for k in hls_liste}
@@ -677,6 +889,8 @@ def api_yaz(klasor, liste, hls_liste):
             "ad": k["ad"], "url": k["url"], "hls": id(k) in hls_idler or m3u8_mi(k["url"]),
             "logo": k.get("logo", ""), "codec": k.get("codec", ""), "bitrate": k.get("bitrate", 0),
             "il": k.get("il", ""), "p": plaka.get(k.get("il", ""), 0),
+            "tur": tur_bul(k), "konum": konum_yazisi(k, frekanslar)[0],
+            "pop": sayi(k.get("populerlik")), "yedek": k.get("yedekler", []),
         })
     ozet = []
     for kod, istasyonlar in ulkeler.items():
@@ -687,6 +901,11 @@ def api_yaz(klasor, liste, hls_liste):
     ozet.sort(key=lambda x: x["ad"].casefold())
     with open(os.path.join(api, "ulkeler.json"), "w", encoding="utf-8") as f:
         json.dump(ozet, f, ensure_ascii=False, separators=(",", ":"))
+
+    # Ana ekrandaki hatlar (Türkiye Top 10, Pop, Arabesk, Yabancı...)
+    vitrin = vitrin_olustur(vitrin_oku(os.path.join(kok, "vitrin.txt")), ulkeler.get("TR", []))
+    with open(os.path.join(api, "vitrin.json"), "w", encoding="utf-8") as f:
+        json.dump(vitrin, f, ensure_ascii=False, separators=(",", ":"))
 
 
 def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=(), kaynak_sonuclari=(),
@@ -830,8 +1049,12 @@ def main():
     # MP3/AAC ve m3u8 listelerini ayır. Aynı radyonun MP3/AAC'si varsa m3u8'ini alma.
     hls_liste = [k for k in liste if k.get("_hls")]
     liste = [k for k in liste if not k.get("_hls")]
-    var_olan = {(k["ulke_kodu"], turkiye_iller.sadelestir(k["ad"])) for k in liste}
-    hls_liste = [k for k in hls_liste if (k["ulke_kodu"], turkiye_iller.sadelestir(k["ad"])) not in var_olan]
+    once = len(liste) + len(hls_liste)
+    liste = tekillestir(liste)
+    hls_liste = tekillestir(hls_liste)
+    var_olan = {(k["ulke_kodu"], ad_anahtari(k["ad"])) for k in liste}
+    hls_liste = [k for k in hls_liste if (k["ulke_kodu"], ad_anahtari(k["ad"])) not in var_olan]
+    print(f"  Kopyalar birleştirildi: {once} -> {len(liste) + len(hls_liste)}")
     print(f"  MP3/AAC: {len(liste)} · m3u8 (ayrı liste): {len(hls_liste)}")
 
     if not liste:

@@ -1,0 +1,18 @@
+# ============================================================================
+#  FREKANSLAR — radyo ekranında görünen şehir ve FM frekansı
+# ============================================================================
+#  Biçim:  Radyo Adı | Şehir | 98.6 FM
+#  Burada olmayan radyoların frekansı, adında geçiyorsa oradan alınır
+#  (ör. "Radyo Güneş 94.8 FM"). Frekansı bilinmeyen internet radyolarına
+#  "Web Radyo" yazılır.
+# ============================================================================
+
+Number1 Türk FM | İstanbul | 98.6 FM
+Number1 FM | İstanbul | 102.4 FM
+Power Türk | İstanbul | 99.8 FM
+Kafa Radyo | İstanbul | 89.6 FM
+Alem FM | İstanbul | 89.2 FM
+İstanbul FM | İstanbul | 88.6 FM
+Süper FM | İstanbul | 90.8 FM
+Best FM | İstanbul | 98.4 FM
+Joy FM | İstanbul | 100.6 FM
