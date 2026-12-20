@@ -1,0 +1,22 @@
+# ============================================================================
+#  EKSTRA RADYOLAR — buraya kendi bulduğun radyoları ekle
+# ============================================================================
+#  Radio Browser'da olmayan ya da yanlış bilgisi olan radyoları buraya yaz.
+#  Bir sonraki güncellemede listelere otomatik eklenir.
+#
+#  Biçim (her satıra bir radyo, aralara | koy):
+#     ÜLKE KODU | İL | Radyo Adı | yayın linki
+#     ÜLKE KODU | Radyo Adı | yayın linki          (il yazmak istemezsen)
+#
+#  Örnekler (başındaki # işaretini silince aktif olur):
+#  TR | İstanbul | Benim Radyom | https://ornek-yayin.com/stream.mp3
+#  TR | Ulusal | Ulusal Bir Radyo | https://ornek-yayin.com/canli.aac
+#  DE | Ornek Radio | https://ornek-yayin.de/live.aac
+#
+#  - Linkler .m3u / .m3u8 / .pls OLMAMALI, doğrudan MP3/AAC yayın olmalı.
+#  - Aynı link Radio Browser'da da varsa, buraya yazdığın ad ve il geçerli olur.
+#  - Türk radyoları için İL yerine "Ulusal" yazarsan ulusal listeye girer.
+#  - Yanlış ile/gruba düşen bir Türk radyosunu düzeltmek için de kullanabilirsin.
+#  - # ile başlayan satırlar dikkate alınmaz.
+# ============================================================================
+

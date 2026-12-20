@@ -32,19 +32,72 @@ Aradığın bir radyo listede yoksa `data/elenenler.txt` dosyasında adını ara
 
 ## Ne üretir?
 
-| Dosya | İçerik |
-|---|---|
-| `ulkeler/TR_Turkiye.txt` | Her ülke için ayrı TXT (DE_Germany.txt, AZ_Azerbaijan.txt ...) |
-| `tum_ulkeler.txt` | Bütün ülkelerin radyoları tek dosyada |
-| `LISTE.md` | Ülke ülke istasyon sayıları ve dosya linkleri |
-| `data/elenenler.txt` | Listeye girmeyen radyolar ve **neden** girmedikleri |
-| `data/radyolar.json` / `.csv` | Ad, link, ülke, dil, tür, bitrate, logo... |
+```
+ulkeler/
+  TR_Turkiye/TR_Turkiye.txt      <- her ülke kendi klasöründe
+  DE_Germany/DE_Germany.txt
+  ...
+turkiye_iller/
+  00_Ulusal.txt                  <- Türkiye geneli yayın yapan radyolar (TRT, Joy, Kral, Power, Number1...)
+  01_Adana.txt                   <- yerel radyolar il il (plaka sırasıyla)
+  34_Istanbul.txt
+  ...
+  99_Il_Belirsiz.txt             <- internet radyoları ve ili anlaşılamayanlar
+tum_ulkeler.txt                  <- bütün ülkeler tek dosyada
+ekstra_radyolar.txt              <- kendi eklediğin radyolar (sen düzenlersin)
+kaynaklar.txt                    <- taranacak web siteleri, her satıra bir site (sen düzenlersin)
+kaynaklar/
+  site.com.txt                   <- o siteden bulunan çalışan yayınlar
+  _DURUM.txt                     <- her siteden kaç yayın çıktı / neden çıkmadı
+LISTE.md                         <- ülke ve il listesi, istasyon sayıları, linkler
+data/elenenler.txt               <- listeye girmeyenler ve NEDEN girmedikleri
+data/radyolar.json / .csv        <- tüm bilgiler
+```
 
-Radyosu olan **bütün ülkeler** için otomatik dosya oluşur.
+### Türk radyoları nasıl ayrılıyor?
+
+Sırayla:
+
+1. `ekstra_radyolar.txt`'de elle yazdığın il (ya da `Ulusal`)
+2. **Ulusal** radyolar: TRT, Joy, Süper, Metro, Virgin, Kral, Power, Number1, Best FM, Fenomen,
+   Show, Radyo D, Kafa, Radyo 7, NTV, Habertürk, Alem FM, Slow Türk... ve bu markaların internet
+   kanalları `00_Ulusal.txt`'ye girer. (TRT'nin bölge radyoları — TRT Antalya vb. — kendi ilinde kalır.)
+3. Radio Browser'daki il bilgisi
+3. Radyo adında geçen il, ilçe ya da üniversite ("Bodrum FM" → Muğla, "ODTÜ" → Ankara)
+4. Radyo adındaki plaka kodu ("Radyo 44" → Malatya)
+
+İli anlaşılamayan yerel radyolar ve internet radyoları `99_Il_Belirsiz.txt` dosyasına girer.
+Yanlış gruba düşen bir radyoyu `ekstra_radyolar.txt`'ye ili (ya da `Ulusal`) ile yazarak düzeltebilirsin.
+
+### Kendi radyolarını ekleme
+
+`ekstra_radyolar.txt` dosyasını GitHub'da aç (kalem simgesi), her satıra bir radyo yaz:
+
+```
+TR | İstanbul | Radyo Adı | https://yayin-adresi/stream.mp3
+DE | Radyo Adı | https://yayin-adresi/live.aac
+```
+
+### Kaynak siteler
+
+`kaynaklar.txt` dosyasına her satıra bir web sitesi yaz:
+
+```
+https://radyo-sitesi.com
+https://baska-site.com | TR
+```
+
+Her güncellemede bu siteler taranır, sayfalarda açıkça geçen MP3/AAC yayın linkleri bulunup
+tek tek test edilir. Sonuna `| TR` gibi ülke kodu eklersen bulunanlar o ülkenin listesine de girer
+(Türkiye ise ulusal / il dosyalarına da dağıtılır).
+
+- Siteler robots.txt kurallarına göre taranır; bot girişini yasaklayan site atlanır.
+- Yayını JavaScript ya da uygulama ile açan sitelerden link çıkmaz.
+- Her sitenin sonucu ve sebebi `kaynaklar/_DURUM.txt` dosyasında yazar.
 
 ### TXT biçimi
 
-Ülke dosyası (`ulkeler/TR_Turkiye.txt`), her satır bir radyo:
+Ülke, ulusal ve il dosyaları (`ulkeler/TR_Turkiye/TR_Turkiye.txt`, `turkiye_iller/34_Istanbul.txt`), her satır bir radyo:
 
 ```
 Radyo Adı | http://yayin-adresi/stream
@@ -60,20 +113,23 @@ Sadece link istersen (`--txt-bicim sadece-link`), her satırda yalnızca yayın 
 
 ## Kurulum (5 dakika)
 
-1. Dosyaları `arapturk/WORLD-RADIO-BY-GREEN` reposuna yükle (`.github/workflows/guncelle.yml` dahil).
+1. Dosyaları `arapturk/WORLD-RADIO-BY-GREEN` reposuna yükle: `radyo_topla.py`, `turkiye_iller.py`, `kaynak_siteler.py`,
+   `ekstra_radyolar.txt`, `kaynaklar.txt`, `README.md` ve `.github/workflows/guncelle.yml`.
 2. Repo'da **Settings → Actions → General** bölümüne git:
    - "Allow all actions" seçili olsun
    - En altta **Workflow permissions → Read and write permissions** seç ve kaydet
 3. **Actions** sekmesine gir. Workflow'lar kapalı görünürse yeşil düğmeyle etkinleştir.
 4. Soldan **"Radyo listesini güncelle"** → **Run workflow** → **Run workflow**.
-5. Tamamlanınca (her yayın test edildiği için 30-60 dk sürebilir) `ulkeler/` klasörü, `tum_ulkeler.txt` ve `LISTE.md` oluşur. Bundan sonra her gün kendisi çalışır.
+5. Tamamlanınca (her yayın test edildiği için 30-60 dk sürebilir) `ulkeler/`, `turkiye_iller/`, `tum_ulkeler.txt` ve `LISTE.md` oluşur. Bundan sonra her gün kendisi çalışır.
 
 ## Dosyalara nasıl ulaşırım?
 
 Raw linkler (kendi programın, betiğin veya TV box'ın doğrudan okuyabilir):
 
 ```
-https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TR_Turkiye.txt
+https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TR_Turkiye/TR_Turkiye.txt
+https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/00_Ulusal.txt
+https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/34_Istanbul.txt
 https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/tum_ulkeler.txt
 ```
 
@@ -91,6 +147,7 @@ python radyo_topla.py --kontrol            # her yayına bağlanıp gerçekten M
 python radyo_topla.py --kodekler MP3       # sadece MP3 (AAC istemezsen)
 python radyo_topla.py --txt-bicim sadece-link   # TXT'de sadece linkler
 python radyo_topla.py --m3u                # TXT'lerin yanında M3U de üret
+python radyo_topla.py --kaynaklar-yok      # kaynaklar.txt'deki siteleri tarama
 ```
 
 ## Ayarlar

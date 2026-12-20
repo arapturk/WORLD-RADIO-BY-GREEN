@@ -1,0 +1,20 @@
+# ============================================================================
+#  KAYNAKLAR — radyo yayın linki aranacak web siteleri
+# ============================================================================
+#  Her satıra BİR web sitesi yaz. Her güncellemede bu siteler taranır,
+#  sayfalarda geçen doğrudan MP3/AAC yayın linkleri bulunup test edilir.
+#  Sonuçlar: kaynaklar/<site>.txt   Özet: kaynaklar/_DURUM.txt
+#
+#  İstersen sonuna | ile ülke kodu ekle; bulunanlar o ülkenin listesine de girer
+#  (Türkiye ise ulusal / il dosyalarına da dağıtılır):
+#     https://ornek-radyo-sitesi.com | TR
+#
+#  Bilmen gerekenler:
+#  - Siteler robots.txt kurallarına göre taranır; botları yasaklayan site atlanır.
+#  - Linki sayfada açıkça yazan siteler taranabilir. Yayını JavaScript ya da
+#    uygulama ile açan sitelerden link çıkmaz (_DURUM.txt'de sebebi yazar).
+#  - # ile başlayan satırlar dikkate alınmaz.
+# ============================================================================
+
+https://akouradio.com
+https://fmstream.org

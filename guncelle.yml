@@ -1,0 +1,55 @@
+name: Radyo listesini güncelle
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # her gün 06:17 (Türkiye saati)
+  workflow_dispatch:        # Actions sekmesinden elle çalıştırma
+    inputs:
+      ulkeler:
+        description: "Sadece bu ülkeler (boş = tüm dünya), örn. TR,DE"
+        required: false
+        default: ""
+      kontrol:
+        description: "Her yayına bağlanıp gerçekten MP3/AAC mi diye test et"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radyo-guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Radyoları topla
+        env:
+          ULKELER: ${{ github.event.inputs.ulkeler }}
+          KONTROL: ${{ github.event_name == 'schedule' && 'true' || github.event.inputs.kontrol }}
+        run: |
+          ARGS=""
+          if [ -n "$ULKELER" ]; then ARGS="$ARGS --ulkeler $ULKELER"; fi
+          if [ "$KONTROL" = "true" ]; then ARGS="$ARGS --kontrol"; fi
+          python radyo_topla.py $ARGS
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A .
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git commit -m "Radyo listesi güncellendi: $(date -u +'%Y-%m-%d')"
+          git push
