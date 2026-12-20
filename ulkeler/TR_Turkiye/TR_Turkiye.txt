@@ -261,6 +261,10 @@ MPL Radyo | https://canli.hidayetradyolari.com/listen/mpl_radyo/radio.mp3
 Mydonose Türk | https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3
 Nostalji Keyif Radyo | https://yayin5.radyohizmeti.com:10795/stream.mp3
 NTV Radyo | http://ntvrdwmp.radyotvonline.com/
+Number1 FM | https://n10101m.mediatriple.net/numberone
+Number1 Türk 90'lar | https://n10101m.mediatriple.net/numberone90s
+Number1 Türk FM | https://n10101m.mediatriple.net/numberoneturk
+Number1 Türk Slow | http://nr1digitalsc.radyotvonline.com/stream/226/
 Number 1 Türk Rap | https://dijimedya.radyotvonline.net/turkrap
 Nur FM | https://yayin5.radyohizmeti.com/8106/stream
 NUR Radyo | https://canli.hidayetradyolari.com/listen/radyo_nur/radio.mp3
@@ -492,6 +496,7 @@ RADYO VOYAGE | http://voyagewmp.radyotvonline.com/;
 Radyo Voyage | http://voyagewmp.radyotvonline.com/;stream.mp3
 Radyo Yakaza | https://a10.asurahosting.com:8180/radio.mp3
 RADYO YANKI | https://radyoyanki.ozelip.com:9918/
+Radyo Yaren | https://sslyayin.radyoyayini.com:7097/stream
 RADYO ZERGAN (47) | https://sslyayin.netyayin.net/radyozergan/;
 Radyo Zile FM 93.5 | https://radyozile.ozelip.com/8114/stream
 Radyo Çağdaş | https://icecast.netmedya.net/radyocagdas

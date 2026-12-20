@@ -1,20 +1,20 @@
 # Dünya Radyoları — Ülke Listesi
 
-Toplam **599** istasyon, **1** ülke. Tüm linkler doğrudan MP3/AAC yayındır.
+Toplam **604** istasyon, **1** ülke. Tüm linkler doğrudan MP3/AAC yayındır.
 
 Tüm ülkeler tek dosyada: [tum_ulkeler.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/tum_ulkeler.txt)
 
 | Kod | Ülke | İstasyon | Dosya |
 |---|---|---:|---|
-| TR | Türkiye | 599 | [TR_Turkiye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TR_Turkiye/TR_Turkiye.txt) |
+| TR | Türkiye | 604 | [TR_Turkiye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TR_Turkiye/TR_Turkiye.txt) |
 
 ## Türkiye — Ulusal ve İl İl
 
-Ulusal: **83** radyo · İllere ayrılan: **197** radyo, **54** il · İli belirsiz: **319** radyo
+Ulusal: **87** radyo · İllere ayrılan: **197** radyo, **54** il · İli belirsiz: **320** radyo
 
 | İl | İstasyon | Dosya |
 |---|---:|---|
-| 🇹🇷 Ulusal | 83 | [00_Ulusal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/00_Ulusal.txt) |
+| 🇹🇷 Ulusal | 87 | [00_Ulusal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/00_Ulusal.txt) |
 | 01 Adana | 7 | [01_Adana.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/01_Adana.txt) |
 | 04 Ağrı | 2 | [04_Agri.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/04_Agri.txt) |
 | 06 Ankara | 21 | [06_Ankara.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/06_Ankara.txt) |
@@ -69,4 +69,4 @@ Ulusal: **83** radyo · İllere ayrılan: **197** radyo, **54** il · İli belir
 | 76 Iğdır | 1 | [76_Igdir.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/76_Igdir.txt) |
 | 79 Kilis | 1 | [79_Kilis.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/79_Kilis.txt) |
 | 80 Osmaniye | 1 | [80_Osmaniye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/80_Osmaniye.txt) |
-| İli belirsiz / internet radyosu | 319 | [99_Il_Belirsiz.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/99_Il_Belirsiz.txt) |
+| İli belirsiz / internet radyosu | 320 | [99_Il_Belirsiz.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/99_Il_Belirsiz.txt) |

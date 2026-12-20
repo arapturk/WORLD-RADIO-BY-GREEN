@@ -267,6 +267,7 @@ Radyo Trio | https://radyotrio.radyotvonline.net/radyotrio
 Radyo Tutkal | https://live.radyositesihazir.com/8034/stream
 RADYO TÜRKÜ | https://yayin.radyomadyo.com:8008/stream
 RADYO YANKI | https://radyoyanki.ozelip.com:9918/
+Radyo Yaren | https://sslyayin.radyoyayini.com:7097/stream
 Radyo Çağdaş | https://icecast.netmedya.net/radyocagdas
 RADYO ÇUKUR | https://radyo.yayin.com.tr:4060/
 RADYO ÜLKÜ | https://radyo.yayin.com.tr:4006/
