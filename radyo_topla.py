@@ -12,6 +12,7 @@ topluluk tarafından tutulan radyo veritabanı. API anahtarı gerekmez.
   turkiye_iller/99_Il_Belirsiz.txt  -> internet radyoları / ili anlaşılamayanlar
   tum_ulkeler.txt                   -> tüm ülkeler tek TXT (Ülke | Radyo Adı | link)
   data/elenenler.txt                -> listeye girmeyenler ve sebebi
+  api/ulkeler.json, api/ulke/TR.json -> Green Radyo uygulamasının okuduğu veri
   m3u8/...                          -> doğrudan MP3/AAC linki olmayan (sadece m3u8) radyolar,
                                        aynı düzende ayrı klasörde (Green Radyo bunları da çalar)
 
@@ -656,6 +657,38 @@ def liste_md_bolumu(ozet, baslik, aciklama):
     return satirlar + [""]
 
 
+def api_yaz(klasor, liste, hls_liste):
+    """
+    Green Radyo uygulaması için küçük JSON dosyaları:
+      api/ulkeler.json      -> [{"kod","ad","sayi"}]
+      api/ulke/TR.json      -> [{"ad","url","hls","logo","codec","bitrate","il","p"}]
+    (p: Türk radyoları için il plaka kodu; ulusal ve belirsiz için 0)
+    """
+    api = os.path.join(klasor, "api")
+    shutil.rmtree(api, ignore_errors=True)
+    os.makedirs(os.path.join(api, "ulke"), exist_ok=True)
+    plaka = {il: p for p, il, _ in turkiye_iller.ILLER}
+    ulkeler = defaultdict(list)
+    ulke_adi = {}
+    hls_idler = {id(k) for k in hls_liste}
+    for k in list(liste) + list(hls_liste):
+        ulke_adi.setdefault(k["ulke_kodu"], k["ulke"])
+        ulkeler[k["ulke_kodu"]].append({
+            "ad": k["ad"], "url": k["url"], "hls": id(k) in hls_idler or m3u8_mi(k["url"]),
+            "logo": k.get("logo", ""), "codec": k.get("codec", ""), "bitrate": k.get("bitrate", 0),
+            "il": k.get("il", ""), "p": plaka.get(k.get("il", ""), 0),
+        })
+    ozet = []
+    for kod, istasyonlar in ulkeler.items():
+        istasyonlar.sort(key=lambda x: (x["hls"], dogal_sira(x["ad"])))
+        with open(os.path.join(api, "ulke", f"{kod}.json"), "w", encoding="utf-8") as f:
+            json.dump(istasyonlar, f, ensure_ascii=False, separators=(",", ":"))
+        ozet.append({"kod": kod, "ad": ulke_adi.get(kod, kod), "sayi": len(istasyonlar)})
+    ozet.sort(key=lambda x: x["ad"].casefold())
+    with open(os.path.join(api, "ulkeler.json"), "w", encoding="utf-8") as f:
+        json.dump(ozet, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=(), kaynak_sonuclari=(),
                   hls_liste=()):
     veri = os.path.join(klasor, "data")
@@ -667,6 +700,9 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()
     ozet = listeleri_yaz(liste, klasor, "", txt_bicim, m3u_de)
     hls_liste = list(hls_liste)
     hls_ozet = listeleri_yaz(hls_liste, klasor, "m3u8", txt_bicim, m3u_de)
+
+    # 2b) Uygulama için api/ klasörü
+    api_yaz(klasor, liste, hls_liste)
 
     # 3) Ham veri
     for ad, l in (("radyolar", liste), ("radyolar_m3u8", hls_liste)):
