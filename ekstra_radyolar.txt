@@ -8,6 +8,10 @@
 #     ÜLKE KODU | İL | Radyo Adı | yayın linki
 #     ÜLKE KODU | Radyo Adı | yayın linki          (il yazmak istemezsen)
 #
+#  Hangi linkin çalıştığından emin değilsen, son kısma BOŞLUKLA AYIRARAK birden
+#  fazla aday link yazabilirsin. Sırayla denenir, ilk çalışan MP3/AAC alınır:
+#     TR | Ulusal | Radyo Adı | https://link1.aac https://link2.mp3
+#
 #  Örnekler (başındaki # işaretini silince aktif olur):
 #  TR | İstanbul | Benim Radyom | https://ornek-yayin.com/stream.mp3
 #  TR | Ulusal | Ulusal Bir Radyo | https://ornek-yayin.com/canli.aac
@@ -20,3 +24,10 @@
 #  - # ile başlayan satırlar dikkate alınmaz.
 # ============================================================================
 
+# ---------------------------------------------------------------- Number1 ---
+# Radio Browser'da "bozuk" görünüyorlar (yurt dışı engeli). Kendi sitelerinde
+# yayınlanan AAC linkleri + eski alternatifler; ilk çalışan alınır.
+TR | Ulusal | Number1 FM | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1FMAAC.aac https://n10101m.mediatriple.net/numberone http://nr1digitalsc.radyotvonline.com/stream/264/
+TR | Ulusal | Number1 Türk FM | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_FMAAC.aac https://n10101m.mediatriple.net/numberoneturk http://nr1digitalsc.radyotvonline.com/stream/265/
+TR | Ulusal | Number1 Türk Slow | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_SLOWAAC.aac http://nr1digitalsc.radyotvonline.com/stream/226/
+TR | Ulusal | Number1 Türk 90'lar | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_90LARAAC.aac https://n10101m.mediatriple.net/numberone90s http://nr1digitalsc.radyotvonline.com/stream/229/

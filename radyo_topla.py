@@ -43,6 +43,7 @@ import shutil
 import sys
 import time
 import unicodedata
+from datetime import datetime, timedelta, timezone
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -122,7 +123,7 @@ def istasyonlari_cek(sunucular, ulkeler=None):
     if ulkeler:
         for kod in ulkeler:
             veri = api(sunucular, f"/json/stations/bycountrycodeexact/{kod}",
-                       {"hidebroken": "true"})
+                       {"hidebroken": "false"})
             print(f"  {kod}: {len(veri)} istasyon")
             hepsi.extend(veri)
         return hepsi
@@ -130,7 +131,7 @@ def istasyonlari_cek(sunucular, ulkeler=None):
     offset = 0
     while True:
         sayfa = api(sunucular, "/json/stations", {
-            "hidebroken": "true",
+            "hidebroken": "false",
             "order": "stationuuid",
             "limit": SAYFA_BOYUTU,
             "offset": offset,
@@ -187,6 +188,20 @@ def url_adaylari(h):
     return adaylar
 
 
+def yakin_zamanda_calismis(h, gun=14):
+    """Radio Browser'ın 'son başarılı kontrol' zamanı son N gün içinde mi?"""
+    zaman = temiz_metin(h.get("lastcheckoktime_iso8601") or h.get("lastcheckoktime"))
+    if not zaman:
+        return False
+    try:
+        t = datetime.fromisoformat(zaman.replace("Z", "+00:00").replace(" ", "T"))
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=timezone.utc)
+        return datetime.now(timezone.utc) - t <= timedelta(days=gun)
+    except ValueError:
+        return False
+
+
 def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
     """
     Kayıtları sadeleştirir; bozukları, m3u/HLS linklerini ve tekrarları ayıklar.
@@ -212,9 +227,14 @@ def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
 
         if not ad:
             continue
-        if not bozuklari_dahil_et and sayi(h.get("lastcheckok")) != 1:
-            ele("Radio Browser son kontrolde çalışmıyor")
-            continue
+        rb_bozuk = sayi(h.get("lastcheckok")) != 1
+        if rb_bozuk and not bozuklari_dahil_et:
+            # Radio Browser'ın test sunucuları Avrupa'da. Yurt dışını engelleyen radyolar
+            # (Number1, Kral...) ona "bozuk" görünür. Son 14 gün içinde çalışmışsa yine
+            # aday yapıp kendimiz test ediyoruz.
+            if not yakin_zamanda_calismis(h, gun=14):
+                ele("Radio Browser'a göre uzun süredir çalışmıyor")
+                continue
         if sayi(h.get("hls")) == 1:
             ele("HLS (m3u8) yayın")
             continue
@@ -244,6 +264,7 @@ def duzenle(ham_liste, min_bitrate=0, bozuklari_dahil_et=False, kodekler=None):
             "logo": temiz_metin(h.get("favicon")),
             "id": temiz_metin(h.get("stationuuid")),
             "_adaylar": adaylar,
+            "_rb_bozuk": rb_bozuk,
         }
         anahtar = kayit["url"].lower().rstrip("/")
         oy = sayi(h.get("votes"))
@@ -336,6 +357,8 @@ def kontrol_et(liste, is_parcacigi=64):
     kalan, elenen = [], []
     sayac = Counter()
     for k, (durum, u, aciklama) in zip(liste, sonuclar):
+        if durum == "belirsiz" and k.get("_rb_bozuk") and k["ulke_kodu"] != "TR":
+            durum, aciklama = "ret", "Radio Browser bozuk diyor, biz de bağlanamadık"
         sayac[durum] += 1
         if durum == "ret":
             elenen.append({"ad": k["ad"], "ulke_kodu": k["ulke_kodu"], "ulke": k["ulke"],
@@ -366,17 +389,19 @@ def ekstra_oku(yol, ulkeler=None):
             if not satir or satir.startswith("#"):
                 continue
             parca = [temiz_metin(x) for x in satir.split("|")]
-            if len(parca) not in (3, 4) or not parca[-1].lower().startswith(("http://", "https://")):
+            linkler = [u for u in re.split(r"[\s,]+", parca[-1]) if u] if parca else []
+            if len(parca) not in (3, 4) or not linkler or not all(
+                    u.lower().startswith(("http://", "https://")) for u in linkler):
                 print(f"! ekstra_radyolar.txt {no}. satır anlaşılamadı, atlandı: {satir[:60]}")
                 continue
             kod = parca[0].upper()[:2]
             if ulkeler and kod not in ulkeler:
                 continue
             liste.append({
-                "ad": parca[-2], "url": parca[-1], "ulke_kodu": kod, "ulke": kod,
+                "ad": parca[-2], "url": linkler[0], "ulke_kodu": kod, "ulke": kod,
                 "bolge": parca[1] if len(parca) == 4 else "", "dil": "", "etiketler": "",
                 "codec": "?", "bitrate": 0, "web_sitesi": "", "logo": "", "id": f"ekstra-{no}",
-                "_adaylar": [parca[-1]], "_elle_il": parca[1] if len(parca) == 4 else "",
+                "_adaylar": linkler, "_elle_il": parca[1] if len(parca) == 4 else "",
             })
     print(f"  ekstra_radyolar.txt: {len(liste)} radyo eklendi")
     return liste
@@ -467,6 +492,7 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()
     # Türk radyolarının ilini bul
     for k in liste:
         k.pop("_adaylar", None)
+        k.pop("_rb_bozuk", None)
         elle = k.pop("_elle_il", "")
         if k["ulke_kodu"] == "TR":
             tur, il = turkiye_iller.siniflandir(k["ad"], k["url"], k.get("bolge", ""),
@@ -632,6 +658,9 @@ def main():
 
     ekstra_yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ekstra_radyolar.txt")
     liste = birlestir(liste, ekstra_oku(ekstra_yol, ulkeler))
+
+    if not a.kontrol:
+        liste = [k for k in liste if not k.get("_rb_bozuk") or k["ulke_kodu"] == "TR"]
 
     if a.kontrol:
         liste, kontrol_elenen = kontrol_et(liste)
