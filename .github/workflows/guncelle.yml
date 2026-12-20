@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -34,6 +36,7 @@ jobs:
 
       - name: Radyoları topla
         env:
+          PYTHONDONTWRITEBYTECODE: "1"
           ULKELER: ${{ github.event.inputs.ulkeler }}
           KONTROL: ${{ github.event_name == 'schedule' && 'true' || github.event.inputs.kontrol }}
         run: |
@@ -46,10 +49,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf __pycache__
           git add -A .
           if git diff --cached --quiet; then
             echo "Değişiklik yok."
             exit 0
           fi
           git commit -m "Radyo listesi güncellendi: $(date -u +'%Y-%m-%d')"
-          git push
+          # Çalışma sırasında repoya elle değişiklik yapıldıysa önce onları al, sonra gönder
+          for deneme in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            echo "Gönderilemedi, tekrar deneniyor ($deneme)..."
+            sleep 5
+          done
+          exit 1
