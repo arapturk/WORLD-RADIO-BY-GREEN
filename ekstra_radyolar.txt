@@ -27,3 +27,10 @@
 # ---------------------------------------------------------------- Number1 ---
 # Number1 sadece m3u8 (HLS) yayın yapıyor -> m3u8/ listelerine girer.
 TR | Ulusal | Number1 Türk FM | https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
+
+# ------------------------------------------------------------------- Kiss ---
+# Kiss FM ve bazı kardeşleri Radio Browser'da yok. Her satırda birkaç aday link var:
+# liste kodu hepsini dener, çalışanı kullanır, çalışmayanları kendiliğinden atar.
+TR | Ulusal | Kiss FM | https://kiss.radyotvonline.net/kissfm https://dijimedya.radyotvonline.net/kissfm https://kiss.radyotvonline.net/kiss
+TR | Ulusal | Kiss Dance | https://kiss.radyotvonline.net/kissdance https://dijimedya.radyotvonline.net/kissdance
+TR | Ulusal | Kiss Gold | https://kiss.radyotvonline.net/kissgold https://dijimedya.radyotvonline.net/kissgold
