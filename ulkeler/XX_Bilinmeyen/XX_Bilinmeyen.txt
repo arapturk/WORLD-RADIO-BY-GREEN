@@ -151,7 +151,6 @@ ATOS HQ | http://atosradio.com:8001/stream/2/
 AUDIOBOOK RADIO | https://audiobookradio.out.airtime.pro/audiobookradio_a
 AVANT-GARDE JAZZ/FREE IMPROVISATION - RADIO CAPRICE | http://79.111.119.111:8004/avantgardejazz
 AVANT-PROG/ROCK IN OPPOSITION/CANTERBURY SCENE/ZEUHL - RADIO CAPRICE | http://79.111.119.111:8004/avantprog
-AVRO KLASSIEK | https://icecast.omroep.nl/radio4-bb-mp3
 B02 OUVINDO A BIBLIA | http://directradios.net:8235/stream?type=http&nocache=419
 B04 BIBLE ESPERANCE. FR | http://hagfm.streamakaci.com/parole-de-dieu.mp3
 BASSDRIVE | http://ice.bassdrive.net/stream32
@@ -193,7 +192,7 @@ BIGFM DEUTSCHER HIP-HOP | http://streams.bigfm.de/bigfm-dhiphopcharts-128-aac
 BIGFM DEUTSCHLAND ORIGINAL | http://streams.bigfm.de/bigfm-deutschland-128-aac?usid=0-0-H-A-D-30
 BIGFM EDM & PROGRESSIVE | http://streams.bigfm.de/bigfm-nitroxedm-64-aac
 BIGFM GROOVE NIGHT | http://streams.bigfm.de/bigfm-groovenight-128-aac
-BIGFM HIP HOP | http://streams.bigfm.de/bigfm-hiphop-64-aac
+BIGFM HIP HOP | http://streams.bigfm.de/bigfm-hiphop-128-mp3
 BIGFM LATIN BEATS | http://streams.bigfm.de/bigfm-latinbeats-128-mp3
 BIGFM MASHUP | http://streams.bigfm.de/bigfm-mashup-128-mp3
 BIGFM OLDSCHOOL RAP & HIP-HOP | http://streams.bigfm.de/bigfm-oldschool-128-aac
@@ -203,7 +202,7 @@ BIGFM RHEINLAND-PFALZ | http://streams.bigfm.de/bigfm-rlp-128-mp3
 BIGFM RNB | http://streams.bigfm.de/bigfm-rnb-128-mp3
 BIGFM ROCK AM RING | http://streams.bigfm.de/bigfm-rockamring-64-aac
 BIGFM SUNSET LOUNGE | http://streams.bigfm.de/bigfm-sunsetlounge-128-aac
-BIGFM URBAN CLUB BEATS | http://streams.bigfm.de/bigfm-urbanclubbeats-128-aac
+BIGFM URBAN CLUB BEATS | http://streams.bigfm.de/bigfm-urbanclubbeats-128-mp3
 BIGFM US RAP | http://streams.bigfm.de/bigfm-usrap-128-aac
 BIGFM WORLDBEATS | http://streams.bigfm.de/bigfm-worldbeats-128-mp3
 BIZWEBRADIO | http://us1.streamingpulse.com:7104/stream
@@ -253,6 +252,7 @@ COSTA DEL MAR - SMOOTH SAX | http://stream.cdm-smoothsax.com:8024/stream-mp3-Smo
 COSTA DEL MAR - ZEN | http://stream.cdm-zen.com:8004/stream-mp3-Zen
 CUTERDIO 1 | https://stream.rockantenne.de/heavy-metal/stream/mp3
 CUTERDIO 2 | https://stream.rockantenne.de/rockantenne/stream/mp3
+DALMACIJA RADIO CAPRIS | http://stream02.exit.si:8000/DALMACIJA
 DANCE ONE RADIO | http://176.31.244.83:14296/;?type=http&nocache=1521364801?0.7269367427743156
 DANCE WAVE RETRO! | https://dancewave.online/retrodance.mp3
 DANCE WAVE! | https://dancewave.online/dance.mp3
@@ -266,7 +266,7 @@ DELTA RADIO - ANDERS XMAS | http://streams.deltaradio.de/x-mas/aac-64
 DELTA RADIO - BUZZ BEAT BOUTIQUE | http://streams.deltaradio.de/delta-bbb/aac-64
 DELTA RADIO - I LOVE HAMBURG | http://streams.deltaradio.de/hh/aac-64
 DELTA RADIO - KPOP | http://streams.deltaradio.de/kpop/mp3-192
-DELTA RADIO - TOP100 DANCE | http://streams.deltaradio.de/dance/aac-64
+DELTA RADIO - TOP100 DANCE | http://streams.deltaradio.de/dance/mp3-192
 DELTA RADIO - TOP100 DEUTSCHRAP | http://streams.deltaradio.de/deutschrap/aac-64
 DELTA RADIO - TOP100 MALLE PARTY | http://streams.deltaradio.de/malle/mp3-192
 DELTA RADIO - TOP100 PARTY | http://streams.deltaradio.de/party/mp3-192
@@ -547,13 +547,11 @@ PAISLEY FM 107.5 | http://radio.canstream.co.uk:8123/live.mp3
 PAL DOĞA | http://shoutcast.radyogrup.com:1040/;stream/1
 PAL NOSTALJI | http://shoutcast.radyogrup.com:1010/;
 PARTYRADIO24 | http://server.rmnradio.de/partyradio24
-PLANET RADIO | http://mp3.planetradio.de/planetradio/livestream.aac
+PLANET RADIO | http://mp3.planetradio.de/planetradio/hqlivestream.mp3?aw_0_req.gdpr=true
 PLANET RADIO BLACK BEATS | http://mp3.planetradio.de/plrchannels/blackbeats.aac
 PLANET RADIO ITUNES HOT 40 | http://mp3.planetradio.de/plrchannels/hqitunes.mp3
 PLANET RADIO NIGHTWAX | http://mp3.planetradio.de/plrchannels/nightwax.aac
 PLANET RADIO OLDSCHOOL | http://mp3.planetradio.de/plrchannels/oldschool.aac
-PLANET RADIO THE CLUB | http://mp3.planetradio.de/plrchannels/djbeats.aac
-PLANETRADIO | http://mp3.planetradio.de/planetradio/hqlivestream.mp3?aw_0_req.gdpr=true
 PLANETRADIO:THE CLUB | http://mp3.planetradio.de/plrchannels/hqtheclub.mp3
 PLEIN COEUR VESOUL | http://pleincoeur.ice.infomaniak.ch/pleincoeur-128.mp3
 PODCAST | http://stream.laut.fm/podcast

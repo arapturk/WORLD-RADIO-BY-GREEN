@@ -33,6 +33,7 @@ RADIO 2 | http://live.radio2.si/Radio2?1448457274706.mp3
 RADIO 94 | http://77.38.12.198:8000/radio94
 RADIO AKTUAL | https://live.radio.si/Aktual
 RADIO ANTENA | http://live.radioantena.si/Antena
+RADIO ANTENA (105.2MHZ) | https://live.radio.si/Antena
 RADIO ARS | https://mp3.rtvslo.si/ars
 RADIO BREŽICE EU | https://stream.radiojar.com/a62vxp5uvueuv
 RADIO CAPODISTRIA | http://mp3.rtvslo.si/capo
@@ -40,7 +41,6 @@ RADIO CAPRIS | https://stream.exit.si/live
 RADIO CAPRIS 80 | http://stream02.exit.si:8000/80?
 RADIO CAPRIS 90 DANCE | http://stream02.exit.si:8000/MEGAMIX?
 RADIO CAPRIS 90 POP | http://stream02.exit.si:8000/90?
-RADIO CAPRIS CLUB | https://stream.exit.si/CLUB
 RADIO CAPRIS DALMACIJA | http://stream02.exit.si:8000/DALMACIJA?
 RADIO CAPRIS EX - YU | http://stream02.exit.si:8000/EXYU?
 RADIO CAPRIS HITS | http://stream02.exit.si:8000/HITS?

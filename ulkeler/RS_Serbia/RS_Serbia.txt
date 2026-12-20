@@ -4,8 +4,7 @@ ACTIVE RADIO BEČEJ | http://active96-naxinacional.streaming.rs:8555/
 AMI NAXI RADIO KIKINDA | http://185.119.88.88:8005/
 ANGELOV MUZIČKI RADIO | https://listen.radioking.com/radio/377116/stream/427537
 ANTENA KRUSEVAC | http://antenaradio.org:4560/;stream.nsv
-ANTISHOP RADIO | http://stream.zeno.fm/ua1623xz198uv
-ANTISHOPRADIO | https://stream.zeno.fm/v4h9w3xz198uv
+ANTISHOP RADIO | https://stream.zeno.fm/v4h9w3xz198uv
 B92 | http://stream.b92.net:7999/radio-b92.mp3
 BALKAN RADIO 24/7 | https://stream.laut.fm/balkan-radio-24-7
 BB RADIO SOMBOR | https://mhpanel.mediahosting025.com/radio/8383/;
@@ -126,6 +125,7 @@ PINK SR | https://edge9.pink.rs/pinkstream
 PLAY RADIO | https://stream.playradio.rs:8443/play.mp3
 PLAY RADIO BALKAN | https://stream.playradio.rs:8443/balkan.mp3
 PLAY RADIO PARTY | https://stream.playradio.rs:8443/party.mp3
+PLAY RADIO ROCK | https://stream.playradio.rs:8443/rock.mp3
 PLAY RADIO SOFT | https://stream.playradio.rs:8443/soft.mp3
 PLAY RADIO URBAN | https://stream.playradio.rs:8443/urban.mp3
 POLYMIA RADIO | https://radio.ndnlmusic.com/stream
@@ -189,7 +189,6 @@ RADIO KRUPANJ | https://s17.ssl-stream.com/proxy/radiokrupanj?mp=%2Fstream
 RADIO KRUŠEVAC 93.2 | https://krusevac.ipradio.rs:9014/;stream.mp3
 RADIO KULSKA KOMUNA | http://as.q-media.rs:8000/mp3
 RADIO LEVAČ | http://213.239.205.210:8046/
-RADIO LEVAČ | http://213.239.205.210:8046/index.html/
 RADIO LIPOVAC | https://stream.rcast.net/66802
 RADIO LOLA | http://streaming.tdiradio.com/radiolola.mp3
 RADIO LUNA UŽICE | http://radiomedia1.yunethosting.net:8000/stream
@@ -279,7 +278,6 @@ RADIO TRSTENIK 94.2 | http://stream.unlimited.rs:8091/;stream.mp3
 RADIO UŽICE | https://radio.rostersoft.cloud/listen/radiouzice/radio.mp3
 RADIO VELIKA IVANCA MLADENOVAC | https://stream.zeno.fm/jg7eplddw7buv
 RADIO VIDOVDAN | https://s17.ssl-stream.com/proxy/vidovdan?mp=%2Fstream
-RADIO VIP | http://vip128.streaming.rs:8110/
 RADIO VLADIMIRCI | http://icecast.astratelekom.com:8000/vladimirci
 RADIO VRNJAČKA BANJA | https://live.rtvvrnjackabanja.com/rvb.mp3
 RADIO ZELENGRAD - MILWAUKEE - USA | http://usa5.fastcast4u.com:16276/;stream.nsv
@@ -294,7 +292,7 @@ RED RADIO BEOGRAD | https://stream.redradio.rs/sid=1
 RESAVSKI RADIO | https://e3.radiomorava.rs/radio/8010/resavskiradio128.mp3
 RETRO PLUS FM | https://stream.zeno.fm/sq0b3qx5ztzuv
 RETRO PLUS FM 80S | https://stream.zeno.fm/qz4m0f6w768uv
-ROCK BEOGRAD | https://edge9.pink.rs/rockstream
+ROCK RADIO BEOGRAD | https://edge9.pink.rs/rockstream/
 RSG PARTY TIME | https://stream.rsg.rs/partytime/
 RSG RELAX | https://stream.rsg.rs/relax/
 SPA 105 | https://stream.it4radio.com/listen/spa105/radio.mp3
@@ -314,6 +312,7 @@ UNDERGRAND RADIO | http://stream.zeno.fm/rp1swb5pgzzuv
 USCE SHOPPING RADIO | http://naxidigital-usce128.streaming.rs:8000/;stream.nsv
 UŠĆE SHOPING RADIO | http://109.206.96.18:8000/;
 VAJDASÁGRETRO | https://sp1.19cloudsnetwork.gr/8032/stream
+VIP RADIO | http://vip128.streaming.rs:8110/;stream.nsv
 VLADIX 2 ROCK | http://vladix.dukahosting.com:8022/;stream.nsv
 VLADIX 4 ROK | http://vladix.dukahosting.com:8010/;stream.nsv
 VLADIX RADIO | http://vladix.dukahosting.com:8000/;stream.nsv

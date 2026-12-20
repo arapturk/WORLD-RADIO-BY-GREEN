@@ -70,8 +70,7 @@ ENJOY | https://flux.radioflow.fr/enjoyradio/stream?t=1793895586668
 EQUINOXE, LA RADIO DÉCOUVERTE | https://stream.equinoxenamur.be/Equinoxe.mp3
 EVENTBE RADIO | https://eventbe.radioca.st/stream
 EXTRAFM | https://cast5.my-control-panel.com/proxy/marcel/stream
-FAMILIE RADIO ENJOY FM | https://live.radiostudio.be/enjoyfm
-FAMILIERADIO ENJOY FM | http://live.radiostudio.be/enjoyfm
+FAMILIE RADIO ENJOY FM | http://live.radiostudio.be/enjoyfm
 FAMILY RADIO (BELGIË/BELGIQUE/BELGIEN) | http://www.clubfmserver.be:8000/family.mp3
 FG-XTRA | https://stream.rcs.revma.com/w33p2cfap98uv
 FG.BE - VLAANDEREN | http://radiofg.impek.com/fga
@@ -143,7 +142,6 @@ LAZER HOT HITS | https://streaming.servicehosting.eu/listen/lazer_hot_hits/radio
 LE CENTRE FM | https://lecentrefm.ice.infomaniak.ch/lecentrefm-acc.aac
 LE MEILLEUR DE NOSTALGIE | http://stream.rcs.revma.com/r9gvhg43ehuvv
 LEHABS RADIO | https://stream.zeno.fm/v4ney0hn5z3uv
-LEM'ON | https://listen.radioking.com/radio/377572/stream/428077
 LFM RADIO | https://stream.lfmradio.be/lfm
 LIBELLE RADIO | https://stream.libelle.be/libelle_livestream.aac?FLID=5
 LN RADIO | http://stream.rcs.revma.com/th89pet3pzzuv
@@ -222,7 +220,6 @@ R.O.L OLDIES JUKEBOX RADIO - LANAKEN, BE | http://listen.openstream.co/4628/audi
 RADIO 1 | https://icecast.vrtcdn.be/radio1-mid.mp3
 RADIO 2 | https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
 RADIO 2 BENE BENE | http://icecast.vrtcdn.be/radio2_benebene-high.mp3
-RADIO 100% | http://live2.radiostudio.be:8000/pros
 RADIO 700 | https://stream.radio700.eu/radio700-live/mp3-192?ref=radiobrowser
 RADIO 4910 | https://radio7.pro-fhi.net:19073/stream.mp3
 RADIO - PARADISIO | https://listen.radioking.com/radio/697661/stream/762602
@@ -259,7 +256,7 @@ RADIO DE MUSKETIERS - LIMBURG, BE | https://demusketiers.beheerstream.nl/8022/st
 RADIO DEMERSTAD | https://stream.radiodemerstad.be/radiodemerstad.mp3
 RADIO DENDRIA | https://mediaknooppunt.streampartner.nl/live
 RADIO DON QUICHOTTE | https://listen.radioking.com/radio/498304/stream/555433
-RADIO EAGLE | http://centova1.dribbcast.com:4438/stream
+RADIO EAGLE | http://antares.dribbcast.com:4438/xstream?type=http&nocache=874
 RADIO EMOTION BELGIQUE | https://stream1.dgnet.be/1
 RADIO EXPRES BELGIUM | http://www.clubfmserver.be:8000/expres.mp3
 RADIO EXTREMIX | https://srv.webradiomanager.fr:1370/stream
@@ -277,7 +274,7 @@ RADIO JUDAICA | https://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
 RADIO JUDAÏCA BRUXELLES | http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
 RADIO KAMIEL | http://live.radiostudio.be/kamiel
 RADIO KOMPAS | https://mediaserv33.live-streams.nl:8052/live
-RADIO LAND VAN WAAS | http://stream.rlvw.be:8480/stream
+RADIO LAND VAN WAAS | https://stream.rlvw.be/
 RADIO LICHTAART - LICHTAART, BE | http://radiolichtaartaac.beheerstream.nl:8108/stream
 RADIO LIMBEL | https://stream.laut.fm/radiolimbel
 RADIO LRL | https://s2.ssl-stream.com/radio/8070/live.mp3
@@ -445,12 +442,9 @@ TOP 2 | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZI
 TOP (BAM) | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPBAM.mp3
 TOP RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3
 TOP RADIO DANCE | http://str.topradio.be/topradio.mp3
-TOP RETRO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETRO.mp3
+TOP RETRO | https://str.topradio.be/topradioretroarena.mp3
 TOP TECHNO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSPINNING.mp3
-TOPBAM | https://29347.live.streamtheworld.com/TOPBAM.mp3
 TOPHITRADIO | https://stream.laut.fm/tophitradio
-TOPRADIO FM | https://str.topradio.be/topradio.mp3
-TOPRADIO RETRO | https://str.topradio.be/topradioretroarena.mp3
 TOPRADIO TOPRETROARENA | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac
 TOPSCHAAMTELOOS | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSCHAAMTELOZEAAC.aac
 TOTAL DJ RADIO BELGIQUE | https://stream.zeno.fm/45cpsfuwpv8uv

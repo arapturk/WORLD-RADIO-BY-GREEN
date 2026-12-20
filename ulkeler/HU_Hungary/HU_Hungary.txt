@@ -132,7 +132,7 @@ JAZZY GROOVE | https://radio.musorok.org/listen/jazzygroove/jazzygroove.mp3
 JAZZY SOUL | https://radio.musorok.org/listen/jazzysoul/jazzysoul.mp3
 JUVENTUS | http://s2.audiostream.hu:8080/juventus_192k
 KALÓZ RÁDIÓ | https://stream.zeno.fm/s9gg29m2g18uv
-KLASSZIK RÁDIÓ 92.1 | https://radio.musorok.org/listen/klasszik/radio.mp3
+KLASSZIK RÁDIÓ 92.1 | http://www.klasszikradio.hu/klasszik.mp3
 KLUBRÁDIÓ 95,3 | https://a7.asurahosting.com:8160/radio.mp3
 KLUBRÁDIÓ - ZEBRÁDIÓ | https://stream.zebradio.hu:8443/zebradio
 KORONAFM100 | https://www.koronafm100.hu/live.mp3
@@ -315,7 +315,6 @@ TOPAZ DISCO RADIO | https://cast4.asurahosting.com/proxy/zoltan/stream/
 TRENDFM 94,2 | https://radio.trendfm.hu/trendfm_192k
 TÁSKA RÁDIÓ | http://live.taskaradio.com:7070/;stream.nsv#.mp3
 UNDERGROUND FM | https://stream.zeno.fm/bvq2abapyhhvv
-WEBRADIO BALATON | https://stream.laut.fm/balaton
 X MUSIC | https://ip169.ozelip.com/7774/play.mp3
 YOUVENTUS RÁDIÓ | https://s2.audiostream.hu/juventus_192k
 YOUVENTUS RÁDIÓ (96 KBPS) | https://youventusradio.hu/stream_96k

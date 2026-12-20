@@ -24,7 +24,6 @@ RÁS2 | http://netradio.ruv.is/ras2.aac
 RÁS 1 | http://netradio.ruv.is/ras1.aac
 RÚV RONDÓ | http://netradio.ruv.is/rondo.mp3
 RÚV RÁS 1 | http://netradio.ruv.is/ras1.mp3
-RÚV RÁS 2 | http://netradio.ruv.is/ras2.mp3
 SEYÐISFJÖRÐUR COMMUNITY RADIO | https://seyisfjorur-community-radio.radiocult.fm/stream
 TROLLI FM 103.7 SIGLUFJORDU | http://live.trolli.is:8200/;
 VISIR "FM957" 95.7 REYKJAVIK | http://icecast.365net.is:8000/orbFm957.aac

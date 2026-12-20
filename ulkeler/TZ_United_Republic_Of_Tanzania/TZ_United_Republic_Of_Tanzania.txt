@@ -12,6 +12,7 @@ CITY FM | https://ins3.radiolize.com/radio/8160/radio.mp3
 CLOUDS FM | http://eu6.fastcast4u.com:5306/;
 DEAL PLUS | https://stream.zeno.fm/x7fe33amc78uv
 DIGE FM | https://a9.asurahosting.com:7860/radio.mp3
+DISCIPLES' NETWORK RADIO | https://listen.radioking.com/radio/474527/stream/530720
 E-FM RADIO | https://efmradio-atunwadigital.streamguys1.com/efmradio
 EAST AFRICA RADIO FM | https://eatv.radioca.st/stream
 EBONY FM | https://stream.zeno.fm/zedt9fv1w0hvv

@@ -499,8 +499,7 @@ EXA FM TORREÓN - 95.5 FM - XHMP-FM - GRUPO RADIO ESTÉREO MAYRAN - TORREÓN, CO
 EXA FM TUXTEPEC - 101.3 FM - XHPTUX-FM - GRUPO ROJAZ - TUXTEPEC, OA | https://stream5.mexiserver.com:1007/stream
 EXA FM VERACRUZ - 93.3 FM - XHPS-FM - MVS RADIO - VERACRUZ, VE | https://playerservices.streamtheworld.com/api/livestream-redirect/XHPSFM_SC.aac
 EXA FM: POPMUSIK PÅ ENGELSKA OCH SPANSKA | https://playerservices.streamtheworld.com/api/livestream-redirect/XHPSFMAAC.aac
-EXITOS 88.2 | https://stream.zeno.fm/vqh9trhd65quv
-EXITOS 91.3 FM | https://ice8.securenetsystems.net/EXITO913
+EXITOS 88.2 | https://stream9.mexiserver.com/8420/stream
 EXOSFERA RADIO | https://servidor33-4.brlogic.com:7176/live
 EXPONENTE RADIO | https://exponente.radioca.st/stream
 EXPRESIÓN RADIO 88.3 (ARIO DE ROSALES) - 88.3 FM - XHDCP-FM - DE CORAZÓN PURÉPECHA, A.C. - ARIO DE ROSALES, MICHOACÁN | http://streaming.servicioswebmx.com/8118/;
@@ -538,6 +537,7 @@ FRECUENCIA 106.9 (CDMX) - 106.9 FM - XHSCCA-FM - COMUNICADORES COMUNITARIOS DEL 
 FRECUENCIA MILAGRO | https://radio.primerotupaz.com/frecuenciamilagro
 FRECUENCIA MILLENNIAL | https://fmmillennial-mayeutica.radioca.st/stream
 FRECUENCIA RADIKAL | https://c19.radioboss.fm:18060/stream
+FRESCURAGRUPERA | https://nrf1.newradio.it:9936/FrescuraGrupera.aac
 FUENTE DE VIDA | https://stream.zeno.fm/vuc85nb9muquv
 FUSION 90.1 FM | https://sg.centrocibernetico.com/fusion
 FUSIÓN 102.5 XHUAN-FM | https://s2.mexside.net/8036/stream
@@ -725,7 +725,6 @@ LA INVASORA CIUDAD OBREGÓN 90.5 FM | https://streamingcwsradio30.com:7029/strea
 LA J MEXICANA - 970 AM - XEJ-AM - GRUPO AUDIORAMA COMUNICACIONES - CIUDAD JUÁREZ, CHIHUAHUA | https://playerservices.streamtheworld.com/api/livestream-redirect/XEJ_AMAAC.aac
 LA JAROCHA FM | https://streaming.servicioswebmx.com/8124/stream
 LA JEFA 98.7 FM | http://sts.aplradiorama.mx/xhmq.mp3
-LA JEFA (CAMARGO) - 96.1 FM - XHEOH-FM - CAMARGO, CHIHUAHUA | https://dattavolt.com/8266/stream
 LA JEFA (QUERÉTARO) - 98.7 FM - XHMQ-FM - RESPUESTA RADIOFÓNICA - QUERÉTARO, QR | http://stream.radiorama.mx/xhmq.mp3
 LA JL 99.3 (GUAMÚCHIL) - 99.3 FM - XHJL-FM - GRUPO CHÁVEZ RADIO - GUAMUCHIL, SINALOA | https://noticieroaltavoz.com:8443/listen/la_jl_(99.3)/radio.mp3
 LA K-PIROTADA RADIO | https://stream.zeno.fm/qzgyvkvh6e9uv
@@ -1076,7 +1075,6 @@ MIA 93.9 FM | https://secure.radiorama.mx:2124/
 MILED 620 (SAN LUIS POTOSÍ) - 620 AM - XEPBSD-AM - GRUPO MILED - SAN LUIS POTOSÍ, SAN LUIS POTOSÍ | https://miledsnluis-cybertec.radioca.st/stream.mp3
 MILED MUSIC CARLOS GARDEL | https://miledmusic201-cybertec.radioca.st/stream
 MILED MUSIC CLÁSICA | https://miledmusic10-cybertec.radioca.st/stream
-MILED MUSIC JOSÉ JOSÉ | https://miledmusic95-cybertec.radioca.st/stream
 MISTER LOCO | https://listen.nobexradio.com/station_nacholibreradio?ref=radiobrowser
 MIX 90.1 (TOLUCA) - 90.1 FM - XHENO-FM - GRUPO ACIR - TOLUCA, ESTADO DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/XHENOFMAAC.aac
 MIX 92.5 (PACHUCA) - 92.5 FM - XHPK-FM - GRUPO ACIR - PACHUCA, HIDALGO | https://playerservices.streamtheworld.com/api/livestream-redirect/XHPKFMAAC.aac
@@ -1432,7 +1430,6 @@ RHEMA DIGITAL RADIO | https://stream.zeno.fm/szy59tdnhzzuv
 RITMO FM | https://laradio.stream/proxy/ritmofm/stream
 RITMOS DE LUJO EN RADIO FELICIDAD: TROPICAL, MAMBO, SONORA Y SON | https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR16_s01AAC.aac
 ROCK 101 | https://s3.radio.co/s2c1cebae5/listen
-ROCK 101 ONLINE | https://s3.radio.co/s2c1cebae5/listen?.mp3
 ROCK & SOUL | https://stream.zeno.fm/1ktdukt91rhvv
 ROCK CONNECTION 77 | https://s43.myradiostream.com:22226/listen.mp3
 ROCK CONNECTION 77 CLOUD | https://cast1.asurahosting.com/proxy/rockconn?mp=//stream
@@ -1720,6 +1717,5 @@ YA! FM (VILLAHERMOSA) - 95.7 FM - XHTAB-FM - GRUPO PAZOS - VILLAHERMOSA, TABASCO
 YUCATÁN FM | https://s2.mexside.net/8054/stream
 ZONA GRUPERA | https://az11.yesstreaming.net:8500/;
 ZONA URBANA 101.9 FM | https://stream.zeno.fm/58uyett1v2quv
-ÉXITOS 98.9 FM | https://stream9.mexiserver.com/8420/stream
 ÉXTASIS DIGITAL (LEÓN) - 95.9 FM / 590 AM - XHGTO-FM / XEGTO-AM - RADIORAMA BAJÍO - LEÓN, GUANAJUATO | https://stream.zeno.fm/gcdxabxx5rhvv
 ÉXTASIS DIGITAL (PARRAL) - 94.9 FM - XHSB-FM - RADIORAMA - PARRAL, CHIHUAHUA | https://stream.zeno.fm/3c5ctyyv538uv

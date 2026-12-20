@@ -86,6 +86,7 @@ SAWT AL HODA 92.1 FM | https://l3.itworkscdn.net/itwaudio/9032/stream
 SAWT EL GHAD | https://l3.itworkscdn.net/itwaudio/9030/stream
 SAWT EL MADA | http://audiostreaming.itworkscdn.com:9018/stream
 SAWT EL NAGHAM | https://stream.zeno.fm/66sfwug4ag0uv
+SAWT EL SHAEB | https://audio.osina.cloud:9320/stream
 STAR LB FM ARABIC REMIX | https://stream.zeno.fm/5u91z7t3afhvv
 STAR RADIO OFFICIAL | https://streaming.radio.co/saf5721deb/listen
 TRIPOLI FM LEBANON | https://cast4.my-control-panel.com/proxy/tripolifm/stream

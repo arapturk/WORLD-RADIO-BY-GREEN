@@ -77,6 +77,7 @@
 1510 THE WAVE INTERNET RADIO | https://stream.zeno.fm/62sm3r4wy7zuv
 1570 CKAN | https://eagle.streemlion.com/proxy/robert12?mp=/stream
 7080ROCKS | https://stream.7080rocks.com/
+56780 RADIO | https://56780radio320-arcadiagroup.radioca.st/stream
 "THE STOCK" CORNSTOCK RADIO | https://s5.radio.co/s11a1fffbf/listen
 #1 RDMIX LOVE SONGS | https://maggie.torontocast.com:2020/stream/rdmixlovesongs
 # 70S 80S 90S RDMIX NETWORK | https://cast1.torontocast.com:1830/stream
@@ -980,10 +981,9 @@ MOODHONEY RADIO | https://moodhoney.com/listen/moodhoney_radio/radio.mp3
 MOOZ FM RADIO | https://www.moozfm.com/live
 MTLFM985 | https://playerservices.streamtheworld.com/api/livestream-redirect/CHMPFMAAC.aac
 MTSN - THE MAMMOTH | https://radio.mammothradio.com/radio/8000/radio.mp3
-MY RADIO 580 AM | https://ais-sa1.streamon.fm/7681_48k.aac
 MY SHED PARTY | https://stream.radiojar.com/a14xxkw7mbruv
 MYFM88.1 | https://mybroadcasting.streamb.live/SB00315
-MYRADIO 580AM | http://ais-sa1.streamon.fm/7681_64k.mp3
+MYRADIO 580AM | https://ais-sa1.streamon.fm/7681_48k.aac
 MYRADIO.KICKS-ASS.NET | http://myradio.kicks-ass.net:8000/radio.mp3
 N10.AS | https://n10as.radiocult.fm/stream
 NATURE RADIO RAIN | https://maggie.torontocast.com:2020/stream/natureradiorain
@@ -1110,6 +1110,7 @@ RADIO.REORG | https://stream.radio.reorg.dev/listen/radio.reorg/radio.mp3
 RADIOCLUBGR | https://cast1.torontocast.com:2410/stream
 RADIOPIRATE LIVE | https://listen.radioking.com/radio/497272/stream/554377
 RADIOPROGRAM | http://radio.streemlion.com:2190/radioprogram
+RADIOSEGA (MP3 LQ) | https://icecast.radiosega.net/rs-mpeg.mp3
 RADIOSKYMUSIC JAZZ | http://listen.radioskymusic.com:7006/live
 RADIOSOUVENIRSFM | http://s1.autopo.st:8227/
 RADIOWAVES | https://quincy.torontocast.com/radiowaves
@@ -1190,6 +1191,7 @@ SUITE JAZZ RADIO | https://jenny.torontocast.com:2000/stream/suitejazzradio
 SUMMIT 95.7 (TRAIL) | https://vistaradio.streamb.live/SB00388?args=web_01&=&&___cb=601347251811485
 SURGE 105 | https://ais-sa1.streamon.fm/7737_128k.aac
 TAAL RADIO | http://radio.punjabrocks.com:9998/taal
+TAMIL.RADIO | https://stream.tamil.radio/live.mp3
 TECHNO.FM | https://stream.techno.fm/radio1-320k.mp3
 TECHNO.FM (CA) 96K MP3 | http://stream.techno.fm/radio1-96k.mp3
 TECHNO.FM (CA) 192K MP3 | http://stream.techno.fm/radio1-192k.mp3
@@ -1302,6 +1304,5 @@ Z99 98.9 (CIZL) | https://rawlco.leanstream.co/CIZLFM-MP3?args=web_02
 ZED | https://newcap.leanstream.co/CIZZFM-MP3
 ZENO FM ZINGZING | https://stream.zeno.fm/qgaxw53e4zhvv
 ZOOMER RADIO (CFZM AM 740/96.7FM) | https://zoomer.streamb.live/SB00511
-ГУМОР ВІД ШІ | https://stream.radio.reorg.dev/listen/humour-ua/radio.mp3
-МЕГАПОЛИС ТОРОНТО | https://c25.radioboss.fm:8297/stream
+ГУМОР ВІД ШІ | https://c25.radioboss.fm:8297/stream
 ПОНЧО FM | https://ponchofm.com/poncho

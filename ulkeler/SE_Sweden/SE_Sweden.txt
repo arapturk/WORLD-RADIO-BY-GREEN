@@ -77,7 +77,6 @@ POLARLICHT | https://polarlicht.stream.laut.fm/polarlicht
 POLUSHON | https://whsh4u-clients.com:18323/proxy/ndhfnbqx?mp=/stream
 POP & ROCK | http://62.101.46.15:8000/poporock
 POP OCH ROCK | http://stream.ueteknik.se:8000/poporock
-POP RADIO STOCKHOLM | http://master.shoutcast.com:8000/popradio-stockholm
 POPRADIO STOCKHOLM | https://popradiostream.se/streamIn
 POWER CLUB | https://wr06-ice.stream.khz.se/wr06_mp3
 POWER HIT RADIO | https://fm04-ice.stream.khz.se/fm04_mp3

@@ -55,7 +55,6 @@ RADIJO KLUBAS | http://didzdvaris.vinlita.lt:8009/stream.aac
 RADIJO MUSIKII | https://stream.radijo-musikii.net/radio/8000/radio.mp3
 RADIJO STOTIS FM99 | https://securestream.casthost.net:8617/fm99
 RADIJO STOTIS KELYJE | https://solid55.streamupsolutions.com/proxy/opcubjpd/stream
-RADIJO STOTIS KELYJE | https://solid55.streamupsolutions.com/proxy/ugeiluxh/stream
 RADIJO STOTIS M-1 | https://stream.m-1.fm/m1/aacp64
 RADIJO STOTIS M-1 PLIUS | https://radio.m-1.fm/m1plius/mp3
 RADIJO STOTIS RADIO3 | https://stream.rcs.revma.com/8cwskd80zxcwv

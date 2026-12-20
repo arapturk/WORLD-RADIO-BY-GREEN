@@ -26,8 +26,7 @@ DOGFM | https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3
 DR.DIO RADIO | https://drdio.studio/stream/live.mp3
 DREAMS ОДЕССА | https://myradio24.org/dreams
 EASEFM | https://stream.zeno.fm/hfd2rp0hr0hvv
-EQVE RADIO | https://myradio24.org/nazarik
-EQVE RADIO - ЭКВЕ РАДИО | http://myradio24.org/nazarik
+EQVE RADIO | http://myradio24.org/nazarik
 EUROPARUSSIA | http://europarussia.ru:8000/live
 FM 1 ПЕРШЕ РАДІО | http://195.138.81.134:8000/radio1-256
 FM DISCO MELODY | https://online.melodiafm.ua/MelodiaFM_Disco
@@ -43,14 +42,13 @@ HOTSWINKI | https://stream.laut.fm/hotswinki
 HROMADSKE RADIO | http://91.218.212.67:8000/stream
 INFORMATOR FM | https://main.inf.fm:8101/;?type=http&nocache=221893
 JAM PROGRESSIVE | https://jam5.uk/listen/progressiveua/radio.mp3
-JAZZ RADIO | http://online.radiojazz.ua/RadioJazz
+JAZZ RADIO | https://online.radiojazz.ua/RadioJazz
 K-POP 24 | https://lux.radio.tvstitch.com/k-pop-sd
 K-POP RADIO | https://online.radioplayer.ua/KpopRadio
 KEXXX FM | https://listen6.myradio24.com/82192
 KEXXX.ROCKS | http://listen6.myradio24.com:9000/51020
 KHARKIF SURF ROCK | http://stream-172.zeno.fm/td4yedynbwzuv
 KISS FM DIGITAL HD | https://online.kissfm.ua/KissFM_Digital_HD
-KISS FM DIGITAL SD | https://online.kissfm.ua/KissFM_Digital
 KISS FM UKRAINE HD | https://online.kissfm.ua/KissFM_Ukr_HD
 KISS FM UKRAINIAN | https://online.kissfm.ua/KissFM_Ukr
 KISSFM DEEP | https://online.kissfm.ua/KissFM_Deep_HD
@@ -71,6 +69,7 @@ MAGIC RADIO | https://cast.brg.ua/business_main_public_mp3_hq
 MEDER FM | https://myradio24.org/7934
 MEGAPOLIS FM 105.2 KRYVYI RIH | https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3
 MFM STATION | http://radio.mfm.ua:8080/online128
+MFM UKRAINE | https://radio.mfm.ua/online128
 MINATRIX.FM: НЕЗАВИСИМОЕ ОНЛАЙН-РАДИО И СООБЩЕСТВО АРТИСТОВ ДЛЯ ПУБЛИКАЦИИ МУЗЫКИ. | https://minatrix.fm:8002/play
 MISTO FM JUDA | https://stream.mistofm.com/listen/misto_fm_juda/radio.mp3
 MJ PLAY FM | https://mjplay.empirecraft.lv/stream
@@ -163,28 +162,22 @@ X RADIO | https://giss.tv:666/xradio_channel.ogg
 YANTARNE FM | https://complex.in.ua/yantarne
 ZAKARPATTYA FM 101.9 | http://195.234.148.51:8000/stream
 ВОЛНА СЧАСТЬЯ KHVYLIA SHCHASTIA | https://listen.radioking.com/radio/562580/stream/622265
-ГРОМАДСЬКЕ РАДІО | https://cast.mediaonline.net.ua/radiopyatnica320
-ЖИДАЧІВ FM | https://complex.in.ua/zhudachiv
 ЗАХІДНИЙ ПОЛЮС WEST POLE 64K AAC+ | https://online.z-polus.info/mobilehq
 ЛЬВІВСЬКА ХВИЛЯ (32 КБІТ/С) | http://onair.lviv.fm:8000/lviv32.fm
 ЛЮКС FМ 103.1 | http://icecastdc.luxnet.ua/lux_mp3_128
 ЛЮКС ФМ – CHILL AND RELAX | https://lux.radio.tvstitch.com/chill-sd
-МЕЛОДІЯ FM 95.2 | http://online.melodiafm.ua/MelodiaFM
 МЕЛОДІЯ FM DISCO | https://tavr.tvstitch.com/MelodiaFM_Disco
 МЕЛОДІЯ FM ROMANTIC | http://online.melodiafm.ua/MelodiaFM_Romantic_Live
 МЕЛОДІЯ INT | http://online.melodiafm.ua/MelodiaFM_Int_Live
-РАДИО НВ | https://online.radiobayraktar.ua/RadioBayraktar_HD
 РАДІО MAXIMUM | https://icecast.luxnet.ua/radio24_mp3
 РАДІО NOSTALGIE 99.0 | http://icecastlv.luxnet.ua/nostalgi
 РАДІО NOVALINE | https://stream.novaline.net.ua/Novaline_320
 РАДІО RESPECT | http://195.66.79.35:8000/live
 РАДІО КУЛЬТУРА / RADIO CULTURE | http://radio.ukr.radio:8000/ur3-mp3
 РАДІО НАКИПІЛО / RADIO NAKYPILO | https://radiostream.nakypilo.ua/full
-РАДІО НІКОПОЛЯ | https://stream.nikopolnews.net/listen/radio_nikopol/high
+РАДІО НІКОПОЛЯ | https://cast.mediaonline.net.ua/radiopyatnica320
 РАДІО ПРОМІНЬ / RADIO PROMIN | http://radio.ukr.radio:8000/ur2-mp3
 РАДІО С4 | https://radio.c4.com.ua:8443/320
-РАДІО СВІТАНОК | https://online.radiosvitanok.org.ua/live
-РАДІО ТРЕК | http://online2.radiotrek.rv.ua:8000/AAC+_64
 РАДІО ХАРТІЯ (RADIO KHARTIA) | https://a9.asurahosting.com/listen/radio_khartia/radio.mp3
 РАДІО ІНДІ.UA | https://online.radioplayer.ua/RadioIndieUA
 РАДІО ҐАРТА / GARTA | https://rockradioua.online:8433/metal_256

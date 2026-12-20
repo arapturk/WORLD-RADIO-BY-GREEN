@@ -8,6 +8,7 @@ AÏN DEFLA عين الدفلى | https://webradio2.tda.dz:8001/AinDefla_64K.mp3
 AÏN TÉMOUCHENT عين تموشنت | https://webradio1.tda.dz:8001/AinTimouchent_64K.mp3
 BATNA باتنة | https://webradio2.tda.dz:8001/Batna_64K.mp3
 BEJAÏA بجاية | https://webradio1.tda.dz:8001/Bejaia_64K.mp3
+BEUR FM | https://beurfm.ice.infomaniak.ch/beurfm-high.mp3
 BISKRA بسكرة | https://webradio3.tda.dz:8001/Biskra_64K.mp3
 BLIDA البليدة | https://webradio3.tda.dz:8001/Blida_64K.mp3
 BORDJ BOU ARRERIDJ برج بوعريريج | https://webradio3.tda.dz:8001/BordjBouArreridj_64K.mp3

@@ -52,7 +52,6 @@ CAMPUS TRANSILVANIA -BRAȘOV | http://rct.unitbv.ro:8000/;stream.mp3
 CAPITAL FM - DANCE | https://ssl.omegahost.ro:8020/stream
 CAPITAL FM - MANELE | http://manele.capitalfm.ro:8020/;
 CENTER DEEJAY BRAȘOV -DJ RADIO ROMANIA | https://djradio.ro/stream
-CFM CONSTANTA | https://stream2.radiocfm.ro:8443/CFM
 CFM RADIO | http://stream2.radiocfm.ro:9090/CFM
 CHILL FM | https://edge126.rcs-rds.ro/profm/chillfm.mp3?1712405207687
 CHILL FM ROMANIA | http://edge126.rdsnet.ro:84/profm/chillfm.mp3
@@ -119,8 +118,7 @@ DJ RADIO ROMANIA | https://stream.djradio.ro/radio/8000/stream.mp3
 DOINA | http://89.43.138.116:8000/radiodoina.mp3
 DREAM FM -ONEȘTI 92,2 FM | http://dreamfm.dtech.ro:9220/dreamfm
 DRUMS.RO RADIO - BOTOȘANI | http://radio.drums.ro:8000/;
-DUX RADIO | https://radio.duxradio.ro:8002/stream
-DUXRADIO | https://radio.duxradio.ro/8002/stream
+DUX RADIO | https://radio.duxradio.ro/8002/stream
 EBS RADIO | https://ebsradio.ddns.net/listen/live/live128.mp3
 EBS RADIO LIVE -CLUJ NAPOCA 90,4 FM | https://azura.ebsmedia.ro/listen/live/live128.mp3?refresh=1779027831553
 ELEKTRIK BRASOV | https://stream.zeno.fm/n1s4zgbz8p8uv
@@ -241,6 +239,7 @@ MEGAHIT | https://air.broadcastinggroup.ro:5443/MegaHit
 MFM DANCE (MUNTENIA FM) - ALBEȘTII DE ARGEȘ 105,7 FM | https://ssl.radios.show/8012/stream
 MIND FUEL RADIO · AMBIENT | https://141-144-200-199.nip.io/radio.mp3
 MIND FUEL RADIO · DARK JAZZ | https://141-144-200-199.nip.io/darkjazz.mp3
+MIND FUEL RADIO · LO-FI | https://141-144-200-199.nip.io/lofi.mp3
 MIX FM | https://stream.zeno.fm/1caqep9m168uv
 MOINEȘTI FM | https://listen.moinestifm.ro/radio.mp3
 MOONRISE RADIO | https://radio.sunrise85fm.ro/listen/moonrise_radio/radio.mp3
@@ -280,7 +279,6 @@ PLAY RADIO CAFE | http://live.playradio.org:9090/CafeHD
 PLAY RADIO HIT 90S | https://stream.adradio.ro/8414
 PLAY URBAN | http://live.playradio.org:9090/UrbanHD
 PLAYMUSIC FM | https://free.rcast.net/400
-PLAYRADIO URBAN | https://live.playradio.org:8443/UrbanHD
 PLUSZ FM MARGITTA - MARGHITA BH 105,5 FM | https://stream2.radiotransilvania.ro/Margitta
 PLUSZ FM NAGYVÁRAD - ORADEA BH 89,6 FM | https://stream2.radiotransilvania.ro/Nagyvarad
 PLUSZFM | http://stream2.radiotransilvania.ro:8000/Nagyvarad
@@ -751,6 +749,7 @@ TEQUILA ROMÂNIA -RADIO MANELE | http://asculta.radiotequila.ro:7000/
 TEQUILA ROMÂNIA -RADIO MANELE ROMANIA | https://colinde.radiotequila.ro/8989/stream
 TEQUILA ROMÂNIA -RADIO PETRECERE | https://petrecere.radiotequila.ro/7000/stream
 TERRA FM | https://stream.terrafm.ro/stream
+TERRA RADIO -MEDGIDIA 97.5 FM | http://188.26.110.59:8000/terra_hq.mp3
 TERRA RADIO -MURFATLAR 97.5 FM | http://188.26.110.59:8000/terra.mp3
 TERRANOVA RADIO | https://e20.yesstreaming.net:7410/stream
 THETIGERBEAST RADIO | http://radio.thetigerbeast.ovh:8000/
@@ -785,7 +784,7 @@ USV RADIO -UNIVERSITATEA STEFAN CEL MARE SUCEAVA | http://live2.usv.ro:8000/;
 VALOARE RADIO -MANELE VECHI | https://ssl.omegahost.ro/8000/stream
 VALOARE RADIO -POPULARA | http://live.radiovaloare.ro:7777/stream
 VALORI ROMÂNEȘTI RADIO | https://securestreams6.autopo.st:2250/stream?ver=184457
-VESELIA FOLCLOR | http://asculta.radioveseliafolclor.com:8232/stream
+VESELIA FOLCLOR | http://asculta.radioveseliafolclor.com:8232/;
 VIBE FM | https://astreaming.vibefm.ro:8443/vibe_ro64
 VIBE FM (📌 ONEȘTI 📡 91,1 FM) | http://astreaming.virginradio.ro:8000/vibe_ro64
 VIBE FM ROMANIA | https://radiotrucker.com/en/play/vibe-fm-romania

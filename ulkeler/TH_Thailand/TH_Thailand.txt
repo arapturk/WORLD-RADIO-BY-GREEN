@@ -88,6 +88,6 @@ YESTERDAY 106.5 | http://radio2.comgig.com:4122/stream.mp4
 ลูกทุ่งแม็กซาโก้HTTPS://THAINETRADIO.COM:8014 | https://thainetradio.com:8014/
 วพท. AM 792KHZ กรุงเทพฯ | https://radio9.plathong.net/7162/;
 สถานีวิทยุจังหวัดทหารบกลพบุรี AM 1197 KHZ. STEREO | https://mdr13.ddns.net/radio/am1197
-สบายดี เรดิโอ | https://radio9.plathong.net/7264/stream.mp3
+สบายดี เรดิโอ | https://radio14.plathong.net/7060/stream.mp3
 สวท.แพร่ FM 91 MHZ | https://radio-org-01-ott.prd.go.th/pre_fm91
 สวพ.91 | http://122.155.16.48:8955/;stream.mp3

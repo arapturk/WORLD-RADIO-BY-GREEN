@@ -13,7 +13,6 @@ FENOMEN POP | https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks
 FENOMEN POP 256 | https://live.radyofenomen.com/fenomenpop/256/chunks.m3u8
 FENOMEN TÜRK | https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
 FENOMEN TÜRK 256 | https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8
-İSTANBULFM | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 KRAL POP ALTERNATİF 2 | https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
 NUMBER1 TÜRK FM | https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
 NUMBER ONE TÜRK DOKSANLAR | https://ssldyg2.radyotvonline.com/live/turkce90lar.stream/playlist.m3u8

@@ -3,7 +3,7 @@
 810 AM RADIO SALVACIÓN INTERNACIONAL (RD) | http://ph1.ministeriotv.com:8031/salvacion.mp3
 AIR ROMANA RADIO | https://stream.radiojar.com/4ggz3rkd838uv
 ALOFOKE FM 99.3 (ANTES SONIDO SUAVE) | https://radiordomi.com:8566/stream
-AMOR FM 91.9 | https://stream.zenolive.com/w39e9dnfn4duv
+AMOR FM 91.9 | http://radio.domiplay.net:9190/;
 ANAM HAITI | https://stream.zenolive.com/aphtz7s00uquv
 ARTISTAS DEL AYER | https://streamfgh.com:8285/;
 AZÚCAR 89.1 FM | https://visual.alexmer.com:8068/stream

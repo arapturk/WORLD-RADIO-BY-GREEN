@@ -61,7 +61,6 @@ BOB | https://bob177.out.airtime.pro/bob177_a
 BOB MARLEY | https://stream.pcradio.ru/bob_marley-hi
 BRAYA RADIO | https://live.brayaradio.com/listen/brayaradio/stream
 BREAKERS RADIO | https://b.alhastream.com/listen/station_61/radio
-CAHAYA FM BOALEMO | https://live4.rs3fm.com:8000/cahayafm
 CAKRA 90.5 FM BANDUNG | https://stream.rcs.revma.com/chuzgcqd6k3vv
 CAKRA KRISNA | https://radio.promediateknologi.id/cakrakrisna.ogg
 CAMAJAYA FM | https://ssg.streamingmurah.com:8078/;
@@ -96,7 +95,6 @@ DUTANUSANTARA FM | https://a4.siar.us/radio/8310/radio.mp3
 EL JHON FM PALEMBANG | http://103.28.149.117:8032/stream
 EL SHADDAI FM SOLO | http://shaddai.onlivestreaming.net:9130/live
 EL-SHADDAI FM | https://c1.siar.us:9130/live
-ELEGAN RADIO | https://a3.alhastream.com:1265/eleganradio
 ELGANGGA FM | https://b.alhastream.com:5140/radio
 ELPAS RADIO | https://live.elpasradio.com/listen/elpasradio/stream
 ELTHREE RADIO | https://eu1.fastcast4u.com/proxy/elthree?mp=%2F1
@@ -124,7 +122,6 @@ GLOBAL RADIO JAKARTA | http://202.147.199.98/;?1737921496499
 GLORY FM | https://stream.zeno.fm/3qwo0p01xh5uv
 GOBERS RADIO | https://sx.alhasmedia.com/radio/8140/radio
 GOLDEN HITS FM | https://i.klikhost.com:9134/stream
-GOODNEWS FM | https://c4.siar.us/proxy/goodnewsfm/stream
 GOTHIC | https://gothic.stream.laut.fm/gothic
 GOTHICA | https://gothica.stream.laut.fm/gothica
 GS RADIO BALI | https://s7.alhastream.com/radio/8440/radio
@@ -185,7 +182,7 @@ KHARISMA FM KEDIRI | http://stream.kharismafm.com:9550/kharismafm
 KIARA 4U | https://eu1.fastcast4u.com/proxy/kiarafm?mp=/1
 KIARA MPC RADIO | http://mpc1.mediacp.eu/stream/kiara-radio
 KIS FM | https://stream.radiokis.id/kisfm2
-KISI FM BOGOR | https://live.kisifm.com/listen/kisifm/kisifm
+KISI FM BOGOR | http://live.kisifm.com/kisifm
 KISS FM JEMBER | https://i.klikhost.com/8894/;stream.aac?1737215476182
 KLCBS | https://streaming.klcbs.id/listen/klcbs/klcbs
 KLCBS FUSION | https://streaming.klcbsofficial.com/listen/fusion/klcbs-fusion
@@ -206,9 +203,8 @@ LOKER MUSIK INDONESIA | https://stream.lokermusik.com/listen/lokermusik/lokermus
 LOOKS RADIO | https://proxy.rctiplus.com/?name=http://8.215.206.157:8010/stream
 LPPL RADIO KOTA BATIK FM | https://studio1.indostreamers.com:8010/stream/1/
 LUHAK NAN TUO 102.5 FM | https://stream2.jejestreaming.com:8100/stream
-M RADIO | https://c4.siar.us/proxy/mradio/stream
+M RADIO | https://stream.zeno.fm/itrewiw6dvbuv
 M-STREAM INDO | https://stream.zeno.fm/iln4upodbvuuv
-M-STREAMRADIO | https://stream.zeno.fm/itrewiw6dvbuv
 MANDALA MUDA RADIO | https://s1.gntr.net/listen/mandala_muda_radio/mandala
 MANDALIKA RADIO LOMBOK | https://stream.mandalikafmlombok.com/
 MANDARIN STATION 98.3 FM | https://stream01-ssl.arenastreaming.com:8043/stream
@@ -427,7 +423,6 @@ RRI CHANNEL 5 | https://stream-node1.rri.co.id/streaming/41/8941/chlima.mp3
 RRI PRO1 BANJARMASIN | https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro1.mp3
 RRI PRO1 PURWOKERTO | https://stream-node0.rri.co.id/streaming/19/9119/rripurwokertopro1.mp3
 RRI PRO 1 | https://stream-node1.rri.co.id/streaming/25/9025/rrijakartapro1.mp3
-RRI PRO 1 98.3 FM TANJUNGPINANG | https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3
 RRI PRO 1 - KUPANG | https://stream-node2.rri.co.id/streaming/13/9213/rrikupangpro1.mp3
 RRI PRO 1 BANDUNG | https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3
 RRI PRO 1 BOGOR | https://stream-node2.rri.co.id/streaming/19/9319/rribogorpro1.mp3
@@ -435,7 +430,6 @@ RRI PRO 1 JAKARTA 91.2 FM | http://stream-node1.rri.co.id/streaming/25/9025/rrij
 RRI PRO 1 MAKKASAR | https://stream-node0.rri.co.id/streaming/22/9022/rrimakasarpro1.mp3
 RRI PRO 1 MANADO | https://stream-node1.rri.co.id/streaming/40/9040/rrimanadopro1.mp3
 RRI PRO 1 PALEMBANG | https://stream-node0.rri.co.id/streaming/13/9013/rripalembangpro1.mp3
-RRI PRO 1 SENDAWAR | https://stream-node1.rri.co.id/streaming/20/9220/rrisendawarpro1.mp3
 RRI PRO 1 SUNGAILIAT | https://stream-node2.rri.co.id/streaming/14/9314/rrisngliatpro1.mp3
 RRI PRO 1 SURAKARTA | https://stream-node1.rri.co.id/streaming/19/9219/rrisurakartapro1.mp3
 RRI PRO 1 YOGYAKARTA | https://stream-node0.rri.co.id/streaming/17/9017/rrijogjapro1.mp3

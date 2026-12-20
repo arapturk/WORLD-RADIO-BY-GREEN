@@ -12,7 +12,6 @@ BALKAN RADIO | https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019
 BAR FRIENDS PERNIK | http://79.98.108.170:8278/autodj
 BEREZKA | https://listen.radioking.com/radio/568073/stream/627956
 BG ESTRADA | https://play.global.audio/bgestradahi.aac
-BG ESTRADA | https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_L.aac?dist=onlineradiobox
 BG METAL RADIO | https://stream.zeno.fm/f9hky6qs6s8uv
 BG RADIO | http://stream.radioreklama.bg/bgradio128
 BLADE RADIO | https://listen.nobexradio.com/station_bladeradio
@@ -29,7 +28,6 @@ CITY HIPHOP R&B | https://play.global.audio/cityrabhi.aac
 CITY HIPHOP RAB | https://play.global.audio/cityrab.aac
 CITY K-POP | https://play.global.audio/citykpophi.aac
 CITY LATIN | https://play.global.audio/citylatinhi.aac
-CITY RADIO | http://play.global.audio/city64
 CITY RADIO | http://play.global.audio/cityhi.aac
 CLASSIC FM | https://cdn.bweb.bg/radio/classic-fm.mp3
 CODA RADIO | https://radio.jump.bg/proxy/feed82?mp=/coda
@@ -133,9 +131,7 @@ RADIO AXE PROJECT | http://79.98.108.170:8004/autodj
 RADIO BEATPORT | http://79.98.108.170:8014/autodj
 RADIO BEINSA DUNO | http://87.252.182.193:8000/;
 RADIO BELLA | https://online.radiobella.com/listen/radio.bella/radio.mp3
-RADIO BGRADIO | https://play.global.audio/bgradio128
 RADIO BIG BOSS | https://141.147.25.113:8000/radio.mp3
-RADIO CITY | http://play.global.audio/city128
 RADIO CONTACT | https://listen.radioking.com/radio/490082/stream/546899
 RADIO DANCE WITH ME | http://g5.turbohost.eu:8002/stream128
 RADIO DANCE WITH ME (MP3 320) | http://g5.turbohost.eu:8002/stream320
@@ -244,8 +240,6 @@ ZONE | http://79.98.108.170:8036/live
 ZORANA FM | https://play-radio7.jump.bg:7000/stream
 БГ РАДИО | http://mpc1.mediacp.eu:8024/;
 ДАРИК РАДИО (DARIK RADIO) | https://a12.asurahosting.com/listen/darik_radio/radio.mp3?station=darik-radio
-КОЛЕДНО РАДИО | https://play.global.audio/radio1-koledahi.aac
-ОБЩИНСКО РАДИО РАЗГРАД | http://stream.radioextra-bg.net:8000/razgrad
 РАДИО BULGARIA ON AIR РУСЕ 103.9 FM | https://live.radio.bgonair.bg/RadioBOA
 РАДИО FM+ (FM PLUS) | https://pulsar.atlantis.bg:8443/fmplusnew?station=fmplus
 РАДИО FM+ РУСЕ 94.4 FM | https://pulsar.atlantis.bg:8443/fmplusnew
@@ -254,6 +248,3 @@ ZORANA FM | https://play-radio7.jump.bg:7000/stream
 РАДИО БГ РУСЕ 97.4 FM | https://a12.asurahosting.com/listen/darik_radio/radio.mp3
 РАДИО ЖЕГА 96 | http://g5.turbohost.eu:8004/stream96
 РАДИО КАНОН - RADIO KANON | http://79.98.108.170:8059/stream
-РАДИО СЕВТОПОЛИС | https://radio.jump.bg/proxy/radio123/
-РАДИО ФОЛК 91.5 | https://radio.comnet.bg:12301/radio-folk.mp3
-������ ������� | https://play-radio0.jump.bg:7146/;stream

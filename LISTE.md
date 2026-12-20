@@ -2,13 +2,13 @@
 
 ## MP3 / AAC Radyolar
 
-Toplam **55816** istasyon, **235** ülke. Tüm linkler doğrudan MP3/AAC yayındır.
+Toplam **54524** istasyon, **235** ülke. Tüm linkler doğrudan MP3/AAC yayındır.
 
 Tüm ülkeler tek dosyada: [tum_ulkeler.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/tum_ulkeler.txt)
 
 ### Türkiye — Ulusal ve İl İl
 
-Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: **308**
+Ulusal: **72** · İllere ayrılan: **192** radyo, **56** il · İli belirsiz: **302**
 
 | İl | İstasyon | Dosya |
 |---|---:|---|
@@ -19,6 +19,7 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | 06 Ankara | 20 | [06_Ankara.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/06_Ankara.txt) |
 | 07 Antalya | 3 | [07_Antalya.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/07_Antalya.txt) |
 | 08 Artvin | 1 | [08_Artvin.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/08_Artvin.txt) |
+| 09 Aydın | 1 | [09_Aydin.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/09_Aydin.txt) |
 | 10 Balıkesir | 1 | [10_Balikesir.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/10_Balikesir.txt) |
 | 11 Bilecik | 1 | [11_Bilecik.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/11_Bilecik.txt) |
 | 13 Bitlis | 4 | [13_Bitlis.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/13_Bitlis.txt) |
@@ -28,7 +29,7 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | 20 Denizli | 1 | [20_Denizli.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/20_Denizli.txt) |
 | 21 Diyarbakır | 3 | [21_Diyarbakir.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/21_Diyarbakir.txt) |
 | 23 Elazığ | 4 | [23_Elazig.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/23_Elazig.txt) |
-| 24 Erzincan | 6 | [24_Erzincan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/24_Erzincan.txt) |
+| 24 Erzincan | 5 | [24_Erzincan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/24_Erzincan.txt) |
 | 25 Erzurum | 3 | [25_Erzurum.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/25_Erzurum.txt) |
 | 26 Eskişehir | 2 | [26_Eskisehir.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/26_Eskisehir.txt) |
 | 27 Gaziantep | 2 | [27_Gaziantep.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/27_Gaziantep.txt) |
@@ -48,18 +49,18 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | 44 Malatya | 1 | [44_Malatya.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/44_Malatya.txt) |
 | 45 Manisa | 4 | [45_Manisa.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/45_Manisa.txt) |
 | 47 Mardin | 1 | [47_Mardin.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/47_Mardin.txt) |
-| 48 Muğla | 7 | [48_Mugla.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/48_Mugla.txt) |
+| 48 Muğla | 6 | [48_Mugla.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/48_Mugla.txt) |
 | 50 Nevşehir | 1 | [50_Nevsehir.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/50_Nevsehir.txt) |
 | 53 Rize | 2 | [53_Rize.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/53_Rize.txt) |
 | 54 Sakarya | 2 | [54_Sakarya.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/54_Sakarya.txt) |
-| 55 Samsun | 5 | [55_Samsun.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/55_Samsun.txt) |
-| 58 Sivas | 4 | [58_Sivas.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/58_Sivas.txt) |
+| 55 Samsun | 4 | [55_Samsun.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/55_Samsun.txt) |
+| 58 Sivas | 3 | [58_Sivas.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/58_Sivas.txt) |
 | 59 Tekirdağ | 1 | [59_Tekirdag.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/59_Tekirdag.txt) |
 | 60 Tokat | 2 | [60_Tokat.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/60_Tokat.txt) |
 | 61 Trabzon | 2 | [61_Trabzon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/61_Trabzon.txt) |
 | 62 Tunceli | 1 | [62_Tunceli.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/62_Tunceli.txt) |
 | 65 Van | 3 | [65_Van.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/65_Van.txt) |
-| 66 Yozgat | 2 | [66_Yozgat.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/66_Yozgat.txt) |
+| 66 Yozgat | 3 | [66_Yozgat.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/66_Yozgat.txt) |
 | 67 Zonguldak | 3 | [67_Zonguldak.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/67_Zonguldak.txt) |
 | 68 Aksaray | 1 | [68_Aksaray.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/68_Aksaray.txt) |
 | 71 Kırıkkale | 1 | [71_Kirikkale.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/71_Kirikkale.txt) |
@@ -68,7 +69,7 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | 78 Karabük | 1 | [78_Karabuk.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/78_Karabuk.txt) |
 | 79 Kilis | 1 | [79_Kilis.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/79_Kilis.txt) |
 | 80 Osmaniye | 1 | [80_Osmaniye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/80_Osmaniye.txt) |
-| İli belirsiz / internet radyosu | 308 | [99_Il_Belirsiz.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/99_Il_Belirsiz.txt) |
+| İli belirsiz / internet radyosu | 302 | [99_Il_Belirsiz.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/turkiye_iller/99_Il_Belirsiz.txt) |
 
 ### Ülkeler
 
@@ -76,64 +77,64 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 |---|---|---:|---|
 | AF | Afghanistan | 79 | [AF_Afghanistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AF_Afghanistan/AF_Afghanistan.txt) |
 | AL | Albania | 99 | [AL_Albania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AL_Albania/AL_Albania.txt) |
-| DZ | Algeria | 96 | [DZ_Algeria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DZ_Algeria/DZ_Algeria.txt) |
+| DZ | Algeria | 97 | [DZ_Algeria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DZ_Algeria/DZ_Algeria.txt) |
 | AS | American Samoa | 7 | [AS_American_Samoa.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AS_American_Samoa/AS_American_Samoa.txt) |
 | AD | Andorra | 8 | [AD_Andorra.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AD_Andorra/AD_Andorra.txt) |
-| AO | Angola | 68 | [AO_Angola.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AO_Angola/AO_Angola.txt) |
+| AO | Angola | 67 | [AO_Angola.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AO_Angola/AO_Angola.txt) |
 | AI | Anguilla | 4 | [AI_Anguilla.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AI_Anguilla/AI_Anguilla.txt) |
 | AQ | Antarctica | 8 | [AQ_Antarctica.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AQ_Antarctica/AQ_Antarctica.txt) |
 | AG | Antigua And Barbuda | 6 | [AG_Antigua_And_Barbuda.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AG_Antigua_And_Barbuda/AG_Antigua_And_Barbuda.txt) |
-| AR | Argentina | 1034 | [AR_Argentina.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AR_Argentina/AR_Argentina.txt) |
+| AR | Argentina | 1011 | [AR_Argentina.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AR_Argentina/AR_Argentina.txt) |
 | AM | Armenia | 13 | [AM_Armenia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AM_Armenia/AM_Armenia.txt) |
 | AW | Aruba | 15 | [AW_Aruba.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AW_Aruba/AW_Aruba.txt) |
 | SH | Ascension And Tristan Da Cunha Saint Helena | 2 | [SH_Ascension_And_Tristan_Da_Cunha_Saint_Hel.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SH_Ascension_And_Tristan_Da_Cunha_Saint_Hel/SH_Ascension_And_Tristan_Da_Cunha_Saint_Hel.txt) |
-| AU | Australia | 1357 | [AU_Australia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AU_Australia/AU_Australia.txt) |
-| AT | Austria | 395 | [AT_Austria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AT_Austria/AT_Austria.txt) |
+| AU | Australia | 1345 | [AU_Australia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AU_Australia/AU_Australia.txt) |
+| AT | Austria | 392 | [AT_Austria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AT_Austria/AT_Austria.txt) |
 | AZ | Azerbaijan | 41 | [AZ_Azerbaijan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AZ_Azerbaijan/AZ_Azerbaijan.txt) |
 | BH | Bahrain | 9 | [BH_Bahrain.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BH_Bahrain/BH_Bahrain.txt) |
 | BD | Bangladesh | 26 | [BD_Bangladesh.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BD_Bangladesh/BD_Bangladesh.txt) |
 | BB | Barbados | 13 | [BB_Barbados.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BB_Barbados/BB_Barbados.txt) |
 | BY | Belarus | 31 | [BY_Belarus.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BY_Belarus/BY_Belarus.txt) |
-| BE | Belgium | 514 | [BE_Belgium.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BE_Belgium/BE_Belgium.txt) |
+| BE | Belgium | 508 | [BE_Belgium.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BE_Belgium/BE_Belgium.txt) |
 | BZ | Belize | 4 | [BZ_Belize.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BZ_Belize/BZ_Belize.txt) |
 | BJ | Benin | 16 | [BJ_Benin.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BJ_Benin/BJ_Benin.txt) |
 | BM | Bermuda | 9 | [BM_Bermuda.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BM_Bermuda/BM_Bermuda.txt) |
 | BT | Bhutan | 1 | [BT_Bhutan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BT_Bhutan/BT_Bhutan.txt) |
 | UN | Bilinmeyen | 3 | [UN_Bilinmeyen.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UN_Bilinmeyen/UN_Bilinmeyen.txt) |
-| XX | Bilinmeyen | 937 | [XX_Bilinmeyen.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/XX_Bilinmeyen/XX_Bilinmeyen.txt) |
-| VE | Bolivarian Republic Of Venezuela | 448 | [VE_Bolivarian_Republic_Of_Venezuela.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VE_Bolivarian_Republic_Of_Venezuela/VE_Bolivarian_Republic_Of_Venezuela.txt) |
+| XX | Bilinmeyen | 935 | [XX_Bilinmeyen.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/XX_Bilinmeyen/XX_Bilinmeyen.txt) |
+| VE | Bolivarian Republic Of Venezuela | 450 | [VE_Bolivarian_Republic_Of_Venezuela.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VE_Bolivarian_Republic_Of_Venezuela/VE_Bolivarian_Republic_Of_Venezuela.txt) |
 | BO | Bolivia | 140 | [BO_Bolivia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BO_Bolivia/BO_Bolivia.txt) |
 | BQ | Bonaire | 10 | [BQ_Bonaire.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BQ_Bonaire/BQ_Bonaire.txt) |
 | BA | Bosnia And Herzegovina | 137 | [BA_Bosnia_And_Herzegovina.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BA_Bosnia_And_Herzegovina/BA_Bosnia_And_Herzegovina.txt) |
 | BW | Botswana | 7 | [BW_Botswana.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BW_Botswana/BW_Botswana.txt) |
-| BR | Brazil | 2227 | [BR_Brazil.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BR_Brazil/BR_Brazil.txt) |
+| BR | Brazil | 2192 | [BR_Brazil.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BR_Brazil/BR_Brazil.txt) |
 | IO | British Indian Ocean Territory | 1 | [IO_British_Indian_Ocean_Territory.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IO_British_Indian_Ocean_Territory/IO_British_Indian_Ocean_Territory.txt) |
 | VG | British Virgin Islands | 2 | [VG_British_Virgin_Islands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VG_British_Virgin_Islands/VG_British_Virgin_Islands.txt) |
 | BN | Brunei Darussalam | 2 | [BN_Brunei_Darussalam.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BN_Brunei_Darussalam/BN_Brunei_Darussalam.txt) |
-| BG | Bulgaria | 259 | [BG_Bulgaria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BG_Bulgaria/BG_Bulgaria.txt) |
+| BG | Bulgaria | 250 | [BG_Bulgaria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BG_Bulgaria/BG_Bulgaria.txt) |
 | BF | Burkina Faso | 4 | [BF_Burkina_Faso.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BF_Burkina_Faso/BF_Burkina_Faso.txt) |
 | BI | Burundi | 6 | [BI_Burundi.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BI_Burundi/BI_Burundi.txt) |
 | CV | Cabo Verde | 25 | [CV_Cabo_Verde.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CV_Cabo_Verde/CV_Cabo_Verde.txt) |
 | KH | Cambodia | 10 | [KH_Cambodia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/KH_Cambodia/KH_Cambodia.txt) |
-| CM | Cameroon | 45 | [CM_Cameroon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CM_Cameroon/CM_Cameroon.txt) |
-| CA | Canada | 1307 | [CA_Canada.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CA_Canada/CA_Canada.txt) |
+| CM | Cameroon | 46 | [CM_Cameroon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CM_Cameroon/CM_Cameroon.txt) |
+| CA | Canada | 1308 | [CA_Canada.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CA_Canada/CA_Canada.txt) |
 | TD | Chad | 3 | [TD_Chad.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TD_Chad/TD_Chad.txt) |
 | CL | Chile | 663 | [CL_Chile.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CL_Chile/CL_Chile.txt) |
-| CN | China | 312 | [CN_China.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CN_China/CN_China.txt) |
+| CN | China | 257 | [CN_China.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CN_China/CN_China.txt) |
 | CX | Christmas Island | 2 | [CX_Christmas_Island.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CX_Christmas_Island/CX_Christmas_Island.txt) |
-| CO | Colombia | 1270 | [CO_Colombia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CO_Colombia/CO_Colombia.txt) |
+| CO | Colombia | 1267 | [CO_Colombia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CO_Colombia/CO_Colombia.txt) |
 | CR | Costa Rica | 51 | [CR_Costa_Rica.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CR_Costa_Rica/CR_Costa_Rica.txt) |
 | CI | Coted Ivoire | 57 | [CI_Coted_Ivoire.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CI_Coted_Ivoire/CI_Coted_Ivoire.txt) |
 | HR | Croatia | 251 | [HR_Croatia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/HR_Croatia/HR_Croatia.txt) |
 | CU | Cuba | 27 | [CU_Cuba.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CU_Cuba/CU_Cuba.txt) |
 | CW | Curacao | 22 | [CW_Curacao.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CW_Curacao/CW_Curacao.txt) |
-| CY | Cyprus | 64 | [CY_Cyprus.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CY_Cyprus/CY_Cyprus.txt) |
-| CZ | Czechia | 255 | [CZ_Czechia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CZ_Czechia/CZ_Czechia.txt) |
-| DK | Denmark | 227 | [DK_Denmark.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DK_Denmark/DK_Denmark.txt) |
+| CY | Cyprus | 62 | [CY_Cyprus.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CY_Cyprus/CY_Cyprus.txt) |
+| CZ | Czechia | 252 | [CZ_Czechia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CZ_Czechia/CZ_Czechia.txt) |
+| DK | Denmark | 225 | [DK_Denmark.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DK_Denmark/DK_Denmark.txt) |
 | DJ | Djibouti | 1 | [DJ_Djibouti.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DJ_Djibouti/DJ_Djibouti.txt) |
 | DM | Dominica | 13 | [DM_Dominica.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DM_Dominica/DM_Dominica.txt) |
 | SX | Dutch Part Sint Maarten | 1 | [SX_Dutch_Part_Sint_Maarten.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SX_Dutch_Part_Sint_Maarten/SX_Dutch_Part_Sint_Maarten.txt) |
-| EC | Ecuador | 292 | [EC_Ecuador.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/EC_Ecuador/EC_Ecuador.txt) |
+| EC | Ecuador | 280 | [EC_Ecuador.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/EC_Ecuador/EC_Ecuador.txt) |
 | EG | Egypt | 57 | [EG_Egypt.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/EG_Egypt/EG_Egypt.txt) |
 | SV | El Salvador | 92 | [SV_El_Salvador.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SV_El_Salvador/SV_El_Salvador.txt) |
 | GQ | Equatorial Guinea | 1 | [GQ_Equatorial_Guinea.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GQ_Equatorial_Guinea/GQ_Equatorial_Guinea.txt) |
@@ -142,16 +143,16 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | SZ | Eswatini | 1 | [SZ_Eswatini.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SZ_Eswatini/SZ_Eswatini.txt) |
 | ET | Ethiopia | 26 | [ET_Ethiopia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ET_Ethiopia/ET_Ethiopia.txt) |
 | FJ | Fiji | 17 | [FJ_Fiji.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/FJ_Fiji/FJ_Fiji.txt) |
-| FI | Finland | 109 | [FI_Finland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/FI_Finland/FI_Finland.txt) |
-| FR | France | 2663 | [FR_France.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/FR_France/FR_France.txt) |
+| FI | Finland | 108 | [FI_Finland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/FI_Finland/FI_Finland.txt) |
+| FR | France | 2640 | [FR_France.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/FR_France/FR_France.txt) |
 | GF | French Guiana | 4 | [GF_French_Guiana.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GF_French_Guiana/GF_French_Guiana.txt) |
 | PF | French Polynesia | 5 | [PF_French_Polynesia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PF_French_Polynesia/PF_French_Polynesia.txt) |
 | GA | Gabon | 2 | [GA_Gabon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GA_Gabon/GA_Gabon.txt) |
 | GE | Georgia | 21 | [GE_Georgia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GE_Georgia/GE_Georgia.txt) |
-| DE | Germany | 5540 | [DE_Germany.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DE_Germany/DE_Germany.txt) |
+| DE | Germany | 5500 | [DE_Germany.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/DE_Germany/DE_Germany.txt) |
 | GH | Ghana | 169 | [GH_Ghana.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GH_Ghana/GH_Ghana.txt) |
 | GI | Gibraltar | 5 | [GI_Gibraltar.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GI_Gibraltar/GI_Gibraltar.txt) |
-| GR | Greece | 1496 | [GR_Greece.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GR_Greece/GR_Greece.txt) |
+| GR | Greece | 1337 | [GR_Greece.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GR_Greece/GR_Greece.txt) |
 | GL | Greenland | 6 | [GL_Greenland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GL_Greenland/GL_Greenland.txt) |
 | GD | Grenada | 13 | [GD_Grenada.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GD_Grenada/GD_Grenada.txt) |
 | GP | Guadeloupe | 26 | [GP_Guadeloupe.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GP_Guadeloupe/GP_Guadeloupe.txt) |
@@ -164,16 +165,16 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | HT | Haiti | 55 | [HT_Haiti.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/HT_Haiti/HT_Haiti.txt) |
 | HN | Honduras | 123 | [HN_Honduras.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/HN_Honduras/HN_Honduras.txt) |
 | HK | Hong Kong | 16 | [HK_Hong_Kong.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/HK_Hong_Kong/HK_Hong_Kong.txt) |
-| HU | Hungary | 325 | [HU_Hungary.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/HU_Hungary/HU_Hungary.txt) |
-| IS | Iceland | 33 | [IS_Iceland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IS_Iceland/IS_Iceland.txt) |
-| IN | India | 572 | [IN_India.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IN_India/IN_India.txt) |
-| ID | Indonesia | 565 | [ID_Indonesia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ID_Indonesia/ID_Indonesia.txt) |
+| HU | Hungary | 324 | [HU_Hungary.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/HU_Hungary/HU_Hungary.txt) |
+| IS | Iceland | 32 | [IS_Iceland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IS_Iceland/IS_Iceland.txt) |
+| IN | India | 563 | [IN_India.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IN_India/IN_India.txt) |
+| ID | Indonesia | 559 | [ID_Indonesia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ID_Indonesia/ID_Indonesia.txt) |
 | IQ | Iraq | 22 | [IQ_Iraq.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IQ_Iraq/IQ_Iraq.txt) |
-| IE | Ireland | 195 | [IE_Ireland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IE_Ireland/IE_Ireland.txt) |
+| IE | Ireland | 193 | [IE_Ireland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IE_Ireland/IE_Ireland.txt) |
 | IR | Islamic Republic Of Iran | 22 | [IR_Islamic_Republic_Of_Iran.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IR_Islamic_Republic_Of_Iran/IR_Islamic_Republic_Of_Iran.txt) |
 | IM | Isle Of Man | 9 | [IM_Isle_Of_Man.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IM_Isle_Of_Man/IM_Isle_Of_Man.txt) |
 | IL | Israel | 128 | [IL_Israel.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IL_Israel/IL_Israel.txt) |
-| IT | Italy | 1487 | [IT_Italy.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IT_Italy/IT_Italy.txt) |
+| IT | Italy | 1470 | [IT_Italy.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/IT_Italy/IT_Italy.txt) |
 | JM | Jamaica | 61 | [JM_Jamaica.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/JM_Jamaica/JM_Jamaica.txt) |
 | JP | Japan | 100 | [JP_Japan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/JP_Japan/JP_Japan.txt) |
 | JE | Jersey | 2 | [JE_Jersey.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/JE_Jersey/JE_Jersey.txt) |
@@ -184,14 +185,14 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | XK | Kosovo | 15 | [XK_Kosovo.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/XK_Kosovo/XK_Kosovo.txt) |
 | KW | Kuwait | 205 | [KW_Kuwait.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/KW_Kuwait/KW_Kuwait.txt) |
 | KG | Kyrgyzstan | 8 | [KG_Kyrgyzstan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/KG_Kyrgyzstan/KG_Kyrgyzstan.txt) |
-| LV | Latvia | 124 | [LV_Latvia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LV_Latvia/LV_Latvia.txt) |
-| LB | Lebanon | 106 | [LB_Lebanon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LB_Lebanon/LB_Lebanon.txt) |
+| LV | Latvia | 122 | [LV_Latvia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LV_Latvia/LV_Latvia.txt) |
+| LB | Lebanon | 107 | [LB_Lebanon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LB_Lebanon/LB_Lebanon.txt) |
 | LS | Lesotho | 3 | [LS_Lesotho.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LS_Lesotho/LS_Lesotho.txt) |
 | LR | Liberia | 8 | [LR_Liberia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LR_Liberia/LR_Liberia.txt) |
 | LY | Libya | 6 | [LY_Libya.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LY_Libya/LY_Libya.txt) |
 | LI | Liechtenstein | 6 | [LI_Liechtenstein.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LI_Liechtenstein/LI_Liechtenstein.txt) |
-| LT | Lithuania | 95 | [LT_Lithuania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LT_Lithuania/LT_Lithuania.txt) |
-| LU | Luxembourg | 42 | [LU_Luxembourg.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LU_Luxembourg/LU_Luxembourg.txt) |
+| LT | Lithuania | 94 | [LT_Lithuania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LT_Lithuania/LT_Lithuania.txt) |
+| LU | Luxembourg | 41 | [LU_Luxembourg.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LU_Luxembourg/LU_Luxembourg.txt) |
 | MO | Macao | 13 | [MO_Macao.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MO_Macao/MO_Macao.txt) |
 | MG | Madagascar | 24 | [MG_Madagascar.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MG_Madagascar/MG_Madagascar.txt) |
 | MW | Malawi | 60 | [MW_Malawi.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MW_Malawi/MW_Malawi.txt) |
@@ -203,7 +204,7 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | MR | Mauritania | 1 | [MR_Mauritania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MR_Mauritania/MR_Mauritania.txt) |
 | MU | Mauritius | 11 | [MU_Mauritius.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MU_Mauritius/MU_Mauritius.txt) |
 | YT | Mayotte | 2 | [YT_Mayotte.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/YT_Mayotte/YT_Mayotte.txt) |
-| MX | Mexico | 1725 | [MX_Mexico.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MX_Mexico/MX_Mexico.txt) |
+| MX | Mexico | 1721 | [MX_Mexico.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MX_Mexico/MX_Mexico.txt) |
 | MC | Monaco | 15 | [MC_Monaco.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MC_Monaco/MC_Monaco.txt) |
 | MN | Mongolia | 9 | [MN_Mongolia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MN_Mongolia/MN_Mongolia.txt) |
 | ME | Montenegro | 51 | [ME_Montenegro.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ME_Montenegro/ME_Montenegro.txt) |
@@ -213,7 +214,7 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | MM | Myanmar | 7 | [MM_Myanmar.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MM_Myanmar/MM_Myanmar.txt) |
 | NA | Namibia | 18 | [NA_Namibia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NA_Namibia/NA_Namibia.txt) |
 | NR | Nauru | 1 | [NR_Nauru.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NR_Nauru/NR_Nauru.txt) |
-| NP | Nepal | 150 | [NP_Nepal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NP_Nepal/NP_Nepal.txt) |
+| NP | Nepal | 151 | [NP_Nepal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NP_Nepal/NP_Nepal.txt) |
 | NC | New Caledonia | 6 | [NC_New_Caledonia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NC_New_Caledonia/NC_New_Caledonia.txt) |
 | NZ | New Zealand | 167 | [NZ_New_Zealand.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NZ_New_Zealand/NZ_New_Zealand.txt) |
 | NI | Nicaragua | 67 | [NI_Nicaragua.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NI_Nicaragua/NI_Nicaragua.txt) |
@@ -222,17 +223,17 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | OM | Oman | 12 | [OM_Oman.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/OM_Oman/OM_Oman.txt) |
 | PK | Pakistan | 71 | [PK_Pakistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PK_Pakistan/PK_Pakistan.txt) |
 | PW | Palau | 2 | [PW_Palau.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PW_Palau/PW_Palau.txt) |
-| PA | Panama | 69 | [PA_Panama.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PA_Panama/PA_Panama.txt) |
+| PA | Panama | 70 | [PA_Panama.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PA_Panama/PA_Panama.txt) |
 | PG | Papua New Guinea | 2 | [PG_Papua_New_Guinea.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PG_Papua_New_Guinea/PG_Papua_New_Guinea.txt) |
-| PY | Paraguay | 103 | [PY_Paraguay.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PY_Paraguay/PY_Paraguay.txt) |
+| PY | Paraguay | 104 | [PY_Paraguay.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PY_Paraguay/PY_Paraguay.txt) |
 | PE | Peru | 457 | [PE_Peru.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PE_Peru/PE_Peru.txt) |
-| PL | Poland | 834 | [PL_Poland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PL_Poland/PL_Poland.txt) |
-| PT | Portugal | 452 | [PT_Portugal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PT_Portugal/PT_Portugal.txt) |
+| PL | Poland | 833 | [PL_Poland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PL_Poland/PL_Poland.txt) |
+| PT | Portugal | 451 | [PT_Portugal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PT_Portugal/PT_Portugal.txt) |
 | PR | Puerto Rico | 43 | [PR_Puerto_Rico.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PR_Puerto_Rico/PR_Puerto_Rico.txt) |
 | QA | Qatar | 6 | [QA_Qatar.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/QA_Qatar/QA_Qatar.txt) |
 | MK | Republic Of North Macedonia | 49 | [MK_Republic_Of_North_Macedonia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MK_Republic_Of_North_Macedonia/MK_Republic_Of_North_Macedonia.txt) |
 | RE | Reunion | 50 | [RE_Reunion.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RE_Reunion/RE_Reunion.txt) |
-| RO | Romania | 820 | [RO_Romania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RO_Romania/RO_Romania.txt) |
+| RO | Romania | 819 | [RO_Romania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RO_Romania/RO_Romania.txt) |
 | RW | Rwanda | 17 | [RW_Rwanda.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RW_Rwanda/RW_Rwanda.txt) |
 | KN | Saint Kitts And Nevis | 4 | [KN_Saint_Kitts_And_Nevis.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/KN_Saint_Kitts_And_Nevis/KN_Saint_Kitts_And_Nevis.txt) |
 | LC | Saint Lucia | 12 | [LC_Saint_Lucia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LC_Saint_Lucia/LC_Saint_Lucia.txt) |
@@ -240,25 +241,25 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | VC | Saint Vincent And The Grenadines | 9 | [VC_Saint_Vincent_And_The_Grenadines.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VC_Saint_Vincent_And_The_Grenadines/VC_Saint_Vincent_And_The_Grenadines.txt) |
 | WS | Samoa | 2 | [WS_Samoa.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/WS_Samoa/WS_Samoa.txt) |
 | SM | San Marino | 1 | [SM_San_Marino.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SM_San_Marino/SM_San_Marino.txt) |
-| SA | Saudi Arabia | 34 | [SA_Saudi_Arabia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SA_Saudi_Arabia/SA_Saudi_Arabia.txt) |
+| SA | Saudi Arabia | 33 | [SA_Saudi_Arabia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SA_Saudi_Arabia/SA_Saudi_Arabia.txt) |
 | SN | Senegal | 57 | [SN_Senegal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SN_Senegal/SN_Senegal.txt) |
-| RS | Serbia | 328 | [RS_Serbia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RS_Serbia/RS_Serbia.txt) |
+| RS | Serbia | 327 | [RS_Serbia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RS_Serbia/RS_Serbia.txt) |
 | SC | Seychelles | 4 | [SC_Seychelles.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SC_Seychelles/SC_Seychelles.txt) |
 | SL | Sierra Leone | 3 | [SL_Sierra_Leone.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SL_Sierra_Leone/SL_Sierra_Leone.txt) |
 | SG | Singapore | 40 | [SG_Singapore.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SG_Singapore/SG_Singapore.txt) |
-| SK | Slovakia | 131 | [SK_Slovakia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SK_Slovakia/SK_Slovakia.txt) |
+| SK | Slovakia | 128 | [SK_Slovakia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SK_Slovakia/SK_Slovakia.txt) |
 | SI | Slovenia | 119 | [SI_Slovenia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SI_Slovenia/SI_Slovenia.txt) |
 | SO | Somalia | 4 | [SO_Somalia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SO_Somalia/SO_Somalia.txt) |
 | ZA | South Africa | 190 | [ZA_South_Africa.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ZA_South_Africa/ZA_South_Africa.txt) |
 | SS | South Sudan | 1 | [SS_South_Sudan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SS_South_Sudan/SS_South_Sudan.txt) |
-| ES | Spain | 1476 | [ES_Spain.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ES_Spain/ES_Spain.txt) |
+| ES | Spain | 1452 | [ES_Spain.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ES_Spain/ES_Spain.txt) |
 | LK | Sri Lanka | 67 | [LK_Sri_Lanka.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LK_Sri_Lanka/LK_Sri_Lanka.txt) |
 | PS | State Of Palestine | 8 | [PS_State_Of_Palestine.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PS_State_Of_Palestine/PS_State_Of_Palestine.txt) |
 | SR | Suriname | 26 | [SR_Suriname.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SR_Suriname/SR_Suriname.txt) |
-| SE | Sweden | 209 | [SE_Sweden.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SE_Sweden/SE_Sweden.txt) |
-| CH | Switzerland | 579 | [CH_Switzerland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CH_Switzerland/CH_Switzerland.txt) |
+| SE | Sweden | 208 | [SE_Sweden.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SE_Sweden/SE_Sweden.txt) |
+| CH | Switzerland | 573 | [CH_Switzerland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/CH_Switzerland/CH_Switzerland.txt) |
 | SY | Syrian Arab Republic | 19 | [SY_Syrian_Arab_Republic.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SY_Syrian_Arab_Republic/SY_Syrian_Arab_Republic.txt) |
-| TW | Taiwan, Republic Of China | 52 | [TW_Taiwan_Republic_Of_China.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TW_Taiwan_Republic_Of_China/TW_Taiwan_Republic_Of_China.txt) |
+| TW | Taiwan, Republic Of China | 47 | [TW_Taiwan_Republic_Of_China.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TW_Taiwan_Republic_Of_China/TW_Taiwan_Republic_Of_China.txt) |
 | TJ | Tajikistan | 3 | [TJ_Tajikistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TJ_Tajikistan/TJ_Tajikistan.txt) |
 | TH | Thailand | 93 | [TH_Thailand.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TH_Thailand/TH_Thailand.txt) |
 | BS | The Bahamas | 10 | [BS_The_Bahamas.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/BS_The_Bahamas/BS_The_Bahamas.txt) |
@@ -278,51 +279,51 @@ Ulusal: **72** · İllere ayrılan: **194** radyo, **55** il · İli belirsiz: *
 | VA | The Holy See | 13 | [VA_The_Holy_See.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VA_The_Holy_See/VA_The_Holy_See.txt) |
 | LA | The Lao Peoples Democratic Republic | 2 | [LA_The_Lao_Peoples_Democratic_Republic.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/LA_The_Lao_Peoples_Democratic_Republic/LA_The_Lao_Peoples_Democratic_Republic.txt) |
 | MH | The Marshall Islands | 1 | [MH_The_Marshall_Islands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MH_The_Marshall_Islands/MH_The_Marshall_Islands.txt) |
-| NL | The Netherlands | 1120 | [NL_The_Netherlands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NL_The_Netherlands/NL_The_Netherlands.txt) |
+| NL | The Netherlands | 1108 | [NL_The_Netherlands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NL_The_Netherlands/NL_The_Netherlands.txt) |
 | NE | The Niger | 4 | [NE_The_Niger.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/NE_The_Niger/NE_The_Niger.txt) |
-| PH | The Philippines | 555 | [PH_The_Philippines.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PH_The_Philippines/PH_The_Philippines.txt) |
+| PH | The Philippines | 549 | [PH_The_Philippines.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/PH_The_Philippines/PH_The_Philippines.txt) |
 | KR | The Republic Of Korea | 31 | [KR_The_Republic_Of_Korea.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/KR_The_Republic_Of_Korea/KR_The_Republic_Of_Korea.txt) |
 | MD | The Republic Of Moldova | 96 | [MD_The_Republic_Of_Moldova.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/MD_The_Republic_Of_Moldova/MD_The_Republic_Of_Moldova.txt) |
-| RU | The Russian Federation | 1444 | [RU_The_Russian_Federation.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RU_The_Russian_Federation/RU_The_Russian_Federation.txt) |
+| RU | The Russian Federation | 1385 | [RU_The_Russian_Federation.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/RU_The_Russian_Federation/RU_The_Russian_Federation.txt) |
 | SD | The Sudan | 11 | [SD_The_Sudan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/SD_The_Sudan/SD_The_Sudan.txt) |
 | TC | The Turks And Caicos Islands | 1 | [TC_The_Turks_And_Caicos_Islands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TC_The_Turks_And_Caicos_Islands/TC_The_Turks_And_Caicos_Islands.txt) |
 | AE | The United Arab Emirates | 625 | [AE_The_United_Arab_Emirates.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/AE_The_United_Arab_Emirates/AE_The_United_Arab_Emirates.txt) |
-| GB | The United Kingdom Of Great Britain And Northern Ireland | 1985 | [GB_The_United_Kingdom_Of_Great_Britain_And.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GB_The_United_Kingdom_Of_Great_Britain_And/GB_The_United_Kingdom_Of_Great_Britain_And.txt) |
+| GB | The United Kingdom Of Great Britain And Northern Ireland | 1959 | [GB_The_United_Kingdom_Of_Great_Britain_And.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/GB_The_United_Kingdom_Of_Great_Britain_And/GB_The_United_Kingdom_Of_Great_Britain_And.txt) |
 | UM | The United States Minor Outlying Islands | 16 | [UM_The_United_States_Minor_Outlying_Islands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UM_The_United_States_Minor_Outlying_Islands/UM_The_United_States_Minor_Outlying_Islands.txt) |
-| US | The United States Of America | 11025 | [US_The_United_States_Of_America.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/US_The_United_States_Of_America/US_The_United_States_Of_America.txt) |
+| US | The United States Of America | 10324 | [US_The_United_States_Of_America.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/US_The_United_States_Of_America/US_The_United_States_Of_America.txt) |
 | TG | Togo | 14 | [TG_Togo.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TG_Togo/TG_Togo.txt) |
 | TO | Tonga | 3 | [TO_Tonga.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TO_Tonga/TO_Tonga.txt) |
-| TT | Trinidad And Tobago | 19 | [TT_Trinidad_And_Tobago.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TT_Trinidad_And_Tobago/TT_Trinidad_And_Tobago.txt) |
+| TT | Trinidad And Tobago | 20 | [TT_Trinidad_And_Tobago.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TT_Trinidad_And_Tobago/TT_Trinidad_And_Tobago.txt) |
 | TN | Tunisia | 39 | [TN_Tunisia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TN_Tunisia/TN_Tunisia.txt) |
 | TM | Turkmenistan | 2 | [TM_Turkmenistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TM_Turkmenistan/TM_Turkmenistan.txt) |
 | TV | Tuvalu | 1 | [TV_Tuvalu.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TV_Tuvalu/TV_Tuvalu.txt) |
-| TR | Türkiye | 574 | [TR_Turkiye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TR_Turkiye/TR_Turkiye.txt) |
-| UG | Uganda | 181 | [UG_Uganda.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UG_Uganda/UG_Uganda.txt) |
-| UA | Ukraine | 196 | [UA_Ukraine.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UA_Ukraine/UA_Ukraine.txt) |
-| TZ | United Republic Of Tanzania | 69 | [TZ_United_Republic_Of_Tanzania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TZ_United_Republic_Of_Tanzania/TZ_United_Republic_Of_Tanzania.txt) |
+| TR | Türkiye | 566 | [TR_Turkiye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TR_Turkiye/TR_Turkiye.txt) |
+| UG | Uganda | 179 | [UG_Uganda.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UG_Uganda/UG_Uganda.txt) |
+| UA | Ukraine | 189 | [UA_Ukraine.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UA_Ukraine/UA_Ukraine.txt) |
+| TZ | United Republic Of Tanzania | 70 | [TZ_United_Republic_Of_Tanzania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/TZ_United_Republic_Of_Tanzania/TZ_United_Republic_Of_Tanzania.txt) |
 | UY | Uruguay | 161 | [UY_Uruguay.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UY_Uruguay/UY_Uruguay.txt) |
 | VI | US Virgin Islands | 8 | [VI_US_Virgin_Islands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VI_US_Virgin_Islands/VI_US_Virgin_Islands.txt) |
-| UZ | Uzbekistan | 10 | [UZ_Uzbekistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UZ_Uzbekistan/UZ_Uzbekistan.txt) |
+| UZ | Uzbekistan | 9 | [UZ_Uzbekistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/UZ_Uzbekistan/UZ_Uzbekistan.txt) |
 | VU | Vanuatu | 4 | [VU_Vanuatu.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VU_Vanuatu/VU_Vanuatu.txt) |
 | VN | Vietnam | 24 | [VN_Vietnam.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/VN_Vietnam/VN_Vietnam.txt) |
 | WF | Wallis And Futuna | 1 | [WF_Wallis_And_Futuna.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/WF_Wallis_And_Futuna/WF_Wallis_And_Futuna.txt) |
-| YE | Yemen | 11 | [YE_Yemen.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/YE_Yemen/YE_Yemen.txt) |
+| YE | Yemen | 9 | [YE_Yemen.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/YE_Yemen/YE_Yemen.txt) |
 | ZM | Zambia | 77 | [ZM_Zambia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ZM_Zambia/ZM_Zambia.txt) |
 | ZW | Zimbabwe | 26 | [ZW_Zimbabwe.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/ulkeler/ZW_Zimbabwe/ZW_Zimbabwe.txt) |
 
 ## m3u8 (HLS) Radyolar
 
-Toplam **2831** istasyon, **112** ülke. Doğrudan MP3/AAC linki olmayan radyolar. HLS destekleyen oynatıcılarda (Green Radyo, VLC, ExoPlayer) çalar.
+Toplam **2781** istasyon, **111** ülke. Doğrudan MP3/AAC linki olmayan radyolar. HLS destekleyen oynatıcılarda (Green Radyo, VLC, ExoPlayer) çalar.
 
 Tüm ülkeler tek dosyada: [m3u8/tum_ulkeler.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/tum_ulkeler.txt)
 
 ### Türkiye — Ulusal ve İl İl
 
-Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **52**
+Ulusal: **52** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **51**
 
 | İl | İstasyon | Dosya |
 |---|---:|---|
-| 🇹🇷 Ulusal | 53 | [00_Ulusal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/00_Ulusal.txt) |
+| 🇹🇷 Ulusal | 52 | [00_Ulusal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/00_Ulusal.txt) |
 | 01 Adana | 3 | [01_Adana.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/01_Adana.txt) |
 | 06 Ankara | 2 | [06_Ankara.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/06_Ankara.txt) |
 | 07 Antalya | 1 | [07_Antalya.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/07_Antalya.txt) |
@@ -332,7 +333,7 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | 34 İstanbul | 13 | [34_Istanbul.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/34_Istanbul.txt) |
 | 42 Konya | 1 | [42_Konya.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/42_Konya.txt) |
 | 61 Trabzon | 1 | [61_Trabzon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/61_Trabzon.txt) |
-| İli belirsiz / internet radyosu | 52 | [99_Il_Belirsiz.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/99_Il_Belirsiz.txt) |
+| İli belirsiz / internet radyosu | 51 | [99_Il_Belirsiz.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/turkiye_iller/99_Il_Belirsiz.txt) |
 
 ### Ülkeler
 
@@ -343,7 +344,7 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | AS | American Samoa | 1 | [AS_American_Samoa.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AS_American_Samoa/AS_American_Samoa.txt) |
 | AI | Anguilla | 1 | [AI_Anguilla.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AI_Anguilla/AI_Anguilla.txt) |
 | AR | Argentina | 35 | [AR_Argentina.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AR_Argentina/AR_Argentina.txt) |
-| AU | Australia | 281 | [AU_Australia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AU_Australia/AU_Australia.txt) |
+| AU | Australia | 280 | [AU_Australia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AU_Australia/AU_Australia.txt) |
 | AT | Austria | 9 | [AT_Austria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AT_Austria/AT_Austria.txt) |
 | AZ | Azerbaijan | 3 | [AZ_Azerbaijan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AZ_Azerbaijan/AZ_Azerbaijan.txt) |
 | BH | Bahrain | 4 | [BH_Bahrain.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/BH_Bahrain/BH_Bahrain.txt) |
@@ -352,12 +353,12 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | BE | Belgium | 1 | [BE_Belgium.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/BE_Belgium/BE_Belgium.txt) |
 | XX | Bilinmeyen | 11 | [XX_Bilinmeyen.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/XX_Bilinmeyen/XX_Bilinmeyen.txt) |
 | BA | Bosnia And Herzegovina | 23 | [BA_Bosnia_And_Herzegovina.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/BA_Bosnia_And_Herzegovina/BA_Bosnia_And_Herzegovina.txt) |
-| BR | Brazil | 235 | [BR_Brazil.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/BR_Brazil/BR_Brazil.txt) |
+| BR | Brazil | 236 | [BR_Brazil.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/BR_Brazil/BR_Brazil.txt) |
 | BG | Bulgaria | 8 | [BG_Bulgaria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/BG_Bulgaria/BG_Bulgaria.txt) |
 | CM | Cameroon | 1 | [CM_Cameroon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CM_Cameroon/CM_Cameroon.txt) |
 | CA | Canada | 240 | [CA_Canada.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CA_Canada/CA_Canada.txt) |
 | CL | Chile | 8 | [CL_Chile.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CL_Chile/CL_Chile.txt) |
-| CN | China | 255 | [CN_China.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CN_China/CN_China.txt) |
+| CN | China | 221 | [CN_China.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CN_China/CN_China.txt) |
 | CO | Colombia | 35 | [CO_Colombia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CO_Colombia/CO_Colombia.txt) |
 | CR | Costa Rica | 3 | [CR_Costa_Rica.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CR_Costa_Rica/CR_Costa_Rica.txt) |
 | HR | Croatia | 1 | [HR_Croatia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/HR_Croatia/HR_Croatia.txt) |
@@ -395,7 +396,7 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | LB | Lebanon | 2 | [LB_Lebanon.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/LB_Lebanon/LB_Lebanon.txt) |
 | LT | Lithuania | 1 | [LT_Lithuania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/LT_Lithuania/LT_Lithuania.txt) |
 | LU | Luxembourg | 1 | [LU_Luxembourg.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/LU_Luxembourg/LU_Luxembourg.txt) |
-| MO | Macao | 8 | [MO_Macao.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MO_Macao/MO_Macao.txt) |
+| MO | Macao | 7 | [MO_Macao.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MO_Macao/MO_Macao.txt) |
 | MG | Madagascar | 1 | [MG_Madagascar.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MG_Madagascar/MG_Madagascar.txt) |
 | MW | Malawi | 1 | [MW_Malawi.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MW_Malawi/MW_Malawi.txt) |
 | MY | Malaysia | 11 | [MY_Malaysia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MY_Malaysia/MY_Malaysia.txt) |
@@ -407,13 +408,12 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | NI | Nicaragua | 1 | [NI_Nicaragua.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/NI_Nicaragua/NI_Nicaragua.txt) |
 | NG | Nigeria | 2 | [NG_Nigeria.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/NG_Nigeria/NG_Nigeria.txt) |
 | NO | Norway | 1 | [NO_Norway.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/NO_Norway/NO_Norway.txt) |
-| OM | Oman | 2 | [OM_Oman.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/OM_Oman/OM_Oman.txt) |
 | PK | Pakistan | 1 | [PK_Pakistan.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PK_Pakistan/PK_Pakistan.txt) |
 | PA | Panama | 3 | [PA_Panama.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PA_Panama/PA_Panama.txt) |
 | PY | Paraguay | 15 | [PY_Paraguay.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PY_Paraguay/PY_Paraguay.txt) |
 | PE | Peru | 12 | [PE_Peru.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PE_Peru/PE_Peru.txt) |
 | PL | Poland | 18 | [PL_Poland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PL_Poland/PL_Poland.txt) |
-| PT | Portugal | 23 | [PT_Portugal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PT_Portugal/PT_Portugal.txt) |
+| PT | Portugal | 22 | [PT_Portugal.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PT_Portugal/PT_Portugal.txt) |
 | PR | Puerto Rico | 3 | [PR_Puerto_Rico.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PR_Puerto_Rico/PR_Puerto_Rico.txt) |
 | QA | Qatar | 6 | [QA_Qatar.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/QA_Qatar/QA_Qatar.txt) |
 | MK | Republic Of North Macedonia | 2 | [MK_Republic_Of_North_Macedonia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MK_Republic_Of_North_Macedonia/MK_Republic_Of_North_Macedonia.txt) |
@@ -426,7 +426,7 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | SK | Slovakia | 1 | [SK_Slovakia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/SK_Slovakia/SK_Slovakia.txt) |
 | SI | Slovenia | 2 | [SI_Slovenia.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/SI_Slovenia/SI_Slovenia.txt) |
 | ZA | South Africa | 18 | [ZA_South_Africa.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/ZA_South_Africa/ZA_South_Africa.txt) |
-| ES | Spain | 136 | [ES_Spain.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/ES_Spain/ES_Spain.txt) |
+| ES | Spain | 134 | [ES_Spain.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/ES_Spain/ES_Spain.txt) |
 | LK | Sri Lanka | 2 | [LK_Sri_Lanka.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/LK_Sri_Lanka/LK_Sri_Lanka.txt) |
 | SE | Sweden | 1 | [SE_Sweden.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/SE_Sweden/SE_Sweden.txt) |
 | CH | Switzerland | 6 | [CH_Switzerland.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/CH_Switzerland/CH_Switzerland.txt) |
@@ -435,16 +435,16 @@ Ulusal: **53** · İllere ayrılan: **24** radyo, **9** il · İli belirsiz: **5
 | TH | Thailand | 14 | [TH_Thailand.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/TH_Thailand/TH_Thailand.txt) |
 | KP | The Democratic Peoples Republic Of Korea | 3 | [KP_The_Democratic_Peoples_Republic_Of_Korea.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/KP_The_Democratic_Peoples_Republic_Of_Korea/KP_The_Democratic_Peoples_Republic_Of_Korea.txt) |
 | DO | The Dominican Republic | 2 | [DO_The_Dominican_Republic.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/DO_The_Dominican_Republic/DO_The_Dominican_Republic.txt) |
-| NL | The Netherlands | 7 | [NL_The_Netherlands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/NL_The_Netherlands/NL_The_Netherlands.txt) |
+| NL | The Netherlands | 6 | [NL_The_Netherlands.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/NL_The_Netherlands/NL_The_Netherlands.txt) |
 | PH | The Philippines | 7 | [PH_The_Philippines.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/PH_The_Philippines/PH_The_Philippines.txt) |
-| KR | The Republic Of Korea | 35 | [KR_The_Republic_Of_Korea.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/KR_The_Republic_Of_Korea/KR_The_Republic_Of_Korea.txt) |
+| KR | The Republic Of Korea | 32 | [KR_The_Republic_Of_Korea.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/KR_The_Republic_Of_Korea/KR_The_Republic_Of_Korea.txt) |
 | MD | The Republic Of Moldova | 4 | [MD_The_Republic_Of_Moldova.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/MD_The_Republic_Of_Moldova/MD_The_Republic_Of_Moldova.txt) |
 | RU | The Russian Federation | 27 | [RU_The_Russian_Federation.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/RU_The_Russian_Federation/RU_The_Russian_Federation.txt) |
 | AE | The United Arab Emirates | 3 | [AE_The_United_Arab_Emirates.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/AE_The_United_Arab_Emirates/AE_The_United_Arab_Emirates.txt) |
 | GB | The United Kingdom Of Great Britain And Northern Ireland | 161 | [GB_The_United_Kingdom_Of_Great_Britain_And.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/GB_The_United_Kingdom_Of_Great_Britain_And/GB_The_United_Kingdom_Of_Great_Britain_And.txt) |
-| US | The United States Of America | 388 | [US_The_United_States_Of_America.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/US_The_United_States_Of_America/US_The_United_States_Of_America.txt) |
+| US | The United States Of America | 384 | [US_The_United_States_Of_America.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/US_The_United_States_Of_America/US_The_United_States_Of_America.txt) |
 | TT | Trinidad And Tobago | 1 | [TT_Trinidad_And_Tobago.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/TT_Trinidad_And_Tobago/TT_Trinidad_And_Tobago.txt) |
-| TR | Türkiye | 129 | [TR_Turkiye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/TR_Turkiye/TR_Turkiye.txt) |
+| TR | Türkiye | 127 | [TR_Turkiye.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/TR_Turkiye/TR_Turkiye.txt) |
 | UG | Uganda | 3 | [UG_Uganda.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/UG_Uganda/UG_Uganda.txt) |
 | UA | Ukraine | 10 | [UA_Ukraine.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/UA_Ukraine/UA_Ukraine.txt) |
 | TZ | United Republic Of Tanzania | 1 | [TZ_United_Republic_Of_Tanzania.txt](https://raw.githubusercontent.com/arapturk/WORLD-RADIO-BY-GREEN/main/m3u8/ulkeler/TZ_United_Republic_Of_Tanzania/TZ_United_Republic_Of_Tanzania.txt) |

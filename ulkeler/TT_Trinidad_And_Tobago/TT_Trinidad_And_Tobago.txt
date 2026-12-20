@@ -10,6 +10,7 @@ LIT 102.3FM | https://s8.yesstreaming.net:17106/stream
 MUSIC RADIO 97.1 FM | https://ice42.securenetsystems.net/MR97?playSessionID=C3852F04-F653-4223-80E2177BC1CE1988
 RADIO TAMBRIN 92.7 - SCARBOROUGH | http://ice42.securenetsystems.net/TAMBRIN
 SANGEET FM | https://streams.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809
+SCORCH RADIO 101.1FM | https://stream.velalabs.co/scorch
 SLAM 100.5 | https://www.radiomast.io/stream/68540e88-54b8-4924-b098-5a668f7da7b6/listen
 SMASH RADIO TT | https://nginx.smashradiott.com/radio.mp3
 TALK CITY 91.1 FM | https://media.streambrothers.com:8450/stream

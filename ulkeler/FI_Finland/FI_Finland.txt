@@ -10,10 +10,9 @@ HYPR DEMOSCENE RADIO | https://hypr.website/hypr.mp3
 JÄRVIRADIO | https://jarviradio.radiotaajuus.fi:9000/jr
 JÄRVIRADIO PUHE | https://jarviradio.radiotaajuus.fi:9000/jrpuhe
 KAAOS RADIO 24H CHILL | http://stream.kaaosradio.fi:8000/chill
-KAAOS RADIO CHIPTUNE | http://stream.kaaosradio.fi:8000/chip
 KAAOS RADIO TECHNO ELECTRO | http://stream.kaaosradio.fi:8000/stream2
 KAAOSRADIO - 24H | http://stream.kaaosradio.fi:8000/stream
-KAAOSRADIO CHIPTUNE | https://kaaosradio.fi:8001/chip
+KAAOSRADIO CHIPTUNE | http://stream.kaaosradio.fi:8000/chip
 KARJALAINEN SYKE | https://radio.diks.fi/karjalainensyke
 KASARI | https://stream-redirect.bauermedia.fi/kasari/kasari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 KERHORADIO | https://c40.radioboss.fm:8056/stream

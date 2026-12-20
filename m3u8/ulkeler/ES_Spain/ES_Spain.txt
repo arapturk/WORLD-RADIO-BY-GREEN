@@ -35,7 +35,6 @@ ONDA CERO BAZA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC
 ONDA CERO BILBAO | https://atres-live.ondacero.es/live/delegaciones/oc/bilbao/bitrate_1.m3u8
 ONDA CERO BURGOS | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_BURGOSAAC.m3u8
 ONDA CERO CANGAS DEL NARCEA | https://atres-live.ondacero.es/live/delegaciones/oc/cangasdenarcea/master.m3u8
-ONDA CERO CASTELLÓN | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CASTELLONAAC.m3u8
 ONDA CERO CEUTA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CEUTAAAC.m3u8
 ONDA CERO CIUDAD REAL | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CIUDAD_REALAAC.m3u8
 ONDA CERO CUENCA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CUENCAAAC.m3u8
@@ -65,7 +64,6 @@ ONDA CERO MARINA BAIXA | https://radio-atres-live.ondacero.es/api/livestream-red
 ONDA CERO MENORCA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MENORCAAAC.m3u8
 ONDA CERO MONFORTE DE LEMOS | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MONFORTEAAC.m3u8
 ONDA CERO MOTRIL | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MOTRILAAC.m3u8
-ONDA CERO MURCIA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MURCIAAAC.m3u8
 ONDA CERO MÁS + | https://agregadores-atres-live.atresmedia.com/tunein/live/ondaceroeventos1/bitrate_1.m3u8
 ONDA CERO MÉRIDA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MERIDAAAC.m3u8
 ONDA CERO OURENSE | https://atres-live.ondacero.es/live/delegaciones/oc/ourense/master.m3u8
@@ -106,7 +104,7 @@ ONDACERO CARTAGENA | https://radio-atres-live.ondacero.es/api/livestream-redirec
 ONDACERO CASTELLÓN | https://19993.live.streamtheworld.com/OC_CASTELLONAAC/HLS/playlist.m3u8
 ONDACERO GRANADA | https://atres-live.ondacero.es/live/delegaciones/oc/granada/bitrate_1.m3u8
 ONDACERO MALLORCA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8
-ONDACERO MURCIA | https://28563.live.streamtheworld.com/OC_MURCIAAAC/HLS/playlist.m3u8?dist=Otros-Agregadores&ttag=program%3Amas-de-uno
+ONDACERO MURCIA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MURCIAAAC.m3u8
 PP | https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/media_0.m3u8
 RADIO5 MELILLA | https://rnelivestream.rtve.es/rne5/mel/master.m3u8
 RADIO 5 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8

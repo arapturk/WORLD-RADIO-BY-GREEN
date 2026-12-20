@@ -80,7 +80,6 @@
 80IES DOT RADIO | https://stream.radiojar.com/6cbvkaa1mrruv?1643199882
 80S FOREVER | https://azuracast.ssl-stream.com/radio/8050/64AAC+.mp3
 80S FOREVER - WE KEEP THE 80S ALIVE | https://premium.shoutcastsolutions.com/radio/8050/256.mp3
-80S FOREVER RADIO - WE KEEP THE 80S ALIVE | https://s2.ssl-stream.com/listen/80s_forever/256.mp3
 80S FOREVER RADIO - WE KEEP THE 80S ALIVE (2. STREAM) | https://s2.ssl-stream.com/listen/80s_forever/64.aac
 1000 INDIE | https://stream.laut.fm/1000indie
 [1337 4M813N7] RADIO.MASCHINENGEIST.ORG DEEP FIELD TRANSMISSIONS | http://stream.radio.maschinengeist.org:8000/13374m813n7.192k.mp3
@@ -106,7 +105,6 @@ AUTODJ | https://bayern.streampanel.cloud:11145/stream
 BACHATA NATION RADIO | https://stream.zeno.fm/vwcq5n2rruhvv
 BACK2NOIZE RADIO | https://securestreams4.autopo.st:1558/Back2Noize
 BARIX RADIO | http://barix-ice.streamguys1.com/barix_hi
-BARIX RADIO | https://barix-ice.streamguys1.com/barix_hi
 BASSPISTOL RADIO | https://radio.basspistol.com/radio.mp3
 BEAR METAL RADIO | https://cast5.asurahosting.com/proxy/bear?mp=/stream
 BIBELRADIO | http://rs1.stream24.org:9160/stream
@@ -128,9 +126,8 @@ DERKIMIHD | https://stream.laut.fm/derkimihd
 DIIS RADIO | https://stream2.diis.ch/
 DIKS ДИКС | https://icecast.correctiv.net/sacharow
 DREAM SEQUENCE | https://www.radioking.com/play/dream-sequence/508976
-ELECTRO RADIO | http://stream.radiojar.com/fkyxx4q35k0uv
+ELECTRO RADIO | http://n05.radiojar.com/fkyxx4q35k0uv
 ELECTRONS LIBRES | https://play.radioking.io/electrons-libres
-ELECTRORADIO.FM | http://n05.radiojar.com/fkyxx4q35k0uv
 ELEKTROWORSHIP | https://stream.laut.fm/elektroworship
 ELLIPTICUM (IT) | https://live.ellipticum.radio/elli_it.mp3
 ENERGY22 | https://energy22.stream.laut.fm/energy22
@@ -393,7 +390,6 @@ RADIO SIDI | https://stream.laut.fm/radiosidi
 RADIO SMASH | https://stream.radiosmash.ch/
 RADIO SPOTLIGHT | https://stream.laut.fm/spotlight
 RADIO SRF1 | http://stream.srg-ssr.ch/srgssr/regi_zentr/aac/192
-RADIO SRF 1 | http://stream.srg-ssr.ch/srgssr/srf1/aac/96
 RADIO SRF 1 (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf1/aac/192
 RADIO SRF 1 AARGAU SOLOTHURN | http://stream.srg-ssr.ch/srgssr/regi_ag_so/aac/96
 RADIO SRF 1 BASEL BASELLAND | http://stream.srg-ssr.ch/m/regi_bs_bl/aacp_96
@@ -447,7 +443,6 @@ RADIO VOSTOK | http://radiovostok.ice.infomaniak.ch/radiovostok.aac
 RADIO X BASEL (MP3 STREAM) | http://mp3.radiox.ch:8000/standard.mp3
 RADIO ZUERISEE | http://mp3.radio.ch/radiozuerisee256k
 RADIO ZÜRILEU | https://edge64.streamonkey.net/radiozuerileu-live
-RADIO ZÜRISEE | http://mp3.radio.ch/radiozuerisee128k
 RADIO ZÜRISEE | https://mp3.radio.ch/radiozuerisee256k
 RADIOBESA - DOBERDOLL GOSTIVAR ZURICH | https://stream.radiobesa.eu/listen/radiobesa/radio.mp3
 RADIOFR. FREIBURG | http://radiofreiburg.ice.infomaniak.ch/radiofreiburg-high.mp3
@@ -514,7 +509,6 @@ SPOON ROCK | https://ic2527.c972.fastserv.com:80/spoonradio_aacp_128
 SRF1 REGIONALJOURNAL BASEL BASELLAND | http://stream.srg-ssr.ch/m/regi_bs_bl/mp3_128
 SRF1 REGIONALJOURNAL ZÜRICH-SCHAFFHAUSEN | http://stream.srg-ssr.ch/m/regi_zh_sh/mp3_128
 SRF4 | https://stream.srg-ssr.ch/srgssr/srf4news/mp3/128
-SRF 1 | http://stream.srg-ssr.ch/m/drs1/mp3_128
 SRF VIRUS | http://stream.srg-ssr.ch/srgssr/srfvirus/mp3/128
 SUISSE PODCAST | https://audiokanzlei.ice.infomaniak.ch/audiokanzlei-128.mp3
 SUNRADIO - BEST INTERNATIONAL MUSIC | https://stream.sunradio.ch/live

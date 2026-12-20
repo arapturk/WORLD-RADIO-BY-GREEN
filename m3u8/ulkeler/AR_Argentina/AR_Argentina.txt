@@ -21,6 +21,7 @@ RADIO LA POPU SAN JUAN | https://stream.arcast.tv:8443/popusanjuan/popusanjuan.s
 RADIO LED (LED.FM) | https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8
 RADIO MEGA | https://mega.stweb.tv/mega983/live/playlist.m3u8
 RADIO MITRE JUJUY 106.3 FM | https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8
+RADIO O BARILOCHE - FM 102.5 | https://s9.stweb.tv/Radioo/live/playlist.m3u8
 RADIO PANORAMA | https://stream.arcast.com.ar/radio/sgodelestero.stream/playlist.m3u8
 RADIO PERFIL | https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/perfil/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
 RADIO PERFIL 1190 AM | https://jireh-1-hls-audio-ar-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/perfil/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
@@ -32,4 +33,3 @@ SOL PLAY 91.5 FM | https://stream.arcast.tv:8443/fmsol/fmsol.stream/playlist.m3u
 STUDIO 92 | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/live.m3u8
 URBANA PLAY 104.3 (10-2026) | https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8
 VALE 97.1 | http://vale.stweb.tv:1935/vale/live/playlist.m3u8
-WOX RADIO ROSARIO 88.3 FM | https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8

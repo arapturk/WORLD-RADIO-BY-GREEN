@@ -16,7 +16,6 @@ CMR - CORREIO DA MANHÃ RÁDIO | https://emdireto.cmradio.pt/audio2/output-strea
 RDP AFRICA (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
 RDP INTERNACIONAL (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8?DVR
 RTP MUNDO | https://streaming-live.rtp.pt/liveradio/rdpint80a/chunklist_DVR.m3u
-RÁDIO ANTENA 1 | https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8
 RÁDIO COMERCIAL | https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
 RÁDIO LUSITÂNIA | https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
 RÁDIO ZIG ZAG | https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8

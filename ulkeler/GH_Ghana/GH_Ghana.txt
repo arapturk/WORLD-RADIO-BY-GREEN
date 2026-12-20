@@ -15,7 +15,7 @@ AHENFIE FM 106.1MHZ | https://radio.localstreamgh.com/listen/ahenfie_radio_/radi
 AHOTOR FM | https://node-07.zeno.fm/bbpfy9pk21zuv?rj-ttl=5&rj-tok=AAABdtJi4QkAQOQEu89yxCY6mw
 AKC RADIO | https://stream.zeno.fm/u7bgm17fh6quv
 AKOMA FM | https://akomafm-atunwadigital.streamguys1.com/akomafm
-AKOMAPA FM | https://stream.streamgenial.stream/cxxs2usduv8uv
+AKOMAPA FM | http://mounthoreb1.primcast.com:8210/;
 ALLOS FM | https://stream.radiovexa.com/allos-fm.mp3
 ANGEL FM | https://atunwadigital.streamguys1.com/angelfm
 ANIDASO 101.5 FM | https://stream.zeno.fm/teccg9h3rs8uv
@@ -107,6 +107,7 @@ ONIOO RADIO | https://node-33.zeno.fm/d079m8zuhnruv?rj-ttl=5&rj-tok=AAABdyi4XhAA
 ONUA FM | https://onuafm-atunwadigital.streamguys1.com/onuafm
 OPEMSUO FM | https://opemsuofm-atunwadigital.streamguys1.com/opemsuofm
 OROKO RADIO | https://oroko-radio.radiocult.fm/stream
+OSIKANI 99.7 FM | https://stream.lensnetworks.com/proxy/osikani?mp=%2Fosikanifm
 OSOMAFO FM | https://stream.zeno.fm/uzac6ucm4qruv
 OTEC FM | https://stream.zeno.fm/e9epazpy1xmtv
 OYEREPA 100.7 FM | https://oyerepa-atunwadigital.streamguys1.com/oyerepa
@@ -141,7 +142,6 @@ SIKKA FM | https://sikkafm-atunwadigital.streamguys1.com/sikkafm
 SKYY POWER FM | https://node-13.zeno.fm/8ct99fxeq8quv?rj-ttl=5&rj-tok=AAABdteLwYoAcoGfvNmnU_W30w
 SNAP RADIO | https://stream.zeno.fm/rhtnhcdgs18uv
 SOLID FM | https://stream.zeno.fm/8dayw665khruv
-SOMPA 93.1FM KUMASI | https://stream.zeno.fm/erjhljewkybuv
 SOMPA 93.1FM KUMASI | https://sunny-radio-server.cloud-ip.cc/radio/sunnyradio?t=1782488511159
 SOMPA 101.1FM TARKWA | https://stream.zeno.fm/ey5mddtbdfeuv
 SOMPA 106.5FM ACCRA | https://stream-281.zeno.fm/55sg1lh4pqquv

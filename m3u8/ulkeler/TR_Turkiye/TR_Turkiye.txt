@@ -7,11 +7,10 @@ A SPOR | https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
 AKRA FM | https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
 ARABESKLAND | https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8
 BABYLAND TURKEY | https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
-BEST HİT | https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8
+BEST HIT | https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8
 BEST KINA | https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
 BEST OF NUMBER 1 | https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
 BEST RAP | https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
-BLOOMBERGHTRADYO | https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8
 CANLİRADYO.TR - CANLI RADYO & MAÇ DİNLE | https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
 CANTÜRK RADYO | https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8?listeningSessionID=669e367246737fe5_6249184_Zq120UIn__0000001w2Bs&downloadSessionID=0
 CLASSICLAND TURKEY | https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8
@@ -38,13 +37,12 @@ GREEKLAND | https://moondigitaledge.radyotvonline.net/greekland/playlist.m3u8
 HEDEF RADYO | https://ssldyg.radyotvonline.com/live/hedefradyo.stream/playlist.m3u8
 HOME KLASİK TURKEY | https://ssl4.radyotvonline.com/radyohome/klasikhome.stream_aac/playlist.m3u8
 HOUSELAND TURKEY | https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
-İSTANBUL FM | https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
+İSTANBUL FM | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 İSTANBUL FM AKUSTİK | https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8
 İSTANBUL FM ALATURKA | https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8
 İSTANBUL FM FANTEZİ | https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8
 İSTANBUL FM NOSTALJİ | https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/chunks.m3u8
 İSTANBUL FM SLOW | https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8
-İSTANBULFM | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 JAZZLAND | https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
 KRAL POP ALTERNATİF 2 | https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
 LİDER FM - 87.5 ALEMİN LİDERİ | https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8

@@ -20,6 +20,7 @@ GSRN-FAITHFUL (GOSPEL) | https://ams-pioneer02.dedicateware.com:1435/stream
 GSRN-JAZZ | https://ams-pioneer02.dedicateware.com:1285/stream
 GSRN-POPULAR | https://ams-pioneer02.dedicateware.com:1445/stream
 HIT FM LATINOAMERICA | https://laradiossl.online:10429/
+HOLA PANAMA | https://www.streaming507.net:8124/stream
 HOSANNA CAPITAL | https://radios.host-pa.com:8044/stream
 HOSANNA CARISMATICA | https://radios.host-pa.com:8002/stream.mp3
 LA BUENA RADIO PANAMA | https://stream.zeno.fm/qtmws4x8qmzuv

@@ -5,11 +5,13 @@ APACİK RADYO | http://stream.34bit.net/ar.aac
 BESTEFM | https://stream.zeno.fm/tnvnovtgozstv
 BİZİM FM ŞİLE | https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066
 DAMARIN MERKEZİ FM | http://canli.arabeskinmerkezi.com:9180/stream
+DAMARTURK FM | https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881
 DİNAMO.FM CAFFE | http://channels.dinamo.fm/caffe-mp3
 DİNAMO.FM DEEP | http://channels.dinamo.fm/deep-mp3
 DİNAMO.FM DİSCOTHEQUE | http://channels.dinamo.fm/discotheque-mp3
 DİNAMO.FM LOCODYNO | http://channels.dinamo.fm/locodyno-mp3
 DİNAMO.FM SLEEP | http://channels.dinamo.fm/sleep-mp3
+DİNAMO.FM SMOG | http://channels.dinamo.fm/smog-mp3
 DURAK TURK RADYO TV | https://live.sinirsizhost.com.tr:8046/
 ENDERUN FM | http://yayin2.canliyayin.org:7052/;*.mp3
 FIND A CUTİE <3 | https://stream.zeno.fm/lyl2uv7fcvovv
@@ -30,9 +32,7 @@ RADYO DEDE BİLİŞİM TEST YAYINI | https://live.sinirsizhost.com.tr/8080/strea
 RADYO ESENLER | https://yayin2.canliyayin.org:10978/;
 RADYO FITRAT | http://radyofitrat.radyotvonline.net/
 RADYO GÖNÜL MISRALARI | https://radyo.gonulmisralari.com/listen/canli/radio.mp3
-RADYO GÜL | http://yayin2.canliyayin.org:8866/;*.mp3
 RADYO İLAHİ | https://anadolu.liderhost.com.tr:10994/;
-RADYO SİNERJİ | https://radio.guventechnology.com/9994/stream
 RADYO SPUTNİK | https://icecast-rian.cdnvideo.ru/voicestm
 RADYO YAKAZA | https://a10.asurahosting.com:8180/radio.mp3
 REPLAY NEWS - TÜRKÇE HER 5 DAKİKADA HABER RADYOSU | https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3

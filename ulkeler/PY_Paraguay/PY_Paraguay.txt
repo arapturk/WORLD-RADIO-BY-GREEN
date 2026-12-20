@@ -5,7 +5,7 @@
 ABC CARDINAL 730AM | http://sc.abc.com.py:8000/stream
 ADULT CONTEMPORARY MUSIC RELAXING | https://stream.zeno.fm/7evvcp3u0p8uv
 AMABMAY FM 100.5 | http://cp9.serverse.com:7221/amambayfm
-AMAMBAY FM | https://cp9.serverse.com/proxy/fmamambay?mp=%2Fstream
+AMAMBAY FM | http://cp9.serverse.com:7221/stream
 AMAZING 90S MUSIC | https://stream.zeno.fm/ytvegfm048quv
 CARDINAL ROMANCE 98.5 FM | https://ny1.radio.primcast.com/8350/stream
 CUMBIA GRUPERAS EXITOS INMORTALES RADIO | https://stream.zeno.fm/thzq84ehbpquv
@@ -32,6 +32,7 @@ MONTE HOREB FM | https://streamsoymedios.com/8042/stream
 MONUMENTAL 1080 AM | http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b
 MUSICA DE BAD BUNNY RADIO | https://stream.zeno.fm/rebfuhvwcuhvv
 MUSICA PARA TOMAR Y RECORDAR ENTRE CUMBIA Y VALLENATOS RADIO | https://stream.zeno.fm/ew91g7eb2hhvv
+NETRADIO | https://a5.asurahosting.com:7270/radio.mp3
 OASIS FM | https://stream.hostipar.com/proxy/oasis/stream
 OH RADIO - ORLANDOHUGO | https://v.orlandohugo.com/8174/stream
 PARAGUAY KAPE | https://stream.zeno.fm/x1bcd137y5quv

@@ -9,7 +9,6 @@ ELDORADIO | http://81.92.238.33/
 ELDORADIO - ALTERNATIVE CHANNEL | http://sc.bce.lu/eldoalt
 ELDORADIO - CHILL CHANNEL | http://sc.bce.lu/eldochill
 FCE CONTINUO | https://listen.radioking.com/radio/551009/stream/610262
-FCE-CONTINUO WEBRADIO | https://www.radioking.com/play/fce-continuo
 FREE RADIO LUXEMBOURG | https://listen.radioking.com/radio/66160/stream/137599
 FREE RADIO LUXEMBOURG FRL | https://www.radioking.com/play/rfm-luxembourg/137599
 GENERATION DANCE RADIO | http://generationdance.lu/radio/8030/hd
@@ -35,7 +34,7 @@ RADIO PULS LUXEMBOURG | https://uk1.listen2myradio.com:2199/listen.php?port=8312
 RADIO RADIJACIJA | https://a12.asurahosting.com/listen/radio_radijacija/radio.mp3
 RADIOPULS | https://cmr-hosting.com/8312/stream
 REDDROCKRADIO | https://stream.laut.fm/reddrock
-RTL DIE BESTEN HITS ALLER ZEITEN | http://stream.rtlradio.de/rtl-de-beste-hits/mp3-192
+RTL DIE BESTEN HITS ALLER ZEITEN | http://stream.rtlradio.de/rtl-de-beste-hits/aac-64
 RTL GOLD | https://shoutcast.rtl.lu/rtlgold
 RTL RADIO LETZEBUERG | http://sc-rtllive.newmedia.lu/
 RTL SCHLAGERLIEBE | http://stream.rtlradio.de/schlagerliebe/mp3-192/

@@ -21,6 +21,7 @@ NATIVA FM 95.3 SÃO PAULO | https://playerservices.streamtheworld.com/api/livest
 NRG RÁDIO ENERGIA | https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8
 NUEVO TIEMPO | https://streamradio.novotempo.com/CDN-RADIO-ES/smil:radionuevotiempo.smil/playlist.m3u8
 PNS NOVO SOM | https://ec5.yesstreaming.net:1370/hls/stream_8_aac.m3u8
+PROVÍNCIA FM | https://stmv1.srvsite.com/provinciafm/provinciafm/playlist.m3u8
 RADIO BOA VISTA 96.5 PARACATU, MG | http://wz3.dnip.com.br/sc_boavi/sc_boavi.stream/playlist.m3u8
 RADIO CIDADE JF | http://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8
 RADIO FEMA FM | https://0pzsvasns6.zoeweb.tv/z497-live/stream/playlist.m3u8

@@ -18,7 +18,7 @@ ALVOR FM | http://centova.radio.com.pt:8469/;
 ANTENA 1 - MAIN | https://radiocast.rtp.pt/antena180a.mp3
 ANTENA 1 FADO | http://radiocast.rtp.pt/antena1fado80a.mp3
 ANTENA 2 - MAIN | https://radiocast.rtp.pt/antena280a.mp3
-ANTENA LIVRE | http://centova.radio.com.pt:9456/;
+ANTENA LIVRE | http://centova.radio.com.pt:8571/;
 ANTENA LIVRE DE GOUVEIA | https://centova.radio.com.pt/proxy/456?mp=/stream
 ANTENA MINHO | https://centova.radio.com.pt/proxy/464?mp=/stream
 ANTENNA 2 OPERA | http://radiocast.rtp.pt/antena2opera80a.mp3
@@ -105,7 +105,7 @@ PAIVENSE FM 99.5 | https://paivense.no-ip.info:8080/;stream/1
 PALAVRA ANTIGA KIDS | https://radio.palavraantiga.org/listen/kids/radio.mp3
 PORTUGAL STAR | http://185.118.112.12:8028/live
 PORTUGAL.E.UMA.PAIXÃO | https://listen.radioking.com/radio/158983/stream/199828
-PORÃO DA NAU 2 | http://uk20freenew.listen2myradio.com:5382/
+PORÃO DA NAU 2 | http://uk20freenew.listen2myradio.com:5382/;
 PORÃO DA NAU RADIO | https://stream.zeno.fm/rwmao7mxxt8vv
 POSTO EMISSOR DO FUNCHAL | https://centova.radio.com.pt/proxy/426?mp=/stream.mp3
 POSTO EMISSOR DO FUNCHAL (CANAL 1 - OM) | http://centova.radio.com.pt:9422/
@@ -131,6 +131,7 @@ RADIO CLUBE DE GRANDOLA - RCG | https://centova.radios.com.pt/proxy/474?mp=%2Fst
 RADIO COMERCIAL PORTUGAL | https://stream-icy.bauermedia.pt/rctuga.aac
 RADIO COMERCIAL ROCK | https://stream-icy.bauermedia.pt/rcrock.aac
 RADIO COMMERCIAL | https://stream-icy.bauermedia.pt/comercial.mp3
+RADIO CONDESTAVEL | https://centova.radio.com.pt/proxy/427?mp=%2Fstream
 RADIO DESPERTAR | https://stream.zeno.fm/fx5n4m0xkwzuv
 RADIO ECHO PORTUGAL | https://stream.zeno.fm/s9bwyczq6tzuv
 RADIO ENTERMEDIA | http://radio.radioentermedia.com/listen/entermedia/radio.mp3
@@ -246,7 +247,6 @@ RÁDIO AMOR PORTUGAL | https://stream.radioamorportugal.com:8443/rap.mp3
 RÁDIO AMÁLIA | http://centova.radio.com.pt:9496/;
 RÁDIO ANJO RADICAL | https://sonic.servsonic.com/8002/stream
 RÁDIO ANSIÃES | http://centova.radio.com.pt:8419/;
-RÁDIO ANTENA LIVRE | http://centova.radio.com.pt:8571/;
 RÁDIO ANTENA NOVE | http://centova.radio.com.pt:8565/stream/1/
 RÁDIO ATALAIA | https://mpc.my-control-panel.eu/stream/radioatalaia
 RÁDIO ATLÂNTIDA | https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3
@@ -290,7 +290,6 @@ RÁDIO COMERCIAL KIDS | https://stream-icy.bauermedia.pt/rckids.aac
 RÁDIO COMERCIAL NATAL | https://stream-icy.bauermedia.pt/rcxmas.aac
 RÁDIO COMERCIAL ONE HIT WONDERS | https://stream-icy.rayo.pt/rchit.aac
 RÁDIO COMERCIAL SANTOS POPULARES | https://stream-icy.rayo.pt/rcsantos.aac
-RÁDIO CONDESTÁVEL | http://centova.radio.com.pt:8427/;
 RÁDIO CORVAL ALENTEJO | https://centova.radio.com.pt/proxy/184?mp=%2Fstream
 RÁDIO COVA DA BEIRA | https://centova.radio.com.pt/proxy/467?mp=%2Fstream
 RÁDIO CÁVADO 102.4 | https://stream.azfm.com/radiocavado

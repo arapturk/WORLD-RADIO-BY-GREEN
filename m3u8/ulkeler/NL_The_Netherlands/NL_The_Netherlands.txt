@@ -2,6 +2,5 @@ CARIBBEAN FM | https://nlpo.stream.vip/saltocar/mp3-192/nlpo/play.m3u8
 FAMERADIO | https://audio.mixcloud.stream/secure/hls/b/d/e/f/1397-93d8-4b69-8f46-5ec493b84ff8.m4a/index.m3u8
 FLEVOZIEKENOMROEP (HLS AUDIO) | https://video.fzo.nu/live.m3u8
 OMROEP HORST AAN DE MAAS | https://ms7.mx-cd.net/dradio-02/157-660305/Omroep_Horst_aan_de_Maas.smil/chunklist_w2133271582_b131072_ao_slNLD.m3u8
-RARA RADIO | https://58c04fb1d143f.streamlock.net/rararadio/rararadio/chunklist_w697961126.m3u8
 TWEEDE KAMER | https://livestreaming.b67v2.tweedekamer.nl/live/plenairezaal/audio/prog_index.m3u8
 XD RADIO | http://streams.xdradio.nl/stream/xdradio

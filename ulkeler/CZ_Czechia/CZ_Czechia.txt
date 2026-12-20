@@ -36,7 +36,6 @@ EVROPA2 YOURADIO FLASHBACKY | https://ice.actve.net/web-e2-flashback
 EVROPA 2 - AAC | https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac
 EVROPA 2 - ACTVE | https://ice.actve.net/fm-evropa2-128
 EVROPA 2 - MP3 | https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3
-EXPRESRADIO | http://icecast5.play.cz:8000/expres128mp3
 EXPRESS FM | http://icecast8.play.cz/expres128mp3
 FAJN FRESH | http://ice.abradio.cz/fajnfresh128.mp3
 FAJN ROCK MUSIC | http://icecast2.play.cz/fajnrock192.mp3
@@ -96,7 +95,6 @@ LUC RADIO | https://cast1.torontocast.com:3800/stream
 MAX RÁDIO | https://live.topradio.cz:8443/max128
 METAL HEART | https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 METALOMÁNIE | http://ice.abradio.cz/metalomanie128.mp3
-MUSIC DREAMER | https://icecast9.play.cz/music-dreamer.mp3
 NETRO LIFE RADIO 100,8 FM | https://icecast9.play.cz/netro-life-radio.mp3
 NO NAME | https://audio.cloudrad.io/97e05041/live
 NONSTOPRADIO CZ | http://stream.nonstopradio.cz:8080/
@@ -126,7 +124,7 @@ RADIO CESKY JUKEBOX | http://sc.ipip.cz:8046/
 RADIO CHILLOUT | https://ice4.abradio.cz/chillout128.mp3
 RADIO CITY FM | http://ice.abradio.cz/cityfm128.mp3
 RADIO DECHOVKA | http://37.46.208.57:8000/stream-128.mp3
-RADIO EXPRES | https://icecast5.play.cz/expres128mp3
+RADIO EXPRES | http://icecast5.play.cz:8000/expres128mp3
 RADIO FOLK | http://ice2.abradio.cz/folk64a.aac
 RADIO FONLORD | https://a5.asurahosting.com:6530/radio.mp3
 RADIO HUMOR | http://mp3stream4.abradio.cz:8000/humor128.mp3
@@ -174,7 +172,7 @@ ROCK RÁDIO – CZ ROCK | https://ice2.radia.cz/rockzabava128.aac
 ROCKOVÁ ZÁBAVA | http://ice.abradio.cz/rockzabava128.mp3
 ROCKZONE | https://icecast5.play.cz/rockzone.mp3
 ROMA RÁDIO | https://ice5.radia.cz/romaradio128.mp3
-RÁDIO 1 | https://stream.rcs.revma.com/stk8hrvb938uv
+RÁDIO 1 | http://icecast2.play.cz/radio1-192.mp3
 RÁDIO 7 | http://icecast8.play.cz/radio7-32aac
 RÁDIO 7 32KB | http://icecast1.play.cz:8000/radio7cz32.mp3
 RÁDIO BEAT (128 AAC) | https://icecast2.play.cz/beat128aac
@@ -197,7 +195,6 @@ RÁDIO IN | https://ice5.abradio.cz/inradio128.mp3
 RÁDIO JIH | http://icecast6.play.cz/jih128.mp3
 RÁDIO JIHLAVA | https://icecast3.play.cz/radiojihlava128.mp3
 RÁDIO KOLEDA | https://ice3.radia.cz/koleda_64.aac
-RÁDIO MOST | https://live.topradio.cz:8443/radiomost128
 RÁDIO NEKONEČNÝ ŠUM | https://evcast.mediacp.eu:1925/stream
 RÁDIO NOSTALGIE | https://icecast3.play.cz/radio-nostalgie128.mp3
 RÁDIO ORLICKO | https://mediaservice.radioorlicko.cz/stream192.mp3
@@ -250,6 +247,6 @@ ZUN RADIO | https://stream.wehouseradio.com/stream/1/
 ČRO RADIOŽURNÁL SPORT ADHOC STREAM 2 | https://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
 ČRO SEVER | https://rozhlas.stream/sever_high.aac
 ČRO VLTAVA | http://icecast5.play.cz/cro3-128.mp3
-ČRO WAVE | https://rozhlas.stream/wave_mp3_128.mp3
+ČRO WAVE | https://rozhlas.stream/wave_mp3_256.mp3
 ŠLÁGR RÁDIO | https://stream.slagr-radio.cz/mp3
 КРЫМ РЕАЛИИ (RUS, UKR) (OFFICIAL STREAM) | https://stream.radiojar.com/wm9sntcpn3quv

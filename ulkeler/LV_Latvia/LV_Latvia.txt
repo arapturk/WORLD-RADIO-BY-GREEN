@@ -88,11 +88,10 @@ RADIO SKONTO PLUS | https://stream.radioskontoplus.lv:8443/st128
 RADIO SWH GOLD | http://80.232.162.149:8000/gold96mp3
 RADIO SWH LV | https://live.radioswh.lv:8443/swh_lv
 RADIO SWH ROCK | http://80.232.162.149:8000/rock96mp3
-RADIO SWH SPIN | https://live.radioswh.lv:8443/spinmp3
+RADIO SWH SPIN | http://80.232.162.149:8000/spin96mp3
 RADIO SWH+ | http://80.232.162.149:8000/swh96mp3
 RADIO TALSI .:: ELECTRONIC ::. | http://kuums.lv:6555/;
 RADIO TALSI .:: FUTURE ::. | http://kuums.lv:7555/;
-RADIO TALSI .:: LOUNGE ::. | http://kuums.lv:5555/;
 RADIO TALSI .:: MISC ::. | http://radio.kuums.lv:4555/;
 RADIO TEV | http://stream.radiotev.lv:8002/radiov
 RADIO TEV DANCE | https://streams.radiotev.lv:8443/dance
@@ -112,7 +111,6 @@ SKONTONS | https://streams.radioskonto.lv:8443/skonto-juniors
 STARFM | https://live.advailo.com/audio/mp3/icecast.audio
 SUPERHITS | https://stream.ehrhiti.lv:8000/Stream_21.aac
 TALSI LOUNGE | http://radio.kuums.lv:5555/;
-TALSI LOUNGE RADIO | http://radio.kuums.lv:5555/;stream.mp3
 TALSI REMIX | http://radio.kuums.lv:5555/
 TOP RADIO | https://topradio.live.advailo.com/topradio/mp3/icecast.audio
 TĪRKULTŪRA | https://s3.radio.co/s216811754/listen

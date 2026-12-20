@@ -29,7 +29,7 @@ BIO-BIO OSORNO | https://redirector.dps.live/biobioosorno/aac/icecast.audio
 BIOBIO CHILE | https://unlimited3-cl.dps.live/biobiosantiago/aac/icecast.audio
 BIOBIO VALDIVIA | https://unlimited3-cl.dps.live/biobiovaldivia/aac/icecast.audio
 BLASTER RADIO | https://stream2.mcvhost.com/blaster/
-BLUERADIO | https://stream-175.zeno.fm/udk5orfzet5vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZGs1b3JmemV0NXZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkFreVNWMThWUlBxbTN4enVOamZpemciLCJpYXQiOjE3MzQyNDIzNzYsImV4cCI6MTczNDI0MjQzNn0.23h_xxF5T74k5SnoUzP_iRfuisaRoMmmmXy_VpKZv3o
+BLUERADIO | https://stream.zeno.fm/udk5orfzet5vv
 BLUFM | https://sonic.nnw.cl:7009/;
 BONITA | https://sonicpanel.chileservidores.cl/8032/stream
 BÍO-BÍO CONCEPCIÓN 98.1 | https://unlimited3-cl.dps.live/biobioconcepcion/aac/icecast.audio
@@ -51,7 +51,6 @@ CHICOS DE RADIO | https://sonic-cl.arkeo.cl/8034/stream
 CHILE DISCOTHEQUE | https://stream.zeno.fm/m9ky5y1t0nhvv
 CHILENSIS | https://sonic.mallocohosting.cl/8004/stream
 CHILLOUT FM | https://listen2.myradio24.com/8795?f8f9356c
-CINECÓN RADIO | https://audio5.tustreaming.cl/7540/stream
 CLANONE | https://app.sonicpanelradio.com/8442/stream
 CLG RADIO 93.5 FM | https://sonic.portalfoxmix.club/8012/streamstream
 CLUB DANCE CHILE | https://audio.bitsur.cl/8002/stream
@@ -166,7 +165,6 @@ LA RETRO 80S CHILE | https://s2.radio.co:80/s9ecef4f68/listen
 LA SABROSITA | https://audio.streaminghd.cl:9234/;
 LA VENTANA DE LOS RECUERDOS | https://centova.arkeo.cl/proxy/patricioaliste?mp=%2Flaventana_live
 LA ZARZAMORA | https://radio.latina.red/lazarzamora.mp3
-LAFKEN MAWIDA | https://radio.latina.red/lafkenmawida.mp3
 LARETRO | http://s2.radio.co/s9ecef4f68/listen
 LIBELULACHILE ONLINE | https://radio.libelulachile.cl/listen/online/radio.mp3
 LIBELULACHILE REC | https://radio.libelulachile.cl/listen/rec/radio.mp3
@@ -303,6 +301,7 @@ RADIO CATALINA 106.3 FM | https://streaming.comunicacioneschile.net/9398/stream
 RADIO CENTRAL CLASISTA DE TRABAJADORES | http://stream.zeno.fm/m5fw6rwx2tzuv
 RADIO CENTRO CRISTIANO | https://vivo.miradio.in:7008/
 RADIO CHILENA DEL MAULE | https://archi-us.digitalproserver.com/chilena_maule.aac
+RADIO CHOCOLATE FM | https://video.mediawebchile.com:8170/stream
 RADIO CHRISTIANIA | https://sonic.portalfoxmix.cl/8018/stream
 RADIO CLARISIMA CHILE | https://stm6.voxhd.com.br:11618/
 RADIO CLUB 80 | https://stream.radioclub80.cl:8002/clasicos80.mp3
@@ -508,6 +507,7 @@ RADIO PRESIDENTE IBANEZ | https://ibanez.servercl.com:8000/ibanez
 RADIO PRIMAVERA | https://sonic.streamingchilenos.com/8240/stream
 RADIO PUANGUE | https://sonic.mallocohosting.cl:8036/stream
 RADIO PUNTO 7 OSORNO | https://redirector.dps.live/p7osorno/aac/icecast.audio
+RADIO PUNTO 7 PUERTO MONTT | https://redirector.dps.live/p7puertomontt/aac/icecast.audio
 RADIO PUNTO 7 VALDIVIA | https://redirector.dps.live/p7valdivia/aac/icecast.audio
 RADIO PUNTO SIETE OSORNO CHILE | https://redirector.dps.live/p7osorno/mp3/icecast.audio
 RADIO PUNTO STEREO CHILE | https://stream.zeno.fm/ptmc6qm3kuhvv
@@ -537,10 +537,10 @@ RADIO SALUD | https://sonic.portalfoxmix.cl/9902/stream
 RADIO SAN ANDRÉS | https://sp1.streamingssl.com/8032/stream
 RADIO SAN FRANCISCO FM | https://cast235.indax.cl/8004/stream
 RADIO SAN GABRIEL FM | https://archi-us.digitalproserver.com/san-gabriel-fm.aac
+RADIO SANFURGO | https://sonic.portalfoxmix.club/8146/stream
 RADIO SANTA MARÍA | https://archi-us.digitalproserver.com/santa-maria-am.aac
 RADIO SEMBRADOR | https://sonic.portalfoxmix.cl/9884/stream
 RADIO SERENA | https://cp.streamchileno.cl/radio/8210/radio.mp3
-RADIO SIERRA GORDA | https://sonic.portalfoxmix.club/8216/stream
 RADIO SOL FM 97.7 | http://us9.maindigitalstream.com:7389/stream/;
 RADIO SOLO PARA TI | https://stream.zeno.fm/cfuz60ydyxhvv
 RADIO SUNSET | https://cast1.asurahosting.com/proxy/happypeo/stream
@@ -591,6 +591,7 @@ RADIOBACANPRO | https://sonicpanel.zonaradio.net/8202/stream
 RADIOFAVORITARANCHERA | https://stream.zeno.fm/pdlp0sxtdjkvv
 RADIOMDV | https://audio3.tustreaming.cl/7080/stream
 RADIOMIX | https://video.mediawebchile.com:2000/stream/radiomixsc/stream
+RADIORARA | https://sonicpanel.chileservidores.cl/8004/stream
 RADIOROINS | https://stream.zeno.fm/dd3rxeuxznhvv
 RAUDAL FM97.1 | https://audio.streaminghd.cl:9164/;
 RAX-DIO | https://stream.zeno.fm/wnx0bsw541zuv
@@ -636,7 +637,6 @@ SUNRISE DANCE | https://sonic-cl.arkeo.cl/8054/stream
 SUNRISE LOUNGE | https://sonic-cl.arkeo.cl/8098/stream
 SUPER45.FM | https://app.super45.fm/stream/live
 SUPERSONIC RADIO | https://radio.tvstream.cl/8042/stream
-SUPERSTEREO NETWORK | https://icecast.centaury.cl:7610/SSDEMO
 SUR FM FRESIA | https://stream.zeno.fm/t4ntmkfrp7zuv
 SÚBELA | https://radio.subela.cl/listen/subela/radio.mp3
 TRIBUTO VALENTINA | https://radio.tvstream.cl/8060/stream

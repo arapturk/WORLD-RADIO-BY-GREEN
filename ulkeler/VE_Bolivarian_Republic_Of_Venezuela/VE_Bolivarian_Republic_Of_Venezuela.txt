@@ -129,6 +129,7 @@ FIESTA LATINA 106.1 FM | https://stream.zeno.fm/e2kzfpr34d0uv
 FIESTA VALLENATA | https://stream.zeno.fm/qlznh4yhpvytv
 FM CENTER MARACAIBO | https://stream.zeno.fm/vwa8gjdoz6wvv
 FM MUNDIAL 104.1 | https://onlineradiobox.com/json/ve/lafmmundial/play?platform=web
+FRECUENCIA FEELING 97.1 FM | https://server6.globalhostla.com:9332/stream
 FRECUENCIALATINA | https://stream.zeno.fm/0wysz3m9am1vv
 FREE COVER | https://stream.zeno.fm/hoprw0kyrzdvv
 FRENESI FM | https://server6.globalhostla.com:8018/stream
@@ -342,6 +343,7 @@ RADIO SATELITE | https://laradiossl.online:10471/stream
 RADIO SHOW | https://server6.globalhostla.com:9478/stream
 RADIO SOL 89.1 | https://stream-67.zeno.fm/r2errtf2uk8uv
 RADIO SOL 89.1 MATURIN | https://stream-67.zeno.fm/r2errtf2uk8uv?%20zs=7GPKP3MTQtWE9TZYVk5Khg
+RADIO STEREO HYMM | https://cloudstream2036.conectarhosting.com/8038/stream
 RADIO TRIUNFADORA | https://stream.zeno.fm/kpxzzmqnqd0uv
 RADIO TROPICAL 990 AM | https://stream.zeno.fm/ykvgcdko19btv
 RADIO URBANA 102.9 FM | https://stream.zeno.fm/myt2nk5qwxhvv

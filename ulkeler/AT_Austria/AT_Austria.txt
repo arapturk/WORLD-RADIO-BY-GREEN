@@ -64,8 +64,7 @@ ARABELLA TIAMO | https://frontend.streams.arabella.at/arabella-tiamo/stream/mp3?
 ARBÖ VERKEHRSRADIO | http://live.datamatix.at:8022/
 ATNNENE SSTEREWICH | https://frontend.streamonkey.net/antoesterreich-live
 AUSTRIA FIRST – ÖSTERREICHS PATRIOTENRADIO | https://n01a-eu.rcs.revma.com/3zudpqfxh0cwv?rj-ttl=5&rj-tok=AAABm8uuzlsAWVPrc0mLiKWX-Q
-AUSTRIAKULT-RADIO | http://austria-kultradio.stream.laut.fm/austria-kultradio
-AUSTRIAKULTRADIO | https://stream.laut.fm/austria-kultradio
+AUSTRIAKULTRADIO | http://austria-kultradio.stream.laut.fm/austria-kultradio
 AUSTRIAN ROCK RADIO | http://live.antenne.at/arr
 BILLHALEYANDFRIENDS | https://billhaleyandfriends.stream.laut.fm/billhaleyandfriends
 BLEAKRADIO | https://stream.laut.fm/bleakradio
@@ -87,7 +86,6 @@ CLASSICAL RELAXATION RADIO ART | http://air.radioart.online/hClassical_relaxatio
 CLUB F | https://club-f.stream.laut.fm/club-f
 CRUNCHY | https://stream.laut.fm/crunchy
 DARKSYNTH RADIO | http://stream.laut.fm/darksynthradio
-DARKSYNTHRADIO | https://stream.laut.fm/darksynthradio
 DAS WUNDERVOLLE FREMDE | https://listen.radioking.com/radio/712037/stream/777617
 DBFM RADIO | https://stream.dbfmradio.org:8030/stream
 DIKS ДИКС | http://strm112.1.fm/acpl_mobile_mp3
@@ -159,7 +157,7 @@ LIFE RADIO 80ER | https://stream.liferadio.at/80er/mp3-192/stream.liferadio.at/
 LIFE RADIO 90ER | http://stream3.liferadio.at/;
 LIFE RADIO CHILL OUT | https://stream8.liferadio.at/
 LIFE RADIO CHILL OUT HITS | https://stream.liferadio.at/chillout/mp3-192/stream.liferadio.at/
-LIFE RADIO CLASSICROCK | https://stream11.liferadio.at/
+LIFE RADIO CLASSICROCK | https://stream.liferadio.at/clrock/mp3-192/stream.liferadio.at/
 LIFE RADIO GREATEST HITS | https://stream.liferadio.at/greatest-hits/mp3-192/stream.liferadio.at/
 LIFE RADIO OBERÖSTERREICH | https://stream1.liferadio.at/
 LIFE RADIO SOMMERSONGS | https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at/
@@ -392,4 +390,3 @@ YU RADIO | https://stream.radiotechnikum.at:80/YURADIO
 Ö1 / ORF | http://orf-live.ors-shoutcast.at/oe1-q1a
 Ö1 / ORF / HQ | http://orf-live.ors-shoutcast.at/oe1-q2a
 ÖSTERREICH RADIO | https://oesterreichradio.stream.laut.fm/oesterreichradio
-ÖSTERREICHRADIO | https://laut.fm/oesterreichradio

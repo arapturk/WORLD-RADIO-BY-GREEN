@@ -16,8 +16,7 @@
 97.0 RADIO CITY | https://cast1.my-control-panel.com/proxy/richar16/stream
 99.5 GLOBAL FM BAHAMAS | http://ice64.securenetsystems.net/GLOBALBS
 102.3 HEART FM | https://stream.zeno.fm/c7wmzug90rhvv
-104.4 KABOOZI FM | http://162.244.80.52:8732/;stream.mp3
-106.1 NXTRADIO | https://stream-154.zeno.fm/lbca7zintcnuv?zs=P9UBEqoSSr69riqZniMYMw
+104.4 KABOOZI FM | http://162.244.80.52:8732/stream.mp3
 107.3 BBC RADIO UGANDA | https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_west_africa
 107.9 PEARL FM | https://dc4.serverse.com/proxy/pearlfm/stream/1/
 AFRIBEATS MIXNET RADIO | https://stream.zeno.fm/duf0fay5kpduv
@@ -108,7 +107,7 @@ MYRADIO | http://myradioug.duckdns.org:8000/radio.mp3
 NAKAWA ONLINE RADIO - KAMPALA (MP3) | http://stream.zeno.fm/6hs5suuvqfhvv
 NBS 89.4 FM | https://khodeyo.radioca.st/stream
 NRG RADIO UGANDA | https://dc4.serverse.com/proxy/nrgugstream/stream
-NXT RADIO | https://stream.zeno.fm/lbca7zintcnuv
+NXT RADIO | https://stream-154.zeno.fm/lbca7zintcnuv?zs=P9UBEqoSSr69riqZniMYMw
 OLD CHRISTMAS HIT CHANNEL | http://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/%20Find%20more%20stations%20in%20app%20:%20https://play.google.com/store/apps/details?id=com.atf.radiogalaxy
 OLDTYMERZ RADIO | https://stream.radio.co/scf650032a/listen
 OPEN GATE FM 103.2 | https://139.162.195.139:8010/radio.mp3?1722393699669
@@ -152,8 +151,7 @@ SPORT FM | http://n0b.radiojar.com/yb7bcbkfewzuv?rj-ttl=5&rj-tok=AAABhE8OfscAWLZ
 STREAMUG RADIO | https://c22.radioboss.fm:8814/stream
 STREET DEEJAYS RADIO - MBARARA (MP3) | http://stream.zeno.fm/nbwdnxz7na0uv
 SURE FM 99.9 | https://surefm.radioca.st/stream
-TALK RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TALK_RADIO_EUROPE.mp3
-TALKRADIO | https://radio.talkradio.co.uk/stream
+TALKRADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TALK_RADIO_EUROPE.mp3
 TALKSPORT | https://radio.talksport.com/stream?aw_0_1st.platform=website&aw_0_1st.playerid=wireless-website&aw_0_req.gdpr=true&aw_0_awz.listenerid=#ADVERTISINGID&_=383957
 TALKSPORT SPANISH | http://live.talksport.com/channel1m-es
 TESHUVAH RADIO | https://stream.zeno.fm/3qpkku63z5quv

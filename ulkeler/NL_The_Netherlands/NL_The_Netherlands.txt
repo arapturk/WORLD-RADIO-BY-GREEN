@@ -3,7 +3,6 @@
 1ZWOLLE RADIO | https://radio.1zwolle.nl/1zwolle
 2FM RETRO | http://server.2fm.nl:8000/retro
 3FM | http://icecast.omroep.nl/3fm-bb-mp3
-4EVER49 | http://mediaserv68.live-streams.nl:8014/stream
 4EVER49RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/4EVER49.mp3
 4EVERRADIO | https://ex52.voordeligstreamen.nl/8036/stream
 40ROCK RADIO | http://40rockstream.live-streams.nl/live
@@ -43,7 +42,7 @@ ABTT | http://server-06.stream-server.nl:8600/
 ACCENTFM | https://stream.accentfm.nl/
 ACHTERHOEKSEPIRATEN.COM | https://proxy1.audiostreamen.nl/achterhoeksepiraten.mp3
 ADM HARDSTYLE | http://kathy.torontocast.com:2450/stream
-AFM ALBLASSERDAM | https://mscp3.live-streams.nl:8042/live
+AFM ALBLASSERDAM | https://mscp3.live-streams.nl:8042/low
 AFTER HOURS – MELODIC HOUSE & DNB | https://r.bgp.rodeo/listen/after_hours/radio.mp3
 AH.FM: ELECTRONIC DANCE MUSIC / TRANCE | https://eu.ah.fm/live
 AIR STATION PLUS | https://airstationplus.nl/woerden.mp3
@@ -65,7 +64,7 @@ AMSTERDAM FUNK CHANNEL | https://live.afc.fm/
 AMSTERDAM FUNK CHANNEL (AFC) | https://stream.afc.fm/
 AMSTERDAM FUNK CHANNEL (AFC) LOW BANDWIDTH | https://stream.afc.fm/index.html?sid=2
 AMSTERDAM MUSIC ELECTRONIC | https://stream.zenolive.com/cfpp8xvs6neuv
-ANZORADIO | https://anzoradio.stream.laut.fm/anzoradio
+ANZORADIO | https://stream.laut.fm/anzoradio
 ARIBA THE PARTY STATION | https://kathy.torontocast.com:1735/stream
 ARROW | https://stream.player.arrow.nl/arrow
 ARROW BLUESBOX RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/ARROWBLUESBOX.mp3
@@ -95,7 +94,6 @@ BINGO FM | https://d18rwjdhpr8dcw.cloudfront.net/icecast/rtvutrecht/bingofm-bb-m
 BLACKWOOD FM | https://server-27.stream-server.nl/stream/Blackwood_FM
 BLACKWWOD FM | http://server-24.stream-server.nl:8326/stream
 BNR BUSINESS BEATS | http://playerservices.streamtheworld.com/api/livestream-redirect/BNR_BUSINESS_BEATS.mp3
-BNR NIEUWS RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/BNR_NIEUWSRADIO_SC
 BNR NIEUWSRADIO | https://stream.bnr.nl/bnr_mp3_128_20
 BNR NIEUWSRADIO - HTTP | http://stream.bnr.nl/bnr_mp3_128_20
 BNR NIUEWSRADIO | https://stream.bnr.nl/bnr_mp3_128_01
@@ -146,12 +144,12 @@ CONCERTZENDER | http://streams.greenhost.nl:8080/live
 CONCERTZENDER - DE GEHOORDE STILTE | http://streams.greenhost.nl:8080/gehoordestilte
 CONCERTZENDER - HARD BOP | http://streams.greenhost.nl:8080/hardbop
 CONCERTZENDER BAROQUE | http://streams.greenhost.nl:8080/barok
-CONCERTZENDER CROSSLINKS | http://streams.greenhost.nl:8080/pop
-CONCERTZENDER DE MUZIKANT | http://streams.greenhost.nl:8080/amateurmuziek
 CONCERTZENDER FILMMUZIEK | http://streams.greenhost.nl:8080/film
 CONCERTZENDER FOLK IT! | http://streams.greenhost.nl:8080/folkit
+CONCERTZENDER GEEN DAG ZONDER BACH | http://streams.greenhost.nl:8080/bach
 CONCERTZENDER GREGORIAANS | http://streams.greenhost.nl:8080/gregoriaans
-CONCERTZENDER JAZZNOTJAZZ | http://streams.greenhost.nl:8080/jazznotjazz
+CONCERTZENDER JAZZ | http://streams.greenhost.nl:8080/jazz
+CONCERTZENDER NOVEMBER MUSIC | http://streams.greenhost.nl:8080/novembermusic
 COOL DANCE RADIO | https://stream.cooldanceradio.com/stream1/stream.mp3
 COUNTRY STATION | https://stream.amghosting.com/listen/countrystation/country.mp3
 CRAZY RACCOON | https://server7.radio-streams.net/proxy/crazyraccoon/stream
@@ -169,7 +167,6 @@ DANCE.FM :: THE BEAT OF AMSTERDAM :: | https://streams.dancefm.net/mp3-hq
 DANCEABLERADIO | http://s14.myradiostream.com:19580/stream
 DANCECLASSIC.EU | https://mediaserv21.live-streams.nl:8011/stream/;type=v2
 DANCEGROOVE RADIO | https://s13.streamingcloud.online/stream/dancegrooveradio
-DANCERADIO AMSTERDAM | http://stream.danceradio.nl:9920/
 DANCEVIBES RADIO | https://everestcast.live-streams.nl:8025/stream
 DAS TOTAL ERLEBNIS | https://radio.dastotalerlebnis.com/listen/main/hifi.aac
 DB962 AMSTERDAM | http://stream.db962.nl:8030/;
@@ -345,7 +342,6 @@ ICE RADIO NETHERLANDS | https://stream.iceradio.nl/iceradio
 IDEAAL FM | https://ms3ic.mx-cd.net/236-2051376/Ideaal_Radio
 IFM THREE -- CYBERNETIC BROADCASTING SYSTEM | https://radio.intergalactic.fm/1
 IJSSELSTREEK RADIO | http://mediaserv38.live-streams.nl:8029/low
-IJSSELSTREEKRADIO | http://mediaserv38.live-streams.nl:8029/radio
 IMPACT RADIO | http://www.kippingmultimediaal.nl:8000/impactweb
 INDIE XL ! | http://server-23.stream-server.nl:8438/;listen.pls_
 INFINITY | https://cp.streampanel.nl/stream/infinity
@@ -390,7 +386,6 @@ JOLENE COUNTRY RADIO | https://22713.live.streamtheworld.com/SERVICE07.mp3
 JOURADIO.FM | https://server-28.stream-server.nl:18982/
 JOUW 90’S RADIO | https://media2.hostin.cc/jouw90sradio.mp3
 JOY RADIO | http://stream.joyradio.nl/joyradio
-JOYRADIO | https://stream.joyradio.nl/joyradio
 JUMBO RADIO | https://streams.automates.media/jumboradio
 JUNGLE RADIO THE ORIGINAL | http://eu8.fastcast4u.com:3296/stream
 JUNGLETRAIN.NET - 24/7 DRUM AND BASS | https://chat.jungletrain.net/streamtest/;stream/1
@@ -469,7 +464,6 @@ MAXX FM | http://i2.streams.ovh:7070/stream
 MBHITRADIO | https://mscp2.live-streams.nl:8022/mbhitradio
 MCBRADIO | https://mscp2.live-streams.nl:8002/live.mp3
 MEER RADIO | https://stream.laut.fm/meer
-MEERRADIO | https://nlpo.stream.vip/radiomer/mp3-192/nlpo/
 MEGASTAD FM | https://stream.laut.fm/freemusickerst
 MELODEATH.AI RADIO STATION | https://a7.asurahosting.com:8050/radio.mp3
 MFM BRABANT | https://nlpo.stream.vip/brabant/mp3-192/nlpo.stream.vip/
@@ -521,7 +515,7 @@ NPO FUNX HIP HOP | http://icecast.omroep.nl/funx-hiphopfb-bb-mp3
 NPO FUNX LATIN | http://icecast.omroep.nl/funx-latinfb-bb-mp3
 NPO FUNX NL | http://icecast.omroep.nl/funx-bb-mp3
 NPO FUNX REGGAE | http://icecast.omroep.nl/funx-reggaefb-bb-mp3
-NPO KLASSIEK | http://icecast.omroep.nl/radio4-eigentijdsfb-mp3
+NPO KLASSIEK | https://icecast.omroep.nl/radio4-bb-mp3
 NPO RADIO 1 | http://icecast.omroep.nl/radio1-bb-mp3
 NPO RADIO 2 | http://icecast.omroep.nl/radio2-bb-mp3
 NPO RADIO 4 | https://icecast.omroep.nl:80/radio4-bb-mp3
@@ -564,7 +558,6 @@ ONVERANTWOORD.COM | https://loa.beheerstream.nl:8008/stream
 OOG RADIO | https://nlpo.stream.vip/oogfm/mp3-192/nlpo/
 OPERATOR RADIO | https://origin.streamnerd.nl/operator/operator/icecast.audio
 OPTIMAAL FM | http://stream-10.pmteurope.com:8002/stream
-ORINOCO RADIO | http://185.87.186.220:8000/orinoco
 OSR920 | https://sonic.magicdragon.nl/8012/stream
 OUDE PIRATEN HITS | https://server-67.stream-server.nl:8910/stream
 PEARL FM 98.1 PHILIPSBURG | http://201.220.14.41:8060/channel6.mp3
@@ -715,7 +708,6 @@ RADIO ATLETICO DEN HAAG | https://mediaserv38.live-streams.nl:8074/stream.mp3
 RADIO BABYLONA | https://caster05.streampakket.com/proxy/8219/stream
 RADIO BACCARA NIJMEGEN | https://sc07.castaudio.nl/radio/8040/radio.mp3
 RADIO BENELUX HILVERSUM | https://ex52.voordeligstreamen.nl/8070/stream
-RADIO BILDTSTAR | https://radio-bildtstar.nl/luisteren
 RADIO BLOEMENDAAL | http://audio.radiobloemendaal.nl/mp3
 RADIO BNT | https://streams.automates.media/radiobnt
 RADIO BOVEN IJ | http://server-67.stream-server.nl:8774/rbij.mp3
@@ -937,7 +929,6 @@ RUST RADIO | http://rustradio.org:8000/
 SALLAND1 RADIO | https://stream.and-stuff.nl:8443/live-airplay_320
 SALSA RADIO AMSTERDAM | https://radio.yourlatinradio.com/listen/sra/radio.mp3
 SAMEN1 RADIO | https://server-67.stream-server.nl:8752/stream
-SCHLAGERNL | https://live.schlager.nl/schlagernl
 SERVED GROOVY | https://caster05.streampakket.com/proxy/jeroen15?mp=%2Fstream
 SEVEN FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SEVENFM_SC
 SFM | https://az11.yesstreaming.net:8770/live
@@ -946,10 +937,9 @@ SHINE RADIO | https://caster05.streampakket.com/proxy/9320/stream
 SILVIA RADEMAKER | https://radio.harder-fm.nl/listen/radio/;
 SIMONE FM | https://stream.simone.nl/simone
 SINTERKLAAS RADIO | http://stream.tbmp.nl:8000/sinterklaasradiohigh.mp3
-SINTERKLAASRADIO | https://stream06.dotpoint.nl:8004/stream
 SJEFFM | https://caster05.streampakket.com/proxy/8112/stream
 SKY HITS | https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR01.mp3?dist=skyradio_web&ttag=talpa_consent:0&gdpr=1&gdpr_consent=BO2svb6O2svb6ADABANLDTAAAAAxKAAA
-SKY NON-STOP | https://22673.live.streamtheworld.com/SRGSTR24AAC.aac
+SKY NON-STOP | https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac
 SKY RADIO | https://www.mp3streams.nl/zender/skyradio/stream/8-mp3-128
 SKY RADIO 80'S HITS | http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR04.mp3
 SKY RADIO 90'S HITS | http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR05.mp3
@@ -960,7 +950,6 @@ SKY RADIO LOVESONGS | https://playerservices.streamtheworld.com/api/livestream-r
 SKY RADIO NEDERLAND | https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIO.mp3?dist=skyradio_web&amp;ttag=talpa_consent:1&amp;gdpr=1&amp;gdpr_consent=CPd5woAPd5woAADABBNLCcCsAP_AAEJAAAAAGgQGAAKgAXABAADIAIkATABNACeAGIANwAfgBAACMAHeAQgAi0BHAEdAJcATsArICKQF5gL2AYIA0ADBICYAFQALgAgABkAEQAJoATwAxAB-AEAAIwAd4BCACLQEcAR0AnYCKQF5gMEAKCQCQAKgAgABkAEQAJgATwB3gEcAXmKgBgBMAI4AvMZADACYARwBeY6AWABUAEAAMgAiABMACeAGIAd4BFgCOALzHAAgALgEIIQBAAmABiAHeARwkABAAuSgDABEACYAGIAd4BHAF5lIBYAFQAQAAyACIAEwAJ4AYgB3gEWAI4AvMoABAAuA.e8AAAAAAA7AA%22%20title=%22Sky%20Radio%20-%20Non-Stop%22
 SKY RADIO NICE & EASY | http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR07.mp3
 SKY RADIO SMOOTH HITS | http://29003.live.streamtheworld.com/SRGSTR15AAC_SC
-SKYRADIO NON-STOP | https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac
 SLAM | http://stream.slam.nl/slam
 SLAM JUIZE | https://stream.slam.nl/web09_mp3
 SLAM! 00'S | https://22353.live.streamtheworld.com/WEB15_MP3_SC
@@ -984,7 +973,6 @@ SOLO RADIO | https://streams.mediaplatformurk.nl/soloradio
 SOUL RADIO | http://listen.soulradio.com/SOULRADIOAAC.aac
 SOUL SHOW NL | https://icecast-soulshow-cdp.triple-it.nl/soulshow_128.mp3?ver=402073
 SOULBOX RADIO | https://stream.soulboxradio.com/soulbox
-SOULRADIO | https://25243.live.streamtheworld.com/SOULRADIOAAC_SC
 SOULSHOW RADIO | https://icecast-soulshow-cdp.triple-it.nl/soulshow_128.mp3
 SOUNDTRACK RADIO STATION | http://quincy.torontocast.com:2410/stream
 SPARKRADIO | https://az10.yesstreaming.net:8400/radio.mp3
@@ -1042,7 +1030,6 @@ TRANS WORLD RADIO | https://twrnl.out.airtime.pro/twrnl_a
 TRENDFM DEN HAAG (MARCH 12, 2026) | http://trendfm.live-streams.nl:8030/live
 TRENDFM.NU | http://trendfm.live-streams.nl:8030/main
 TROOSTRADIO.NL | https://stream.laut.fm/troostradio
-TROPIXX FM 105.5 PHILIPSBURG | http://201.220.14.41:8060/channel2.mp3
 TUKKER FM | https://stream.tukkerfm.nl/tukkerfm
 TWENTE FM | http://stream.twentefm.nl:8004/high
 TWR.NL - RICHT JE HART OP GOD | http://twrnl.out.airtime.pro:8000/twrnl_a
@@ -1072,6 +1059,7 @@ VERONICA ROCK RADIO | https://21223.live.streamtheworld.com/VERONICAAAC.aac
 VIBE RADIO | https://stream.viberadio.nl/viberadio
 VLIETSTAD | https://caster.hosting078.nl:1035/stream
 VOLT! | https://radiopaneel.voltfm.nl/listen/voltfm/stream
+VOORSTVELUWEZOOM | https://mscp2.live-streams.nl:8122/radio
 VUGHTSE OMROEP RADIO | https://nlpo.stream.vip/vughtseomroep/mp3-192/nlpo.stream.vip/
 WAGENBERGTOTAAL | https://server-28.stream-server.nl:8826/stream
 WATERLAND RADIO | https://waterlandradio.beheerstream.nl:7020/stream

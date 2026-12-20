@@ -74,6 +74,7 @@ NRK P1 VESTFOLD | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk12
 NRK P1 ØSTFOLD | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk15
 NRK P1+ (MP3) | https://lyd.nrk.no/nrk_radio_p1pluss_mp3_h?_hdr=0
 NRK P2 | https://lyd.nrk.no/nrk_radio_p2_mp3_h
+NRK P2 AAC_H | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p2_aac_h
 NRK P3 | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h
 NRK P3 MUSIKK | https://lyd.nrk.no/icecast/mp3/high/bkaen3z6bl/p3musikk?1768728185
 NRK RADIO_SUPER | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/radio_super
@@ -135,7 +136,6 @@ RADIO MODUM | http://media.radiomodum.no/radio_modum_mp3
 RADIO NORDSJO | https://audio.jaerradiogruppen.no/nordsjo_hq
 RADIO NOREA PLUSS MEDIEMISJON | http://149.202.22.75:8168/
 RADIO NORGE | https://live-bauerno.sharp-stream.com/radionorge_no_mp3
-RADIO NOVA | http://stream.radionova.no/mp3
 RADIO P24-7 FUN | https://live-bauerno.sharp-stream.com/station10_no_aac
 RADIO RANA | https://lyttradio.no/live.mp3
 RADIO RANDSFJORD | http://stream.radiorandsfjord.no/randsfjord128.mp3

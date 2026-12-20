@@ -38,7 +38,6 @@ ALTAVOXRADIO | https://stream.zeno.fm/1ku9cea951zuv
 AMAME RADIO | https://stream.zeno.fm/gqzfd2sdev4uv
 AMARILLA | https://stream.zeno.fm/vssw0upau7zuv
 AMBIENTARTE RADIO | https://radio35.virtualtronics.com:20116/stream
-AMBIENTE STEREO 88.4 FM | https://radio06.cehis.net:9036/stream
 AMBIENTE STEREO 88.5 FM | https://play8.tikast.com/proxy/ambiente?mp=/stream
 AMOR | https://stream.zeno.fm/h8ak90bnbc9uv
 AMOR STEREO | https://stream.zeno.fm/0va78s07h0hvv
@@ -82,7 +81,6 @@ BAHIA LINDA RADIO | https://stream.zeno.fm/rqqdp1dhmsetv
 BALADA FM BOGOTÁ | https://stream.zeno.fm/reqkn4w314zuv
 BALADAS INGLÉS... RDC RADIO | https://stream.zeno.fm/a0zv4rck04gvv
 BALADAS RS | https://stream.zeno.fm/7ans8mgv2ehvv
-BALBOA STEREO 88.4 FM | http://stream.integracionvirtual.com:8010/live
 BAMM | http://163.172.77.142:8129/
 BANANA STEREO 88.5 FM | https://stream.zeno.fm/3r0rnyasc72vv
 BANDIDA | https://latina.streeemer.com/listen/latina/radio.aac
@@ -218,7 +216,6 @@ COLMUNDO RADIO 1040 AM | https://streaming.shoutcast.com/colmundo-radio-bogota
 COLMUNDO RADIO BOGOTA | http://master.shoutcast.com:8000/colmundo-radio-bogota
 COLOMBIA CROSSOVER | https://radio35.virtualtronics.com/proxy/colombiacrossover?mp=/;
 COLOMBIA LA NUESTRA | https://stream.zeno.fm/1e2fnf08gg8uv
-COLOMBIA LOUNGE | https://play10.tikast.com/proxy/collounge?mp=/stream
 COLOMBIA MUNDO ESTÉREO | https://streampanel.online/8032/stream
 COLOMBIA POP ROCK | https://play10.tikast.com/proxy/colpoprock?mp=/stream
 COLOMBIA RADIO.CO | https://stream.zeno.fm/wxrm12u87zhvv
@@ -319,6 +316,7 @@ EMISORA ATLANTICO | https://playerservices.streamtheworld.com/api/livestream-red
 EMISORA ATLÁNTICO (BARRANQUILLA) | https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_BARRANQUILLA_SC
 EMISORA BALBOA STEREO FM | https://stream.integracionvirtual.com/proxy/balboastero?mp=%2Fstream
 EMISORA CIELO CARTAGENA 103.0 | https://stream.zeno.fm/q1hztfgm54zuv
+EMISORA COMUNITARIA PUERTO CARREÑO STEREO 104.3 FM | https://radiohd2.streaminghd.co:7074/stream
 EMISORA CRISTIANA LLUVIAS DE BENDICION | https://stream.zeno.fm/6ggg9ntkw98uv
 EMISORA CRISTIANA VOZ DE FE 104.7 FM | https://stream.zeno.fm/krw9drdqwchvv
 EMISORA CULTURAL DE PEREIRA REMITIÓ ANTONIO CAÑARTE | http://167.114.153.222:8028/;?type=http&nocache=17
@@ -344,7 +342,7 @@ ENAMORATE STEREO | https://a9.asurahosting.com:8170/radio.mp3
 ENC RADIO | https://tupanel.info/stream/2digitalradioHDsslLIVE016
 ENCAMINAME RADIO | https://icecasthd.net/proxy/encaminame/live
 ENCARRETAOS | https://stream.zeno.fm/d3csnadfdwzuv
-ENERGÍA 103.7 | https://stream.zeno.fm/mufgwz7v8qzuv
+ENERGÍA 103.7 | http://audio2.energia1025.com:8000/
 ESPIRITU ROCK | https://centova92.instainternet.com/proxy/santiago/stream
 ESTACION LATINA | https://stream.zeno.fm/urmc0w7t538uv
 ESTRELLA ESTÉREO | http://audio.estrellacolombia.com:8006/stream
@@ -1083,7 +1081,7 @@ SAMA ESTÉREO | https://samafm.online/listen/sama_radio/radio.mp3
 SAMANIEGO ESTEREO | https://samaniegoestereo.com/radio.php?ver=678571
 SAMLISTEN - ROMÁNTICA | https://cast3.my-control-panel.com/proxy/sam/stream
 SAN ÁNGEL RADIO | https://stream.zeno.fm/5vzxm8ar0wzuv
-SANTA BARBARA STEREO | https://sonic.paulatina.co/7376/;
+SANTA BARBARA STEREO | https://sonic.paulatina.co/7376/stream
 SANTA BRÍGIDA ST | https://stream.zeno.fm/kbh6frfnyibuv
 SANTA JUANA DE ARCO STEREO | https://virtual1.emisorasvirtuales.com:8210/live
 SANTA MARTA STEREO | https://play10.tikast.com/proxy/santamartaestereo?mp=%2Fstream
@@ -1257,7 +1255,6 @@ XPRESION RADIO | https://emisoras.colombiacrossover.com/proxy/zxpresion?mp=%2Fst
 Y.M RADIO | https://streampanel.online/8329/stream
 YA RADIO BARRANQUILLA ONLINE | https://streaming.radiosenlinea.com.ar/9526/stream
 YEIKON.DEMONIO | https://stream.zeno.fm/60nboncgcmavv
-YESHUA RADIO CATOLICA | https://securestreams4.autopo.st:1705/yeshua
 YO SOY CALI RUMBERA | https://stream.integracionvirtual.com/proxy/yosoycalirumbera?mp=%2Fstream
 YOLOMBO ESTEREO | https://a12.asurahosting.com/listen/yolomb%C3%B3_est%C3%A9rep/radio.mp3
 YOTUVE.ORG | https://play14.tikast.com:22030/stream

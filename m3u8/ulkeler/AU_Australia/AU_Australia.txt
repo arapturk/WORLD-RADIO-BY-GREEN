@@ -49,7 +49,6 @@ ABC JAZZ HLS | https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/
 ABC KIDS LISTEN | https://streaming.abc-cdn.net.au/audio/hls/abcextra.m3u8?source=web
 ABC LOCAL RADIO 531 SOUTH WEST WA | https://mediaserviceslive.akamaized.net/hls/live/2038338/localbunbury/index.m3u8
 ABC LOCAL RADIO 630 NORTH QUEENSLAND 20230609 | https://mediaserviceslive.akamaized.net/hls/live/2038157-b/localnorthqld/masterhq.m3u8
-ABC NEWSRADIO | https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8?source=web
 ABC NORTH COAST | https://streaming.abc-cdn.net.au/audio/hls/localnorthcoast.m3u8?source=web
 ABC RADIO ADELAIDE | https://mediaserviceslive.akamaized.net/hls/live/2038298/localadelaide/index.m3u8
 ABC RADIO ALICE SPRINGS | https://streaming.abc-cdn.net.au/audio/hls/localalicesprings.m3u8?source=web

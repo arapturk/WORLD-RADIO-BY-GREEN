@@ -24,7 +24,7 @@
 100% RADIO 80 | http://100radio-80.ice.infomaniak.ch/100radio-80-128.mp3
 100% RADIO ALBI | http://100radio-albi.ice.infomaniak.ch/100radio-albi-128.mp3
 100% RADIO AUCH | http://100radio-auch.ice.infomaniak.ch/100radio-auch-128.mp3
-100% RADIO CARCASSONNE | https://100radio-carcassonne.ice.infomaniak.ch/100radio-carcassonne-128.mp3
+100% RADIO CARCASSONNE | http://100radio-carcassonne.ice.infomaniak.ch/100radio-carcassonne-128.mp3
 100% RADIO CASTRES | http://100radio-castres.ice.infomaniak.ch/100radio-castres-128.mp3
 100% RADIO CATALOGNE | http://100radio-perpignan.ice.infomaniak.ch/100radio-perpignan-128.mp3
 100% RADIO FOIX | http://100radio-foix.ice.infomaniak.ch/100radio-foix-128.mp3
@@ -87,14 +87,11 @@ AFRIONDE MAGHREB | https://live.afrionde.fr/afrionde9
 AFRIONDE USA | https://live.afrionde.fr/afrionde3
 AGNES B RADIO EUROPE | https://listen.radioking.com/radio/131488/stream/171370
 AGORA CÔTE D’AZUR | http://agoracotedazur.ice.infomaniak.ch/agoracotedazur.mp3
-AIR CONNECT | https://stream.airconnectradio.com/ac192.mp3
-AIR CONNECT RADIO | https://stream.airconnectradio.com/ac64.aac
 AIR CONNECT RADIO | https://stream2.airconnectradio.com/ac128.mp3
 AIR SHOW | https://listen.radioking.com/radio/364627/stream/414364
 AIRZEN RADIO | http://n22a-eu.rcs.revma.com/vuumdncf368uv?
 AISNE RADIO | https://radio.ice.infomaniak.ch/nradio-128.mp3
-AKRO RADIO | https://stream.akroradio.com:10012/AkroRadio
-AKRORADIO | http://stream.akroradio.com:10012/AkroRadio
+AKRO RADIO | http://stream.akroradio.com:10012/AkroRadio
 AKRORADIO - WWW.AKRORADIO.COM | https://stream.akroradio.com/listen/akroradio/AkroRadio
 ALBUM RADIO ROCK | http://stream.laut.fm/album-radio-rock
 ALEFAMUSIC | http://www.radioking.com/play/alefamusic
@@ -162,7 +159,6 @@ ALLZIC RADIO TOP 50 | http://allzic55.ice.infomaniak.ch/allzic55.mp3
 ALLZIC RADIO ZEN | http://allzic20.ice.infomaniak.ch/allzic20.mp3
 ALLZIC RAP FR | http://allzic02.ice.infomaniak.ch/allzic02.mp3
 ALLZIC ZOUK | https://allzic28.ice.infomaniak.ch/allzic28.mp3
-ALLZICRADIO JAZZ LOUNGE | https://allzic03.ice.infomaniak.ch/allzic03.aac
 ALLZIK DISNEY | https://allzic52.ice.infomaniak.ch/allzic52.mp3
 ALOUETTE FM | https://alouette.ice.infomaniak.ch/alouette-high.mp3
 ALOUETTE INDIE | https://alouetteindie.ice.infomaniak.ch/alouetteindie-128.mp3
@@ -203,6 +199,7 @@ BANQUISE FM | http://ecoute.banquisefm.com/
 BCC BLUES ROCK RADIO | https://radio12.pro-fhi.net/radio/9132/stream.mp3
 BCC CLASSIC ROCK RADIO | https://radio12.pro-fhi.net/radio/9134/stream.mp3
 BEEM BOOM RADIO | https://listen.radioking.com/radio/299368/stream/356549
+BEUR FM | http://broadcast.infomaniak.ch/beurfm-high.mp3
 BFM AVEC RMC | https://audio.bfmtv.com/rmcradio_128.mp3
 BFM BUSINESS | http://audio.bfmtv.com/bfmbusiness_128.mp3?aw_0_1st.playerId=BFMBusiness_audio_web&aggregator=BFMBusiness_audio_web
 BFM RADIO | http://audio.bfmtv.com/bfmradio_128.mp3?aw_0_1st.playerId=BFMRadio_audio_web&aggregator=BFMRadio_audio_web
@@ -222,7 +219,6 @@ BLACKBOX FR | https://blackbox-fr.ice.infomaniak.ch/blackbox-fr.mp3
 BLACKBOX US | https://blackbox-us.ice.infomaniak.ch/blackbox-us.mp3
 BLAGUES COURTES | https://radio.blagues-courtes.fr/stream
 BLAST FM | https://radio.blastfm.fr/listen/blast_fm/radio.mp3
-BLE RADIO | https://listen.radioking.com/radio/62758/stream/100297
 BLP RADIO | http://stream2.blpradio.fr/blpradio-HQ#.mp3
 BLS GUYANE | https://servidor15-2.brlogic.com:7292/live
 BLT RADIO | https://play.radioking.io/blt-radio
@@ -419,7 +415,6 @@ CROONER RADIO ELVIS PRESLEY | http://croonerradio_elvispresley.ice.infomaniak.ch
 CROONER RADIO FRENCHY | http://croonerradio_frenchy.ice.infomaniak.ch/croonerradio-frenchy-midfi.mp3
 CROONER RADIO GENTLEMEN DRIVERS | http://croonerradio_gentlemendrivers.ice.infomaniak.ch/croonerradio-gentlemendrivers-midfi.mp3
 CROONER RADIO ITALIANO | http://croonerradio_italiano.ice.infomaniak.ch/croonerradio-italiano-midfi.mp3
-CROONER RADIO JULIO IGLESIAS | https://croonerradio_julioiglesias.ice.infomaniak.ch/croonerradio-julioiglesias-midfi.mp3
 CROONER RADIO LEGENDS | http://croonerradio_legends.ice.infomaniak.ch/croonerradio-legends-midfi.mp3
 CROONER RADIO LOUNGE | http://croonerradio_lounge.ice.infomaniak.ch/croonerradio-lounge-midfi.mp3
 CROONER RADIO LOVE (ROMANTIQUE) | http://croonerradio_love.ice.infomaniak.ch/croonerradio-love-midfi.mp3
@@ -488,7 +483,6 @@ ENTRE NOUS RADIO | https://play.radioking.io/entre-nous-radio
 ESPACE CLUB | http://espace100.ice.infomaniak.ch/espace100-high.mp3
 ESPACE DANCE 90 | http://espace-disco.ice.infomaniak.ch/espace-disco-high.mp3
 ESPACE DANCEFLOOR | http://espace-dancefloor.ice.infomaniak.ch/espace-dancefloor-high.mp3
-ESPACE FM | http://listen.radioking.com/radio/16769/stream/49487
 ESPACE HOT 30 | http://espace-vintage.ice.infomaniak.ch/espace-vintage-high.mp3
 ESPACE LATINO | https://egwr-espace-latino.ice.infomaniak.ch/egwr-espace-latino.mp3
 ESPACE NORMANDIE | https://espace.ice.infomaniak.ch/espace-192.mp3
@@ -743,7 +737,7 @@ FUNKAGROOVE | https://radio12.pro-fhi.net/radio/9063/stream.mp3?1786626461441
 FUNKY TOWN | https://radio4.vip-radios.fm:18036/stream-128kmp3-FunkyTown
 FUNVIBE | https://radio.funvibe.fr/listen/funvibe/radio.mp3
 FUNXOUL | https://ecmanager.pro-fhi.net/funxoul
-FUSION FM | http://fusionfm.ice.infomaniak.ch:8000/fusionfm-192.mp3
+FUSION FM | http://fusionfm.ice.infomaniak.ch/fusionfm-192.mp3
 FUTURADIO BANDS-CAMP | https://futuradiorock.ice.infomaniak.ch/frrock-128.mp3
 FUTURADIO HITS | https://futuradiohits.ice.infomaniak.ch/frhits-128.mp3
 FUZION MAXIMA | https://manager10.streamradio.fr:1175/stream
@@ -915,9 +909,6 @@ HOTMIX SPORT HITS | https://streaming.hotmixradio.com/hotmix-sport-hits-en-mp3?p
 HOTMIX SPORT WORKOUT | https://streaming.hotmixradio.com/hotmix-sport-plus-en-mp3?provider=radiobrowser
 HOTMIX SUNNY | https://streaming.hotmixradio.com/hotmix-sunny-en-mp3?provider=radiobrowser
 HOTMIX ZEN | https://streaming.hotmixradio.com/hotmix-zen-en-mp3?provider=radiobrowser
-HOTMIXRADIO DANCE | https://streaming.hotmixradio.com/hotmix-dance-en-mp3
-HOTMIXRADIO FRENCHY | https://streaming.hotmixradio.com/hotmix-frenchy-fr-mp3?
-HOTMIXRADIO SUNNY | http://streaming.hotmixradio.fr/hotmix-sunny-en-mp3
 HOUSE MUSIC RADIO STATION | https://server7.streamserver24.com/proxy/housemus2?mp=%2Fstream&fbclid=IwAR0ie0H2Kq3iZ10Nlij6EIQgSbiILi3grQ1BXNkiHMXuRy0XRstaqaXNpFk
 HTTPS://MISATO.RU-HOSTER.COM:8079/STREAM | https://misato.ru-hoster.com:8079/stream
 HÉLÈNE FM | http://helenefm.ice.infomaniak.ch/helenefm-high.mp3
@@ -1076,7 +1067,7 @@ LA GROSSE RADIO METAL - 192 KBIT/S | https://hd.lagrosseradio.info/lagrosseradio
 LA GROSSE RADIO METAL - HARD HEAVY | http://hd.lagrosseradio.info/lagrosseradio-metal-192.mp3?
 LA GROSSE RADIO MÉTAL | http://hd.lagrosseradio.info/lagrosseradio-metal-192.mp3
 LA GROSSE RADIO REGGAE | http://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3
-LA GROSSE RADIO ROCK | https://hd.lagrosseradio.info/lagrosseradio-rock-192.mp3
+LA GROSSE RADIO ROCK | http://hd.lagrosseradio.info/lagrosseradio-rock-192.mp3
 LA GROSSE TAMBOUILLE | https://flux.lagrossetambouille.fr/main
 LA NOCTURNE | http://icecast.skyrock.net/s/nocturne_aac_128k
 LA NOTE PICKING RADIO | http://www.radioking.com/play/la-note-picking-radio
@@ -1112,7 +1103,6 @@ LE BON MIX DYNAMIC - AAC192LC | https://stream10.xdevel.com/audio15s976748-2112/
 LE BON MIX SOFT | https://stream9.xdevel.com/audio1s976748-1515/stream/icecast.audio
 LE BOUQUET GRANVILLAIS | https://www.radioking.com/play/lebouquetgranvillais
 LE GRIGRI | https://www.radioking.com/play/legrigri/273715
-LE GRIGRI, RADIO PORTE-BONHEUR | https://listen.radioking.com/radio/139090/stream/179170
 LE MELLOTRON | https://www.lemellotron.com/stream
 LE MOUV' | http://direct.mouv.fr/live/mouv-midfi.mp3
 LE POSTE PARISIEN | https://stream10.xdevel.com/audio12s976748-1798/stream/icecast.audio
@@ -1196,7 +1186,6 @@ M RADIO TUBES DU GRENIER - WEBRADIO | http://mfmwr-001.ice.infomaniak.ch/mfmwr-0
 M RADIO VOIX DU SUD | http://voix-du-sud.ice.infomaniak.ch/voix-du-sud.mp3
 M RADIO VOIX FÉMININES | http://mfmwr-013.ice.infomaniak.ch/mfmwr-013.mp3
 M RADIO YÉYÉ | http://mfmwr-009.ice.infomaniak.ch/mfmwr-009.mp3
-MA | https://rfimandingue64k.ice.infomaniak.ch/rfimandingue-64k.mp3
 MA WEBRADIO | https://admin.mawebradio.fr/listen/ma_webradio/radio.mp3
 MADE IN 80 | https://stream2.madein80.live/listen/madein80/play.mp3
 MADMOIZELLE.COM | http://www.radioking.com/play/madmoizelle
@@ -1320,8 +1309,6 @@ NICE RADIO | https://niceradio.ice.infomaniak.ch/niceradio.mp3
 NJR KIZOMBA | https://streaming.nrjaudio.fm/ou8v8dgk7oiu?origine=radiobox&aw_0_1st.station=NRJ-Kizomba
 NOLIFE-RADIO | https://listen.nolife-radio.com/
 NOLIMITVIBES | https://listen.radioking.com/radio/718187/stream/783911
-NOSTALGIE | https://streaming.nrjaudio.fm/oug7girb92oc?origine=fluxradios
-NOSTALGIE | https://streaming.nrjaudio.fm/ouwgwqsk6j4d
 NOSTALGIE 60 70 | https://streaming.nrjaudio.fm/ougfkxrb92oc?origine=fluxradios&aw_0_1st.station=NOSTALGIE-60-70
 NOSTALGIE 70 | https://streaming.nrjaudio.fm/ouvtu2oarp52
 NOSTALGIE 80 | https://streaming.nrjaudio.fm/ou8ovpgk7oiu
@@ -1357,7 +1344,7 @@ NOSTALGIE DISCO FEVER | https://streaming.nrjaudio.fm/ou4swshtd2ko
 NOSTALGIE DISCO FUNK | https://streaming.nrjaudio.fm/ougf4brb92oc?origine=fluxradios&aw_0_1st.station=NOSTALGIE-Disco-Funk
 NOSTALGIE EURODANCE | https://streaming.nrjaudio.fm/ouucsb5n3nje?origine=fluxradios&aw_0_1st.station=Nostalgie-Eurodance
 NOSTALGIE FANS DES ANNÉES 80 | https://streaming.nrjaudio.fm/ouj3qxnxeb5p
-NOSTALGIE FM | https://streaming.nrjaudio.fm/ouwgwqsk6j4d?origine=playernostalgie&aw_0_req.userConsentV2=CQaT2UAQaT2UAAHABBENCDFsAP_gAEPgAAqIJ2tR_G_fbWlj-TZ1YfpkeYwP99gj7sQxBgSJk24FyJvW7JwSx2ExJAzapqIKmRIAu3TBAQNlGIDURUAAIIgVqSDMaESUgTNKJ6BEiFMRI2JYCFxvm4FDWQCY5kp99lcxmB-N7dr8yNzgAgAAAUCAIQAgAIABAACIAAAgAAAAAQAAAiwACAAAAAAAAEAAAFAAAABAAAEAAAACAAAABAAAIJ2gAmGhUQQlgQABAoGAECAAQVhABQIAgAASBggIASBgU5AwAXWEyAAAKAAYIAQAAgwABAAAJAAhEAEABAIAAIBAIAAQAAAAIACBAADABYiAQAAgOgYBAQQCBYAJGZVBpgQgAJBASyFCAAAAgAACAAQAAAIAAAAAAAAAgAAAAAAAAggAAAAAAAAAAAAAAAAAAEABAAAAAAAAAAAAABAAAIAA.f_wACHwAAAAA&aw_0_1st.station=
+NOSTALGIE FM | https://streaming.nrjaudio.fm/ouwgwqsk6j4d
 NOSTALGIE FRENCH PARTY 80 | https://streaming.nrjaudio.fm/ouamxmw2dqao
 NOSTALGIE FUNK | https://streaming.nrjaudio.fm/ouhm27apu6pb?origine=fluxradios&aw_0_1st.station=Nostalgie-Funk
 NOSTALGIE FUNK & DISCO | https://streaming.nrjaudio.fm/ou3khmuizv6i
@@ -1652,7 +1639,6 @@ ONE STATION | https://stream.onestation.fr/128.mp3
 ONELUVFM | https://streamer.radio.co:80/s34d8d1549/listen
 ONLY DUB RADIO | https://puma.streemlion.com:5505/stream
 ONLY HITS | https://api.cuberadio.fr/play
-ONLY RADIO | https://flux.onlyradio.fr/live
 OPEN SKY | https://audio.opensky.radio:8082/stream
 OPEN SKY (128KBPS MP3, "HD") | https://audio.opensky.radio:8082/stream128
 OUEST FM GUYANE | http://srv2.streaming-ingenierie.fr:8162/;
@@ -1769,7 +1755,6 @@ PUBLIC SANTÉ GÉNÉRATION SENIORS | https://publicsantegenerationsenior.ice.inf
 PUBLIC SANTÉ NUTRI CONSO | https://publicsantenutri-conso.ice.infomaniak.ch/publicsantenutri-conso-192.mp3
 PUBLIC SANTÉ SEXO | https://publicsantesexo.ice.infomaniak.ch/publicsantesexo-192.mp3
 PULS RADIO | https://sc4.gergosnet.com/pulsHD.mp3
-PULS RADIO - TRANCE | https://icecastlb.pulsradio.com/pulstranceHD.mp3
 PULSRADIO 80S | https://sc7.gergosnet.com/magicradioHD.mp3
 PULSRADIO 2000 | https://sc7.gergosnet.com/puls00HD.mp3
 PULSRADIO - 90 | https://sc4.gergosnet.com/puls90HD.mp3
@@ -1805,8 +1790,6 @@ RADIO 74 | http://radio74.ice.infomaniak.ch/radio74-low.mp3
 RADIO 90 DANCE | http://radiart.eu:8394/live
 RADIO 666 | https://stream2.radio666.net/remote192.mp3
 RADIO A | https://audio.playradio.pro/listen/radio_a/radioa320
-RADIO A | https://audio.playradio.pro/listen/radio_a/radioamp3
-RADIO A 97.8 | https://stream.votreradiosurlenet.eu/radioa.mp3
 RADIO ABF | https://stream.radioabf.com/abf-low.aac
 RADIO AC'S | https://listen.radioking.com/radio/33824/stream/199675
 RADIO AGAPE | https://agape.jireh.ovh/;?type=http&nocache=68
@@ -1834,7 +1817,6 @@ RADIO B.L.C | https://listen.radioking.com/radio/342442/stream/391045
 RADIO BALLADE | https://stream4.vestaradio.com/Ballade?nocache=1640774493
 RADIO BAR SARDINE | https://listen.radioking.com/radio/552908/stream/612230
 RADIO BARBOUILLOTS | https://stream.rcvfm.fr:8000/barbouillots-192k.mp3
-RADIO BARTAS | https://stream-ssl.radios-arra.fr:8443/radiobartas
 RADIO BAZARNAOM | http://str20.creacast.com/bazarnaom
 RADIO BEEJAZZY | https://puma.streemlion.com:5525/stream
 RADIO BELLEVUE | http://radio-bellevue.ice.infomaniak.ch/radio-bellevue.mp3
@@ -1858,7 +1840,6 @@ RADIO CACTUS | http://51.68.228.156:8000/cactus
 RADIO CAGNAC | http://2stream.dyndns.org:8000/cagnac_sd.mp3
 RADIO CALADE | https://live.aurafm.org/Radio-Calade
 RADIO CALVI CITADELLE | http://37.59.104.28:8020/radiocalvicitadelle
-RADIO CAMARGUE | https://ice.creacast.com/radio-camargue
 RADIO CAMPUS AMIENS | http://live.radio-campus.org:8000/amiens
 RADIO CAMPUS BESAN�ON | https://radiocampusbesancon.ice.infomaniak.ch/radiocampusbesancon-192.aac
 RADIO CAMPUS BORDEAUX | https://live.radio-campus.org:8002/campus-bordeaux
@@ -1870,6 +1851,7 @@ RADIO CAMPUS PARIS | https://www.radiocampusparis.org/stream/
 RADIO CAMPUS TOULOUSE 94MHZ | http://live.radio-campus.org:8000/toulouse
 RADIO CAMPUS TROYES | http://stream.campus3.fr/live-128.mp3
 RADIO CANUT | https://live.aurafm.org/radiocanut
+RADIO CAPSULE | https://radiocapsule.com/radio/radio320.mp3
 RADIO CAROLINE | https://radiocaroline.ice.infomaniak.ch/radiocaroline-128.mp3
 RADIO CAROLINE - LA RADIO DE BRETAGNE | http://radiocaroline.ice.infomaniak.ch/radiocaroline-128.mp3
 RADIO CHANSON D'AUTREFOIS | https://stream10.vestaradio.com/radiochansondautrefoisfr
@@ -1972,7 +1954,6 @@ RADIO GISCARD | http://evodial.fr:8000/radio
 RADIO GOOD NEWS | https://play.radioking.io/radio-with-good-news/952821
 RADIO GOODLIFE | https://gestream.fr/g-radio-hd.mp3
 RADIO GRAF'HIT | http://109.238.10.2:8000/grafhit.mp3
-RADIO GRAFFITI | http://91.121.62.121:9100/;stream.nsv
 RADIO GRAND BRIVE | https://hosting.studioradiomedia.fr:1420/stream.mp3
 RADIO GRAND CIEL | http://str0.creacast.com/radio_grand_ciel
 RADIO GRAND LIEU | https://listen.radioking.com/radio/377152/stream/427591
@@ -2008,7 +1989,6 @@ RADIO LA16 CHARENTE | https://radio4.pro-fhi.net/radio/9035/stream.mp3
 RADIO LA BELLE AVENTURE | https://flux.radiolabelleaventure.com/listen/radio_la_belle_aventure/radio.mp3
 RADIO LA VOIX DE LA DIASPORA | https://listen.radioking.com/radio/9892/stream/20453
 RADIO LAPURDI IRRATIA | http://stric6.streamakaci.com/radiolapurdi.mp3
-RADIO LAPURDI IRRATIA | https://direct.lapurdi.net/radio-lapurdi
 RADIO LARZAC | http://stream.radiolarzac.org:8000/radiolarzac
 RADIO LASER | https://stream.radios.bzh/listen/radiolaser/radio.mp3
 RADIO LATE NIGHT DREAM | http://91.121.59.45:8412/stream
@@ -2208,7 +2188,6 @@ RADIO-ACTIVE 100FM | https://stream.radio-active.net/active
 RADIO-J JUDAÏQUES PARIS 94.8 FM | https://n24-eu.rcs.revma.com/138w9xn95tuvv?rj-ttl=5&amp;rj-tok=AAABoB8z9ZAAz8Gj_DwDInCREg
 RADIO-JLK | https://stream10.vestaradio.com/RADIO-JLK
 RADIO-MEDITERRANEE | https://stream10.vestaradio.com/RADIO-MEDITERRANEE
-RADIO-RADIO TOULOUSE | http://62.210.215.26:8000/xstream
 RADIOBOJO | https://flux.radiobojo.fr/radiobojo.mp3
 RADIOGOSPEL | https://d3m456gauclwb5.cloudfront.net/radiogospel_high
 RADIOIFRANCE | https://stream.zeno.fm/ccr6bnkmkzzuv
@@ -2281,6 +2260,7 @@ REPLAY NEWS - STORY (FRANÇAIS) | https://replaynewsstory.ice.infomaniak.ch/repl
 REPLAY NEWS FRANÇAIS | https://replaynews.ice.infomaniak.ch/replaynews-192.mp3
 RETRO SOUVENIRS RADIO | https://listen.radioking.com/radio/108/stream/890
 REWIND RADIO | https://radio4.pro-fhi.net/live/RewindRadio
+RFI ANGLAIS - ENGLISH | http://live02.rfi.fr/rfienanglais-64.mp3
 RFI MUSIQUE | http://live02.rfi.fr/rfimusiquemonde-96k.mp3
 RFI PERSIAN | http://live02.rfi.fr/rfienpersan-64k.mp3
 RFI PORTUGAIS | https://rfienportugais64k.ice.infomaniak.ch/rfienportugais-64.mp3
@@ -2447,7 +2427,7 @@ SUN CINÉ & SÉRIES | https://diffusion.lafrap.fr/sun-cine-series.mp3
 SUN CLASSIQUE | https://diffusion.lafrap.fr/sun-classique.mp3
 SUN ELECTRO | https://diffusion.lafrap.fr/sun-electro.mp3
 SUN HIP-HOP | https://diffusion.lafrap.fr/sun-hip-hop.mp3
-SUN JAZZ | http://diffusion.lafrap.fr/sun-jazz.mp3
+SUN JAZZ | https://diffusion.lafrap.fr/sun-jazz.mp3
 SUN JUNIOR | https://diffusion.lafrap.fr/sun-junior.mp3
 SUN METAL | https://diffusion.lafrap.fr/sun-metal.mp3
 SUN MIX RADIO | https://radiola.me/listen/sun_mix_radio/radio.mp3
@@ -2504,7 +2484,7 @@ TOTEM AVEYRON HÉRAULT LOT TARN | http://aratotem.ice.infomaniak.ch/aveyron.mp3
 TOTEM CANTAL HAUTE-LOIRE PUY-DE-DÔME | http://aratotem.ice.infomaniak.ch/auvergne.mp3
 TOTEM GARD | http://aratotem.ice.infomaniak.ch/gard.mp3
 TOTEM LOZÈRE | http://aratotem.ice.infomaniak.ch/lozere.mp3
-TOULOUSE FM | https://n32a-eu.rcs.revma.com/1x41712gy7uvv
+TOULOUSE FM | http://62.210.215.26:8000/xstream
 TOUT NOUVEAU, TOUT FIP | http://direct.fipradio.fr/live/fipnouveautes-hifi.aac
 TOUTES LES COULEURS DU TRAD | https://my2.radiolize.com/radio/8100/radio.mp3
 TRANSAT FM | https://transatfm.ice.infomaniak.ch/transatfm-128.aac
@@ -2550,9 +2530,7 @@ VERTIGE RADIO DANCE | https://stream10.vestaradio.com/VertigeDance
 VERTIGE RADIO GOLD | https://stream.vestaradio.com/VertigeRadioGold
 VERTIGE RADIO LOVE | https://stream10.vestaradio.com/VertigeRadioLove
 VERTIGE RADIO NOËL | https://stream10.vestaradio.com/Vertige-Noel?_r=b7ls0gdm&_t=1797669489183
-VERTIGE RADIO ROCK | https://stream10.vestaradio.com/VertigeRadio-Rock?_r=bton2ndi&_t=1793533226845
-VERTIGERADIO | https://stream10.vestaradio.com/VertigeRadio
-VERTIGERADIO-ROCK | https://stream10.vestaradio.com/VertigeRadio-Rock
+VERTIGE RADIO ROCK | https://stream10.vestaradio.com/VertigeRadio-Rock
 VEY HOUSE | https://vey-house-audio.vayhouseradio.workers.dev/live.mp3
 VIBRATION 80'S | http://vibration80s.ice.infomaniak.ch/vibration80s.mp3
 VIBRATION 90'S | http://vibration90s.ice.infomaniak.ch/vibration90s.mp3
@@ -2610,7 +2588,6 @@ VSD RADIO | https://play.radioking.io/vsd-radio
 VYBZ FM | https://listen.radioking.com/radio/121099/stream/160645
 WAVE RADIO | https://s34.myradiostream.com/:12340/listen.mp3
 WAVE RADIO 89.8 HOSSEGOR | https://s34.myradiostream.com/12340/listen.mp3
-WAVERADIO | https://s34.myradiostream.com/:12340/listen.mp3?nocache=1661856064
 WAXS LA VOIX DE L'EAU | https://play.radioking.io/waxs
 WEBRADIO MISSION TIMOTHÉE | https://radio.timothee.fr/radio.mp3
 WFM LOUNGE | https://e-cast.digicomedia.net:1125/stream

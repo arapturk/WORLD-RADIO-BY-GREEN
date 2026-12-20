@@ -16,7 +16,6 @@ SUPREME MASTER TV | https://radio.suprememastertv.com/128K
 下港之聲FM90.5 | http://59.120.255.155:8081/
 中國華藝廣播公司 AM873 | https://lhttp-hw.qtfm.cn/live/20500139/64k.mp3
 中廣 I GO | https://n03.rcs.revma.com/1qxn2vg3qtzuv
-人人廣播電台 | https://n01.rcs.revma.com/fkdywbc59duvv
 勝利之聲AM756 | http://test.taiwan-radio.tw:8000/PH.AM756
 勝利之聲台南1台AM774 | http://test.taiwan-radio.tw:8000/TN.AM774
 勝利之聲台南2台AM1188 | http://test.taiwan-radio.tw:8000/TN.AM1188
@@ -27,18 +26,15 @@ SUPREME MASTER TV | https://radio.suprememastertv.com/128K
 天聲AM1215 | http://test.taiwan-radio.tw:8000/ML.AM1215
 天聲AM1314 | http://test.taiwan-radio.tw:8000/ML.AM1314
 屏東之聲廣播電台FM92.5 | http://59.120.255.169:8081/
-山海屯青少年之聲 | https://n02.rcs.revma.com/zr7xzec59duvv
 幸福廣播電台TR RADIO FM102.5 | http://61.218.61.251:8080/
 彰化國聲廣播AM810 | http://test.taiwan-radio.tw:8000/CH.AM810
 彰化國聲廣播AM1179 | http://test.taiwan-radio.tw:8000/CH.AM1179
 彰化靉友廣播電台 FM97.3 | http://43.254.16.40:8000/CH.FM97.3
 文翼復興 (WENYI · COFFEE RADIO) | http://72.62.196.139/listen/wenyi-fuxing/radio.mp3
-新客家廣播電台 | http://live.fm935newhakka.com.tw:5006/live
 新聲廣播FM99.3 | http://test.taiwan-radio.tw:8000/HC.FM99.3
 桃園先聲廣播AM774 | http://test.taiwan-radio.tw:8000/TY.AM774
 正聲台北調幅台 AM819 | http://test.taiwan-radio.tw:8000/TP.AM819
 每日廣播公司SAKURA RADIO | http://test.taiwan-radio.tw:8000/TC.FM98.7
-潮州之聲 | http://59.120.255.170:8081/
 濁水溪FM90.1 | http://test.taiwan-radio.tw:8000/YL.FM90.1
 燕聲AM1044 | http://test.taiwan-radio.tw:8000/HL.AM1044
 燕聲AM1242 | http://test.taiwan-radio.tw:8000/HL.AM1242
@@ -47,6 +43,5 @@ SUPREME MASTER TV | https://radio.suprememastertv.com/128K
 輔大之聲 VOICE OF FJU FM88.5 | http://fjuvoice885.fju.edu.tw:8000/fjuvoice885.mp3
 都會聲音FM99.7 | http://test.taiwan-radio.tw:8000/TN.FM99.7
 電台測試2 | http://125.227.87.206:8000/SuperUS
-領袖廣播 | https://n14.rcs.revma.com/hpeqh9mkc6hvv
 飛揚調頻FM89.5 | https://n13.rcs.revma.com/e0tdah74hv8uv
 高雄廣播電台AM1089 | https://n05.rcs.revma.com/4r99rt1g1bkvv

@@ -10,9 +10,7 @@ AMBIENT LOUNGE ON MIXLIVE.IE | https://listen.openstream.co/6273/audio
 AMBIENT LOUNGE ON MIXLIVE.NET | https://free.rcast.net/200707
 BALLINA KILLALOE LOCAL | https://streaming.live365.com/a89412
 BASS STATION DNB ON MIXLIVE.IE | https://listen.openstream.co/6518/audio
-BEAT 102 103 | https://stream.audioxi.com/BEAT
-BEAT 102-103 | http://stream.audioxi.com/BEATAAC
-BEAT 102-103 | https://live-bauerie.sharp-stream.com/BEAT
+BEAT 102-103 | https://stream.audioxi.com/BEAT
 BFBS NORTHERN IRELAND | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs4.aac
 BIGGEST DISCO RADIO | https://s5.radio.co/s823d25743/low
 BIRDHILL RADIO | https://w42pfn4y.hostingenergy.com/
@@ -164,7 +162,6 @@ SOUTH EAST RADIO | https://playerservices.streamtheworld.com/api/livestream-redi
 SPIN1038 | https://live-bauerie.sharp-stream.com/SP
 SPIN 103.8 | https://live-bauerie.sharp-stream.com/SP?aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.premium=false&aw_0_1st.bauerie_covatic=9999
 SPIN SOUTH WEST | https://edge.audioxi.com/SW
-SPIN SOUTH WEST | https://live-bauerie.sharp-stream.com/SW
 ST. ITAS HOSPITAL RADIO | http://uk2.streamingpulse.com:8042/stream
 STUDIO 15 - STRADBALLY | https://stream.zeno.fm/ny52cgqpdg8uv
 SUGUD RADIO – THE FREQUENCY OF LIFE | https://a4.asurahosting.com:8650/radio.mp3
@@ -173,6 +170,7 @@ SUNSHINE SOUL | https://live-bauerie.sharp-stream.com/SSOULAAC
 THE 90S NETWORK | http://uk1.streamingpulse.com:7020/stream
 THE BEST MIX WNSR | https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558
 THE ZONE - DUBLIN | https://uk1.internet-radio.com/proxy/thezone/stream
+THIS-IS-DUNGEON | https://radio.this-is-dungeon.com/dungeon.mp3
 TIMEWARP IRELAND | https://broadcast.shoutstream.co.uk:8052/stream
 TIPP FM | https://playerservices.streamtheworld.com/api/livestream-redirect/TIPP_FM.mp3
 TIPPERARY HOSPITAL RADIO CLONMEL | https://de2.streamingpulse.com/ssl/THRCL

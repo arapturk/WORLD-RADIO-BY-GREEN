@@ -31,10 +31,10 @@ DET RIGTIGE FAABORG | http://stream2.wlmm.dk/detrigtigefaaborg
 DIN RADIO | http://stream.wlmm.dk/DinRadiomp3
 DLF AKTUELLE PRESSESCHAU | https://ondemand-mp3.dradio.de/file/dradio/presseschau/presseschau.mp3
 DR NYHEDER | http://live-icy.dr.dk/A/A02L.mp3
-DR P1 | http://live-icy.dr.dk/A/A03H.mp3
+DR P1 | http://live-icy.gss.dr.dk/A/A03H.mp3
 DR P2 | http://live-icy.gss.dr.dk/A/A04H.mp3
 DR P3 | http://live-icy.dr.dk/A/A05H.mp3
-DR P4 BORNHOLM | http://live-icy.dr.dk/A/A06H.mp3
+DR P4 BORNHOLM | http://live-icy.gss.dr.dk/A/A06H.mp3
 DR P4 ESBJERG | http://live-icy.gss.dr.dk/A/A15H.mp3
 DR P4 FYN | http://live-icy.dr.dk/A/A07H.mp3
 DR P4 KØBENHAVN | http://live-icy.gss.dr.dk/A/A08H.mp3
@@ -192,7 +192,6 @@ RADIO VIVA - KOLDING | https://stream.probroadcast.dk/radioviva
 RADIO VLR | https://netradio.vlr.dk/vlr8d
 RADIO VLR - CLASSIC CHRISTMAS | https://netradio.vlr.dk/popup2
 RADIO WEEKEND | https://usa2.fastcast4u.com/proxy/rolars00?mp=%2F1
-RADIO ÅDALEN - ØDSTED | http://stream2.radiosolutions.dk/radioaadalen
 RADIO ØST FM | https://stream.probroadcast.dk/oestfmmp3
 RADIO ØSTSJÆLLAND ROLLO | http://stream.radiosolutions.dk/rollo
 RADIOFLR | http://play.radioflr.dk:9000/stream
@@ -222,6 +221,5 @@ VINYL HITS | http://stream.vinylhits.dk/vinylaac
 VINYLHITS.DK | http://stream.vinylhits.dk/vinylmp3
 VIPRADIO ONE WORLD | https://usa6.fastcast4u.com/proxy/vipradio_one?mp=%2F1
 VOX POP | http://stream.midlar.fo/voxpop-128
-WORLD MUSIC RADIO | http://stream.wlmm.dk:8010/wmr
 WORLD MUSIC RADIO | http://stream.wlmm.dk:8010/wmrmp3
 X FM K | https://uniradio.out.airtime.pro/uniradio_a

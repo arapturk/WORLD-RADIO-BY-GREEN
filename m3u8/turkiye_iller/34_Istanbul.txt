@@ -2,7 +2,7 @@
 A NEWS RADIO | https://trkvz-radyolar.ercdn.net/anewsradyo/playlist.m3u8
 DATELİNE IP | https://stream.datelineip.com/hls/datelineip/live.m3u8
 DİYANET KUR'AN RADYO | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
-İSTANBUL FM | https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
+İSTANBUL FM | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 İSTANBUL FM AKUSTİK | https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8
 İSTANBUL FM ALATURKA | https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8
 İSTANBUL FM FANTEZİ | https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8

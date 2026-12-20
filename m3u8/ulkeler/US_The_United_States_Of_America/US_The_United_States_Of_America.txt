@@ -23,7 +23,7 @@
 98.7 WINK COUNTRY | https://live.amperwave.net/manifest/saga-winqfmaac-hlsc2.m3u8
 98.7 WMZQ | https://stream.revma.ihrhls.com/zc2513/hls.m3u8
 98.9 K-BAY | https://live.amperwave.net/manifest/saga-kismhd3aac-hlsc.m3u8
-99.1 THE BONE | https://live.amperwave.net/manifest/binnie-wnnhfmaac-hlsc.m3u8/
+99.1 THE BONE | https://live.amperwave.net/manifest/binnie-whxrfmaac-hlsc.m3u8
 99.5 THE APPLE | https://live.amperwave.net/manifest/townsquare-kaplfmaac-hlsc3.m3u8
 99.7 THE FOX - CHARLOTTE'S CLASSIC ROCK WRFX | http://stream.revma.ihrhls.com/zc1613/hls.m3u8
 99.9 KBAT | https://live.amperwave.net/manifest/townsquare-kbatfmaac-hlsc3.m3u8
@@ -36,7 +36,6 @@
 102.3 WSUS THE 80S TO NOW | https://stream.revma.ihrhls.com/zc1377/hls.m3u8
 103.1 KVET AUSTON'S 80'S STATION | https://stream.revma.ihrhls.com/zc8403/hls.m3u8
 103.9 THE MAVERICK | https://live.amperwave.net/manifest/nabco-wjkrfmaac-hlsc4.m3u8
-106.3 THE BONE | https://live.amperwave.net/manifest/binnie-whxrfmaac-hlsc.m3u8
 106.7 STAR COUNTRY | https://live.amperwave.net/manifest/mgb-wsrtfmaac-hlsc4.m3u8
 106.7 THE EAGLE SAN ANTONIO | https://cmg.streamguys1.com/san1067/san1067-encoder.aac/playlist.m3u8
 660 KEYZ | https://live.amperwave.net/manifest/townsquare-keyzamaac-hlsc3.m3u8
@@ -105,7 +104,6 @@ FUNKY THRILLS RADIO | https://mira.streamerr.co/hls/httpswww.funkythrills.com/li
 GBH 89.7 HLS | https://wgbh-hls.streamguys1.com/wgbh_hls/playlist.m3u8
 GEN X RADIO | https://stream.revma.ihrhls.com/zc5322/hls.m3u8
 GOSPEL 90.3 FM | https://live.amperwave.net/manifest/landmark-wlvffmaac-hlsc2.m3u8
-GOTRADIO - SOFT ROCK CAFÉ | https://pureplay.cdnstream1.com/6010_64.aac/playlist.m3u8
 GUTSY RADIO | https://broadcast.gutsyradio.org/hls/gutsy_radio/live.m3u8
 HALLOWEEN RADIO | https://stream.revma.ihrhls.com/zc7001/hls.m3u8?streamid=7001
 HITZ 104.9 | https://live.amperwave.net/manifest/southernstone-wloraac-hlsc1.m3u8
@@ -208,8 +206,6 @@ KZFM-FM 95.5 "HOT Z95" CORPUS CHRISTI, TX | https://live.amperwave.net/manifest/
 LA CLIPPERS IHEART | https://stream.revma.ihrhls.com/zc7559/hls.m3u8
 LA MITOTERA RADIO | https://live.amperwave.net/manifest/100xmedia-lamitoteraaac-hlsc1.m3u8
 LA MÁS GRANDE | https://live.amperwave.net/manifest/magnumbroadcasting-waunfmaac-hlsc1.m3u8
-LAPDDISPACH | https://hls-o2.broadcastify.com/t/v1.eyJjIjoid2ViIiwidSI6MjY4NTk3NywiZiI6NDE4OTQsInQiOjE3OTY5NjQzMzgsIm4iOiI0YWVkMWIyMjY4N2Q3NDcxIn0.vJXNBhuxCZXK6PyG4pb1zQ/feed/41894/playlist.m3u8
-LIFETALKRADIO | http://ltr.streamon.fm/hls/stream/LTR-64k.aac.m3u8
 LITE ROCK 96.9 WFPG | https://live.amperwave.net/manifest/townsquare-wfpgfmaac-hlsc3.m3u8
 LOVE AND FAITH RADIO | https://live.amperwave.net/manifest/loveandfaith-wljffmaac-hlsc2.m3u8
 LUCKY 98 | https://live.amperwave.net/manifest/cameron-klukfmaac-hlsc3.m3u8/
