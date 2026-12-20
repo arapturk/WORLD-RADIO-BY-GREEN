@@ -1,2 +1,3 @@
 Bogazliyan FM | https://radyo.radyoimza.com/8008/stream
+Sorgun FM	92.5 | http://radyovetv.com:8001/;?type=mp3?
 YOZGAT FM | https://sslyayin.netyayin.net:10921/

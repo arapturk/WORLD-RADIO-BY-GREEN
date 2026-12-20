@@ -4,7 +4,6 @@ Abuzer FM | http://live.radyotvonline.com:9030/;stream.nsv
 Apacik Radyo | http://stream.34bit.net/ar.aac
 Apacik Radyo | http://stream.34bit.net/ar.mp3
 BesteFM | https://stream.zeno.fm/tnvnovtgozstv
-BesteFM Mix | https://yayin.radyomadyo.com:8002/
 Bizim Fm Şile | https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066
 DAMAR TURK FM | https://live.radyositesihazir.com:10997/
 Damar Turk FM | https://live.radyositesihazir.com:10997/;
@@ -20,6 +19,8 @@ Durak Türk Radyo TV | https://live.sinirsizhost.com.tr/8046/stream
 Enderun FM | http://yayin2.canliyayin.org:7052/;*.mp3
 FIND A CUTİE <3 | https://stream.zeno.fm/lyl2uv7fcvovv
 Gözyaşı FM | http://yayin1.canliyayin.org:8700/;*.mp3
+İstanbul'un Sesi Radyosu | http://shoutcast.gostream.nl:8110/;?type=mp3
+İstanbul'un Sesi Radyosu | http://shoutcast.gostream.nl:8110/;?type=mp3?
 Kalbe Dokunan Şarkılar | https://live.sinirsizhost.com.tr/8058/stream
 Kalp FM | https://yayin.kalpfm.com:8080/
 Loops Radio Elektronica Station | https://ssl22.radyotelekom.com/8232/stream
@@ -38,7 +39,6 @@ Radyo Fıtrat | http://radyofitrat.radyotvonline.net/
 Radyo Gönül Mısraları | https://radyo.gonulmisralari.com/listen/canli/radio.mp3
 Radyo Gül | http://yayin2.canliyayin.org:8866/;*.mp3
 Radyo İlahi | https://anadolu.liderhost.com.tr:10994/;
-Radyo Mars | https://yayin.radyomadyo.com:9400/stream
 Radyo Sinerji | https://radio.guventechnology.com/9994/stream
 Radyo Sputnik | https://icecast-rian.cdnvideo.ru/voicestm
 Radyo Yakaza | https://a10.asurahosting.com:8180/radio.mp3

@@ -1,0 +1,10 @@
+TRT FM | https://trt.radyotvonline.net/trtfm
+SHOW RADYO | http://windows.showradyo.com.tr/;
+SUPER FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM.mp3
+KRAL FM | http://kralwmp.radyotvonline.com:80/;
+KRAL POP RADYO | http://kralpopwmp.radyotvonline.com:80/;?type=mp3?
+JOY TURK | https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK.mp3
+RADYO TATLISES | http://37.247.100.118:80/stream/68/
+DOST FM | http://yayin.dostfm.com:8920/;
+TURKU RADYO | http://radyo.turkuradyo.net:4591/;
+EZGi FM | http://yayin.yayindakiler.com:3044/;

@@ -1,0 +1,14 @@
+90'lar Türkçe Pop | https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
+107.4 Radio Voyage | https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8?listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue
+A News Radio | https://trkvz-radyolar.ercdn.net/anewsradyo/playlist.m3u8
+DateLine IP | https://stream.datelineip.com/hls/datelineip/live.m3u8
+Diyanet Kur'an Radyo | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+İstanbul FM | https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
+İstanbul FM Akustik | https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8
+İstanbul FM Alaturka | https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8
+İstanbul FM Fantezi | https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8
+İstanbul FM Nostalji | https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/chunks.m3u8
+İstanbul FM Slow | https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8
+Radyo Vokal | https://moondigitaledge.radyotvonline.net/radyovokal/playlist.m3u8
+TV100 Haber | https://ssldyg2.radyotvonline.com/live/tv100radyo.stream/playlist.m3u8
+Ülke Radyo | https://ssl4.radyotvonline.com/radyohome/ulkeradyo.stream_aac/playlist.m3u8

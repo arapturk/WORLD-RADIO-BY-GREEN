@@ -1,4 +1,6 @@
 MealFM | https://eu4.fastcast4u.com/proxy/ilahifm/stream
 Rüzgar FM | https://radyo.sohbetnette.com/stream
+Sivas FM | http://yayin1.canliyayin.org:8180/;?type=mp3
+Sivas FM | http://yayin1.canliyayin.org:8180/;?type=mp3?
 Sivas FM | https://yayin2.canliyayin.org:10960/;stream
 SIZIR FM | http://stream.radiojar.com/tamm1f7kk48uv

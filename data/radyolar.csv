@@ -4,32 +4,55 @@
 91.8 İstanbul'un Sesi,https://yayin.radyomadyo.com:9180/stream,TR,Türkiye,İstanbul,turkish,"arabesk,turkish music",AAC+,64,https://www.istanbulunsesi.com.tr/,https://www.istanbulunsesi.com.tr/images/favicon.ico,609fb40e-f3e6-4998-9f8d-ad1267c964af,dogrulandi,İstanbul
 101.4 HATAY TEMPO FM,https://sslyayin.netyayin.net:1215/stream,TR,Türkiye,Hatay,"arabic,arapça,turkish","anadolu rock,folk,halk müziği,protest,thm,türkü,özgün",MP3,96,http://hatayradyosu.com/tempo.html,http://hatayradyosu.com/resgenel/radyo/tempo.png,0730a3ce-73e4-4f39-b60c-ffeaa6ee1f1b,baglanilamadi,Hatay
 (93.0) IGDIR FM,https://yayin.yayindakiler.com:4158/;,TR,Türkiye,,turkish,"entretenimiento,local news,local radio,music,news,pop,turkish music",AAC+,64,https://www.facebook.com/IGDIR.FM,https://www.radyodinle.one/img/205x205/igdir-fm.jpg,306a62ba-58c5-4eec-bc21-d5a8718ac458,baglanilamadi,Iğdır
+ABUZER FM,http://live.radyotvonline.com:9030/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+ABUZER FM,http://live.radyotvonline.com:9030/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Abuzer FM,http://live.radyotvonline.com:9030/;stream.nsv,TR,Türkiye,İstanbul,turkish,"comedy,pop,talk",MP3,128,https://abuzerfm.tr.gg/,https://oetpai.fra1.digitaloceanspaces.com/new_images/onestop_51424770_294131.png,96fd352a-6236-4310-a613-485ffe15d717,dogrulandi,İstanbul
 Acik Radyo,https://stream.34bit.net/stream.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Acik+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,3ea6988d-51dc-4f68-9a40-eabcd69f8402,dogrulandi,
 ADA FM,https://yayin.webfirmam.com/adafm.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,64,,https://ui-avatars.com/api/?name=ADA+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,d7fe54f9-7c53-4e4f-8bfd-7d3929f70e70,dogrulandi,
 ADANA FM,https://host.onlineradyotv.net:2020/stream/adanafm,TR,Türkiye,,,,AAC+,64,https://www.adanafm.com.tr/,,0d06b915-b0c2-4bd8-8998-680ce151bd5a,dogrulandi,Adana
+Adana Radyo Ender,http://yayin1.yayindakiler.com:3040/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Adana
+Adana Radyo Ender,http://yayin1.yayindakiler.com:3040/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Adana
+Adana Süper FM,http://yayin2.yayindakiler.com:4002/stream/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Adana Süper FM,http://yayin2.yayindakiler.com:4002/stream/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Adiyaman Asr FM,http://yayin2.yayindakiler.com:4072/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Adıyaman
+Adıyaman Radyo Tek,http://yayin1.yayindakiler.com:3102/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Adıyaman
+Adıyaman Radyo Tek,http://yayin1.yayindakiler.com:3102/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Adıyaman
 AFN 360 Incirlik,http://25503.live.streamtheworld.com/AFNE_ICK_SC,TR,Türkiye,,english,american forces network,MP3,96,http://www.afneurope.net/AFN-360/,,963c3c6f-0601-11e8-ae97-52543be04c81,dogrulandi,Adana
 AFN İNCİRLİK,https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_ICK.mp3,TR,Türkiye,,,,MP3,96,https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_ICK.mp3,,3bd0d78d-d5c8-4c3e-9c6e-d231177ac0eb,dogrulandi,Adana
 Afra Radyo,https://radyo.yayin.com.tr:5714/stream,TR,Türkiye,,turkish,,AAC,338,https://www.afraradyo.com/,https://dl.dropboxusercontent.com/scl/fi/nlyieny7k39k6wtp1uh8e/afraradyo.png?rlkey=7em43zu5qe3lj8zrc52sr64ae&st=q7hyjkw2,f5d89616-5673-46b8-934c-237ca22f0bcc,dogrulandi,
 AKTİF FM,https://radyo.yayindakiler.com:3164/stream,TR,Türkiye,,,,MP3,112,https://radyoaktiffm.com/,,0767dea5-dd44-440a-b5bf-f4c58295ede4,dogrulandi,
+Alem FM,http://scturkmedya.radyotvonline.com/stream/80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Alem FM,http://scturkmedya.radyotvonline.com/stream/80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Alem Fm,https://turkmedya.radyotvonline.net/alemfmaac,TR,Türkiye,,,classical,AAC,128,https://www.alemfm.com/,https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png,a96f83d1-d225-4eda-91cd-1a99dc230032,dogrulandi,Ulusal
+Alternatif Radyo,http://alternatifradyo.radyotvyayini.com:9150/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Alternatif Radyo,http://alternatifradyo.radyotvyayini.com:9150/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 ALTIN SARKILAR,http://37.247.98.8/stream/25/;,TR,Türkiye,,turkish,"golden oldies,retro",MP3,128,http://www.radyohome.com/#altinsarkilar,,31da019f-9f0a-11e9-a787-52543be04c81,dogrulandi,
 Ankara Havalari,http://37.247.98.8/stream/30/;,TR,Türkiye,,,folk,MP3,128,,,8c01f241-6fe8-42b1-afd3-d6abf90ec78e,dogrulandi,Ankara
 ANTAKYA RENK FM HATAY,https://radyo.yayindakiler.com:3016/renk,TR,Türkiye,Hatay,turkish,"hafif müzik,halk müziği,turku,türkçe,özgün müzik",MP3,96,https://hatayradyosu.com/,,f505e181-cf93-4ab6-becc-e511e9c451e5,dogrulandi,Hatay
 Apacik Radyo,http://stream.34bit.net/ar.aac,TR,Türkiye,İstanbul,"english,greek,turkish","community radio,world music",AAC,128,http://www.apacikradyo.com.tr/,https://www.apacikradyo.com.tr/themes/custom/acikradyo/assets/img/favicon.png,ce26d234-1413-4a97-8f7d-5a476bacf104,dogrulandi,İstanbul
 Apacik Radyo,http://stream.34bit.net/ar.mp3,TR,Türkiye,İstanbul,turkish,jazz,MP3,128,http://www.apacikradyo.com.tr/,https://apacikradyo.com.tr/logo1024,74accaed-3589-47b5-8190-54d10f9bf5f8,dogrulandi,İstanbul
 Arabesk FM,http://yayin.arabeskfm.biz:8042/,TR,Türkiye,,turkish,"müzik,türkçe",AAC+,104,http://www.arabeskfm.biz/,,da5c3f55-c1df-4f49-8727-d59f1787784d,dogrulandi,
+Arabesk fm,http://yayin.arabeskfm.biz:8042/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Arabesk FM,https://yayin.radyodurak.com/8016/stream,TR,Türkiye,,türkisch,arabesk,MP3,128,https://arabeskfm.net/,https://arabeskfm.net/wp-content/uploads/2026/11/cropped-dcc10e3c-87dc-468a-82c8-e94b7591eeac-1024x1024-1-192x192.png,78e0268a-0410-4c98-90e9-50b04e21f66b,dogrulandi,
 Arabesk Türkiye,http://arabeskturkiye.xyz:9312/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,96,,https://ui-avatars.com/api/?name=Arabesk+T%C3%BCrkiye&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,8e73f488-d41d-49d7-be87-6522422bfbee,dogrulandi,
 Arabesk Vadisi,https://arabeskv.80.yayin.com.tr/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Arabesk+Vadisi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,ccecba58-68c7-4536-b0ba-d21a0c9af97a,dogrulandi,
 Arabeskin Merkezi FM,https://canli.arabeskinmerkezi.com/9180/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Arabeskin+Merkezi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,4fae3ac5-2b55-402d-ab91-31d85c7d96c2,dogrulandi,
+Arabeskin Sesi FM,http://arabeskinsesi.net:9958/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Arabeskin Sesi FM,http://arabeskinsesi.net:9958/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Arazaman,https://arazaman.stream.laut.fm/arazaman,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Arazaman&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,ddd1ecc8-660b-4d51-935a-4531cf255daa,dogrulandi,
+Arkadas FM,http://yayin.yayindakiler.com:4134/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Arkadas FM,http://yayin.yayindakiler.com:4134/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Arkadas Radyo,http://yayin2.yayindakiler.com:4134/;stream.nsv,TR,Türkiye,,turkish,"hits,pop,turkish music",AAC+,64,https://arkadasradyo.com.tr/,,5ce39eb0-54da-4b6c-890b-e83c4a0ca228,dogrulandi,
+Asr Radyo,http://yayin2.yayindakiler.com:4072/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Avrasya Türk Radyo,https://sslyayin.netyayin.net:10909/,TR,Türkiye,,,classical,AAC+,96,https://sslyayin.netyayin.net:10909/,,1210df35-9d44-4f35-b70e-f3c81428cd27,dogrulandi,
 Axa Rojava,https://stream.zeno.fm/h6mn2c8ha8zuv,TR,Türkiye,,"kurdi,kurdish",,MP3,128,http://zeno.fm/,http://zeno.fm/favicon.ico,dad93bd8-632a-4a5f-b174-2ffcef7b4b65,dogrulandi,
 Azadi Fm,https://amed.ozelip.com/8040/;,TR,Türkiye,,"kurdish,turkish",,MP3,64,http://canlikurtceradyodinle.com/havin-fm-canli-yayin/,http://canlikurtceradyodinle.com/favicon.ico,088c2b87-4c3d-4fb0-ba51-f80690de89b0,dogrulandi,
 Açık Kıyı | Open Shore,https://a2.asurahosting.com:6130/radio.mp3,TR,Türkiye,Muğla,"english,turkish","aegean,ambient,chill,experimental,improvisation,jazz,live,soundscape",MP3,320,https://acikkiyi.com/,https://acikkiyi.com/apple-touch-icon.png,a75194e0-0e0c-4a41-b6da-56c1a9daf314,dogrulandi,Muğla
 Aşk FM,http://yayin.asymedya.com:8020/;,TR,Türkiye,Ankara,,pop music,AAC+,32,https://askfm.com.tr/,https://www.radyoreklamankara.com/wp-content/uploads/2016/05/aşk-fm-300x300.png,e97c64f6-04c9-4268-a18f-e77fd6ce1416,dogrulandi,Ankara
+Aşk FM,http://yayin.asymedya.com:8020/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Aşk FM,http://yayin.asymedya.com:8020/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Baba Radyo,http://37.247.98.7:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Baba Radyo,http://37.247.98.7:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Baba Radyo,http://46.20.7.116/,TR,Türkiye,,,folk,AAC+,64,,,c735707a-895b-4317-a173-f09a90f218ab,dogrulandi,
 baba radyo,http://officialbabaradyo.radyotvonline.net/babaofficial,TR,Türkiye,,turkish,classic hits,MP3,128,http://babaradyo.com/,https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png,9a7f14e6-2826-47e4-8008-d54af25cf0d8,dogrulandi,
 BARIŞ FM,https://sslyayin.netyayin.net:10990/,TR,Türkiye,,,,MP3,128,https://sslyayin.netyayin.net:10990/,,086c79c1-5887-4d0e-9a96-7b5f0b96978a,dogrulandi,
@@ -40,16 +63,18 @@ BAU RADYO,https://ssl120.radyotelekom.com.tr/8106/stream.mp4,TR,Türkiye,,,,MP3,
 Bayram FM,https://sslyayin.netyayin.net/3442/stream/;stream.mp3,TR,Türkiye,,,"ilahi,islam",AAC+,96,https://api.whatsapp.com/send?text=Bayram%20FM%20Dinle:%20,,cc9c0c3a-bcc7-4e54-9456-5cb125cf8f93,dogrulandi,
 Bayram FM,https://sslyayin.netyayin.net:10962/320.mp3,TR,Türkiye,,,,AAC+,96,https://www.bayramfm.com/,https://www.radyodinletv.com/wp-content/uploads/bayram-fm-300x159.jpg,8b4a6d48-413e-493f-8d19-5eaa8b9b3bb6,dogrulandi,
 BAYRAM FM TURKEY,https://sslyayin.netyayin.net/3442/stream,TR,Türkiye,,,,AAC+,96,https://sslyayin.netyayin.net/3442/stream,,b0d6423b-dd92-4267-9b91-f3d291cf8849,dogrulandi,
+Best FM,http://46.20.7.126:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Best FM,http://46.20.7.126:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 BEST SLOW,https://hepsibest.radyotvonline.net/bestslow,TR,Türkiye,,,,MP3,128,https://hepsibest.radyotvonline.net/bestslow,,aa64439d-ef9a-4703-825f-b009718296f8,dogrulandi,
 BesteFM,https://stream.zeno.fm/tnvnovtgozstv,TR,Türkiye,İstanbul,turkish,"pop,pop music,turkey,turkish pop,turkiye",AAC,128,https://bestefm.com/,https://bestefm.com/assets/favicon.ico,54e94804-4a95-4b4a-ba92-eb4c44d98842,dogrulandi,İstanbul
-BesteFM Mix,https://yayin.radyomadyo.com:8002/,TR,Türkiye,İstanbul,"english,francaise,turkish",,AAC+,128,https://bestefm.com/,https://bestefm.com/assets/favicon.ico,6afcdefd-8882-4780-a6f8-197a4c1c370b,baglanilamadi,İstanbul
 Biber FM,https://radyo1.radyo-dinle.tc/8142/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Biber+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,af9dec41-4a20-4713-80f9-0ec9dcc93f76,dogrulandi,
 Bil Web Radyo,https://radyohost.ugnhosting.com/8014/stream,TR,Türkiye,,turkish,"pop,top 40,turkish pop",MP3,128,https://bilebilirsin.com/anasayfa.php,https://bilebilirsin.com/img/billogo.png,498a2b86-2fb9-4751-ae49-dd02903ed201,dogrulandi,
 Birlik FM Radyo,http://yayin2.canliyayin.org:7082/stream.nsv,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Birlik+FM+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,3875bc88-b943-4314-8159-33a032c35ee7,dogrulandi,
 Bitlis FM 98.8,https://ssl22.radyotelekom.com:8172/;,TR,Türkiye,Bitlis,"kurdi,kurdish,kurdish.,turkish,turkçe",,AAC+,320,https://www.bitlisfm.com.tr/,https://www.bitlisfm.com.tr/wp-content/uploads/2024/12/bitlisfm_logo.png,6045fff3-2b13-4fdb-8985-5950868f0675,dogrulandi,Bitlis
 Bizim Fm Şile,https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066,TR,Türkiye,,"turkish,turkçe",pop,AAC+,128,https://www.bizimfmsile.com/,https://www.bizimfmsile.com/u/i/logo3.png,4dc929fc-04c8-4c07-85df-4bbce06c89ab,dogrulandi,İstanbul
 Bizim Radyo,https://ip132.ozelip.com:7017/,TR,Türkiye,,,talk & speech,MP3,64,https://www.bizimradyo.com/,,1d1fd095-2d1b-43f4-be0e-de834631ec30,dogrulandi,
-Bizim Radyo,https://yayin.bizimradyo.com/listen/bizim_radyo/radio.mp3,TR,Türkiye,,turkish,"culture,islamic,religious,talk",MP3,0,https://bizimradyo.com/,https://bizimradyo.com/icons/icon-512.png,36bc3f36-6611-4dc8-80c3-c89351e02878,dogrulandi,
+Bizim Radyo,https://yayin.bizimradyo.com/listen/bizim_radyo/radio.mp3,TR,Türkiye,,turkish,"culture,islamic,religious,talk",MP3,0,https://bizimradyo.com/,https://bizimradyo.com/icons/icon-512.png,36bc3f36-6611-4dc8-80c3-c89351e02878,baglanilamadi,
+Bizim Radyo Kilim,http://yayin.netyayin.net:2727/1,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 BİGA FM,https://radyo.yayin.com.tr:5896/,TR,Türkiye,,,,MP3,128,https://radyo.yayin.com.tr:5896/,,478724fc-b344-4c40-b16c-1ac2a7bcacc0,dogrulandi,Çanakkale
 BİLECİK FM TURKEY,http://bilecikfm.kesintisizyayin.com:9980/,TR,Türkiye,,,,AAC+,64,http://bilecikfm.kesintisizyayin.com:9980/,,0b70b296-3335-4d7d-bb55-a60d2c4071b1,dogrulandi,Bilecik
 Bloomberg HT Radyo,https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo,TR,Türkiye,İstanbul,turkish,"business,ekonomi,finance,haber,news",AAC,128,https://www.bloomberghtradyo.com/,,b9e73447-0881-4b01-9e79-322f9e69d050,dogrulandi,Ulusal
@@ -57,13 +82,22 @@ Bodrum Fm,https://live.bodrumfm.org/stream.mp3,TR,Türkiye,,tr,pop,MP3,256,https
 Bogazliyan FM,https://radyo.radyoimza.com/8008/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,96,,https://ui-avatars.com/api/?name=Bogazliyan+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,c4036e23-9ea1-4211-8168-919ae0cb1a20,dogrulandi,Yozgat
 Borusan Klasik,http://20103.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC,TR,Türkiye,,,classical,AAC+,64,https://karnaval.com/radyolar/borusanklasik,,ccfd28c8-9f0a-11e9-a787-52543be04c81,dogrulandi,Ulusal
 BOĞAZ FM,https://radyo.yayin.com.tr:5938/,TR,Türkiye,,,,MP3,128,https://www.bogazfm.com/,,205d99bd-4e97-4373-a0d8-2658c0e75afe,dogrulandi,
+Brt Bayrak FM,http://sc.brtk.net:8000/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Brt Bayrak Int,http://sc.brtk.net:8004/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Brt Bayrak Klasik,http://sc.brtk.net:8006/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Brt Bayrak Türk Müziği,http://sc.brtk.net:8010/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 BRTK,http://sc.brtk.net:8000/,TR,Türkiye,,turkish,,MP3,96,http://www.brtk.net/,https://brtk.net/wp-content/uploads/2024/11/28/cropped-brt-icon-180x180.png?ver=ebc4c4ff24f512d1ba2ae8331bfa527d,963e5f78-0601-11e8-ae97-52543be04c81,dogrulandi,
 BURSA FM,https://radyo.yayin.com.tr:1055/,TR,Türkiye,,,,AAC,76,https://radyo.yayin.com.tr:1055/,,fcc98b0b-3c4f-4ee5-9858-10856359a2ea,dogrulandi,Bursa
 Can Radyo,http://yayin1.yayindakiler.com:3124/;,TR,Türkiye,,,classical,AAC+,128,,,2c1b76ea-4675-4e64-a282-50bdd4a9a238,dogrulandi,
+Can Radyo,http://yayin1.yayindakiler.com:3124/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Can Radyo,http://yayin1.yayindakiler.com:3124/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 CGTN Türk Radyo,https://criturk.radyotvonline.net/,TR,Türkiye,,turkçe,,MP3,128,https://www.cgtnturk.com/radyo?trk=public_post-text,https://cgtnturkcom.teimg.com/cgtnturk-com/uploads/2024/07/cgtn-turk-favicon-altin-1.png,ea534546-de6e-4d08-b4bf-447a1cbeee56,dogrulandi,
-Coastiva Radio,https://radio.coastiva.travel/listen/coastiva_radio/radio.mp3,TR,Türkiye,,,,MP3,192,https://www.coastiva.travel/radio.php,,1649ad6f-2da9-4ddf-bf00-3a28b19329ba,baglanilamadi,
+Coastiva Radio,https://radio.coastiva.travel/listen/coastiva_radio/radio.mp3,TR,Türkiye,,,,MP3,192,https://www.coastiva.travel/radio.php,,1649ad6f-2da9-4ddf-bf00-3a28b19329ba,dogrulandi,
+Crt FM,http://yayin.canliyayin.org:8232/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Crt FM,http://yayin.canliyayin.org:8232/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 DADA RADYO,http://stream.laut.fm/dadaradio,TR,Türkiye,,,,MP3,128,http://stream.laut.fm/dadaradio,,c569123a-9ae0-40ac-bdbe-10d8f0958a86,dogrulandi,
 Dadaş Fm Erzurum,https://sslyayin.netyayin.net:8084/stream/;stream.mp3,TR,Türkiye,Erzurum,turkish,,MP3,128,https://sslyayin.netyayin.net:8084/stream/;stream.mp3,https://sslyayin.netyayin.net:8084/stream/;stream.mp3,bdaa3768-d10d-41de-a588-4d7aee5a5c5a,dogrulandi,Erzurum
+Damar FM,http://yayin.damarfm.com:8080/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 DAMAR TURK FM,https://live.radyositesihazir.com:10997/,TR,Türkiye,İstanbul,"french,german,turkish",,MP3,128,https://www.damarturkfm.com/,https://www.damarturkfm.com/favicon.ico,607dfcbd-0c9d-42bf-b715-c182446c0671,dogrulandi,İstanbul
 Damar Turk FM,https://live.radyositesihazir.com:10997/;,TR,Türkiye,İstanbul,,,MP3,128,https://www.damarturkfm.com/,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAlkZWbK47GUO6iQFP2yohP0z_5X3WpdjdMQ&amp;s,3a1acfc6-9002-427f-8532-aa10612cbc87,dogrulandi,İstanbul
 Damar Türk FM,https://live.radyositesihazir.com:10997/stream.nsv,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Damar+T%C3%BCrk+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,0409886e-e429-43b0-b7a1-a969cec9323e,dogrulandi,
@@ -71,13 +105,23 @@ DamarTurk FM,https://live.radyositesihazir.com:10997/stream?type=http&nocache=99
 Damarın Merkezi Fm,http://canli.arabeskinmerkezi.com:9180/stream,TR,Türkiye,İstanbul,"azerbaijani,turkish,turkmen","arabesk fantazi,arabic,pop,pop music",MP3,128,https://www.arabeskinmerkezi.com/,https://images.keepone.net/1376-2022-10-17.png,c8b83fcd-74c3-426c-a213-f17717b4f88e,dogrulandi,İstanbul
 Danceland,https://likeradiostream.com/danceland,TR,Türkiye,,,,MP3,128,https://like.radio/danceland-home/,https://like.radio/favicon.ico,b09f14f7-291b-4845-980a-3b44a8926138,dogrulandi,
 DanceLand Anthems,https://likeradiostream.com/dancelandanthems,TR,Türkiye,,,,MP3,128,https://like.radio/danceland-anthems/,https://like.radio/favicon.ico,1afbaf0c-c5d7-4944-833b-aab9ac97d250,dogrulandi,
+Datça OnAir,https://onlineradiobox.com/json/tr/datcaonair/play?platform=web,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Davet Radyo,https://stream.zeno.fm/xzuwreqpfg0uv,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Davet+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,37db3bef-50d9-4cf0-ac2b-5fa972f16a2d,dogrulandi,
 DEDEMİN RADYOSU,https://anadolu.liderhost.com.tr/9002/stream,TR,Türkiye,,,,MP3,128,https://anadolu.liderhost.com.tr/9002/stream,,255fb3fd-103a-475a-80e1-c55c6ada09ef,dogrulandi,
+Demokrat FM,http://yayin1.yayindakiler.com:3122/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Demokrat FM,http://yayin1.yayindakiler.com:3122/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Demokrat FM,https://sonic.dcnet.com.tr/8078/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,320,,https://ui-avatars.com/api/?name=Demokrat+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,893225af-5738-4634-97af-2ae239f50fea,baglanilamadi,
 Denge Gundeme,http://kesintisizyayin.com:1656/,TR,Türkiye,,,classical,MP3,128,,,c7a30d78-9abb-42e9-9b89-72dba884f2f3,dogrulandi,
+Derya Fm,http://yayin.turkhosted.com:6032/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 DERYA FM,https://yayin.turkhosted.com:6032/,TR,Türkiye,,,,AAC+,64,https://yayin.turkhosted.com:6032/,,ef7cf7f5-75de-4561-b7e3-fa8f04d4188a,dogrulandi,
 Deva FM Oyun Havası,https://radyo.radyoimza.com/8034/stream,TR,Türkiye,,turkish,"düğün,halk müziği,oyun havası,turkish folk,türkü",MP3,128,http://devafm.com/,https://cdn-profiles.tunein.com/s345234/images/logoq.png,84572182-00a9-4433-a71f-331e6a8f4858,dogrulandi,
 Devrek FM,https://stream.turkiyeradyolari.com:8116/stream,TR,Türkiye,Zonguldak,türkisch,slow pop,AAC+,48,https://radyodevrek.com.tr/anasayfa.php,https://radyodevrek.com.tr/public/favicon.png,5e8012b9-601a-400d-9bad-1a2d5bd6c533,dogrulandi,Zonguldak
+Dijibox Balkabağı,http://37.247.100.112:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dijibox Balkabağı,http://37.247.100.112:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dijibox Jazzbar,http://46.20.7.109:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dijibox Jazzbar,http://46.20.7.109:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dijibox Rock Zone,http://46.20.7.108:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dijibox Rock Zone,http://46.20.7.108:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Dijital radyo,https://anadolu.liderhost.com.tr:10961/;,TR,Türkiye,,,,MP3,128,https://anadolu.liderhost.com.tr:10961/;,,dd5c1e07-b1b0-47ee-8115-a83eac808807,dogrulandi,
 dijital slow,http://anadolu.liderhost.com.tr:8076/radyo,TR,Türkiye,,,,MP3,128,http://dijitalslow.com.tr/,,d6114d57-461b-4021-9a8b-ebbdce78f793,dogrulandi,
 dinamo.fm caffe,http://channels.dinamo.fm/caffe-mp3,TR,Türkiye,İstanbul,"english,turkish","chillout,lounge,relaxing",MP3,320,http://www.dinamo.fm/,https://www.dinamo.fm/favicons/dinamo-caffe-favicon.jpg,2815bbc7-2cbf-11e8-91bf-52543be04c81,dogrulandi,İstanbul
@@ -89,13 +133,23 @@ dinamo.fm live from minimuzikhol,http://channels.dinamo.fm/mmradyo-mp3,TR,Türki
 dinamo.fm locodyno,http://channels.dinamo.fm/locodyno-mp3,TR,Türkiye,İstanbul,"english,turkish","dj sets,dub,electronic,house,mix,nu disco,techno",MP3,320,http://www.dinamo.fm/,https://www.dinamo.fm/favicons/dinamo-locodyno-favicon.jpg,7f29690c-2cc0-11e8-91bf-52543be04c81,dogrulandi,İstanbul
 dinamo.fm sleep,http://channels.dinamo.fm/sleep-mp3,TR,Türkiye,İstanbul,"english,turkish","ambient,chillout,lullaby,relaxing,sleep,zen",MP3,320,http://www.dinamo.fm/,https://www.dinamo.fm/favicons/dinamo-sleep-favicon.jpg,1111c128-3215-49dd-9741-7858967455c4,dogrulandi,İstanbul
 dinamo.fm smog,http://channels.dinamo.fm/smog-mp3,TR,Türkiye,İstanbul,"english,turkish","deep,dub,electronica,idm",MP3,320,http://www.dinamo.fm/,https://www.dinamo.fm/favicons/dinamo-smog-favicon.jpg,ce11fd33-2cbf-11e8-91bf-52543be04c81,dogrulandi,İstanbul
+Diyarbakır Can Radyo,http://yayin.yayindakiler.com:2028/;?type=mp3*.mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Diyarbakır
+DİYARBAKIR DOĞAN 21 FM,http://yayin1.yayindakiler.com:3024/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Diyarbakır
+DİYARBAKIR DOĞAN 21 FM,http://yayin1.yayindakiler.com:3024/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Diyarbakır
 DO U FM,https://sslyayin.netyayin.net:10935/,TR,Türkiye,,,,MP3,128,https://sslyayin.netyayin.net:10935/,,0a736804-b6d2-4bf8-bd03-4b1021ef0248,dogrulandi,
 DOLU RADYO,https://sslyayin.radyoyayini.com:7070/,TR,Türkiye,,,,MP3,128,https://www.haberfokus.com/dolu-radyo,,2d368ee6-ed68-4832-8cfc-302d11e1d9d1,dogrulandi,
+Dolunay FM,http://yayin1.canliyayin.org:8318/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dolunay FM,http://yayin1.canliyayin.org:8318/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Dost,http://yayin1.yayindakiler.com:3156/,TR,Türkiye,,,,AAC+,128,http://dostfm.com/,http://dostfm.com/favicon.ico,9626456e-0601-11e8-ae97-52543be04c81,dogrulandi,
+DOST FM,http://yayin.dostfm.com:8920/;,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,
 Dost FM,http://yayin.dostfm.com:8920/;.mp3?no_dl,TR,Türkiye,,,talk & speech,MP3,96,https://dostfm.com/,,87f52657-066b-4ffe-b8c5-4cc1f9476b7e,dogrulandi,
+Dost FM,http://yayin.dostfm.com:8920/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Dost FM,http://yayin.dostfm.com:8920/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Dost Radyo,http://yayin1.yayindakiler.com:3156/;,TR,Türkiye,,,classical,AAC+,128,,,f8431c20-4a96-40b0-90cf-d3dcfd1765af,dogrulandi,
 DOĞAN 21,https://radyo.yayindakiler.com:3024/,TR,Türkiye,,,,AAC+,128,https://radyo.yayindakiler.com:3024/,,d30dbc8f-0ed6-4cc1-8579-fd546b89c25a,dogrulandi,
 Doğan 22,http://yayin1.yayindakiler.com:3024/;,TR,Türkiye,,,classical,AAC+,128,,,5da686e7-99cf-44b7-8e2f-62eac029500c,dogrulandi,
+Doğuş Radyo,http://yayin.netyayin.net:9833/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Doğuş Radyo,http://yayin.netyayin.net:9833/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 DREAM TÜRK,https://radyo.duhnet.tv/dreamturk,TR,Türkiye,,,,AAC,0,https://radyo.duhnet.tv/dreamturk,,eea9a230-f288-4312-834e-ac3914f533ca,dogrulandi,Ulusal
 DT NOSTALJİ,https://canli.dtnostalji.com.tr/9999/stream,TR,Türkiye,,,,MP3,128,https://canli.dtnostalji.com.tr/9999/stream,,370545c2-4e1f-4018-b57a-22d67b1ab1cd,dogrulandi,
 durak turk Radyo Tv,https://live.sinirsizhost.com.tr:8046/,TR,Türkiye,İstanbul,türkish,"arabsk,pop music,türk halk müziği",MP3,128,https://dedemedya.com.tr/,https://yt3.googleusercontent.com/m2Q9zw0GTzCIFQ0EFx994BpjHIee2M86gaI3M9dYDslqyCTTsoOYhDiQ3T32N9Hxs9Iv-DgYWe4=s900-c-k-c0x00ffffff-no-rj,af3fd876-57fe-4d00-b81c-e0a096cf74c6,dogrulandi,İstanbul
@@ -119,10 +173,17 @@ Erkam Radyo 2nd Stream,https://yayin2.canliyayin.org:10910/stream?,TR,Türkiye,,
 ERT ELAZIĞ,https://radyo.yayin.com.tr:8012/,TR,Türkiye,,,,AAC,126,http://ertfm.com.tr/,,70c634dc-e5a5-44ed-98c7-538e073a3237,dogrulandi,Elazığ
 Erzincan Cem Radyo,https://erzincan.80.yayin.com.tr/stream,TR,Türkiye,,,classical,AAC,128,,,faa8e98f-cb42-4e46-9148-71d2ca6e7537,dogrulandi,Erzincan
 Erzincan Nostalji Radyo,https://erzincannostalji.ozelip.com/8238/stream,TR,Türkiye,,türkisch,,MP3,128,https://erzincannostalji.ozelip.com/8238/stream,null,d3714737-f527-451f-a93d-a66368e188b0,dogrulandi,Erzincan
+Erzincan Radyo Tek,http://yayin2.yayindakiler.com:4202/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Erzincan
+Erzincan Radyo Tek,http://yayin2.yayindakiler.com:4202/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Erzincan
 ERZİNCAN FM,https://sslyayin.netyayin.net:10943/,TR,Türkiye,,,,AAC+,96,https://sslyayin.netyayin.net:10943/,,5cfe3c31-974d-465a-bf8a-2776690684d4,dogrulandi,Erzincan
+Esas Radyo,http://yayin.turkhosted.com:6034/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Esas Radyo,http://yayin.turkhosted.com:6034/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Esas radyo,https://yayin.turkhosted.com:6034/stream/;stream.mp3,TR,Türkiye,,tr,"music,pop",AAC+,64,https://www.lokomotifradyolari.com/,,04bf2806-4ce5-4114-925a-03fe55aaf8ad,dogrulandi,
 Espiye FM,https://anadolu.liderhost.com.tr/9028/stream,TR,Türkiye,Giresun,"turkish,turkçe",,AAC+,128,https://www.espiyeninsesi.com.tr/,https://www.espiyeninsesi.com.tr/uploads/logo/radyo_logosu2.png,fd632252-faa7-4ec3-8f58-f497fdef2110,dogrulandi,Giresun
 Evrensel FM,https://evrenselfm.ozelip.com.tr/9996/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,64,,https://ui-avatars.com/api/?name=Evrensel+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,1be543d8-31b7-46e8-9394-d2e44cb271e3,dogrulandi,
+EZGi FM,http://yayin.yayindakiler.com:3044/;,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,
+Ezgi FM,http://yayin.yayindakiler.com:3044/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Ezgi FM,http://yayin.yayindakiler.com:3044/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 EZGİ RADYO,https://radyo.yayindakiler.com:3044/;,TR,Türkiye,,,,AAC+,48,http://elazigezgiradyo.com/,,a562ae74-f660-4504-a5c2-b29b2a498dbc,dogrulandi,
 EZGİ RADYO,https://sslyayin.netyayin.net/elazigezgiradyo/stream/;,TR,Türkiye,,,,AAC+,160,http://elazigezgiradyo.com/,,278713fd-f585-4d1c-b6bd-5e5baccae46f,dogrulandi,
 Fakir Fm,https://live.radyositesihazir.com/1025/stream/,TR,Türkiye,,,,MP3,128,https://www.fakirfm.com/,https://www.fakirfm.com/favicon.ico,8808a63f-0709-4dfb-83f8-5edd8b666d15,dogrulandi,
@@ -152,11 +213,16 @@ Gül Fm,https://yayin2.canliyayin.org:10989/;*.mp3,TR,Türkiye,Kocaeli,turkish,i
 Haber Türk Radyo,http://haberturkradyo.radyotvonline.net/haberturkradyo,TR,Türkiye,,tr,news,AAC,128,https://www.haberturkradyo.com.tr/,,197b21b5-9f89-4f1f-8d68-cfc59ae9ba70,dogrulandi,Ulusal
 HABER TÜRK RADYO,https://haberturkradyo.radyotvonline.net/haberturkradyo,TR,Türkiye,,,,AAC,128,https://www.haberturkradyo.com.tr/,,0c61b20d-bfaa-4647-aa9b-3308087d5a4d,dogrulandi,Ulusal
 Halk Radyo,https://anadolu.liderhost.com.tr:10876/;,TR,Türkiye,,,classical,AAC+,104,,,7ab25d55-40ef-4dcc-8e85-1dd99650d830,dogrulandi,
+Hamsi FM,http://radyo.hamsi.fm:8050/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Hamsi FM,https://anadolu.liderhost.com.tr/8028/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Hamsi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,c98af088-15a7-42f2-b038-d293e34caf71,dogrulandi,
 Harbi Damar FM,https://stream.zeno.fm/0mhfv2bgkf9uv,TR,Türkiye,Ankara,tür,"arabesk,pop,radyo,s",MP3,128,http://www.catamedya.com/,https://resmim.net/cdn/2026/12/08/HsgGnh.png,b0f0db7f-f1d8-4d2d-8cfa-73055bf3589a,dogrulandi,Ankara
+Hard Rock Cafe,https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION.mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Hatay Akdeniz FM,http://yayin.netyayin.net:7077/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Hatay
+Hatay Akdeniz FM,http://yayin.netyayin.net:7077/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Hatay
 Hatay Asya Radyo,https://sslyayin.netyayin.net/asya/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,128,,https://ui-avatars.com/api/?name=Hatay+Asya+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,edadc87b-a7bb-4f69-971f-1ba669e3760b,dogrulandi,Hatay
 Hatay Radyo Akdeniz,http://yayin.netyayin.net:7077/stream.nsv,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,96,,https://ui-avatars.com/api/?name=Hatay+Radyo+Akdeniz&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,062e5ba3-97ec-43fe-a263-0b7f08e84d67,dogrulandi,Hatay
 Havin FM,http://yayin6.radyohizmeti.com:7050/;stream.mp3,TR,Türkiye,,kurdish,"folk music,kurdish folk music,kurdish songs",MP3,64,http://havinfm.com/,,a4a06619-c8fc-43aa-b574-48b350b5e213,dogrulandi,
+Hayal FM,http://yayin.radyohayalfm.net:8050/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 HAYAL FM,https://panel.radyomhd.com:8050/,TR,Türkiye,,,,MP3,128,https://panel.radyomhd.com:8050/,,1ed57b78-c820-49d6-9053-ed15c67c25f9,dogrulandi,
 HAYAT MİX SLOW,https://radyo.yayin.com.tr:4090/mp3,TR,Türkiye,,,,MP3,128,https://radyo.yayin.com.tr:4090/mp3,,88dd68b2-eb2c-4a31-b6e5-19b1175fa6e2,dogrulandi,
 HAYATMiX,http://hayatmix.net/yayin.mp3/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,192,,https://ui-avatars.com/api/?name=HAYATMiX&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,8b532497-0ab7-4b15-b80f-d4511e1fdf5c,dogrulandi,
@@ -173,12 +239,17 @@ HOS MİX,https://anadolu.liderhost.com.tr:10871/,TR,Türkiye,,,,MP3,128,https://
 HOŞ MiX,http://178.32.4.127:8046/stream,TR,Türkiye,,,,MP3,128,https://www.hosmix.com/,https://www.hosmix.com/wp-content/uploads/2025/12/logoh200-200.png,2ebe95aa-35aa-4f3c-8033-7ef2caaffe12,dogrulandi,
 imaj fm,https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3,TR,Türkiye,Erzurum,turkish,,AAC+,128,https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3,https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3,b80c5957-e97b-4d65-87fe-50f709e84516,dogrulandi,Erzurum
 Isra FM,http://yayin1.canliyayin.org:8210/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Isra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,76d23c0e-07d1-439c-8bb7-8786c1cf9f44,dogrulandi,
+Iğdır FM,http://yayin2.yayindakiler.com:4158/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Iğdır
+Iğdır FM,http://yayin2.yayindakiler.com:4158/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Iğdır
 İhya Fm,https://radyo.yayin.com.tr:2727/stream,TR,Türkiye,Gaziantep,turkçe,islamic، classical,MP3,128,https://ihyafm.com.tr/anasayfa.php,https://ihyafm.com.tr/public/logo.png,caff715e-7b52-436d-be35-80e39906b2dd,dogrulandi,Gaziantep
 İmaj Pop 100.5,https://stream.netradyom.com/listen/imajpop/radio.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,96,,https://ui-avatars.com/api/?name=%C4%B0maj+Pop+100.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,06e9034c-5998-40b3-8e83-c0bd7f5b4ee3,dogrulandi,
 İmbat FM,https://radyo.medyahost.com.tr/8034/stream,TR,Türkiye,,tr,,AAC+,104,https://www.kordonmedya.com/#stations,https://www.imbatfm.com/wp-content/uploads/2021/04/imbat-fm-logo.png](https://www.imbatfm.com/wp-content/uploads/2021/04/imbat-fm-logo.png,015ea1ab-f1dd-4f20-8dcb-edd95c3cca59,dogrulandi,
 İNCİTEK FM,https://radyo.yayindakiler.com:4204/,TR,Türkiye,,,,MP3,128,https://radyo.yayindakiler.com:4204/,,d55cd46e-2198-41aa-bd13-7e79ee0a0a6f,dogrulandi,
+İstanbul'un Sesi Radyosu,http://shoutcast.gostream.nl:8110/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,İstanbul
+İstanbul'un Sesi Radyosu,http://shoutcast.gostream.nl:8110/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,İstanbul
 Joy Fm,http://27823.live.streamtheworld.com/JOY_FMAAC_SC,TR,Türkiye,,,international,AAC+,64,,,4ead410e-2f33-411b-8a06-df9ff62efa56,dogrulandi,Ulusal
 Joy FM Istanbul,http://21633.live.streamtheworld.com/JOY_FM128AAC.aac,TR,Türkiye,,,"2000s,80s,90s,jazz,pop,rock",AAC+,128,https://joyfm.com.tr/,,1a830025-a828-47ad-910c-441afca92ce7,dogrulandi,Ulusal
+JOY TURK,https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK.mp3,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,Ulusal
 Joy Türk Akustik,https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3,TR,Türkiye,,türkce,,AAC+,128,https://www.canliradyodinle.fm/joy-turk-akustik-dinle.html,https://www.canliradyodinle.fm/wp-content/uploads/joy-turk-akustik.jpg,8dc05abc-5cfb-4fa5-8af5-81a1c95468db,dogrulandi,Ulusal
 JOY TÜRK FM,https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3,TR,Türkiye,,,,MP3,128,https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3,,55c6b946-33b1-414d-9296-b46ff3417e71,dogrulandi,Ulusal
 JOY TÜRK TURKEY,https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/,TR,Türkiye,,,,MP3,64,https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/,,2a372113-4b74-41aa-a1e8-3dcb5d66de61,dogrulandi,Ulusal
@@ -189,14 +260,21 @@ JoyTürk Rock,http://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac,TR,Tü
 Kafa Radyo,https://radyofitrat.radyotvonline.net/,TR,Türkiye,,,,MP3,128,https://kafaradyo.com/,,50c77d00-fc9d-4943-ae90-6a4c4f7fb55b,dogrulandi,Ulusal
 Kalbe Dokunan Şarkılar,https://live.sinirsizhost.com.tr/8058/stream,TR,Türkiye,İstanbul,,,MP3,128,https://kalbedokunansarkilar.com.tr/,https://kalbedokunansarkilar.com.tr/uploads/logom/xlogo_1.png,51d0f041-acdf-44ab-aa2d-a2056aa3c640,dogrulandi,İstanbul
 Kalp FM,https://yayin.kalpfm.com:8080/,TR,Türkiye,İstanbul,turkish,"nostalgic,slow,turkish music",AAC+,128,https://kalpfm.com/,https://kalpfm.com/favicon.ico,fc04c24b-1a01-4ec6-b7d3-64eba89e075f,dogrulandi,İstanbul
+Karabük Magic FM,http://yayin1.yayindakiler.com:3032/stream/1/,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Karabük
 Karadeniz Akustik,https://karadenizakustik.radyotvonline.net/?type=http&nocache=3230,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,128,,https://ui-avatars.com/api/?name=Karadeniz+Akustik&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,eee0df63-98e6-41e8-a43a-6e2b18c8478f,dogrulandi,
 Karadenizim FM 101.9,https://karadenizimfm.kesintisizyayin.com/9990/stream,TR,Türkiye,Bursa,turkish,"101.9,black sea,folk,karadeniz,news,turkish folk",MP3,192,https://www.karadenizimfm.com/,https://karadenizimfm.vercel.app/icon-512.png,b14b0a21-921a-4573-8b34-d20ba570ee8a,dogrulandi,Bursa
 Karadut Fm,https://yayin5.radyohizmeti.com/9982/stream,TR,Türkiye,,turkish,islamic، classical,MP3,96,https://www.karadutfm.com/,https://www.karadutfm.com/resimler/sistem/20571KARADUT%20FM%20LOGO.png,869d6802-36b4-487f-900a-3b26cd9e5ee1,dogrulandi,
-KARMA TÜRK,https://yayin.radyomadyo.com:8006/stream,TR,Türkiye,,,,AAC+,128,https://yayin.radyomadyo.com:8006/stream,,30cd67be-8665-4596-a3ac-1345c547ff4d,baglanilamadi,
+Kastamonu Radyo 37,http://yayin1.yayindakiler.com:3192/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Kastamonu
+Kastamonu Radyo 37,http://yayin1.yayindakiler.com:3192/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Kastamonu
+Kay Radyo,http://yayin.yayindakiler.com:3054/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Kay Radyo,http://yayin.yayindakiler.com:3054/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Kayseri GözdeFM,https://sslyayin.radyoyayini.com:7067/stream,TR,Türkiye,Kayseri,"arabesk,turkish,turkçe","arabesk fantazi,türkiye",AAC+,128,https://sizirfm.com/,"https://bestefm.com/assets/favicon-32x32.png"" type=""image/x-icon",7a441031-e02f-4726-b957-6c343c1935ad,dogrulandi,Kayseri
+Kemençe Fm,https://radyo.yayin.com.tr:4140/stream,TR,Türkiye,Sakarya,türkish,"kemençe,türk halk müziği",AAC,60,https://www.kemencefm.com/,https://www.kemencefm.com/content/images/playerbackground.png,c26eb88a-409e-422f-bf2a-3c81e8f9ccbb,dogrulandi,Sakarya
+Kent FM,http://46.20.7.101/stream/,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Kent fm Kirsehir,https://radyo1.radyo-dinle.tc/8122/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Kent+fm+Kirsehir&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,342c1e2d-b7f0-41c0-b422-e65a6cf6d548,dogrulandi,Kırşehir
 KENT RADYO,https://anadolu.liderhost.com.tr:10906/,TR,Türkiye,,,,MP3,128,https://kentradyomersin.com/,,7ae6b7bf-8629-4024-a9a8-ce62099b3b7e,dogrulandi,
-KEYF STATION,http://yayin.radyomadyo.com:8002/stream,TR,Türkiye,,,pop,AAC+,128,,,df6f9f99-dd61-4570-812c-398a06c3da4d,baglanilamadi,
+Keskin FM,http://yayin1.canliyayin.org:8286/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Keskin FM,http://yayin1.canliyayin.org:8286/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Kilis Sultan Radyo,https://kilissul.80.yayin.com.tr//stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Kilis+Sultan+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,7ee5aa42-69f6-4b1b-bd83-0baf875474cb,dogrulandi,Kilis
 KISS SPEED UP,https://dijimedya.radyotvonline.net/speedup,TR,Türkiye,,,,AAC+,128,https://dijimedya.radyotvonline.net/speedup,,1f95f89f-d558-4c9c-8dc9-760d62254949,dogrulandi,
 Kiss Türk,https://kiss.radyotvonline.net/kissturk,TR,Türkiye,,,,MP3,128,https://kissfm.kissapp.com.tr/,https://kissapp.com.tr/content/files/IIMG_BE9E7FDE-27B7-466A-BE72-C344A3DCCD4C.jpg,9ea7ed4e-d777-4e94-bd45-23abfaeaf2d6,dogrulandi,
@@ -205,8 +283,12 @@ KİSS GOLD TÜRK,https://dijimedya.radyotvonline.net/goldturk,TR,Türkiye,,,,AAC
 KİSS MUSİKİ,https://dijimedya.radyotvonline.net/radyomusiki,TR,Türkiye,,,,AAC+,128,https://dijimedya.radyotvonline.net/radyomusiki,,ab7e542e-9cbe-4ad1-aea6-2aa31f1b3457,dogrulandi,
 KİSS SLOW,https://radyo.slmbilisim.net/8004/stream,TR,Türkiye,,,,MP3,96,https://radyo.slmbilisim.net/8004/stream,,e999df96-49b3-46a8-a978-16612b1ad2eb,dogrulandi,
 KİSS TÜRK SLOW,http://dijimedya.radyotvonline.net/turkslow,TR,Türkiye,,,,AAC+,128,http://dijimedya.radyotvonline.net/turkslow,,40ad551a-86df-4c4b-91d5-22aee0b6d57a,dogrulandi,
-KLASİK HOME,http://37.247.98.8/stream/32/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/32/,,d146d703-6e04-4f2c-86c4-24546e3ba38a,dogrulandi,
 Konya İsra FM,https://yayin2.canliyayin.org:8210/;stream,TR,Türkiye,Konya,,"islam,islamic,islma,konya,turk",MP3,128,https://www.israfm.com/,https://www.canliradyodinle.fm/wp-content/uploads/isra-fm.jpg,2e728efe-5d69-410b-a5d2-e987ca66c09f,dogrulandi,Konya
+KRAL FM,http://kralwmp.radyotvonline.com:80/;,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,Ulusal
+Kral FM,http://kralwmp.radyotvonline.com:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Kral FM,http://kralwmp.radyotvonline.com:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Kral Pop Radyo,http://kralpopwmp.radyotvonline.com:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+KRAL POP RADYO,http://kralpopwmp.radyotvonline.com:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 KRAL TÜRK FM,https://live.radyositesihazir.com/8032/stream,TR,Türkiye,,,,MP3,128,https://live.radyositesihazir.com/8032/stream,,77ff4907-dc68-4d3b-8d98-89b3e32a66dd,dogrulandi,Ulusal
 KTU,https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3,TR,Türkiye,,"english,turkish","country,pop,pop rock,rock,slow,slow rock",AAC+,96,https://www4.ktu.edu.tr/radyoktu/player2/index.html,https://www.ktu.edu.tr/image/tr_bg.png,8e09058e-0731-42c6-b9c9-0a0eb3728522,dogrulandi,Trabzon
 KURAN ve TÜRKÇE MEAL,http://82.145.41.8:19175/,TR,Türkiye,,"arapça,turkish",dini,MP3,64,http://baser.org/,http://baser.org/favicon.ico,c0aa78c7-8461-4c36-a85a-b651f2f5fa39,dogrulandi,
@@ -223,6 +305,7 @@ LALEGÜL FM,https://icecast.netmedya.net/lalegulfm,TR,Türkiye,,,,MP3,128,https:
 Lig Radyo,https://ligradyo.radyotvonline.net/ligradyo,TR,Türkiye,,,classical,MP3,160,https://ligradyo.radyotvonline.net/ligradyo,,55fe98c9-1ae8-4fd7-8d30-443ff052b3f0,dogrulandi,Ulusal
 literal,https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac,TR,Türkiye,,,international,AAC+,128,,,f72ecd95-0588-4464-939f-8787384621d6,dogrulandi,Ulusal
 lokum fm,http://37.247.98.9/stream/493/?/;stream.mp3,TR,Türkiye,,,country,AAC+,48,,,a4c69a47-bb4f-4a09-a1c7-8c89b554fd53,dogrulandi,
+Lokum FM,http://37.247.98.9:80/stream/493/,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Loops Radio Elektronica Station,https://ssl22.radyotelekom.com/8232/stream,TR,Türkiye,İstanbul,"british english,turkish",elektronik,MP3,128,https://loopsradio.com/radiochannel/loops-radio-electronica-station,https://i.postimg.cc/XYRRHwry/android-chrome-512x512.png,5729f872-934d-4e28-856e-6b7ae1808863,dogrulandi,İstanbul
 Loops Radio House Station,https://loopsdeep.ozelip.com/7806/stream,TR,Türkiye,İstanbul,"english,turkish",house,AAC+,64,https://loopsradio.com/radiochannel/loops-radio-house-station/,https://loopsradio.com/wp-content/uploads/2023/09/cropped-loopsradiofaviconred-180x180.png,4400ded3-62df-40d9-b1fe-9dfe39cadc12,dogrulandi,İstanbul
 Loops Radio Progressive,https://progressive.ozelip.com/7670/stream,TR,Türkiye,İstanbul,,,MP3,320,https://loopsradio.com/radiochannel/loops-radio-progressive-house-station/,https://loopsradio.com/wp-content/uploads/2023/09/cropped-loopsradiofaviconred-180x180.png,d5fb7ff2-4b30-4f0f-a66f-c44a480337ec,dogrulandi,İstanbul
@@ -247,11 +330,9 @@ Mega Site,http://yayin.netradyom.com:7900/;,TR,Türkiye,,turkish,,AAC+,32,http:/
 Mega Site .,http://yayin.netradyom.com:7900/;stream.mp3RADYO%20MEGAS%C4%B0TE%20=,TR,Türkiye,,turkish,,AAC+,32,http://yayin.netradyom.com:7900/;stream.mp3RADYO%20MEGAS%C4%B0TE%20=,null,2c1d30b7-3fbd-43cb-b956-167d822d276f,dogrulandi,
 MEGASITE,https://stream.netradyom.com/listen/megasite/radio.mp3,TR,Türkiye,,,,AAC+,64,https://www.megasite.com.tr/,https://www.megasite.com.tr/wp-content/uploads/2022/10/logo.png,0cdba7d5-d9e5-4de7-818a-17572270cbaf,dogrulandi,
 Mekke Fm,https://radyodinle.cansuyufm.com/17175/stream;,TR,Türkiye,,turkish,islamic، classical,MP3,128,https://www.cansuyufm.com/,https://www.cansuyufm.com/wp-content/uploads/2024/04/logo_100.png,ac818ec6-d595-44f1-a8e1-6ffc9ef308b0,dogrulandi,
-MELANKOLİK HOME,http://37.247.98.8/stream/20/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/20/,,4f021b77-812d-45ce-88cb-da74e9f41ef2,dogrulandi,
 MELODİ RADYO,https://radyomelodi.80.yayin.com.tr/,TR,Türkiye,,,,AAC,127,https://firmarehberim.com/melodi-radyo,,cddb912c-d6e5-4e25-b39d-0bbb3cb904ff,dogrulandi,
 MERKEZ FM SAMSUN TURKEY,http://uydu.radyotvyayini.com:8016/,TR,Türkiye,,,,AAC+,128,http://uydu.radyotvyayini.com:8016/,,8456989c-06fb-445c-b4d9-9a4e84d608be,dogrulandi,Samsun
-meteorolojinin sesi,http://radyomgm.canliyayinda.com/;stream.mp3,TR,Türkiye,,,news,MP3,128,http://radyo.mgm.gov.tr/,,3acd808a-e801-43bb-bdb3-16a8f4761f0d,baglanilamadi,
-Metro FM,http://22193.live.streamtheworld.com/METRO_FMAAC_SC,TR,Türkiye,,,,AAC+,64,https://metrofm.com.tr/,https://metrofm.com.tr/favicon.ico,0012c08a-31e7-48c6-87a9-7f64736e0a38,dogrulandi,Ulusal
+Metro FM,http://25643.live.streamtheworld.com/METRO_FMAAC_SC,TR,Türkiye,,,,AAC+,64,https://metrofm.com.tr/,https://metrofm.com.tr/favicon.ico,0012c08a-31e7-48c6-87a9-7f64736e0a38,dogrulandi,Ulusal
 Metro fm turkey,https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?,TR,Türkiye,,,,MP3,64,https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?,,f17523b9-2e77-46f3-8851-cdd842ca5b8f,dogrulandi,Ulusal
 Mihr Radio Ankara,https://radio.mihr.com/radio/8020/radyoankara,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Mihr+Radio+Ankara&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,2359d47d-6f7e-4d95-8490-e4ed617d8b43,dogrulandi,Ankara
 Mio Radio,https://s2.myradiostream.com/13662/;?type=http&nocache=1769756485?0.283950275860107,TR,Türkiye,,,,MP3,192,https://www.mioradio.net/,"https://static.wixstatic.com/media/289b80_d3c08d5820c0a13527afed308f65aa07.jpg/v1/crop/x_59,y_22,w_273,h_236/fill/w_284,h_230,al_c,lg_1,q_80,enc_avif,quality_auto/289b80_d3c08d5820c0a13527afed308f65aa07.jpg",501a9eb4-023c-4fc2-befa-baa1e358b971,dogrulandi,
@@ -261,26 +342,36 @@ Moral FM,https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdH
 MPL Radyo,https://canli.hidayetradyolari.com/listen/mpl_radyo/radio.mp3,TR,Türkiye,,,,AAC,32,https://www.mihr.com/radyo/7/radyo-mpl,https://www.mihr.com/Content/images/mihrcom.ico,1d2ae49c-4522-418a-a8cc-5f530349671f,dogrulandi,
 Mydonose Türk,https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3,TR,Türkiye,,,,AAC+,128,https://karnaval.com/radyolar/mydonoseturk,,7ee088e7-375f-4f1f-bd60-55a3606e9d3f,dogrulandi,Ulusal
 Nostalji Keyif Radyo,https://yayin5.radyohizmeti.com:10795/stream.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Nostalji+Keyif+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,07e9d5c0-2d66-47d4-a7a6-eeac01d5b4d4,dogrulandi,
+Nostalji Türk FM,http://shoutcast.radyogrup.com:1010/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Nostalji Türk FM,http://shoutcast.radyogrup.com:1010/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+NTV Radyo,http://46.20.3.207:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+NTV Radyo,http://46.20.3.207:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 NTV Radyo,http://ntvrdwmp.radyotvonline.com/,TR,Türkiye,,,news,MP3,128,,,ad09398c-3f3d-4311-9344-c76395e46805,dogrulandi,Ulusal
-Number1 FM,https://n10101m.mediatriple.net/numberone,TR,Türkiye,Ulusal,,,?,0,,,ekstra-30,baglanilamadi,Ulusal
-Number1 Türk 90'lar,https://n10101m.mediatriple.net/numberone90s,TR,Türkiye,Ulusal,,,?,0,,,ekstra-33,baglanilamadi,Ulusal
-Number1 Türk FM,https://n10101m.mediatriple.net/numberoneturk,TR,Türkiye,Ulusal,,,?,0,,,ekstra-31,baglanilamadi,Ulusal
+NTV Spor Radyo,http://46.20.3.210:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+NTV Spor Radyo,http://46.20.3.210:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Number 1 Türk Rap,https://dijimedya.radyotvonline.net/turkrap,TR,Türkiye,,,,AAC+,128,https://dijimedya.radyotvonline.net/turkrap,,4fe61b65-b29d-43f9-9239-eb31ea2fe90a,dogrulandi,Ulusal
 Nur FM,https://yayin5.radyohizmeti.com/8106/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,160,,https://ui-avatars.com/api/?name=Nur+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,ec5e24e5-b058-4099-95f6-47b18ddc9728,dogrulandi,
 NUR Radyo,https://canli.hidayetradyolari.com/listen/radyo_nur/radio.mp3,TR,Türkiye,,,,AAC,32,https://www.mihr.com/radyo/4/radyo-nurtv,https://www.mihr.com/Content/images/mihrcom.ico,d9dc8607-d88d-48f2-bde0-1dc98c901f68,dogrulandi,
 ODTÜ,https://stream.radyoodtu.com.tr/canli,TR,Türkiye,,,"latin,pop,rock",AAC+,128,,,9e1c5ebe-6b88-49ea-97bb-b6602f278df3,dogrulandi,Ankara
 OMÜ Radyo,https://omuradyo.ozelip.com/8042/stream,TR,Türkiye,Samsun,turkish,,MP3,80,https://omuradyo.com.tr/canliyayin.asp,https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_884.png?v=5,da32fe6d-2c0d-4ffa-bf9d-b408e077417c,dogrulandi,Samsun
 Onur Radyo,http://anadolu.liderhost.com.tr:8094/,TR,Türkiye,,,classical,MP3,128,,,6e02d200-31be-42ad-bbf1-1918f905f6d5,dogrulandi,
+Ortaca FM,http://live.radyotvonline.com:9100/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Ortaca FM,http://live.radyotvonline.com:9100/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Ortaca FM,http://rtolive.turkhosted.com:9100/,TR,Türkiye,Muğla,tr,,AAC,32,http://www.ortacafm.com.tr/,,f70618a2-6127-48c8-bc34-113fe27327d7,dogrulandi,Muğla
 Ostim Radyo,https://stream.netradyom.com/radio/8010/radio.mp3%22,TR,Türkiye,,,,AAC+,128,https://www.ostimradyo.com/,,6555e142-e9f5-4f1e-be0a-fef1eb908478,dogrulandi,
 oyunpiyat,https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm,TR,Türkiye,,turkish,karışık,MP3,128,https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm,,969b4ba1-885c-475f-bcc3-4f1e8f3661f0,dogrulandi,
 Ozgur and Kuzey,https://stream.zeno.fm/okfptuc4fgmuv,TR,Türkiye,,turkish,classical,MP3,128,https://zeno.fm/radio/ozgur-and-kuzey/,,253d3f0e-2e85-4c51-874d-47e3ec446e6b,dogrulandi,
 OĞUZ FM,https://radyo.yayin.com.tr:5892/,TR,Türkiye,,,,MP3,96,https://radyo.yayin.com.tr:5892/,,7a354e91-3468-47bc-81cc-24142e48f3d9,dogrulandi,
+Oğuz FM	99.9,http://radyo.yayin.com.tr:5892/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Pal Doğa,http://shoutcast.radyogrup.com:1040/;*.mp3,TR,Türkiye,,,classical,AAC+,96,,,3f713029-a9a9-468e-9fb9-c2870182b08f,dogrulandi,
+Pal Doğa FM,http://shoutcast.radyogrup.com:1040/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Pal FM,http://shoutcast.radyogrup.com:1030/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Pal FM,http://shoutcast.radyogrup.com:1030/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Pal Nostalji,http://shoutcast.radyogrup.com:1010/;?type=mp3?stream,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Pal Nostalji,http://shoutcast.radyogrup.com:1010/;?type=mp3stream,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Pal station,http://shoutcast.radyogrup.com:1020/,TR,Türkiye,,,,AAC+,128,https://palstation106.com/,https://palstation106.com/img/logo/pal-station.ico,0edc51ea-fc6b-4ab8-a687-8dde4730007b,dogrulandi,Ulusal
-Park Fm,http://yayin.netradyom.com:8050/PARKFM/,TR,Türkiye,,,folk,AAC+,32,,,2871e14f-254c-4b0a-b506-c59bc6175e43,dogrulandi,
+Park FM,http://yayin.netradyom.com:8050/PARKFM/,TR,Türkiye,,,folk,AAC+,32,,,2871e14f-254c-4b0a-b506-c59bc6175e43,dogrulandi,
 PashPash,https://hits.pashpashradio.com:7000/stream.nsv,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,192,,https://ui-avatars.com/api/?name=PashPash&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,e3362e40-4383-45a9-a020-cf052fcdd1a0,dogrulandi,
-Pir Yolu,http://radyopiryolu.canliyayinda.com:8165/,TR,Türkiye,,,classical,MP3,128,http://radyopiryolu.canliyayinda.com:8165/,http://radyopiryolu.canliyayinda.com:8165/favicon.ico,4533a6a3-0b8e-476b-b0ec-b4a56162caa6,baglanilamadi,
 Pop90,http://25443.live.streamtheworld.com/POP90128AAC_SC,TR,Türkiye,,"turkish,türkce","90s,nostalji,pop",AAC+,128,https://karnaval.com/,https://mediacdns.karnaval.com/media/station_media/41/logos/android_default_logo.png,21262752-1be5-41c5-b4f2-b48dabc68a66,dogrulandi,Ulusal
 POP 90,http://23613.live.streamtheworld.com/POP90AAC_SC,TR,Türkiye,İstanbul,turkish,"90s pop,turkish pop",AAC+,64,https://karnaval.com/radyolar/pop90,http://23613.live.streamtheworld.com/POP90AAC_SC,8ff790f3-541c-43dc-bf1b-7b9d80985e84,dogrulandi,Ulusal
 POP 90,https://playerservices.streamtheworld.com/api/livestream-redirect/POP90128AAC.aac,TR,Türkiye,,,,AAC+,128,https://playerservices.streamtheworld.com/api/livestream-redirect/POP90128AAC.aac,,75c5ca67-d613-4a9f-8bcf-eb69473153f9,dogrulandi,Ulusal
@@ -315,9 +406,23 @@ RadioTEDU Lo-Fi,https://stream.radiotedu.com/lofi,TR,Türkiye,Ankara,turkish,"an
 RadioTEDU Rock,https://stream.radiotedu.com/rock,TR,Türkiye,Ankara,turkish,"alternative,ankara,rock",AAC,320,https://radiotedu.com/radyolar/rock/,https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-rock.png,5b8cfcd0-8f19-4401-95df-04eb344eebaf,dogrulandi,Ankara
 Radyo44,https://radyo44.80.yayin.com.tr/steram/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,192,,https://ui-avatars.com/api/?name=Radyo44&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,f7d38117-5b58-4e7b-ac88-c02117202d4b,dogrulandi,Malatya
 Radyo1959,https://radyo1.radyo-dinle.tc/8108/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo1959&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,76e8a19b-9862-491b-959f-beaf34d2fab3,dogrulandi,
+Radyo 7,http://46.20.3.250/;?type=mp3?stream,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7,http://46.20.3.250/;?type=mp3stream,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Radyo 7,http://46.20.3.250/;stream,TR,Türkiye,,,,AAC+,64,http://www.radyo7.com/,https://cdn.kanal7.com/radyo7//application/assets/home/common/images/apple-touch-icon-114x114.png,df369586-40fc-11e9-aa55-52543be04c81,dogrulandi,Ulusal
+Radyo 7 Fantazi,http://37.247.98.8/stream/19/,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7 Kur'an Meali,http://37.247.98.8/stream/33/?/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7 Kur'an Meali,http://37.247.98.8/stream/33/?/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7 Pop Hit,http://46.20.3.250/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7 Pop Hit,http://46.20.3.250/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7 Pop Slow,http://37.247.98.8/stream/27/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/27/,,472c014c-771e-479a-b2bd-6c535e43fe66,dogrulandi,Ulusal
+Radyo 7 Protest,http://37.247.98.8/stream/20/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/20/,,4f021b77-812d-45ce-88cb-da74e9f41ef2,dogrulandi,Ulusal
+Radyo 7 Türkü,http://37.247.98.8:80/stream/22/,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo 7 Şiir,http://37.247.98.8/stream/32/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/32/,,d146d703-6e04-4f2c-86c4-24546e3ba38a,dogrulandi,Ulusal
+Radyo 08,http://yayin.netyayin.net:8008/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Artvin
 RADYO 08,https://sslyayin.netyayin.net:10931/,TR,Türkiye,,,,AAC+,96,https://sslyayin.netyayin.net:10931/,,741e2325-b859-428c-99c7-65bb3b2ffdcb,dogrulandi,Artvin
 RADYO 9,https://radyo.yayin.com.tr:4010/,TR,Türkiye,,,,MP3,320,https://radyo.yayin.com.tr:4010/,,deb1f5f2-30fd-4879-b0a6-01ebc74a601e,dogrulandi,
+Radyo 13,http://yayin1.yayindakiler.com:3050/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Bitlis
+Radyo 13,http://yayin1.yayindakiler.com:3050/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Bitlis
 Radyo 13,https://radyo.yayindakiler.com:3050/stream?/;stream.mp3,TR,Türkiye,,,,AAC+,128,http://www.radyo13.com.tr/,,15cc4554-cd2e-4ecb-a28d-163816cc3d9e,dogrulandi,Bitlis
 Radyo 13 FM 96,https://radyo.yayindakiler.com:3050/stream,TR,Türkiye,Bitlis,"kurdi,kurdish,kurdish.,turkish,turkçe",,AAC+,128,https://www.radyo13.com.tr/iletisim,https://www.radyo13.com.tr/wp-content/uploads/2022/10/WhatsApp_Image_2022-10-11_at_15.27.31-removebg-preview.png,1e84114e-ade9-4baf-9f85-89411162ccfe,dogrulandi,Bitlis
 RADYO 16,https://radyo.yayin.com.tr:6038/,TR,Türkiye,,,,AAC,76,https://radyo16.com.tr/,,7db146b3-e03f-4d43-87bb-242b7a9dc81b,dogrulandi,Bursa
@@ -325,6 +430,8 @@ RADYO 23,https://radyo.yayin.com.tr:8280/,TR,Türkiye,,,,AAC,124,https://www.rad
 RADYO 24,https://24arabesk.80.yayin.com.tr/,TR,Türkiye,,,,MP3,128,https://24arabesk.80.yayin.com.tr/,,e9c76f5e-6c68-4e28-97ac-e97fd919c736,dogrulandi,Erzincan
 Radyo 35,https://yayin.turkhosted.com/6012/stream,TR,Türkiye,İzmir,"tr,turkish","pop,türkçe",AAC+,128,https://www.radyo35.com/,https://www.radyo35.com/img/logo.png,fcbf07d8-d3b3-4d9f-839a-3cfea3391b35,dogrulandi,İzmir
 Radyo 37,https://radyo.yayindakiler.com:3192/stream,TR,Türkiye,,tr,,MP3,128,http://www.radyo37.com.tr/,http://www.radyo37.com.tr/wp-content/uploads/2024/10/logooo.png,f5f8cb35-3051-4128-8194-fbe9be548c12,dogrulandi,Kastamonu
+Radyo 38 Kent FM,http://yayin2.yayindakiler.com:4056/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo 38 Kent FM,http://yayin2.yayindakiler.com:4056/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo 44,https://radyo.yayin.com.tr:3444/steram,TR,Türkiye,,,,MP3,192,https://radyo44.com.tr/,,7def53e3-41df-43bb-99a4-afb314de391e,dogrulandi,Malatya
 RADYO 44,https://radyo44.80.yayin.com.tr/stream,TR,Türkiye,,,,MP3,192,https://radyo44.80.yayin.com.tr/stream,,22f193e6-20b1-4396-aecc-2f960a2a9d59,dogrulandi,Malatya
 Radyo 45'lik,http://stream.radyo45lik.com:4545/,TR,Türkiye,,,"pop,retro music",AAC,128,https://radyo45lik.com/,,1a43c888-149f-4d58-ba45-1168efdcddde,dogrulandi,
@@ -336,9 +443,12 @@ RADYO 75,https://anadolu.liderhost.com.tr/8126/stream,TR,Türkiye,,,,MP3,128,htt
 RADYO 80,https://radyo.yayindakiler.com:4064/,TR,Türkiye,,,,MP3,128,https://radyo.yayindakiler.com:4064/,,06fcb681-fc8c-413d-828f-206e23cc0eac,dogrulandi,
 RADYO 90,https://live.radyo.in/9054/stream,TR,Türkiye,,,,MP3,128,https://live.radyo.in/9054/stream,,a3c51aff-d982-4d07-873c-c9909864000f,dogrulandi,
 Radyo 2000,http://stream.taksimbilisim.com:8004/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,96,,https://ui-avatars.com/api/?name=Radyo+2000&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,4f034c01-55a1-485e-8151-59d05f2645f1,dogrulandi,
+Radyo 2000,http://stream.taksimbilisim.com:8004/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo 2000,http://stream.taksimbilisim.com:8004/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo 2000 Erzincan,https://radyo.yayindakiler.com:3030/stream?/;stream.mp3,TR,Türkiye,,,,MP3,128,http://www.2000radyo.com/,,d35ed8b1-871b-47e9-8df0-cfb4a094095b,dogrulandi,Erzincan
-Radyo A (Radyo Anadolu Üniversitesi),http://canli.radyoa.anadolu.edu.tr:44445/Radyo_A_MP3,TR,Türkiye,Eskişehir,turkish,"blues,folk,pop rock,university radio",MP3,128,http://www.radyoa.anadolu.edu.tr/,,961f44d7-0601-11e8-ae97-52543be04c81,dogrulandi,Eskişehir
-RADYO AHENK,https://yayin.radyomadyo.com:8014/stream,TR,Türkiye,,,,AAC+,128,https://yayin.radyomadyo.com:8014/stream,,0b3fa343-e19c-4498-afe0-b1abb0ce689b,baglanilamadi,
+Radyo A,http://canli.radyoa.anadolu.edu.tr:44445/Radyo_A_MP3,TR,Türkiye,Eskişehir,turkish,"blues,folk,pop rock,university radio",MP3,128,http://www.radyoa.anadolu.edu.tr/,,961f44d7-0601-11e8-ae97-52543be04c81,dogrulandi,Eskişehir
+Radyo Active,http://yayin1.yayindakiler.com:3164/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Active,http://yayin1.yayindakiler.com:3164/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO AK,https://radyo.yayin.com.tr:8026/,TR,Türkiye,,,,AAC,121,https://radyoak.com.tr/,,248565bc-8240-43c2-a0ba-a04cdf9a6d8f,dogrulandi,
 RADYO AKDENIZ,https://yayin.radyoakdeniz.com/9470/stream,TR,Türkiye,,,,AAC+,128,https://www.radyoakdeniz.com/,https://www.radyoakdeniz.com/wp-content/uploads/2024/03/cropped-radyoakdeniz-180x180.png,14797ffb-2fdd-4a54-9748-e96486914dd2,dogrulandi,
 Radyo Alaturka,https://yayin.jumboserver.net:9100/stream,TR,Türkiye,,,,AAC,128,https://radyoalaturka.com.tr/index?0,https://radyoalaturka.com.tr/site/assets/img/alaturkaLogo.png,43b00f9a-efb4-42b2-adbd-aaa4fa2c9c6d,dogrulandi,Ulusal
@@ -346,16 +456,19 @@ Radyo Alevi Canlar,https://alevifm.80.yayin.com.tr/,TR,Türkiye,,turkish,,AAC,13
 RADYO ANTALYA,https://sslyayin.netyayin.net:8036/,TR,Türkiye,,,,AAC+,96,https://sslyayin.netyayin.net:8036/,,7a4d13bf-d304-4223-b55d-180688633f8f,dogrulandi,Antalya
 RADYO ARMONİ,https://radyo.yayindakiler.com:4084/stream,TR,Türkiye,,,,AAC+,128,http://afyonarmonihaber.com/,,4a070d1f-2f41-42dc-adac-c2282788ddec,dogrulandi,
 Radyo Art,https://anadolu.liderhost.com.tr/9338/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,64,,https://ui-avatars.com/api/?name=Radyo+Art&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,aef2265a-c57b-4e9a-acf4-c9bc813a3a3b,dogrulandi,
+Radyo Asya,http://yayin1.yayindakiler.com:3016/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Asya,http://yayin1.yayindakiler.com:3016/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO ATILIM,https://listen.powerapp.com.tr/radyoatilim/mpeg/icecast.audio,TR,Türkiye,,,,AAC+,66,https://listen.powerapp.com.tr/radyoatilim/mpeg/icecast.audio,,0316f522-5a00-499c-bcf0-aceb9076f33c,dogrulandi,Ulusal
 RADYO AVARE,https://anadolu.liderhost.com.tr:10980/;,TR,Türkiye,,,,MP3,128,https://anadolu.liderhost.com.tr:10980/;,,82a8b94c-70f7-4a66-aa3e-9f690659104f,dogrulandi,
 Radyo Avrasya Türk,https://sslyayin.netyayin.net:10909/stream?icy=http,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,96,,https://ui-avatars.com/api/?name=Radyo+Avrasya+T%C3%BCrk&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,7f4668a0-9e65-4592-a748-7bf5361809a7,dogrulandi,
 RADYO B,https://radyob.ozelip.com.tr/8042/stream,TR,Türkiye,,,,MP3,320,https://radyob.ozelip.com.tr/8042/stream,,137a4a3f-7685-4616-917a-dfb001b7a90d,dogrulandi,
+Radyo Banko,http://yayin.netradyom.com:8050/RADYOBANKO,TR,Türkiye,,turkish,,AAC+,32,http://yayin.netradyom.com:8050/RADYOBANKO,null,f4d567eb-e542-495c-998e-98979e250bb5,dogrulandi,
 Radyo Banko,http://yayin.netradyom.com:9910/RADYOBANKO,TR,Türkiye,,,folk,AAC+,32,http://radyobanko.com/,,306970f9-8063-481d-9f6b-00b99833d206,dogrulandi,
-Radyo Banko Fm,http://yayin.netradyom.com:8050/RADYOBANKO,TR,Türkiye,,turkish,,AAC+,32,http://yayin.netradyom.com:8050/RADYOBANKO,null,f4d567eb-e542-495c-998e-98979e250bb5,dogrulandi,
 RADYO BAŞAKŞEHİR,https://icecast.netmedya.net/rbasaksehir,TR,Türkiye,,,,AAC+,128,https://icecast.netmedya.net/rbasaksehir,,2dbe3ff7-00a7-4f41-afa8-fc47a7ec1753,dogrulandi,İstanbul
 RADYO BAŞKA,https://playerservices.streamtheworld.com/api/livestream-redirect/BASKA.mp3,TR,Türkiye,,,,MP3,64,https://playerservices.streamtheworld.com/api/livestream-redirect/BASKA.mp3,,c241bf86-15ea-4a29-9ad1-1e8b385ff8d9,dogrulandi,Ulusal
 Radyo Bilkent,https://stream.netradyom.com/listen/radyobilkent/radio.mp3,TR,Türkiye,,,,AAC+,48,https://www.radyobilkent.com/,,2304e97c-5796-4a40-84a2-64a231732e47,dogrulandi,Ankara
 Radyo Bir,https://canli.radyobir.com.tr:7002/;stream/1,TR,Türkiye,,turkish,"pop,turkish",AAC+,320,https://www.radyobir.com.tr/,,95e81e9f-d15b-4ff0-80e9-64f7df283d17,dogrulandi,
+Radyo Bizimdiyar,http://radyo.radyobizimfm.com:9212/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Bi̇tli̇s Eren,https://sslyayin.netyayin.net/1313/stream,TR,Türkiye,,,,AAC+,36,https://radyo.beu.edu.tr/,https://radyo.beu.edu.tr/assets/custom/image/logo_beu_turkuaz.png,72097333-8440-46c1-b9b9-45d45b1850f8,dogrulandi,Bitlis
 RADYO BLACK,https://anadolu.liderhost.com.tr:10966/,TR,Türkiye,,,,AAC+,128,https://anadolu.liderhost.com.tr:10966/,,be9c35bc-dad3-423a-9f33-d77713277fc8,dogrulandi,
 RADYO BLACK LOVE,https://anadolu.liderhost.com.tr:10964/,TR,Türkiye,,,,AAC+,128,https://anadolu.liderhost.com.tr:10964/,,3466c02a-e88f-479c-8f61-8114a0d58a12,dogrulandi,
@@ -363,6 +476,7 @@ Radyo Bora,https://live.radyo.in/9116/stream,TR,Türkiye,,turkish,"rest-europe,t
 Radyo Bozcaada,https://radyobozcaada.80.yayin.com.tr/stream,TR,Türkiye,,turkish,"greek pop,slowcore,türkçe",AAC,129,https://radyobozcaada.com/,,3ca3616a-7d9e-498c-9166-48e840324406,dogrulandi,Çanakkale
 RADYO BU,https://radyo.yayindakiler.com:8006/,TR,Türkiye,,,,AAC+,128,https://radyo.yayindakiler.com:8006/,,0fda3ea5-f974-4b23-a53c-c0f6cd30838d,dogrulandi,
 Radyo C,https://yayin.radyoc.com:8090/stream.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+C&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,0bc31c17-168f-4710-ad26-c68cee0a3ac2,dogrulandi,
+Radyo Can,http://yayin1.yayindakiler.com:3124,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Can,http://yayin2.yayindakiler.com:4174/;stream.mp3,TR,Türkiye,Tekirdağ,turkish,"93.4,radyo can,radyocan,suleymanpasa,süleymanpaşa,tekirdag,tekirdağ",AAC+,128,http://www.radyocan.net/,http://www.radyocan.net/favicon.ico,0c12afb8-cc4d-4291-9d0f-5dbedc1690a8,dogrulandi,Tekirdağ
 Radyo Cem 95.5 Mhz.,https://erzincan.80.yayin.com.tr/stream/1/?icy=http,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC,124,,https://ui-avatars.com/api/?name=Radyo+Cem+95.5+Mhz.&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,2f12f8ad-976a-4bf6-8c92-10d54d99d867,dogrulandi,
 RADYO CLUBBİN,https://radyo.yayin.com.tr:6199/,TR,Türkiye,,,,AAC,130,https://radyo.yayin.com.tr:6199/,,0bafe970-0d05-4f37-a8a9-f87e95319f0f,dogrulandi,
@@ -373,6 +487,8 @@ Radyo Denge,http://yayin1.canliyayin.org:8278/,TR,Türkiye,,turkish,"rest-europe
 Radyo Deva Adana,http://yayin.yayindakiler.com:3040/;stream.mp3,TR,Türkiye,Adana,turkish,"local,turkish,türkçe",AAC+,48,,,d8eac60e-47e4-4051-914c-24dc63b02c32,dogrulandi,Adana
 Radyo Devrek,https://live.sinirsizhost.com.tr/8008/stream,TR,Türkiye,Zonguldak,turkçe,,MP3,128,https://radyodevrek.com.tr/,https://radyodevrek.com.tr/uploads/logom/xlogo_1.png,8642f0aa-c15e-4321-8564-21420fb57799,dogrulandi,Zonguldak
 Radyo Dingil,https://live.sinirsizhost.com.tr/8056/;,TR,Türkiye,Van,,karışık,MP3,128,https://dingilradyo.com.tr/,https://r.resimlink.com/CfF49Nv.jpeg,8fa300ca-d563-4a5b-88e5-9caccecf43c1,dogrulandi,Van
+Radyo Doğa,http://shoutcast.radyogrup.com:1040/;?type=mp3?audio.mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Doğa,http://shoutcast.radyogrup.com:1040/;?type=mp3audio.mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Doğubayazıt FM 104.4,https://radyo1.radyo-dinle.tc/8156/stream,TR,Türkiye,Ağrı,"kurdi,kurdish,kurdish.,turkish,turkçe",,MP3,64,https://www.radyodogubayazit.com/,https://www.radyodogubayazit.com/img/logo7.png,0f6cf0e2-500c-4e87-bde3-164465fa3561,dogrulandi,Ağrı
 RADYO DRK,https://stream.zeno.fm/czwwh7xfqm0uv,TR,Türkiye,,,,AAC,128,https://stream.zeno.fm/czwwh7xfqm0uv,,770dde25-0160-4b24-85fa-a38cb99f1747,dogrulandi,
 RADYO DUBLE,https://radyo.yayindakiler.com:2044/,TR,Türkiye,,,,MP3,128,https://radyo.yayindakiler.com:2044/,,94cc8eff-ac3f-4c78-b1f0-0f6d9cf8c269,dogrulandi,
@@ -381,10 +497,14 @@ Radyo Duygusal,https://radyoduygusal.kesintisizyayin.com:9596/;*.nsv,TR,Türkiye
 RADYO DÜET,https://radyo.yayin.com.tr:6032/stream,TR,Türkiye,,,,AAC,61,https://radyoduet.duzce.edu.tr/,,acac6c14-3e6e-44c8-9b36-485522b167a3,dogrulandi,
 RADYO EGE HAVALARI,http://37.247.98.8/stream/29/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/29/,,b8454af2-cfba-44dc-a75b-4e17e3a806ad,dogrulandi,
 Radyo Ekin,http://yayin.turkhosted.com:6006/,TR,Türkiye,,,classical,AAC+,160,,,9aab2dd5-ec19-469a-a048-e3f7c63f8585,dogrulandi,
+Radyo Ekin,http://yayin.turkhosted.com:6006/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Ekin,http://yayin.turkhosted.com:6006/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Ekin,https://yayin.turkhosted.com/6006/stream,TR,Türkiye,,,,AAC+,160,https://www.radyoekin.net/,https://www.radyoekin.net/favicon.ico,f4b4718c-aca0-45dd-bdce-b104dbc0b657,dogrulandi,
+Radyo Eksen,http://46.20.3.198:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo Eksen,http://46.20.3.198:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Radyo Eksen 96.2,http://eksenwmp.radyotvonline.com/;stream.mp3,TR,Türkiye,İstanbul,turkish,"alternative rock,indie,istanbul,rock",MP3,224,http://www.radioeksen.com/,,961fbfc8-0601-11e8-ae97-52543be04c81,dogrulandi,Ulusal
 Radyo EN,https://yayin2.canliyayin.org:7222/;,TR,Türkiye,Konya,,"ilahi,islam,islamic,konya",MP3,64,https://www.radyoen.com.tr/,https://www.radyoen.com.tr/images/radyo-en-logo.png,c16f41f7-668c-409f-aeda-d1d1bb3f1761,dogrulandi,Konya
-Radyo Ender,https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3,TR,Türkiye,,turkish,"classic hits,hits,pop,turkish music",MP3,0,http://radyoender.com.tr/,,6399eac6-3a5c-4ce0-9f66-d50762f1543f,baglanilamadi,
+Radyo Ender,https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3,TR,Türkiye,,turkish,"classic hits,hits,pop,turkish music",MP3,0,http://radyoender.com.tr/,,6399eac6-3a5c-4ce0-9f66-d50762f1543f,dogrulandi,
 Radyo Esenler,https://yayin2.canliyayin.org:10978/;,TR,Türkiye,,turkish,pop,AAC+,48,https://yayin2.canliyayin.org:10978/;,,792c17c9-0173-45be-a315-fe8bd594952f,dogrulandi,İstanbul
 RADYO ESTÜ,https://ssl120.radyotelekom.com.tr/8024/stream,TR,Türkiye,,,,MP3,128,https://ssl120.radyotelekom.com.tr/8024/stream,,6df43801-049a-4999-95c2-2b98bd9bd72c,dogrulandi,Eskişehir
 Radyo Extra,https://radyoext.80.yayin.com.tr/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Extra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,11c7d86e-aff8-4654-af2a-e86179296583,dogrulandi,
@@ -392,7 +512,14 @@ Radyo Fenomen,https://live.radyofenomen.com/fenomen/128/icecast.audio,TR,Türkiy
 Radyo Fenomen Clubbin,https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio,TR,Türkiye,,"english,turkish","club,clubbing,dance,edm,house,party,party hits,turkey",AAC+,56,https://radyofenomen.com/,https://cdn.radyofenomen.com/artwork/logo20.png,6f3d3422-9998-4079-8e1a-7d23cef150ea,dogrulandi,Ulusal
 Radyo Fikir,https://studio21.radiolize.com/radio/8100/radio.mp3?1647021999,TR,Türkiye,,turkish,,AAC,64,https://www.radyofikir.com/,,7f571daf-c551-4104-953c-3cb128fc0ebe,dogrulandi,
 RADYO FLAS,https://radyo.yayindakiler.com:4096/,TR,Türkiye,,,,AAC+,64,https://radyoflas.com/,,885af312-9daf-4e68-a174-3aa5d32700b6,dogrulandi,
+Radyo Flash,http://yayin2.yayindakiler.com:4096/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Flash,http://yayin2.yayindakiler.com:4096/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Fresh,https://canli.radyofresh.com/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,96,,https://ui-avatars.com/api/?name=Radyo+Fresh&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,8de6bc5e-7ef5-4aad-86b6-8d7f501691ae,dogrulandi,
+Radyo Full HD,http://radyo.yayin.com.tr:8050/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Full HD,http://radyo.yayin.com.tr:8050/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Fıtrat,http://radyofitrat.radyotvonline.net/,TR,Türkiye,İstanbul,turkish,"islamic,quran,religion",MP3,128,http://www.radyofitrat.com/,,7ea58b1d-e502-4e03-abb1-65b2408bab2d,dogrulandi,İstanbul
+Radyo Gelişim,http://yayin.yayindakiler.com:4008/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Gelişim,http://yayin.yayindakiler.com:4008/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo General Zonguldak,https://anadolu.liderhost.com.tr/8014/stream,TR,Türkiye,Zonguldak,türkisch,slow,AAC+,128,https://www.radyozonguldak.com/,https://www.radyozonguldak.com/yeni logo.jpg,1bb9840e-2b59-44a5-9301-019b010a0c1b,dogrulandi,Zonguldak
 Radyo Gerçek,https://radyogercek.ozelip.com:8368/,TR,Türkiye,Samsun,turkish,"radyo gerçek,samsun radyoları",MP3,96,https://radyogercek.com/,https://radyogercek.com/wp-content/uploads/2019/05/cropped-favicon-1-150x150.png,7722085d-dd09-4312-990f-b9af93b7bbb8,dogrulandi,Samsun
 Radyo Gol,https://edge1.radyotvonline.net/shoutcast/play/radyogol,TR,Türkiye,,turkish,,AAC,128,https://edge1.radyotvonline.net/shoutcast/play/radyogol,null,87c44288-3030-4e9f-b5af-62fc254fa3f9,dogrulandi,Ulusal
@@ -407,6 +534,8 @@ Radyo Hakkın Sesi,https://radio.mihr.com/radio/8010/hakkinsesi,TR,Türkiye,,,,M
 Radyo Hatim,https://anadolu.liderhost.com.tr:10998/;,TR,Türkiye,,turkish,kur'an-ı kerim,AAC+,96,https://www.radyokuran.com.tr/index.php,https://play-lh.googleusercontent.com/wsOVRV6Clrjsdy0tJE-VhEno229pfFAmJrc9A3zZ8_e18E68CemCBAspP7kjw6njp99kZ1lHVsisBeoiyaBq=w480-h960,50b2ee23-6ab8-455e-a839-47aa3601c0ad,dogrulandi,
 Radyo Havaları,http://37.247.98.8/stream/30/,TR,Türkiye,,turkish,"hits,pop,turkish music",MP3,128,https://xn--radyohavalar-d5b.com.tr/,,49b3af1a-7b22-4458-9440-7d450ddb4189,dogrulandi,
 Radyo Hayat,http://live4.radyotvonline.com:9450/,TR,Türkiye,,turkish,,AAC+,128,,,960e2cdc-0601-11e8-ae97-52543be04c81,dogrulandi,
+Radyo Hayat,http://live4.radyotvonline.com:9450/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Hayat,http://live4.radyotvonline.com:9450/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO HAZAR,https://radyo.yayin.com.tr:8286/,TR,Türkiye,,,,AAC,123,https://radyo.yayin.com.tr:8286/,,e5d4e23a-6aa9-468c-bc0f-1820483377a3,dogrulandi,
 Radyo Hevi,https://anadolu.liderhost.com.tr:10939/?1648035949562,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Hevi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,f486372e-8aec-4809-b22a-8c786ff0afa2,dogrulandi,
 Radyo Hidayet Çağı,https://radio.mihr.com/radio/8000/radio.mp3,TR,Türkiye,,,,MP3,128,https://www.mihr.com/radyo/1/hidayet-cagi,https://www.mihr.com/Content/images/mihrcom.ico,e26b3795-4962-46f9-83b8-fcf201396556,dogrulandi,
@@ -414,7 +543,11 @@ Radyo ilef,https://radyoilef.ankara.edu.tr/live,TR,Türkiye,Ankara,,easy listeni
 Radyo iyi,https://radyoiyi.ozelip.com/8372/stream,TR,Türkiye,,türkisch,,MP3,128,https://radyoiyi.com/,https://i.ibb.co/tpssKw17/133d7ad01ff9e3af9e0acf36cc0553ca.webp,42599b26-20d0-46ad-a1c4-311e4f70a6cf,dogrulandi,
 Radyo izmir fm,https://usa4.fastcast4u.com/proxy/radyoizmirfm?mp=/mp3stream128,TR,Türkiye,,türkisch,pop,MP3,256,https://www.radyoizmirfm.net/,,9f94134b-dd09-4817-8359-fe385d12d807,dogrulandi,İzmir
 Radyo İlahi,https://anadolu.liderhost.com.tr:10994/;,TR,Türkiye,İstanbul,turkish,islami,MP3,128,https://www.radyokuran.net/sayfalar/radyo-ilahi-islam,,54498a8a-d948-4655-abb4-55e913f7d838,dogrulandi,İstanbul
+Radyo İmparator,http://imparator.radyotvyayini.com:3434/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo İmparator,http://imparator.radyotvyayini.com:3434/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO İMZA,https://radyo.radyoimza.com:8016/,TR,Türkiye,,,,MP3,128,https://radyo.radyoimza.com:8016/;,,37603e49-ef5b-45fe-b623-c2838c231b34,dogrulandi,
+Radyo İzmir FM,http://usa4.fastcast4u.com:5414/mp3stream/;?type=mp3??hash=0.1920135512543366,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,İzmir
+Radyo İzmir FM,http://usa4.fastcast4u.com:5414/mp3stream/;?type=mp3?hash=0.1920135512543366,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,İzmir
 Radyo Kafses,https://radyo1.radyo-dinle.tc/8072/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Kafses&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,50b89471-b905-4cca-8e2f-df3eaa748013,dogrulandi,
 Radyo Karadeniz,https://radyomar.80.yayin.com.tr/;,TR,Türkiye,Rize,"turkish,turkçe",,MP3,128,https://www.radyokaradeniz.com/,https://radyokaradeniz.com/uploads/settings/logo_69fcfb84e4cd6.png,238b318c-0d7d-4f3b-98e6-b9f29bac7888,dogrulandi,Rize
 Radyo Karakoçan,https://radyokarakocan.ozelip.com/8006/stream,TR,Türkiye,Elazığ,turkish,,MP3,112,https://www.radyokarakocan.com/,,6dee7a97-1edf-41ba-b6a8-66851be209b0,dogrulandi,Elazığ
@@ -422,26 +555,32 @@ Radyo Kent,https://kentfm955.ozelip.com/9306/stream,TR,Türkiye,,turkish,"folk m
 RADYO KİLİM,https://sslyayin.netyayin.net:10946/,TR,Türkiye,,,,AAC+,48,https://www.facebook.com/gaziantep-radyo-kilim-125751210790274,,2f3fea78-b400-4df7-93ef-727f21de5584,dogrulandi,
 RADYO KLÜP,https://radyo.yayin.com.tr:5894/,TR,Türkiye,,,,AAC,76,http://radyokulup.com/,,2ee9bc4d-8857-45ee-89cb-abc15476db81,dogrulandi,
 Radyo Kordelya,https://radyo.medyahost.com.tr/8048/stream,TR,Türkiye,İzmir,turkish,classical,AAC+,96,https://kordonmedya.com/,https://www.canliradyodinle.fm/wp-content/uploads/radyo-kordelya.jpg,04b161ac-0813-4ed5-91bb-7333e456a0f5,dogrulandi,İzmir
+Radyo Kral,http://kralwmp.radyotvonline.com:80/;?type=mp3stream,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO KTU,https://sslyayin.netyayin.net:8076/,TR,Türkiye,,,,AAC+,96,https://www.ktu.edu.tr/radyotv,,1f7b6f97-3840-4f8c-9d2c-1347fc11106a,dogrulandi,Trabzon
+Radyo Kulu,http://eu2.fastcast4u.com:3940/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Kulüp Zonguldak,http://radyo.yayin.com.tr:5894/;stream.mp3,TR,Türkiye,Zonguldak,türkisch,slow pop,AAC,76,https://www.radyokulup.com.tr/mobil/,https://www.radyokulup.com.tr/files/uploads/logo/b9e415c9eb.png,6673421b-2a55-4af9-b58e-c8412c340f45,dogrulandi,Zonguldak
 Radyo Kuran,https://anadolu.liderhost.com.tr:8555/stream,TR,Türkiye,,türkce,kur'an-ı kerim,MP3,128,https://www.radyokuran.com.tr/index.php,https://play-lh.googleusercontent.com/QETOgzEid51v7nHLnG4kScWe3BFTmkW34nW_rc-yzprCRGtU3yxNBzw1qdIrB_Eopg47qze7pQP4CSdjqtHfpiM=s0-br30,6b9a0c5f-d2ac-417f-bb5f-796d2aa24915,dogrulandi,
 Radyo light,https://yayin.radiolight.net:8005/live,TR,Türkiye,,,,MP3,128,https://yayin.radiolight.net:8005/live,,3812453c-cfdc-4686-a797-41c4ae384c6a,baglanilamadi,
 RADYO LOJİK,https://ip20.ozelip.com:9710/,TR,Türkiye,,,,AAC+,128,https://radyolojik.com/,,817c8b2d-df4b-4191-93cc-be9c9d87da1a,dogrulandi,
-radyo madyo,https://yayin.radyomadyo.com:8004/stream,TR,Türkiye,,,,AAC+,128,https://yayin.radyomadyo.com:8004/stream,,f6f727fc-4d42-4e77-af7f-8b506ef0adc8,baglanilamadi,
-Radyo Majör,https://stream2.rtvtakip.com/8054/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,64,,https://ui-avatars.com/api/?name=Radyo+Maj%C3%B6r&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,fe39dadd-bfe0-4f63-b1d7-e8ef3fb473cf,baglanilamadi,
+Radyo Majör,https://stream2.rtvtakip.com/8054/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,64,,https://ui-avatars.com/api/?name=Radyo+Maj%C3%B6r&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,fe39dadd-bfe0-4f63-b1d7-e8ef3fb473cf,dogrulandi,
 Radyo Maksat,https://live.sinirsizhost.com.tr/8038/stream,TR,Türkiye,Bursa,turkish,karışık,MP3,128,https://radyomaksat.com.tr/,https://radyomaksat.com.tr/uploads/logo/logo_1.png,f85ee60b-db9a-46ed-a403-d8755e159cfa,dogrulandi,Bursa
 Radyo Manavgat,https://sslyayin.netyayin.net/8355/;,TR,Türkiye,,"tr,turkish",türkü,AAC+,128,https://www.radyomanavgat.com/,,35e942f9-1388-4366-b729-1275908dfc8f,dogrulandi,Antalya
 Radyo Maranata,http://medya.radyomaranata.com:8005/live,TR,Türkiye,,turkish,,MP3,128,http://radyomaranata.com/,,f6bed2c2-37b4-4e57-8beb-bbcc9b3bbf11,dogrulandi,
-Radyo Mars,https://yayin.radyomadyo.com:9400/stream,TR,Türkiye,İstanbul,,,AAC+,128,https://radyomars.com/,https://radyomars.com/logo.png,d4ad9b9d-3a4e-4bdd-91ec-9e9d9f1ccc3c,baglanilamadi,İstanbul
 Radyo Mavi Denizim,https://live.radyositesihazir.com/8076/stream,TR,Türkiye,Ankara,turkish,,MP3,128,https://www.radyomavidenizim.com/,https://www.radyomavidenizim.com/wp-content/uploads/2022/09/images.png,5a225f62-a544-4ea3-a257-19d1f13e3e4c,dogrulandi,Ankara
 Radyo Meal Türkçe Kuran Meali,https://anadolu.liderhost.com.tr:10995/;,TR,Türkiye,,türkisch,kur'an-ı kerim,MP3,128,https://www.radyokuran.com.tr/index.php,https://play-lh.googleusercontent.com/hopCM5G9XGBpqzPMG2kgNt6-F_2Y6MtsxdNX2aSylSNkXVuje9AFi4OK3Fk-Pg0ekID-Y2qp6aw-HrDGmHwPd1Y=w480-h960,8c6a027a-87b1-499d-89fa-12d7c974b970,dogrulandi,
+Radyo Mega,http://radyo.yayin.com.tr:4052/stream/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Mega,http://radyo.yayin.com.tr:4052/stream/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO MEGA,https://megaradyoiskenderun.ozelip.com/8024/stream,TR,Türkiye,,,,MP3,128,https://megaradyoiskenderun.ozelip.com/8024/stream,,73e22b2e-7d9e-4f69-a9fd-4d8675579aea,baglanilamadi,
 Radyo Megasite,http://mega.netradyom.com:7900/;,TR,Türkiye,,turkish,music,AAC+,32,http://mega.netradyom.com:7900/;,,dd2c6c92-54b1-45fb-a464-e528c016a007,dogrulandi,
+Radyo Megasite,http://mega.netradyom.com:7900/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Megasite,http://mega.netradyom.com:7900/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Megasite,http://mega.netradyom.com:7900/radio.mp3,TR,Türkiye,,turkish,,AAC+,32,http://mega.netradyom.com:7900/listen.pls,,beb27462-45e9-48a5-82be-591c74347a12,dogrulandi,
 Radyo Mevlana,http://radyo.radyomevlana.com:9786/stream.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Mevlana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,8ae4f941-7b1e-44d3-acf9-560f4dab0c11,dogrulandi,
 RADYO MEYDAN,https://live.sinirsizhost.com/8042/stream,TR,Türkiye,,,,MP3,128,https://live.sinirsizhost.com/8042/stream,,4d48c1bd-ec23-40ac-bdf2-000255a053bc,baglanilamadi,
 Radyo Meyhane,https://stream.radiojar.com/14wbvawntg0uv,TR,Türkiye,,turkish,"arabesk,nostalji,türk sanat müziği",MP3,0,https://radyomeyhane.com/,,23bfcb47-d3fa-42f0-aa42-db7ee593f89e,dogrulandi,
 radyo mezopotamya,https://anadolu.liderhost.com.tr/9404/stream,TR,Türkiye,,"arabic,kurdish,turkish",,MP3,128,https://www.artuklumezopotamyaradyo.com/,,f34bebba-3a9e-4636-a593-d29538d7ed76,dogrulandi,
+Radyo Mola,http://yayin1.yayindakiler.com:2018/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Mola,http://yayin1.yayindakiler.com:2018/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 RADYO MONİ,https://radyo.yayin.com.tr:4262/stream,TR,Türkiye,,,,AAC,93,https://radyo.yayin.com.tr:4262/stream,,7a93dca8-3742-42d3-b581-8f04609d062c,dogrulandi,
 RADYO MOOD,https://radyo.yayin.com.tr:5862/;,TR,Türkiye,,,,AAC,44,https://radyo.yayin.com.tr:5862/;,,11d763bd-3bf3-4530-9ad0-27d45bbbdb65,dogrulandi,
 Radyo Mori,https://amed.ozelip.com/8040/stream,TR,Türkiye,,"kurdi,kurdish",,MP3,64,https://amed.ozelip.com/,,98fcbf0c-8bd7-480d-8af3-6ab5dbb1ba9b,dogrulandi,
@@ -450,8 +589,9 @@ RADYO MUĞLA,https://radyo.yayindakiler.com:3006/,TR,Türkiye,,,,AAC+,112,https:
 radyo mydonose,https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3,TR,Türkiye,,,,AAC+,128,https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3,,b079cee2-e25c-486c-8009-64d4b3a52808,dogrulandi,Ulusal
 Radyo Nebi,https://anadolu.liderhost.com.tr/9006/stream,TR,Türkiye,,turkish,islamic، classical,MP3,128,https://www.nebifm.net/,https://static.mytuner.mobi/media/tvos_radios/tctwqdwfr6sf.png,cebcdaa7-0f0a-4aee-ad2e-513a2c227425,dogrulandi,
 RADYO NET,https://sslyayin.netyayin.net:8068/,TR,Türkiye,,,,AAC+,96,https://www.radyonetfm.net/,,fc38140c-9840-4733-861f-5ab34749649c,dogrulandi,
-RADYO NEVŞEHİR,https://stream2.rtvtakip.com:7025/,TR,Türkiye,,,,AAC+,128,https://stream2.rtvtakip.com:7025/,,746b1b83-ca14-458e-a10b-fda3d833fea5,baglanilamadi,Nevşehir
+RADYO NEVŞEHİR,https://stream2.rtvtakip.com:7025/,TR,Türkiye,,,,AAC+,128,https://stream2.rtvtakip.com:7025/,,746b1b83-ca14-458e-a10b-fda3d833fea5,dogrulandi,Nevşehir
 RADYO NEŞE,https://radyo.yayindakiler.com:2042/,TR,Türkiye,,,,AAC+,64,https://radyo.yayindakiler.com:2042/,,689795bf-e424-4971-af4f-d8b0f158a5d1,dogrulandi,
+Radyo Neşe	99.5,http://yayin1.yayindakiler.com:2042/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Nida,https://anadolu.liderhost.com.tr/8106/stream,TR,Türkiye,Bursa,"turkish,turkçe","ilahi,islam,muslim,turk",MP3,112,https://radyonida.com.tr/,https://radyonida.com.tr/dist/img/radyo-nida.jpg?2,1020f3df-3507-476a-85ca-152e03cb75ff,dogrulandi,Bursa
 Radyo ODTU,http://stream.radyoodtu.com.tr/;,TR,Türkiye,,,,AAC+,128,http://www.radyoodtu.com.tr/,,7ccb7f82-7dd6-11e8-b68b-52543be04c81,dogrulandi,Ankara
 Radyo ODTU - Rock,http://stream.radyoodtu.com.tr/rock,TR,Türkiye,,turkish,"classic rock,hard rock,heavy metal,rock",AAC+,128,https://www.radyoodtu.com.tr/,,aec438e2-74b3-11ea-b1cf-52543be04c81,dogrulandi,Ankara
@@ -461,12 +601,14 @@ RADYO PAUSE,https://radyopause.ozelip.com.tr:8040/,TR,Türkiye,,,,MP3,128,https:
 Radyo Paşa - Dinle Paşam!,https://live.radyositesihazir.com/8054/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Pa%C5%9Fa+-+Dinle+Pa%C5%9Fam%21&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,cf18dcb5-9da1-40ab-959c-6626c83c6547,dogrulandi,
 Radyo Pop 90,https://25703.live.streamtheworld.com/POP90128AAC.aac?/;stream.mp3,TR,Türkiye,,tr,"90s,pop",AAC+,128,https://karnaval.com/radyolar/pop90,,0298d38a-2008-47ed-b281-20bbd6148378,dogrulandi,Ulusal
 Radyo Pop Mix,https://anadolu.liderhost.com.tr:6010/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Pop+Mix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,f34bc31c-07c0-4786-ace5-b18fdcab95b0,dogrulandi,
+Radyo Renk,http://yayin1.yayindakiler.com:3016/renk,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Ritim,https://sslyayin.netyayin.net/erzurumritm,TR,Türkiye,Erzurum,turkish,yerel,AAC+,96,https://radyoritm.com/,https://radyoritm.com/resimler/logo.webp,726631ad-ab95-42ec-8561-3f2e48a7baff,dogrulandi,Erzurum
 Radyo Ritm,https://sslyayin.netyayin.net/erzurumritm?/;stream.mp3,TR,Türkiye,Adana,tr,,AAC+,96,http://radyoritm.com/,,fcbc5227-7fb4-4485-8f6a-276cd05a1c55,dogrulandi,Adana
 Radyo Romantik Türk,http://radyo.yayin.com.tr:6042/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC,63,,https://ui-avatars.com/api/?name=Radyo+Romantik+T%C3%BCrk&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,c031cac7-30bf-4267-9d9b-84bfe62850fa,dogrulandi,
+Radyo Romantik Türk,http://radyo.yayin.com.tr:6042/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Romantik Türk,http://radyo.yayin.com.tr:6042/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo S,http://icecast.netmedya.net/radyos,TR,Türkiye,,turkish,"dance,dj mix,hits,house",AAC+,64,http://radyos.com.tr/,http://radyos.com.tr/apple-touch-icon.png,8f6ffefd-5371-4216-b503-099c7ce2128b,dogrulandi,
 RADYO SAHİL,https://radyo1.radyo-dinle.tc/8056/stream,TR,Türkiye,,,,MP3,160,https://radyosahil.com.tr/,,70aa8b25-d195-4793-bbf8-8699318c2465,dogrulandi,
-RADYO SARI TRAMVAY,http://37.247.98.8/stream/27/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/27/,,472c014c-771e-479a-b2bd-6c535e43fe66,dogrulandi,
 Radyo Sarıkamış,https://live.radyositesihazir.com:8004/stream,TR,Türkiye,Kars,"kurdish,turkish",,MP3,128,https://www.radyosarikamis.com/sayfa-hakkimizda-1,https://www.radyosarikamis.com/uploads/logo/sarisakmislogo.png,1c8bd5a0-3cd3-4596-bb0a-47a777cbf0dd,dogrulandi,Kars
 RADYO SEVTEK,https://sevtekfm.ozelip.com/8020/stream,TR,Türkiye,,,,MP3,128,https://sevtekfm.com/,,da88eba7-1d35-4cb1-bc9a-ede056504bfa,dogrulandi,
 Radyo Seymen,https://yayin.radyoseymen.com.tr:1070/stream,TR,Türkiye,,turkish,,AAC+,128,https://www.radyoseymen.com.tr/,,ad4b38ec-ee71-4f15-8196-2cb71cbac328,dogrulandi,Ulusal
@@ -474,25 +616,39 @@ Radyo Sinerji,https://radio.guventechnology.com/9994/stream,TR,Türkiye,İstanbu
 Radyo Slow Time,http://46.20.7.103:8040/;,TR,Türkiye,,,classical,MP3,112,,,3bc2e65e-76da-4b32-89f6-0fde42ec19c0,dogrulandi,
 Radyo Soma FM,https://radyo1.radyo-dinle.tc/8010/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Soma+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,5709fef0-9bad-47b2-9610-dd0a01901863,dogrulandi,Manisa
 Radyo Spor,http://46.20.4.5:8170/,TR,Türkiye,,turkish,sport,MP3,128,http://www.radyospor.com/,,960e5bb2-0601-11e8-ae97-52543be04c81,dogrulandi,
+Radyo Spor,http://46.20.7.103:8040/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Spor,http://46.20.7.103:8040/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Sputnik,https://icecast-rian.cdnvideo.ru/voicestm,TR,Türkiye,İstanbul,turkish,"news,pop,rock",MP3,128,https://anlatilaninotesi.com.tr/,https://cdn.img.anlatilaninotesi.com.tr/i/favicon/favicon-192x192.png,0e545fd4-cbd9-4836-81d2-e183bb02da79,dogrulandi,İstanbul
 Radyo SU,https://radyo1.radyo-dinle.tc/8022/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,128,,https://ui-avatars.com/api/?name=Radyo+SU&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,099ed037-4eac-4f2c-97fa-59d5aa246c0c,dogrulandi,
 Radyo Taksi,https://live.radyo.in/8006/stream,TR,Türkiye,,,pop,AAC+,128,https://radyo.taksi.com/,,b5981132-7fdd-43cf-9433-eaa712b8ee21,dogrulandi,
 RADYO TALYA,https://yayin.radyotalya.com:9424/stream,TR,Türkiye,,,,AAC+,128,https://radyotalya.com/,,22d9ea0f-9fcc-4a6c-9924-4396e3f51efd,dogrulandi,
+RADYO TATLISES,http://37.247.100.118:80/stream/68/,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Tatlıses,https://sslyayin.radyoyayini.com:7009/default,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Tatl%C4%B1ses&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,21ec08e1-24f0-4590-a3c3-a2ff04186263,dogrulandi,
 Radyo Tezene,https://radio.ithouse24.de/listen/radyo-tezene/radio.mp3,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Radyo+Tezene&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,f3acf376-da1e-4b23-8293-0ae500170720,dogrulandi,
+Radyo Time Türk,http://yayin.yayindakiler.com:4195/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Time Türk,http://yayin.yayindakiler.com:4195/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Trafik,http://46.20.4.2:8000/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo Trafik,http://46.20.4.2:8000/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Radyo Trafik 104.2 Ankara,http://live2.radyotvonline.com:8000/,TR,Türkiye,,turkish,"ankara,traffic,trafik",AAC+,64,http://radyotrafik.com/,http://www.otomobil.com.tr/wp-content/uploads/2012/04/RADYO_TRAFIK_1.jpg,960e285b-0601-11e8-ae97-52543be04c81,dogrulandi,Ulusal
 Radyo Trafik İstanbul,http://37.247.100.118/stream/157/,TR,Türkiye,İstanbul,turkish,traffic radio broadcast,MP3,128,https://radyotrafik.com/,,32c900dc-1027-486b-8397-efd57ad5c2fb,dogrulandi,Ulusal
 Radyo Trio,http://radyotrio.radyotvonline.net/radyotrio,TR,Türkiye,,turkish,,AAC+,64,https://radyotrio.com/,,d3ac3499-6add-4107-b760-1b56952751c7,dogrulandi,
 Radyo Trio,https://radyotrio.radyotvonline.net/radyotrio,TR,Türkiye,,,,AAC+,64,https://www.radyotrio.com/,,bbb718cc-1776-444e-9f78-e88540ca91b0,dogrulandi,
 Radyo Tulu,http://yayin2.canliyayin.org:8248/;*.mp3,TR,Türkiye,Antalya,turkish,islamic، classical,MP3,96,https://www.radyotulu.com/,https://www.radyotulu.com/images/tulu-radyo-logo.png,103e4ac1-09ef-4d89-afe2-5f3ae92576ed,dogrulandi,Antalya
+RADYO TUTKAL,http://kesintisizyayin.com:1656/;?type=mp3stream,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Tutkal,https://live.radyositesihazir.com/8034/stream,TR,Türkiye,,turkish,"turkish,türkçe",MP3,128,,,390fa352-d8bb-47fc-9d7a-867b5ba70486,dogrulandi,
-RADYO TÜRKÜ,https://yayin.radyomadyo.com:8008/stream,TR,Türkiye,,,,AAC+,128,https://yayin.radyomadyo.com:8008/stream,,90fd1210-34f4-46a7-92bc-7f1ba7634460,baglanilamadi,
-Radyo Venüs,https://stream2.rtvtakip.com:7005/;stream.mp3,TR,Türkiye,Balıkesir,turkish,pop music,AAC+,128,https://www.radyovenus.net/,https://www.radyovenus.net/wp-content/uploads/2020/11/radyovenus-logo.png,cbd35624-d0ed-4676-b0c6-a18358987584,baglanilamadi,Balıkesir
+Radyo Vatan,http://95.0.173.195:9002/vatan,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Venüs,https://stream2.rtvtakip.com:7005/;stream.mp3,TR,Türkiye,Balıkesir,turkish,pop music,AAC+,128,https://www.radyovenus.net/,https://www.radyovenus.net/wp-content/uploads/2020/11/radyovenus-logo.png,cbd35624-d0ed-4676-b0c6-a18358987584,dogrulandi,Balıkesir
+Radyo Viva,http://46.20.3.231:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo Viva,http://46.20.3.231:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Radyo Viva,https://edge1.radyotvonline.net/shoutcast/play/radyoviva,TR,Türkiye,,,,AAC,128,https://www.radyoviva.com.tr/,https://demo.radyoviva.com.tr/wp-content/uploads/2020/06/radyo-viva.png,989cc154-83bc-4f61-9b42-2ecb3b3739ed,dogrulandi,Ulusal
 radyo viva,https://radyoviva.radyotvonline.net/radyovivaaac,TR,Türkiye,,,,AAC,128,https://radyoviva.radyotvonline.net/radyovivaaac,,5c2e0bf5-9635-49e7-80aa-9dbc9793bea3,dogrulandi,Ulusal
 Radyo Voyage,http://voyagewmp.radyotvonline.com/,TR,Türkiye,,,smooth,AAC+,63,https://radyovoyage.com/,,cc84b14e-6f8d-45a1-b144-d7f25242c9d9,dogrulandi,Ulusal
 RADYO VOYAGE,http://voyagewmp.radyotvonline.com/;,TR,Türkiye,,,classical,AAC+,63,,,fa9d480d-3db9-49c6-a801-c0f5301b9072,dogrulandi,Ulusal
 Radyo Voyage,http://voyagewmp.radyotvonline.com/;stream.mp3,TR,Türkiye,İstanbul,,"folk,mood,relaxing,world",AAC+,63,http://radyovoyage.com/,,a31ff324-2ae1-11e9-a35e-52543be04c81,dogrulandi,Ulusal
+Radyo Voyage,http://voyagewmp.radyotvonline.com:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo Voyage,http://voyagewmp.radyotvonline.com:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Radyo Yakamoz,http://live4.radyotvonline.com:6570/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Radyo Yakamoz,http://live4.radyotvonline.com:6570/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Radyo Yakaza,https://a10.asurahosting.com:8180/radio.mp3,TR,Türkiye,İstanbul,turkish,"dua,hadis,islam,kuran,quran,religion,spiritual,talk",MP3,192,https://radyo.yakaza.ai/,https://pub-e6cad2232a254205be709d1abf4799cc.r2.dev/radyo/logo/radyo-yakaza.jpg,1b4dc3a6-9eed-4ea1-9bbc-057cde660dd0,dogrulandi,İstanbul
 RADYO YANKI,https://radyoyanki.ozelip.com:9918/,TR,Türkiye,,,,AAC+,128,https://radyoyanki.com/,,478e0d0a-af35-445e-aa95-25ed2a16cd90,dogrulandi,
 Radyo Yaren,https://sslyayin.radyoyayini.com:7097/stream,TR,Türkiye,,turkish,"folk,oyun havası,türk halk müziği,türkü",AAC+,96,https://radyoyaren.com.tr/,,f98e9c03-6014-4a91-b19d-a44e13130d7a,baglanilamadi,
@@ -521,28 +677,42 @@ Romantik SES Sakarya,https://radyo.romantikses.com/romantiksessakary/stream,TR,T
 ROMANTİK TÜRK,https://radyo.yayin.com.tr:6042/,TR,Türkiye,,,,AAC,62,http://www.romantikturk.com.tr/,,f39f52d9-2c9f-4f31-8f46-68ade8bdc2e6,dogrulandi,
 RS FM,http://nfw.video.ria.ru/flv/audio.aspx?ID=99244423&type=mp3,TR,Türkiye,,turkish,,MP3,128,,,63410135-4ae6-11e8-9b06-52543be04c81,dogrulandi,
 RUN ON AİR,https://stream.radio.co/s5865f80fd/listen,TR,Türkiye,,,,MP3,192,https://stream.radio.co/s5865f80fd/listen,,752c0065-a957-4a08-8103-b3d6fe102d84,dogrulandi,
-Rüzgar FM,https://radyo.sohbetnette.com/stream,TR,Türkiye,Sivas,"turkish,türkisch",arabesk fantazi,MP3,128,https://radyo.sohbetnette.com/,,a185dab4-138c-415d-8a18-7c4987cf65c2,baglanilamadi,Sivas
+Rüzgar FM,https://radyo.sohbetnette.com/stream,TR,Türkiye,Sivas,"turkish,türkisch",arabesk fantazi,MP3,128,https://radyo.sohbetnette.com/,,a185dab4-138c-415d-8a18-7c4987cf65c2,dogrulandi,Sivas
 S1lhoutte - Slow FM,https://anadolu.liderhost.com.tr:10973/,TR,Türkiye,İstanbul,turkish,"pop,rock,slow",MP3,128,https://anadolu.liderhost.com.tr:10973/,,65a5f24f-7381-452c-8d05-2aa942c9f95d,dogrulandi,İstanbul
 S1lhoutte Arabesk FM,https://yayin.radyoarabesk.com.tr:8000/stream,TR,Türkiye,İstanbul,turkish,arabesk,AAC+,128,https://s1lhouttefm.radiostream123.com/,,4650ba79-390b-4251-bce8-058eb3f39094,dogrulandi,İstanbul
 SadaQuran,http://icy.aweradio.app/sadaquran/music,TR,Türkiye,,,"islamic devotional,quranic recitation,tajweed",MP3,128,https://aweradio.app/@sadaquran,https://hls.aweradio.app/stations/sadaquran/avatar-256.png?v=1793452690680,81dd7d70-e9a9-486c-856e-a44f8eaeef95,dogrulandi,
 Saklikent FM,https://saklikentfm.ozelip.com/8082/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Saklikent+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,b217708e-11df-4e93-a3ad-057b75e69228,dogrulandi,
-SAN Radio,https://radio.sannetwork.net/listen/sanradio/radio.mp3,TR,Türkiye,,,music,MP3,0,https://radio.sannetwork.net/public/sanradio,,d1e35f2e-13de-48e4-a6fa-b7d6d5bf6a4e,baglanilamadi,
+SAN Radio,https://radio.sannetwork.net/listen/sanradio/radio.mp3,TR,Türkiye,,,music,MP3,0,https://radio.sannetwork.net/public/sanradio,,d1e35f2e-13de-48e4-a6fa-b7d6d5bf6a4e,dogrulandi,
+Sancak FM,http://yayin.turkhosted.com:6032/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Serhat FM,http://yayin.serhatfm.com:9150/stream,TR,Türkiye,,,,AAC+,128,https://serhatfm.com/,,2f8c9009-4a7f-46eb-bf5e-0dcff537d09f,dogrulandi,
+Seydişehir FM,http://radyo.yayin.com.tr:5894/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Konya
+Seydişehir FM,http://radyo.yayin.com.tr:5894/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Konya
 SEYDİŞEHİR FM,https://radyo.yayin.com.tr:4142/strem,TR,Türkiye,,,,MP3,128,https://radyo.yayin.com.tr:4142/strem,,5ddd5562-7813-417d-80ce-2b1a336a3512,dogrulandi,Konya
 Seyr FM,https://sslyayin.netyayin.net:10907/stream.nsv,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Seyr+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,65c32d51-83ef-48ef-ac2d-a4a03432dbe7,dogrulandi,
 Sezen Radyo,http://radyo1.radyo-dinle.tc:8038/,TR,Türkiye,,,,MP3,128,http://www.sezenradyo.com/,,06e0a4f2-107d-41ae-ad24-f57f4005c3ea,dogrulandi,
 SEÇ FM,https://live.radyo.in/8066/stream,TR,Türkiye,,,,AAC+,112,https://live.radyo.in/8066/stream,,0c8bca4e-f472-4821-a502-ce8a39ae22f6,dogrulandi,
 Show radio,https://edge1.radyotvonline.net/shoutcast/play/showradyo,TR,Türkiye,,,,AAC,128,https://showradyo.com.tr/,,f403a658-16a9-4d39-a00a-2897c0c7aa05,dogrulandi,Ulusal
+Show Radyo,http://46.20.3.229:80/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
+Show Radyo,http://46.20.3.229:80/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Show Radyo,http://showradyo.radyotvonline.net/showradyoaac/,TR,Türkiye,,,,AAC,128,https://www.showradyo.com.tr/,https://i.showradyo.com.tr/2/96/96/images/2025/07/28/show-radyo-logo-siyah-kare-1080x1080-3FlYmzPm.jpg,7f1ef327-ff1c-4027-b679-59e5cf2739c6,dogrulandi,Ulusal
+SHOW RADYO,http://windows.showradyo.com.tr/;,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,Ulusal
 Side FM,https://sslyayin.netyayin.net/8155/;,TR,Türkiye,,"tr,türkisch,türkish",pop,AAC+,128,http://www.sidefm.com/,,d0a2d6f7-f588-4e9b-b40f-1f562316e1b2,dogrulandi,
+Sivas FM,http://yayin1.canliyayin.org:8180/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Sivas
+Sivas FM,http://yayin1.canliyayin.org:8180/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Sivas
 Sivas FM,https://yayin2.canliyayin.org:10960/;stream,TR,Türkiye,Sivas,turkish,"ilahi,islamic music,religious",MP3,128,https://www.sivasfm.com.tr/,https://www.sivasfm.com.tr/wp-content/uploads/2021/10/favico.png,8bbeb6fd-33be-46fe-9750-cafdb05e8b70,dogrulandi,Sivas
 Siyah Fm,https://radyo3.okeylisans.com/siyahfm/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Siyah+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,a3a0267d-067c-465b-b125-398946dde2d0,dogrulandi,
 SIZIR FM,http://stream.radiojar.com/tamm1f7kk48uv,TR,Türkiye,Sivas,turkish,,MP3,0,https://sizirfm.com/,https://sizirfm.com/assets/favicon.ico,83ff951e-113e-4a50-9be7-3a730f472e05,dogrulandi,Sivas
 Slow FM,https://radyoserver61.okeylisans.com:8598/,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Slow+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,17dd2420-376f-48ed-9aba-bfd452e208d9,dogrulandi,
+Slow Karadeniz FM,http://dinle.slowkaradenizfm.com:9578/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Slow Karadeniz FM,http://dinle.slowkaradenizfm.com:9578/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 SOFT RADYO,https://radyo.softradyo.com/1140/stream,TR,Türkiye,,,,MP3,128,https://radyo.softradyo.com/1140/stream,,4ecde206-b5bd-48df-afeb-c13224ed05fd,dogrulandi,
+Sorgun FM	92.5,http://radyovetv.com:8001/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Yozgat
 ST Endüstri Radyo,https://endustriradyo.radyotvonline.net/endustriradyo,TR,Türkiye,İstanbul,turkish,"business,ekonomi,endüstri,industry",MP3,128,https://radyo.stendustri.com.tr/,,2e24b823-0b7a-419c-a3f6-320b8b9f1581,dogrulandi,İstanbul
 Star FM 95.5,https://anadolu.liderhost.com.tr/9078/stream,TR,Türkiye,Van,"kurdi,kurdish,kurdish.,turkish,turkçe",,MP3,160,https://ercisstar.com.tr/,https://ercisstar.com.tr/public/default/images/etkinlik/2411129614062884.jpg,2a421ffc-d50e-43a1-8127-f931912fab17,dogrulandi,Van
-Sun Radyo,https://tr2.socialsmart.tv/tepemedya/sunradyo/icecast.audio,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,0,,https://ui-avatars.com/api/?name=Sun+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,eb58c42e-f8e4-4df3-ac57-556c74313eb6,baglanilamadi,
+Sultan FM,http://yayin.turkhosted.com:4949/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Sultan FM,http://yayin.turkhosted.com:4949/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Sun Radyo,https://tr2.socialsmart.tv/tepemedya/sunradyo/icecast.audio,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,0,,https://ui-avatars.com/api/?name=Sun+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,eb58c42e-f8e4-4df3-ac57-556c74313eb6,dogrulandi,
+SUPER FM,https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM.mp3,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,Ulusal
 Super Fm,https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC,TR,Türkiye,,,pop,MP3,64,https://superfm.com.tr/,https://superfm.com.tr/favicon.ico,a413a04d-46b8-4a67-9690-a042fb95fb3d,dogrulandi,Ulusal
 SUPER FM 2 TURKEY,https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC?/,TR,Türkiye,,,,MP3,64,https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC?/,,6f54c6a5-7032-4a86-b00e-21f1169f678a,dogrulandi,Ulusal
 Süleymanlı Haber,https://radyo2.fkbs.com.tr/8048/stream,TR,Türkiye,İstanbul,türkisch,dini,MP3,128,https://suleymanlihaber.com/,https://scontent-ber1-1.xx.fbcdn.net/v/t39.30808-1/475788548_122206616528079511_3495542322214287251_n.jpg?stp=c0.5000x0.5000f_dst-jpg_e15_p655x655_q70_tt1_u&efg=eyJ1cmxnZW4iOiJ1cmxnZW5fZnJvbV91cmwifQ&_nc_cid=0&_nc_ad=z-m&_nc_ht=scontent-ber1-1.xx&_nc_cat=106&_nc_ohc=GCkIhQ947b4Q7kNvwGihBhj&_nc_gid=Uj1kOv_5wjAbFU0mGAgWSQ&ccb=1-7&_nc_sid=f907e8&oh=00_AQR0lz5rvQgwP-p8XoigaMfL3xAlE2iTZiH8MrFHs7MQBw&oe=6B05DF4D,20a74f2d-775b-428e-b8a5-238a20d84156,dogrulandi,İstanbul
@@ -553,28 +723,41 @@ Süper FM 99.9,https://yayin.superfmradyo.com.tr/superfm/stream,TR,Türkiye,Şan
 SÜPER SHOW RADYO,https://sslyayin.netyayin.net:6065/,TR,Türkiye,,,,MP3,128,http://.supershowradyo.com/,,433d61d2-07f2-445e-ba8b-9bb80e547d53,dogrulandi,Ulusal
 Sızır FM,https://stream.radiojar.com/tamm1f7kk48uv,TR,Türkiye,Kayseri,"turkish,turkçe",,MP3,0,https://sizirfm.com/,https://sizirfm.com/assets/favicon.ico,d1d595ad-1af6-4f49-a3cc-8d1df1506a79,dogrulandi,Kayseri
 Tarkan,https://stream.pcradio.ru/tarkan-hi,TR,Türkiye,,turkish,discography,AAC,0,https://pcradio.ru/,null,4b2d157e-9741-4174-8731-6d6cb2bdf8e8,dogrulandi,
+Tarsus FM,http://radyo.sevdaruzgari.net:6386/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Mersin
+Tarsus FM,http://radyo.sevdaruzgari.net:6386/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Mersin
 Tarsus FM,https://tarsusfm.80.yayin.com.tr//stream,TR,Türkiye,,türkish,"country music,musiki,regional music,regional radio,türkü",MP3,128,https://tarsusfm.com.tr/,https://tarsusfm.com.tr/favicon.ico,ea36dc14-cf97-4e57-b0e0-9b21a52344e6,dogrulandi,Mersin
 Tempo FM 101.5,https://live.radyo.in/8062/stream,TR,Türkiye,Samsun,"turkish,turkçe",,MP3,96,https://www.termetempofm.com.tr/,https://www.termetempofm.com.tr/uploads/logo/LOGO_3_1.jpg,d9b7bdc3-3140-43be-bb70-b5a664cf3699,dogrulandi,Samsun
 Tezene,http://37.247.98.8/stream/22/.mp3?%26token=Bsx3vK2u28-xMp98IZDV2Q%26expires=1618686860%27%20type=%27audio/mp3%27&rd2=%27https://radyo.vip/stream,TR,Türkiye,,,classical,MP3,128,,,86f7abc5-a65e-43ac-817f-e3b87f734fa1,dogrulandi,
 TGRT FM,https://icecasttgrt.ihlasdigitalassets.com/tgrtfm,TR,Türkiye,,tr,news talk music,MP3,96,http://www.tgrt-fm.com.tr/,,ff3b8372-1f59-4b18-a4fc-2240b8ab5417,dogrulandi,Ulusal
+Tiryaki FM,http://yayin.turkhosted.com:6056/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Tiryaki FM,http://yayin.turkhosted.com:6056/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 TİME TÜRK,https://radyo.yayindakiler.com:4195/,TR,Türkiye,,,,MP3,112,https://radyo.yayindakiler.com:4195/,,39ef6b9b-e5e4-4f3f-af5b-340448cbadd3,dogrulandi,
 TİRYAKİ FM,https://yayin.turkhosted.com:6056/mp3,TR,Türkiye,,,,MP3,128,https://yayin.turkhosted.com:6056/mp3,,172f5b80-a44b-4218-b5ad-703bafad417c,dogrulandi,
+Tokat Özlem FM,http://yayin.turkiletisim.com.tr:1080/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Tokat
+Tokat Özlem FM,http://yayin.turkiletisim.com.tr:1080/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Tokat
+Tourism FM,http://radyo.yayin.com.tr:5990/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Trabzon Kuzey Radyo,http://yayin1.yayindakiler.com:3028/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Trabzon
+Trabzon Kuzey Radyo,http://yayin1.yayindakiler.com:3028/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Trabzon
 TRD 4,https://stream.zeno.fm/x5n4sfyy9nhvv,TR,Türkiye,,,,MP3,128,https://stream.zeno.fm/x5n4sfyy9nhvv,,e6b49745-baa3-41b5-9c43-9cb8284139dc,dogrulandi,
 TRT FM,https://trt.radyotvonline.net/trtfm,TR,Türkiye,,,,AAC+,130,https://radyo.trt.net.tr/kanallar/trt-fm,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26l-9JbeXAZk9az8cBWQ6XUCOvUki-hZQaTVV0BRfvw&s=10,854b217a-2d13-466e-bbee-dcd24304c274,dogrulandi,Ulusal
 TRT Haber Radyo,https://trt.radyotvonline.net/trthaber,TR,Türkiye,,,,AAC+,130,https://www.trthaber.com/,https://upload.wikimedia.org/wikipedia/commons/f/fe/TRT_Haber_kurumsal_logo_%282013-2020%29.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original,b00cbc7c-427c-4c5d-a98f-2055a3628ac3,dogrulandi,Ulusal
 TRT Radyo 1,https://trt.radyotvonline.net/trt1,TR,Türkiye,,turkish,,AAC+,130,https://radyo.trt.net.tr/kanallar/radyo-1,https://static.wikia.nocookie.net/logopedia/images/2/27/TRT_Radyo_1_logo.svg/revision/latest/scale-to-width-down/300?cb=20211026160210,5e4306b6-eed8-441a-b0fd-7bf61534144b,dogrulandi,Ulusal
+TURKU RADYO,http://radyo.turkuradyo.net:4591/;,TR,Türkiye,,,,?,0,https://github.com/netgate41/medya/blob/main/Radyo.m3u,,kaynak-netgate41_medya_Radyo.m3u,,
 Turku Radyo,http://radyo.turkuradyo.net:4591/turkuradyo,TR,Türkiye,,,folk,MP3,64,,,8b4be047-aeac-4ccf-8eb5-35bc2f9740df,dogrulandi,
 Tutak FM,https://radyo1.radyo-dinle.tc/8078/stream,TR,Türkiye,,turkish,"rest-europe,tr,turkey",MP3,128,,https://ui-avatars.com/api/?name=Tutak+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,12eb51d9-3012-408e-a2fb-acaff1862464,dogrulandi,Ağrı
 Tüm Zamanların En İyileri,https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac,TR,Türkiye,,turkish,"2000s,90s,nostalgia,pop,turkish pop",AAC+,128,https://karnaval.com/radyolar/tumzamanlarineniyileri,https://mediacdns.karnaval.com/media/station_media/357/logos/android_default_logo.png,811d9ec1-4b69-4759-8af6-682f5161eada,dogrulandi,Ulusal
 Türk Rock FM,https://yayin5.radyohizmeti.com/8090/stream;,TR,Türkiye,,turkish,"metal,rock",MP3,128,https://turkrockfm.com/,https://turkrockfm.com/wp-content/uploads/2023/01/turkrockfm-small-logo.png,c8d41d0e-0437-485c-a62c-ae95ecfdae40,dogrulandi,
 Türkiyem FM,https://server7.streamserver24.com/proxy/turkiyemfm?mp=/stream,TR,Türkiye,,turkish,traditional music,MP3,128,https://turkiyemfm.com/,https://turkiyemfm.com,525136b0-b913-42c6-9e28-e3c332cbaaa8,dogrulandi,
+Türkü Radyo,http://radyo.turkuradyo.net:4591/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Türkülerle Türkiye,http://37.247.98.8/stream/22/;,TR,Türkiye,,turkish,türkü,MP3,128,https://www.canliradyodinle.fm/radyo-turkulerle-turkiye-dinle.html,,360028f5-46ba-11ea-a860-52543be04c81,dogrulandi,
 TürküRadyo,https://yayin.turkhosted.com/4591/stream,TR,Türkiye,,,,MP3,64,https://turkuradyo.net/,https://turkuradyo.net/wp-content/themes/TurkuRadyo/images/logo.png,28b60579-045a-4e06-89b6-e85bee30c228,dogrulandi,
 ULUSAL ARABESK,https://radio.guventechnology.com/9334/stream,TR,Türkiye,,,,AAC+,48,https://radio.guventechnology.com/9334/stream,,da05f0a8-bb9f-4780-b389-53a40deb54bb,dogrulandi,
 Ulusal Radyo,https://radyo.ulusalkanal.net.tr/9302/stream,TR,Türkiye,,turkish,"music,news,talk",AAC+,128,https://ulusalradyo.com/,https://upload.wikimedia.org/wikipedia/commons/e/e7/Ulusal_Kanal_logo.png,12bfad45-0b08-41d0-a7d0-675856a7be50,dogrulandi,
+Umut FM 98.0,http://yayin2.yayindakiler.com:4172/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 UnutamamFM Sohbet Radyosu,http://radyo.unutamam.net:8154/;stream.mp3,TR,Türkiye,,turkish,"pop,turkish music",MP3,128,https://www.unutamam.net/,https://www.unutamam.net/wp-content/uploads/2026/10/logo2.png,6d3ccb83-da1f-4d4a-bce3-96487e274a01,dogrulandi,
 Veng RADYO,https://live.radyo.in/8012/stream,TR,Türkiye,,,,AAC+,160,https://www.vengradyo.com/,https://www.vengradyo.com/radyogorsel.jpg,69b2765c-6654-4b45-a591-3c508b735075,dogrulandi,
 Virgin,https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC.aac,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,64,,https://ui-avatars.com/api/?name=Virgin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,6d3876e2-51e5-476e-a329-3b532d08e443,dogrulandi,Ulusal
+Virgin Radio,http://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC_SC?dist=onlineradyodinle,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,Ulusal
 Virgin Radio Türkiye,http://25503.live.streamtheworld.com/VIRGIN_RADIO_SC,TR,Türkiye,,turkish,pop rock,MP3,64,http://www.virginradioturkiye.com/,https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png,960969eb-0601-11e8-ae97-52543be04c81,dogrulandi,Ulusal
 Virgin Radio Türkiye,http://25643.live.streamtheworld.com/VIRGIN_RADIOAAC_SC,TR,Türkiye,,turkish,"pop,r&b,rap",AAC+,64,https://www.virginradioturkiye.com/,,14e157f8-3804-4b74-9086-0a168b8719e1,dogrulandi,Ulusal
 Virgin Radio Türkiye,http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC,TR,Türkiye,,turkish,pop rock,MP3,64,http://www.virginradioturkiye.com/,https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png,cc691852-21a7-4f96-bfed-6b208eb73f34,dogrulandi,Ulusal
@@ -585,7 +768,6 @@ VİZYON NOSTALJİ,https://stream.netradyom.com/radio/7090/radio.mp3/;,TR,Türkiy
 Voice of the World Radio – Dünyanın Sesi,https://stream.radyolarburada.com:8370/stream,TR,Türkiye,İstanbul,turkish,"culture,ethnic music,folk,traditional music,world music",MP3,128,https://voiceoftheworldradio.com/,https://voiceoftheworldradio.com/assets/station-logo.png,994184cb-c56b-4ebd-86b5-42f9dc1a6df8,dogrulandi,İstanbul
 WORLD HİTS,http://37.247.98.8/stream/34/,TR,Türkiye,,,,MP3,128,http://37.247.98.8/stream/34/,,694b1013-4537-47b0-9ad9-93b8f63893e2,dogrulandi,
 X Radio,http://stream.xradio.com.tr:8770/,TR,Türkiye,,turkish,türkçe rap,AAC+,128,http://stream.xradio.com.tr:8770/,,653bb92c-2c33-4b8f-8c5e-384241fc59f6,dogrulandi,
-X Radio,http://yayin.radyomadyo.com:8770/,TR,Türkiye,,turkish,türkçe rap,AAC+,128,https://xradio.com.tr/,https://xradio.com.tr/favicon.ico,6f5d171b-91a2-4fce-81ff-b7581b7bde32,baglanilamadi,
 X Radio,https://stream.xradio.com.tr:8770/stream,TR,Türkiye,,türkisch,,AAC+,128,https://www.xradio.com.tr/,,3e6cac20-bfcd-4141-880f-a58ee9ad2a21,dogrulandi,
 Yaren FM,https://yarenfmn.80.yayin.com.tr//stream,TR,Türkiye,,turkish,"folk music,local radio,regional music,türkü",MP3,128,https://tarsusfm.com.tr/,https://tarsusfm.com.tr/favicon.ico,1cc2e54d-0843-4606-b86c-5947908b27b0,dogrulandi,
 Yeniköy FM,https://anadolu.liderhost.com.tr:10924/stream,TR,Türkiye,,"turkish,turkçe",,MP3,128,https://www.yenikoyfm.com/,https://www.yenikoyfm.com/uploads/site/logo.png,d4d626b7-5342-4a79-9d88-9d3620568e4a,dogrulandi,
@@ -593,11 +775,15 @@ YENİ POP,https://playerservices.streamtheworld.com/api/livestream-redirect/SC00
 YILDIZ FM,https://radyo.yayin.com.tr:5940/,TR,Türkiye,,,,AAC,124,https://radyo.yayin.com.tr:5940/,,da574b9d-d86a-4cef-81a2-fde612759a0d,dogrulandi,
 Yol Arkadaşım,https://playerservices.streamtheworld.com/api/livestream-redirect/YOL_ARKADASIM128AAC_SC,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,128,,https://ui-avatars.com/api/?name=Yol+Arkada%C5%9F%C4%B1m&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,114817b9-4121-4661-b0ca-34b8b01d2722,dogrulandi,Ulusal
 YOZGAT FM,https://sslyayin.netyayin.net:10921/,TR,Türkiye,,,,AAC+,128,https://sslyayin.netyayin.net:10921/,,cab7e05c-fd14-4107-9925-0641598d1d6c,dogrulandi,Yozgat
-Yörük FM,https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,0,,https://ui-avatars.com/api/?name=Y%C3%B6r%C3%BCk+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,f9bd8f16-eca3-4ba7-a535-9d9a44e31a57,baglanilamadi,
+Yörük FM,https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio,TR,Türkiye,,turkish,"rest-europe,tr,turkey",AAC+,0,,https://ui-avatars.com/api/?name=Y%C3%B6r%C3%BCk+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true,f9bd8f16-eca3-4ba7-a535-9d9a44e31a57,dogrulandi,
 Çağrı FM Diyarbakır,https://anadolu.liderhost.com.tr/8002/stream?/;stream.mp3,TR,Türkiye,,türkisch,,MP3,192,https://www.cagrifm.com.tr/,,206ade91-1bcb-4ad9-aca1-863efdf5c5cc,dogrulandi,Diyarbakır
 ÇEŞME VİKİNG RADYO,https://ip169.ozelip.com/8432/stream,TR,Türkiye,,,,MP3,128,https://ip169.ozelip.com/8432/stream,,59e304ef-8fc2-4f9b-9731-9ef95dd19c6a,dogrulandi,İzmir
 ÇINAR FM,https://sslyayin.netyayin.net:10992/,TR,Türkiye,,,,AAC+,64,https://www.radyodinle.one/radyo-cinar,,cdd35eda-263b-4475-81d7-6696024e097e,dogrulandi,
 ÖMÜR RADYO,https://live.sinirsizhost.com/8036/stream,TR,Türkiye,,,,MP3,128,https://live.sinirsizhost.com/8036/stream,,33f6ba1e-b11d-4df5-9b80-b1ba2faf9211,baglanilamadi,
+Örnek Radyo,http://yayin.yayindakiler.com:3006/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Örnek Radyo,http://yayin.yayindakiler.com:3006/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 Özel FM,https://ozelfm.80.yayin.com.tr/;stream/1,TR,Türkiye,,,,MP3,128,https://ozelfm.net/,,418aa9f2-c16a-4f33-ae34-22fc8ec4d7df,dogrulandi,
+Ülkü FM,http://yayin.yayindakiler.com:4112/;?type=mp3,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
+Ülkü FM,http://yayin.yayindakiler.com:4112/;?type=mp3?,TR,Türkiye,,,,?,0,https://github.com/hayatiptv/iptv/blob/master/Radyo.m3u,,kaynak-hayatiptv_iptv_Radyo.m3u,,
 ÜLKÜ RADYO,https://radyo.yayindakiler.com:4112/stream.mp3,TR,Türkiye,,,,MP3,112,https://ulkufm.com/,,2597aca0-d499-431d-af3b-b0f918f30df5,dogrulandi,
 Şafak Radyo,http://safakradyo.com:2626/;,TR,Türkiye,Kayseri,turkish,islamic، classical,AAC+,128,http://www.safakradyo.com/,https://www.canliradyodinle.fm/wp-content/uploads/safak-radyo-kayseri.jpg,d9eb277b-f0d6-4c02-aeaa-273521944bec,dogrulandi,Kayseri

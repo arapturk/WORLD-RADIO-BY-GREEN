@@ -1,4 +1,6 @@
 ADANA FM | https://host.onlineradyotv.net:2020/stream/adanafm
+Adana Radyo Ender | http://yayin1.yayindakiler.com:3040/;?type=mp3
+Adana Radyo Ender | http://yayin1.yayindakiler.com:3040/;?type=mp3?
 AFN 360 Incirlik | http://25503.live.streamtheworld.com/AFNE_ICK_SC
 AFN İNCİRLİK | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_ICK.mp3
 Barış Radyo 104.8 | https://yayin2.canliyayin.org:9350/stream?/;stream.mp3

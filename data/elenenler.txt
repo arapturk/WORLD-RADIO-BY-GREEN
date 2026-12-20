@@ -1,191 +1,24 @@
-Türkiye | 90'lar Türkçe Pop | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
-Türkiye | 90LAR RADYO HOME | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8
 Türkiye | 95.1 TEMPO RADYO HATAY | kontrol: ses yerine web sayfası geliyor (text/html) | https://sslyayin.netyayin.net/tempo/stream
-Türkiye | 107.4 Radio Voyage | HLS (m3u8) yayın | https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8?listeningSessionID=689a71670b9b8fe5_27698769_NlXXFAwK__0000004u2bL&downloadSessionID=0&listenerid=196b4b4bc1d1ac4f52fcf98eeff4e532&awparams=companionAds%3Atrue
-Türkiye | 107.4 Radio Voyage | HLS (m3u8) yayın | https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8?listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue
-Türkiye | A Haber | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
-Türkiye | A News Radio | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/anewsradyo/playlist.m3u8
-Türkiye | a PARA | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8
-Türkiye | A spor | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8
-Türkiye | A Spor Radyo | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
-Türkiye | Ahaber | HLS (m3u8) yayın | http://trkvz-radyolar.ercdn.net/ahaberradyo/chunklist.m3u8
-Türkiye | Akra FM | HLS (m3u8) yayın | https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
-Türkiye | Akra FM | HLS (m3u8) yayın | https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
-Türkiye | ALTIN ŞARKILAR | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/altinsarkilar/playlist.m3u8
-Türkiye | Arabeskland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8
-Türkiye | ASPOR | HLS (m3u8) yayın | http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
-Türkiye | Baba Radyo | HLS (m3u8) yayın | https://babaradyo.turkhosted.com/best/babaradyo.stream/playlist.m3u8
-Türkiye | BABYLAND TURKEY | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
-Türkiye | Best FM | HLS (m3u8) yayın | https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8
-Türkiye | BEST HİT | HLS (m3u8) yayın | https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8
-Türkiye | BEST KINA | HLS (m3u8) yayın | https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
-Türkiye | Best of Number 1 | HLS (m3u8) yayın | https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
-Türkiye | BEST RAP | HLS (m3u8) yayın | https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
-Türkiye | Beyaz TV | HLS (m3u8) yayın | https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
-Türkiye | BloombergHTradyo | HLS (m3u8) yayın | https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8
-Türkiye | canliradyo.tr - Canlı Radyo & Maç Dinle | HLS (m3u8) yayın | https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
-Türkiye | Cantürk Radyo | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8?listeningSessionID=669e367246737fe5_6249184_Zq120UIn__0000001w2Bs&downloadSessionID=0
-Türkiye | CLASSICLAND TURKEY | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8
-Türkiye | Danceland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/danceland/playlist.m3u8
-Türkiye | DateLine IP | HLS (m3u8) yayın | https://stream.datelineip.com/hls/datelineip/live.m3u8
-Türkiye | Discoland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8
-Türkiye | Diyanet Kur'an Radyo | HLS (m3u8) yayın | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
-Türkiye | Diyanet Radyo | HLS (m3u8) yayın | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
-Türkiye | Dream Türk Radyo | HLS (m3u8) yayın | https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/playlist.m3u8
-Türkiye | Easyland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8
-Türkiye | EFSANE 4LÜ TURKEY | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/efsane4lu/playlist.m3u8
-Türkiye | EGE HAVALARI TURKEY | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/egehavalari/playlist.m3u8
-Türkiye | Fenomen 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomen/256/chunks.m3u8
-Türkiye | Fenomen 2010'lar 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8
-Türkiye | FENOMEN AKUSTIK | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenakustik/abr/fenomenakustik/128/chunks.m3u8
-Türkiye | Fenomen Clubbin 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenclubbin/256/chunks.m3u8
-Türkiye | FENOMEN DANS | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomendans/abr/fenomendans/128/chunks.m3u8
-Türkiye | Fenomen Dans 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomendans/256/chunks.m3u8
-Türkiye | FENOMEN KARISIK | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
-Türkiye | Fenomen Karışık 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8
-Türkiye | FENOMEN POP | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
-Türkiye | Fenomen Pop 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenpop/256/chunks.m3u8
-Türkiye | FENOMEN TÜRK | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
-Türkiye | Fenomen Türk 256 | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8
-Türkiye | FLOW RADYO | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/flow/playlist.m3u8
-Türkiye | FULL FM | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8
-Türkiye | GARAJ RADYO | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8
-Türkiye | Genç FM | HLS (m3u8) yayın | https://yayin1.canlitv.fun/radyo/gencfm/chunklist_w1257533803.m3u8
-Türkiye | GREEKLAND | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/greekland/playlist.m3u8
+Türkiye | BesteFM Mix | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | https://yayin.radyomadyo.com:8002/
+Türkiye | Dream Türk Radyo | video yayını (AAC,H.264) | https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/playlist.m3u8
 Türkiye | Gözde FM | kontrol: link silinmiş (HTTP 404) | https://gozdefm.80.yayin.com.tr/stream
-Türkiye | Habertürk Radyo | HLS (m3u8) yayın | https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=67dy0kx38l3a&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
-Türkiye | Halk Tv | HLS (m3u8) yayın | https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8?sid=6vahxsup0jxl&app=c86957d3-74a7-44da-9ad2-dc358c769609&ce=3
-Türkiye | Hedef Radyo | HLS (m3u8) yayın | https://ssldyg.radyotvonline.com/live/hedefradyo.stream/playlist.m3u8
-Türkiye | HOME KLASİK TURKEY | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/klasikhome.stream_aac/playlist.m3u8
-Türkiye | HOUSELAND TURKEY | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
-Türkiye | istanbulfm | HLS (m3u8) yayın | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
-Türkiye | İstanbul FM | HLS (m3u8) yayın | https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
-Türkiye | İstanbul FM Akustik | HLS (m3u8) yayın | https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8
-Türkiye | İstanbul FM Alaturka | HLS (m3u8) yayın | https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8
-Türkiye | İstanbul FM Fantezi | HLS (m3u8) yayın | https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8
-Türkiye | İstanbul FM Nostalji | HLS (m3u8) yayın | https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/chunks.m3u8
-Türkiye | İstanbul FM Slow | HLS (m3u8) yayın | https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8
-Türkiye | Jazzland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
-Türkiye | Kafa Radyo | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8
-Türkiye | Karadeniz FM | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8
-Türkiye | Kemençe Fm | kontrol: link silinmiş (HTTP 404) | https://radyo.yayin.com.tr:4140/stream
-Türkiye | Kent FM | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/kentfm/playlist.m3u8
-Türkiye | KRAL FM | HLS (m3u8) yayın | https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8?listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue
-Türkiye | KRAL FM | HLS (m3u8) yayın | https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
-Türkiye | KRAL POP ALTERNATİF 2 | HLS (m3u8) yayın | https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
-Türkiye | Lig Radyo | HLS (m3u8) yayın | https://turkmedya.radyotvonline.com/turkmedya/ligradyo.stream/playlist.m3u8
-Türkiye | LİDER FM - 87.5 ALEMİN LİDERİ | HLS (m3u8) yayın | https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8
+Türkiye | KARMA TÜRK | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | https://yayin.radyomadyo.com:8006/stream
+Türkiye | KEYF STATION | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | http://yayin.radyomadyo.com:8002/stream
+Türkiye | meteorolojinin sesi | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | http://radyomgm.canliyayinda.com/;stream.mp3
 Türkiye | Mexalounge Radio | kodek MP3/AAC değil (UNKNOWN) | https://radyohost.ugnhosting.com/cp/links.php?p=8018&m=pls
 Türkiye | NTV Radyo | sadece .m3u/.pls liste linki var | http://46.20.3.207/listen.pls
-Türkiye | Number1 Türk Slow | kontrol: link silinmiş (HTTP 404) | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_SLOWAAC.aac
-Türkiye | Number One Türk Doksanlar | HLS (m3u8) yayın | https://ssldyg2.radyotvonline.com/live/turkce90lar.stream/playlist.m3u8
-Türkiye | Pal Doğa | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/paldoga/playlist.m3u8
-Türkiye | Pal Fm | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8
-Türkiye | Pal FM | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/palfmhome.stream_aac/playlist.m3u
-Türkiye | PAL Nostalji | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8
-Türkiye | Pal Nostalji | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/palnostalji/playlist.m3u8
-Türkiye | Pal Station | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8
-Türkiye | POP HOME | HLS (m3u8) yayın | https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8
-Türkiye | POP LAND | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
-Türkiye | Power dance | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerdance/abr/powerdance/128/playlist.m3u8
-Türkiye | Power Deep | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
-Türkiye | POWER EARTH | HLS (m3u8) yayın | http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
-Türkiye | Power Gold TR | HLS (m3u8) yayın | https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
-Türkiye | Power love | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8
-Türkiye | power love | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
-Türkiye | Power Love | HLS (m3u8) yayın | https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
-Türkiye | power plus | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
-Türkiye | Power POP | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
-Türkiye | Power R&B Hip-Hop | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
-Türkiye | POWER TÜRK DANS TÜRKİYE | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerturkdans/abr/powerturkdans/128/playlist.m3u8
-Türkiye | POWER TÜRK FM | HLS (m3u8) yayın | https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
-Türkiye | POWER XL TURKEY | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
-Türkiye | powerturk | HLS (m3u8) yayın | https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
-Türkiye | Powerturk R&B Hip Hop | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
-Türkiye | PowerTürk Akustik | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
-Türkiye | PowerTürk Dans | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8
-Türkiye | PowerTürk Rap | HLS (m3u8) yayın | https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8
-Türkiye | POWERTÜRK TAPTAZE | HLS (m3u8) yayın | https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
+Türkiye | Pir Yolu | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | http://radyopiryolu.canliyayinda.com:8165/
+Türkiye | POWER EARTH | kontrol: link silinmiş (HTTP 404) | http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
+Türkiye | Power Love | video yayını (AAC,H.264) | https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+Türkiye | Power POP | kontrol: link silinmiş (HTTP 404) | https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
+Türkiye | POWER TÜRK DANS TÜRKİYE | kontrol: link silinmiş (HTTP 404) | https://listen.powerapp.com.tr/powerturkdans/abr/powerturkdans/128/playlist.m3u8
+Türkiye | PowerTürk Dans | kontrol: link silinmiş (HTTP 404) | https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8
+Türkiye | PowerTürk Rap | kontrol: link silinmiş (HTTP 404) | https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8
 Türkiye | RadioTEDU Classic FLAC | kodek MP3/AAC değil (OGG) | https://stream.radiotedu.com/classic-flac
 Türkiye | RadioTEDU Jazz FLAC | kodek MP3/AAC değil (OGG) | https://stream.radiotedu.com/cazz-flac
-Türkiye | Radyo 7 | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyo7/playlist.m3u8
-Türkiye | Radyo 7 Ankara | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8
-Türkiye | Radyo 7 Arabesk | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7arabesk/playlist.m3u8
-Türkiye | Radyo 7 Ferdi Müslüm Orhan | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8
-Türkiye | Radyo 7 Kur-an Arapça - Türkçe Meal | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8
-Türkiye | Radyo 7 Kur-an Meal | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8
-Türkiye | Radyo 7 Nostalji | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8
-Türkiye | Radyo 7 Pop | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8
-Türkiye | Radyo 7 Slow | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8
-Türkiye | Radyo 7 Tasavvuf | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8
-Türkiye | Radyo 7 Türkü | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8
-Türkiye | RADYO 42 FM MEDYA KONYA PR MUSIC TURKIYE | HLS (m3u8) yayın | https://a8.asurahosting.com/hls/radyo_42_fm_medya_konya_pr_music/live.m3u8
-Türkiye | RADYO AKUSTİKLAND | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8
-Türkiye | Radyo Altın Şarkılar | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8
-Türkiye | RADYO D | HLS (m3u8) yayın | https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8
-Türkiye | Radyo Delal | HLS (m3u8) yayın | https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8
-Türkiye | RADYO DOKSANLAR | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
-Türkiye | Radyo Eksen | HLS (m3u8) yayın | https://dygedge.radyotvonline.net/radyoeksen/playlist.m3u8
-Türkiye | RADYO ENERGY | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/radyoenergy/playlist.m3u8
-Türkiye | RADYO FENOMEN 2010 LAR | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomen2010/abr/playlist.m3u8
-Türkiye | Radyo Fenomen Dans | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8
-Türkiye | Radyo Fresh | kontrol: ses yerine web sayfası geliyor (audio/mpeg) | https://canli.radyofresh.com/stream
-Türkiye | Radyo Gol | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyogol/playlist.m3u8
-Türkiye | Radyo Home - Ankara Havaları | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8
-Türkiye | Radyo Home - EFSANE4'LÜ | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/efsane4lu/playlist.m3u8
-Türkiye | Radyo Home - Ege Havaları | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8
-Türkiye | Radyo Home - Maziden Bir Demet | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/mazidenbirdemet/playlist.m3u8
-Türkiye | Radyo Home - Pop Home | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/pophome.stream_aac/playlist.m3u8
-Türkiye | Radyo Home - Türkülerle Türkiye | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8
-Türkiye | Radyo Home - World Hits | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8
+Türkiye | RADYO AHENK | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | https://yayin.radyomadyo.com:8014/stream
 Türkiye | RADYO KOÇ | kontrol: link silinmiş (HTTP 404) | https://stores.powerapp.com.tr/kocschool/mpeg/icecast.audio
-Türkiye | RADYO MÜZEYYEN | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/muzeyyen/playlist.m3u8
-Türkiye | Radyo Spor | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8
-Türkiye | Radyo Turkuvaz | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
-Türkiye | Radyo Viva | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyoviva/playlist.m3u8
-Türkiye | Radyo Vokal | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyovokal/playlist.m3u8
-Türkiye | Radyo Voyage | HLS (m3u8) yayın | https://ssldyg.radyotvonline.com/pozitif/smil:voyage.smil/playlist.m3u8
-Türkiye | RELAX HOME | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/relaxhome/playlist.m3u8
-Türkiye | Risalet Radyo | HLS (m3u8) yayın | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8
-Türkiye | Rockland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/rockland/playlist.m3u8
-Türkiye | rtste | HLS (m3u8) yayın | http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
-Türkiye | Sari Tramvay | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/saritramvay/playlist.m3u8
-Türkiye | Semerkand Radyo | HLS (m3u8) yayın | https://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/Playlist.m3u8
-Türkiye | Show 90’lar | HLS (m3u8) yayın | https://listen.radyotvonline.net/hls/play/show_90lar.m3u8
-Türkiye | Show Akustik | HLS (m3u8) yayın | https://listen.radyotvonline.net/hls/play/show_akustik.m3u8
-Türkiye | Show radio | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/show/playlist.m3u8
-Türkiye | SlowTürk | HLS (m3u8) yayın | https://stream.radyotvonline.net/hls/play/slowturk.m3u8
-Türkiye | Standart.fm | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/standartfm/playlist.m3u8
-Türkiye | TGRT FM | HLS (m3u8) yayın | http://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fead000e2128.smil/playlist.m3u8
-Türkiye | TheRockRadio | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8
-Türkiye | TRT3 | HLS (m3u8) yayın | http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Antalya | HLS (m3u8) yayın | https://radio-trtantalya.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Diyanet Çocuk | HLS (m3u8) yayın | https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
-Türkiye | TRT Diyarbakır | HLS (m3u8) yayın | https://radio-trtgap.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Erzurum | HLS (m3u8) yayın | https://radio-trterzurum.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Memleketim FM | HLS (m3u8) yayın | https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Nağme | HLS (m3u8) yayın | https://rd-trtnagme.medya.trt.com.tr/master.m3u8
-Türkiye | TRT NAĞME | HLS (m3u8) yayın | https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
-Türkiye | TRT Radyo 3 | HLS (m3u8) yayın | http://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8
-Türkiye | TRT Radyo Arabi / عربي | HLS (m3u8) yayın | https://radio-trtarabi.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Radyo Haber | HLS (m3u8) yayın | https://radio-trtradyohaber.live.trt.com.tr/master.m3u8
-Türkiye | TRT Radyo Kurdî | HLS (m3u8) yayın | https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
-Türkiye | Trt Spor | HLS (m3u8) yayın | https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8
-Türkiye | TRT Trabzon | HLS (m3u8) yayın | https://radio-trttrabzon.medya.trt.com.tr/master.m3u8
-Türkiye | TRT TSR | HLS (m3u8) yayın | https://radio-trttsr.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Türkü | HLS (m3u8) yayın | https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
-Türkiye | TRT VOT East | HLS (m3u8) yayın | https://radio-trtvoteast.medya.trt.com.tr/master.m3u8
-Türkiye | TRT VOT West | HLS (m3u8) yayın | https://radio-trtvotwest.medya.trt.com.tr/master.m3u8
-Türkiye | TRT VOT World | HLS (m3u8) yayın | https://radio-trtvotworld.medya.trt.com.tr/master.m3u8
-Türkiye | TRT Çukurova | HLS (m3u8) yayın | https://radio-trtcukurova.medya.trt.com.tr/master.m3u8
-Türkiye | Turkland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/turkland/playlist.m3u8
-Türkiye | Turkuaz Anadolu | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8
-Türkiye | Turkuvaz Anadolu | HLS (m3u8) yayın | http://trkvz-radyolar.ercdn.net/turkuvazanadolu/Playlist.m3u8
-Türkiye | TURKUVAZ EFSANE | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8
-Türkiye | Turkuvaz Musiki | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8
-Türkiye | TURKUVAZ NOSTALJİ | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/turkuvaznostalji/playlist.m3u8
-Türkiye | TURKUVAZ ROMANTİK | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/turkuvazromantik/playlist.m3u8
-Türkiye | TV100 Haber | HLS (m3u8) yayın | https://ssldyg2.radyotvonline.com/live/tv100radyo.stream/playlist.m3u8
-Türkiye | Vav Radyo | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
-Türkiye | Zenland | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/zenland/playlist.m3u8
-Türkiye | Ülke Radyo | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/ulkeradyo.stream_aac/playlist.m3u8
+Türkiye | radyo madyo | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | https://yayin.radyomadyo.com:8004/stream
+Türkiye | Radyo Mars | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | https://yayin.radyomadyo.com:9400/stream
+Türkiye | RADYO TÜRKÜ | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | https://yayin.radyomadyo.com:8008/stream
+Türkiye | X Radio | kontrol: sunucu bağlantıyı reddediyor (yayın kapalı) | http://yayin.radyomadyo.com:8770/

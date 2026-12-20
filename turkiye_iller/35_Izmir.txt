@@ -2,5 +2,7 @@ HEY RADYO | https://usa4.fastcast4u.com/proxy/radyoizmirfm/
 HEY RADYO | https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128
 Radyo 35 | https://yayin.turkhosted.com/6012/stream
 Radyo izmir fm | https://usa4.fastcast4u.com/proxy/radyoizmirfm?mp=/mp3stream128
+Radyo İzmir FM | http://usa4.fastcast4u.com:5414/mp3stream/;?type=mp3??hash=0.1920135512543366
+Radyo İzmir FM | http://usa4.fastcast4u.com:5414/mp3stream/;?type=mp3?hash=0.1920135512543366
 Radyo Kordelya | https://radyo.medyahost.com.tr/8048/stream
 ÇEŞME VİKİNG RADYO | https://ip169.ozelip.com/8432/stream

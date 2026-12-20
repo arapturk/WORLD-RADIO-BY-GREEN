@@ -1,0 +1,149 @@
+Türkiye | 90'lar Türkçe Pop | https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
+Türkiye | 90LAR RADYO HOME | https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8
+Türkiye | 107.4 Radio Voyage | https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8?listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue
+Türkiye | 107.4 Radio Voyage | https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8?listeningSessionID=689a71670b9b8fe5_27698769_NlXXFAwK__0000004u2bL&downloadSessionID=0&listenerid=196b4b4bc1d1ac4f52fcf98eeff4e532&awparams=companionAds%3Atrue
+Türkiye | A Haber | https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
+Türkiye | A News Radio | https://trkvz-radyolar.ercdn.net/anewsradyo/playlist.m3u8
+Türkiye | a PARA | https://trkvz-radyolar.ercdn.net/apararadyo/playlist.m3u8
+Türkiye | A spor | https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8
+Türkiye | A Spor Radyo | https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
+Türkiye | Ahaber | http://trkvz-radyolar.ercdn.net/ahaberradyo/chunklist.m3u8
+Türkiye | Akra FM | https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
+Türkiye | Akra FM | https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
+Türkiye | Arabeskland | https://moondigitaledge.radyotvonline.net/arabeskland/playlist.m3u8
+Türkiye | ASPOR | http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
+Türkiye | BABYLAND TURKEY | https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
+Türkiye | BEST HİT | https://wowza3.radyotvonline.com/best/bestteen.stream/playlist.m3u8
+Türkiye | BEST KINA | https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
+Türkiye | Best of Number 1 | https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
+Türkiye | BEST RAP | https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
+Türkiye | Beyaz TV | https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
+Türkiye | BloombergHTradyo | https://ciner-live.ercdn.net/bloombergradyo/bloombergradyo_1.m3u8
+Türkiye | canliradyo.tr - Canlı Radyo & Maç Dinle | https://dygedge.radyotvonline.net/kralpop/playlist.m3u8
+Türkiye | Cantürk Radyo | https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8?listeningSessionID=669e367246737fe5_6249184_Zq120UIn__0000001w2Bs&downloadSessionID=0
+Türkiye | CLASSICLAND TURKEY | https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8
+Türkiye | DateLine IP | https://stream.datelineip.com/hls/datelineip/live.m3u8
+Türkiye | Discoland | https://moondigitaledge.radyotvonline.net/discoland/playlist.m3u8
+Türkiye | Diyanet Kur'an Radyo | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+Türkiye | Diyanet Radyo | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
+Türkiye | Easyland | https://moondigitaledge.radyotvonline.net/easyland/playlist.m3u8
+Türkiye | EFSANE 4LÜ TURKEY | https://moondigitalmaster.radyotvonline.net/efsane4lu/playlist.m3u8
+Türkiye | EGE HAVALARI TURKEY | https://moondigitalmaster.radyotvonline.net/egehavalari/playlist.m3u8
+Türkiye | Fenomen 256 | https://live.radyofenomen.com/fenomen/256/chunks.m3u8
+Türkiye | Fenomen 2010'lar 256 | https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8
+Türkiye | FENOMEN AKUSTIK | https://live.radyofenomen.com/fenomenakustik/abr/fenomenakustik/128/chunks.m3u8
+Türkiye | Fenomen Clubbin 256 | https://live.radyofenomen.com/fenomenclubbin/256/chunks.m3u8
+Türkiye | FENOMEN DANS | https://live.radyofenomen.com/fenomendans/abr/fenomendans/128/chunks.m3u8
+Türkiye | Fenomen Dans 256 | https://live.radyofenomen.com/fenomendans/256/chunks.m3u8
+Türkiye | FENOMEN KARISIK | https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
+Türkiye | Fenomen Karışık 256 | https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8
+Türkiye | FENOMEN POP | https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
+Türkiye | Fenomen Pop 256 | https://live.radyofenomen.com/fenomenpop/256/chunks.m3u8
+Türkiye | FENOMEN TÜRK | https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
+Türkiye | Fenomen Türk 256 | https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8
+Türkiye | FLOW RADYO | https://moondigitaledge.radyotvonline.net/flow/playlist.m3u8
+Türkiye | FULL FM | https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8
+Türkiye | GARAJ RADYO | https://moondigitaledge.radyotvonline.net/garajradyo/playlist.m3u8
+Türkiye | Genç FM | https://yayin1.canlitv.fun/radyo/gencfm/chunklist_w1257533803.m3u8
+Türkiye | GREEKLAND | https://moondigitaledge.radyotvonline.net/greekland/playlist.m3u8
+Türkiye | Habertürk Radyo | https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=67dy0kx38l3a&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
+Türkiye | Halk Tv | https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8?sid=6vahxsup0jxl&app=c86957d3-74a7-44da-9ad2-dc358c769609&ce=3
+Türkiye | Hedef Radyo | https://ssldyg.radyotvonline.com/live/hedefradyo.stream/playlist.m3u8
+Türkiye | HOME KLASİK TURKEY | https://ssl4.radyotvonline.com/radyohome/klasikhome.stream_aac/playlist.m3u8
+Türkiye | HOUSELAND TURKEY | https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
+Türkiye | istanbulfm | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
+Türkiye | İstanbul FM | https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
+Türkiye | İstanbul FM Akustik | https://yayin.istanbulfm.com.tr/istanbulfm/akustik/playlist.m3u8
+Türkiye | İstanbul FM Alaturka | https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8
+Türkiye | İstanbul FM Fantezi | https://yayin.istanbulfm.com.tr/istanbulfm/fantezi/playlist.m3u8
+Türkiye | İstanbul FM Nostalji | https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/chunks.m3u8
+Türkiye | İstanbul FM Slow | https://yayin.istanbulfm.com.tr/istanbulfm/slow/playlist.m3u8
+Türkiye | Jazzland | https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
+Türkiye | Karadeniz FM | https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8
+Türkiye | KRAL POP ALTERNATİF 2 | https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
+Türkiye | LİDER FM - 87.5 ALEMİN LİDERİ | https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8
+Türkiye | Number1 Türk FM | https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
+Türkiye | Number One Türk Doksanlar | https://ssldyg2.radyotvonline.com/live/turkce90lar.stream/playlist.m3u8
+Türkiye | POP HOME | https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8
+Türkiye | POP LAND | https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
+Türkiye | Power Deep | https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
+Türkiye | Power Gold TR | https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
+Türkiye | power love | https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
+Türkiye | Power love | https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8
+Türkiye | power plus | https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
+Türkiye | Power R&B Hip-Hop | https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
+Türkiye | POWER TÜRK FM | https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
+Türkiye | POWER XL TURKEY | https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
+Türkiye | powerturk | https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
+Türkiye | Powerturk R&B Hip Hop | https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
+Türkiye | PowerTürk Akustik | https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
+Türkiye | POWERTÜRK TAPTAZE | https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
+Türkiye | Radyo 7 Ankara | https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8
+Türkiye | Radyo 7 Arabesk | https://moondigitaledge2.radyotvonline.net/radyo7arabesk/playlist.m3u8
+Türkiye | Radyo 7 Ferdi Müslüm Orhan | https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8
+Türkiye | Radyo 7 Kur-an Arapça - Türkçe Meal | https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8
+Türkiye | Radyo 7 Kur-an Meal | https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8
+Türkiye | Radyo 7 Nostalji | https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8
+Türkiye | Radyo 7 Pop | https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8
+Türkiye | Radyo 7 Slow | https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8
+Türkiye | Radyo 7 Tasavvuf | https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8
+Türkiye | RADYO 42 FM MEDYA KONYA PR MUSIC TURKIYE | https://a8.asurahosting.com/hls/radyo_42_fm_medya_konya_pr_music/live.m3u8
+Türkiye | RADYO AKUSTİKLAND | https://moondigitaledge.radyotvonline.net/akustikland/playlist.m3u8
+Türkiye | Radyo Altın Şarkılar | https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8
+Türkiye | Radyo Delal | https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8
+Türkiye | RADYO DOKSANLAR | https://moondigitaledge.radyotvonline.net/radyolanddoksanlar/playlist.m3u8
+Türkiye | RADYO ENERGY | https://trkvz-radyolar.ercdn.net/radyoenergy/playlist.m3u8
+Türkiye | RADYO FENOMEN 2010 LAR | https://live.radyofenomen.com/fenomen2010/abr/playlist.m3u8
+Türkiye | Radyo Fenomen Dans | https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8
+Türkiye | Radyo Home - Ankara Havaları | https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8
+Türkiye | Radyo Home - EFSANE4'LÜ | https://moondigitaledge.radyotvonline.net/efsane4lu/playlist.m3u8
+Türkiye | Radyo Home - Ege Havaları | https://moondigitaledge.radyotvonline.net/egehavalari/playlist.m3u8
+Türkiye | Radyo Home - Maziden Bir Demet | https://moondigitaledge.radyotvonline.net/mazidenbirdemet/playlist.m3u8
+Türkiye | Radyo Home - Pop Home | https://ssl4.radyotvonline.com/radyohome/pophome.stream_aac/playlist.m3u8
+Türkiye | Radyo Home - Türkülerle Türkiye | https://moondigitaledge.radyotvonline.net/turkulerleturkiye/playlist.m3u8
+Türkiye | Radyo Home - World Hits | https://moondigitaledge.radyotvonline.net/worldhits/playlist.m3u8
+Türkiye | RADYO MÜZEYYEN | https://moondigitaledge.radyotvonline.net/muzeyyen/playlist.m3u8
+Türkiye | Radyo Turkuvaz | https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
+Türkiye | Radyo Vokal | https://moondigitaledge.radyotvonline.net/radyovokal/playlist.m3u8
+Türkiye | RELAX HOME | https://moondigitaledge.radyotvonline.net/relaxhome/playlist.m3u8
+Türkiye | Risalet Radyo | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1520b2626.smil/playlist.m3u8
+Türkiye | Rockland | https://moondigitaledge.radyotvonline.net/rockland/playlist.m3u8
+Türkiye | rtste | http://turkmedya.radyotvonline.com/turkmedya/alemfm.stream/playlist.m3u8
+Türkiye | Sari Tramvay | https://moondigitaledge.radyotvonline.net/saritramvay/playlist.m3u8
+Türkiye | Semerkand Radyo | https://mtisvwurbfcyslive.mediatriple.net/mtisvwurbfcyslive/broadcast_58e23cb112296.smil/Playlist.m3u8
+Türkiye | Show 90’lar | https://listen.radyotvonline.net/hls/play/show_90lar.m3u8
+Türkiye | Show Akustik | https://listen.radyotvonline.net/hls/play/show_akustik.m3u8
+Türkiye | SlowTürk | https://stream.radyotvonline.net/hls/play/slowturk.m3u8
+Türkiye | Standart.fm | https://moondigitaledge.radyotvonline.net/standartfm/playlist.m3u8
+Türkiye | TheRockRadio | https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8
+Türkiye | TRT3 | http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Antalya | https://radio-trtantalya.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Diyanet Çocuk | https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+Türkiye | TRT Diyarbakır | https://radio-trtgap.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Erzurum | https://radio-trterzurum.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Memleketim FM | https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Nağme | https://rd-trtnagme.medya.trt.com.tr/master.m3u8
+Türkiye | TRT NAĞME | https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+Türkiye | TRT Radyo 3 | http://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8
+Türkiye | TRT Radyo Arabi / عربي | https://radio-trtarabi.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Radyo Haber | https://radio-trtradyohaber.live.trt.com.tr/master.m3u8
+Türkiye | TRT Radyo Kurdî | https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
+Türkiye | Trt Spor | https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8
+Türkiye | TRT Trabzon | https://radio-trttrabzon.medya.trt.com.tr/master.m3u8
+Türkiye | TRT TSR | https://radio-trttsr.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Türkü | https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+Türkiye | TRT VOT East | https://radio-trtvoteast.medya.trt.com.tr/master.m3u8
+Türkiye | TRT VOT West | https://radio-trtvotwest.medya.trt.com.tr/master.m3u8
+Türkiye | TRT VOT World | https://radio-trtvotworld.medya.trt.com.tr/master.m3u8
+Türkiye | TRT Çukurova | https://radio-trtcukurova.medya.trt.com.tr/master.m3u8
+Türkiye | Turkland | https://moondigitaledge.radyotvonline.net/turkland/playlist.m3u8
+Türkiye | Turkuaz Anadolu | https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8
+Türkiye | Turkuvaz Anadolu | http://trkvz-radyolar.ercdn.net/turkuvazanadolu/Playlist.m3u8
+Türkiye | TURKUVAZ EFSANE | https://trkvz-radyolar.ercdn.net/turkuvazefsane/playlist.m3u8
+Türkiye | Turkuvaz Musiki | https://trkvz-radyolar.ercdn.net/turkuvazmusiki/playlist.m3u8
+Türkiye | TURKUVAZ NOSTALJİ | https://trkvz-radyolar.ercdn.net/turkuvaznostalji/playlist.m3u8
+Türkiye | TURKUVAZ ROMANTİK | https://trkvz-radyolar.ercdn.net/turkuvazromantik/playlist.m3u8
+Türkiye | TV100 Haber | https://ssldyg2.radyotvonline.com/live/tv100radyo.stream/playlist.m3u8
+Türkiye | Vav Radyo | https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
+Türkiye | Zenland | https://moondigitaledge.radyotvonline.net/zenland/playlist.m3u8
+Türkiye | Ülke Radyo | https://ssl4.radyotvonline.com/radyohome/ulkeradyo.stream_aac/playlist.m3u8
