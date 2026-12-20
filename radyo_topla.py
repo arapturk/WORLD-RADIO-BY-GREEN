@@ -40,6 +40,7 @@ import os
 import random
 import re
 import shutil
+import socket
 import sys
 import time
 import unicodedata
@@ -333,6 +334,13 @@ def yayin_kontrol(url, timeout=10):
         if hata.code in (404, 410):
             return "ret", f"link silinmiş (HTTP {hata.code})"
         return "belirsiz", f"HTTP {hata.code}"
+    except urllib.error.URLError as hata:
+        # Sunucu adı hiç bulunamıyorsa (DNS) link kesin ölüdür; yurt dışı engeli böyle görünmez
+        if isinstance(hata.reason, socket.gaierror):
+            return "ret", "sunucu bulunamadı (adres artık yok)"
+        return "belirsiz", type(hata.reason).__name__
+    except socket.gaierror:
+        return "ret", "sunucu bulunamadı (adres artık yok)"
     except Exception as hata:
         return "belirsiz", type(hata).__name__
 
@@ -365,6 +373,7 @@ def kontrol_et(liste, is_parcacigi=64):
                            "codec": k["codec"], "url": u, "sebep": "kontrol: " + aciklama})
         else:
             k["url"] = u  # çalışan aday (yönlendirme varsa bile ORİJİNAL adres yazılır)
+            k["dogrulama"] = "dogrulandi" if durum == "ok" else "baglanilamadi"
             kalan.append(k)
     print(f"  {sayac['ok']} doğrulandı, {sayac['belirsiz']} bağlanılamadı ama tutuldu "
           f"(muhtemelen yurt dışı engeli), {sayac['ret']} elendi")
