@@ -77,6 +77,7 @@ Türkiye | Lig Radyo | HLS (m3u8) yayın | https://turkmedya.radyotvonline.com/t
 Türkiye | LİDER FM - 87.5 ALEMİN LİDERİ | HLS (m3u8) yayın | https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8
 Türkiye | Mexalounge Radio | kodek MP3/AAC değil (UNKNOWN) | https://radyohost.ugnhosting.com/cp/links.php?p=8018&m=pls
 Türkiye | NTV Radyo | sadece .m3u/.pls liste linki var | http://46.20.3.207/listen.pls
+Türkiye | Number1 Türk Slow | kontrol: link silinmiş (HTTP 404) | http://playerservices.streamtheworld.com/api/livestream-redirect/NUMBER1TURK_SLOWAAC.aac
 Türkiye | Number One Türk Doksanlar | HLS (m3u8) yayın | https://ssldyg2.radyotvonline.com/live/turkce90lar.stream/playlist.m3u8
 Türkiye | Pal Doğa | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/paldoga/playlist.m3u8
 Türkiye | Pal Fm | HLS (m3u8) yayın | https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8
@@ -128,6 +129,7 @@ Türkiye | Radyo Eksen | HLS (m3u8) yayın | https://dygedge.radyotvonline.net/r
 Türkiye | RADYO ENERGY | HLS (m3u8) yayın | https://trkvz-radyolar.ercdn.net/radyoenergy/playlist.m3u8
 Türkiye | RADYO FENOMEN 2010 LAR | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomen2010/abr/playlist.m3u8
 Türkiye | Radyo Fenomen Dans | HLS (m3u8) yayın | https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8
+Türkiye | Radyo Fresh | kontrol: ses yerine web sayfası geliyor (audio/mpeg) | https://canli.radyofresh.com/stream
 Türkiye | Radyo Gol | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/radyogol/playlist.m3u8
 Türkiye | Radyo Home - Ankara Havaları | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/ankarahavalari/playlist.m3u8
 Türkiye | Radyo Home - EFSANE4'LÜ | HLS (m3u8) yayın | https://moondigitaledge.radyotvonline.net/efsane4lu/playlist.m3u8

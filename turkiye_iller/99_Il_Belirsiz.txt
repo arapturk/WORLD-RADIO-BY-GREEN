@@ -210,7 +210,6 @@ Radyo Ender | https://embed.tawk.to/_s/v4/assets/audio/chat_sound.mp3
 Radyo Extra | https://radyoext.80.yayin.com.tr/stream
 Radyo Fikir | https://studio21.radiolize.com/radio/8100/radio.mp3?1647021999
 RADYO FLAS | https://radyo.yayindakiler.com:4096/
-Radyo Fresh | https://canli.radyofresh.com/stream
 Radyo Göktürk | https://ip231.ozelip.com:8004/;stream.mp3
 RADYO GÜVEN | https://radyo.yayin.com.tr:4098/
 Radyo Hakkın Sesi | https://radio.mihr.com/radio/8010/hakkinsesi

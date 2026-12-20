@@ -29,7 +29,6 @@ NTV Radyo | http://ntvrdwmp.radyotvonline.com/
 Number1 FM | https://n10101m.mediatriple.net/numberone
 Number1 Türk 90'lar | https://n10101m.mediatriple.net/numberone90s
 Number1 Türk FM | https://n10101m.mediatriple.net/numberoneturk
-Number1 Türk Slow | http://nr1digitalsc.radyotvonline.com/stream/226/
 Number 1 Türk Rap | https://dijimedya.radyotvonline.net/turkrap
 Pal station | http://shoutcast.radyogrup.com:1020/
 Pop90 | http://25443.live.streamtheworld.com/POP90128AAC_SC

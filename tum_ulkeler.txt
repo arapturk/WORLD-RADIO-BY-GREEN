@@ -264,7 +264,6 @@ Türkiye | NTV Radyo | http://ntvrdwmp.radyotvonline.com/
 Türkiye | Number1 FM | https://n10101m.mediatriple.net/numberone
 Türkiye | Number1 Türk 90'lar | https://n10101m.mediatriple.net/numberone90s
 Türkiye | Number1 Türk FM | https://n10101m.mediatriple.net/numberoneturk
-Türkiye | Number1 Türk Slow | http://nr1digitalsc.radyotvonline.com/stream/226/
 Türkiye | Number 1 Türk Rap | https://dijimedya.radyotvonline.net/turkrap
 Türkiye | Nur FM | https://yayin5.radyohizmeti.com/8106/stream
 Türkiye | NUR Radyo | https://canli.hidayetradyolari.com/listen/radyo_nur/radio.mp3
@@ -392,7 +391,6 @@ Türkiye | Radyo Fenomen | https://live.radyofenomen.com/fenomen/128/icecast.aud
 Türkiye | Radyo Fenomen Clubbin | https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio
 Türkiye | Radyo Fikir | https://studio21.radiolize.com/radio/8100/radio.mp3?1647021999
 Türkiye | RADYO FLAS | https://radyo.yayindakiler.com:4096/
-Türkiye | Radyo Fresh | https://canli.radyofresh.com/stream
 Türkiye | Radyo Fıtrat | http://radyofitrat.radyotvonline.net/
 Türkiye | Radyo General Zonguldak | https://anadolu.liderhost.com.tr/8014/stream
 Türkiye | Radyo Gerçek | https://radyogercek.ozelip.com:8368/
