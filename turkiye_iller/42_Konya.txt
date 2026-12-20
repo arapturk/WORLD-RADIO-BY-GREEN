@@ -1,0 +1,4 @@
+Konya İsra FM | https://yayin2.canliyayin.org:8210/;stream
+Radyo EN | https://yayin2.canliyayin.org:7222/;
+Ribat FM | http://yayin1.canliyayin.org:7010/;*.mp3
+SEYDİŞEHİR FM | https://radyo.yayin.com.tr:4142/strem

@@ -1,0 +1,50 @@
+24 Radyo | https://radyo24.radyotvonline.net/radyo24
+91.8 İstanbul'un Sesi | https://yayin.radyomadyo.com:9180/stream
+Abuzer FM | http://live.radyotvonline.com:9030/;stream.nsv
+Apacik Radyo | http://stream.34bit.net/ar.aac
+Apacik Radyo | http://stream.34bit.net/ar.mp3
+BesteFM | https://stream.zeno.fm/tnvnovtgozstv
+BesteFM Mix | https://yayin.radyomadyo.com:8002/
+Bizim Fm Şile | https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066
+DAMAR TURK FM | https://live.radyositesihazir.com:10997/
+Damar Turk FM | https://live.radyositesihazir.com:10997/;
+Damarın Merkezi Fm | http://canli.arabeskinmerkezi.com:9180/stream
+dinamo.fm caffe | http://channels.dinamo.fm/caffe-mp3
+dinamo.fm deep | http://channels.dinamo.fm/deep-mp3
+dinamo.fm discotheque | http://channels.dinamo.fm/discotheque-mp3
+dinamo.fm locodyno | http://channels.dinamo.fm/locodyno-mp3
+dinamo.fm sleep | http://channels.dinamo.fm/sleep-mp3
+dinamo.fm smog | http://channels.dinamo.fm/smog-mp3
+durak turk Radyo Tv | https://live.sinirsizhost.com.tr:8046/
+Durak Türk Radyo TV | https://live.sinirsizhost.com.tr/8046/stream
+Enderun FM | http://yayin2.canliyayin.org:7052/;*.mp3
+FIND A CUTİE <3 | https://stream.zeno.fm/lyl2uv7fcvovv
+Gözyaşı FM | http://yayin1.canliyayin.org:8700/;*.mp3
+Kalbe Dokunan Şarkılar | https://live.sinirsizhost.com.tr/8058/stream
+Kalp FM | https://yayin.kalpfm.com:8080/
+Loops Radio Elektronica Station | https://ssl22.radyotelekom.com/8232/stream
+Loops Radio House Station | https://loopsdeep.ozelip.com/7806/stream
+Loops Radio Progressive | https://progressive.ozelip.com/7670/stream
+Loops Radio Techno | https://ip179.ozelip.com/7688//asistan/stream/
+Radio Corax | https://stream.coraxonline.com/rdcx128.aac
+Radio Corax | https://stream.coraxonline.com/rdcx128.mp3
+Radio Glamorize | https://live.radioglamorize.com/stream1
+Radio Hayal | https://anadolu.liderhost.com.tr/8058/stream
+Radio ZetZet | http://173.249.25.121:8000/
+RADYO BAŞAKŞEHİR | https://icecast.netmedya.net/rbasaksehir
+Radyo Dede Bilişim Test Yayını | https://live.sinirsizhost.com.tr/8080/stream
+Radyo Esenler | https://yayin2.canliyayin.org:10978/;
+Radyo Fıtrat | http://radyofitrat.radyotvonline.net/
+Radyo Gönül Mısraları | https://radyo.gonulmisralari.com/listen/canli/radio.mp3
+Radyo Gül | http://yayin2.canliyayin.org:8866/;*.mp3
+Radyo İlahi | https://anadolu.liderhost.com.tr:10994/;
+Radyo Mars | https://yayin.radyomadyo.com:9400/stream
+Radyo Sinerji | https://radio.guventechnology.com/9994/stream
+Radyo Sputnik | https://icecast-rian.cdnvideo.ru/voicestm
+Radyo Yakaza | https://a10.asurahosting.com:8180/radio.mp3
+REPLAY NEWS - Türkçe Her 5 dakikada haber radyosu | https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3
+S1lhoutte - Slow FM | https://anadolu.liderhost.com.tr:10973/
+S1lhoutte Arabesk FM | https://yayin.radyoarabesk.com.tr:8000/stream
+ST Endüstri Radyo | https://endustriradyo.radyotvonline.net/endustriradyo
+Süleymanlı Haber | https://radyo2.fkbs.com.tr/8048/stream
+Voice of the World Radio – Dünyanın Sesi | https://stream.radyolarburada.com:8370/stream
