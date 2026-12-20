@@ -1,0 +1,514 @@
+1 BELGIAN ON DEMAND RADIO | http://bodr.ddns.net:9052/;
+10 FM | https://live.radiostudio.be/10fm
+48FM | https://stream.48fm.com:8000/listen
+100% RETRO STARRADIO | https://server.musicstars.online/radio/8000/listen
+100'5 DAS HITRADIO | https://stream.dashitradio.de/dashitradio/mp3-128/
+100,5 | http://stream.dashitradio.de/dashitradio/aac-48/stream.mp3
+10584 | http://s1.voscast.com:10584/stream
+"NAME": "'UNDEFINED' -> 'AFN 360 BENELUX'", | http://27913.live.streamtheworld.com/AFNE_BLX_SC
+AFRIKANA RADIO – LIVE AFRICAN | https://radio.afrikanabestsounds.com/listen/live_african/radio.mp3
+AJOIN MUSIC | https://play.ajoinmusic.be/ajoinmusic.mp3
+ANTENNA WEB BRUXELLES | https://tinyurl.com/Antenna-Web-Bruxelles
+ANTIPODE LOUVAIN-LA-NEUVE | https://antipodev2.dev.itsquared.be/antipodestream.mp3
+ANTWERPEN FM | https://streaming.servicehosting.eu/listen/antwerpen_fm/radio.mp3
+ASEDA RADIO | https://eu7.fastcast4u.com/proxy/asedarad?mp=%2F1.mp3
+B+ LA WEB RADIO DE BEAUVECHAIN | https://listen.radioking.com/radio/604702/stream/666112
+BE ONE - XMAS | http://live.radiostudio.be/beonexmas
+BEATZFM | https://s1.ssl-stream.com/radio/8060/radio.mp3
+BEIAARD - DENDERMONDE, BE | http://beiaard.ddns.net:8066/;
+BEL RTL | http://broadcast.infomaniak.ch/belrtl-mp3-192.mp3
+BELGIAN DANCE RADIO | https://s4.radio.co/sf5a880a25/listen
+BEST OLDIES RADIO 2 THC | https://custom-azura1.asurahosting.com/listen/best_oldies_radio_2/radio.mp3
+BEST RADIO 1 | https://radio12.pro-fhi.net/live/Hits1radio?ver=138967
+BNL | https://stream.bnlradio.be/stream.mp3
+BOO 105.1 FM - BILZEN, BE | http://stream03.level27.be/;stream.mp3
+BOUTERSEM ON AIR | https://135.125.183.109/listen/boutersemonair/radio.mp3
+BRF1 RADIO | http://streaming.brf.be/brf1-high.mp3
+BRF2 RADIO | https://streaming.brf.be/brf2-high.mp3
+BRUCE-RADIO | https://stream.bruce-radio.be/bruce-classic-rock
+BRUZZ | https://rrr.sz.xlcdn.com/?account=fmbrussel&file=fmb988.mp3&type=live&service=icecast&protocol=https&port=8000&output=pls
+BUZZ RADIO | https://buzzradio.ice.infomaniak.ch/buzzradio-128.mp3?ua=Buzz%20Radio%20-%20audio%20player%201
+BX1 | https://bx1radio.ice.infomaniak.ch/bx1radio.mp3?4376
+BXFM | https://bxfmradio.ice.infomaniak.ch/bxfmradio-192.mp3
+C-DANCE RETRO | https://s45.myradiostream.com/:18304/;
+C-RAP | https://broadcast.sksgroup.com/kif_mcl_aac
+C_DANCE | http://198.100.145.187:18304/;
+CABARET DEL DIAVOLO | https://stream.zeno.fm/f9bd6n2k7yzuv
+CANDIE | https://clubfmserver.be/pink.mp3
+CHARLEKING RADIO | http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
+CHRISTINA FM | https://shoutcast2.wirelessbelgie.be/christina
+CHÉRIE BELGIQUE | https://stream.rcs.revma.com/r3cprzsqtg0uv
+CITYMUSIC | http://play.citymusic.be/citymusic.mp3
+CK BLEU | https://mixmyday.ice.infomaniak.ch/ckbleu.mp3
+CK DEEJAY | https://radio-pub.be/CKDJ/ckdjmix.mp3
+CK RADIO | https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
+CK RADIO BELGIQUE | https://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
+CLASS. 21 | https://radios.rtbf.be/classic21-128.mp3
+CLASSIC21 | http://radios.rtbf.be/classic21-128.mp3
+CLASSIC 21 80'S NEW WAVE | https://radio.rtbf.be/c21-80nw/mp3-128/me
+CLASSIC 21 80’S HITS | https://radio.rtbf.be/c21-80s/mp3-128/me
+CLASSIC 21 BLUES | https://radios.rtbf.be/wr-c21-blues-128.mp3
+CLASSIC 21 METAL | http://radio.rtbf.be/c21-metal/aac-128/fl
+CLUB FM | https://www.clubfmserver.be/radioclubfm.mp3
+CLUBFM OOST-VLAANDEREN | http://www.clubfmserver.be:8000/radioclubfm.mp3
+CONFESTMAG RADIO | https://listen.radioking.com/radio/641473/stream/704497
+CONTACT MAX | https://contactmax.ice.infomaniak.ch/contactmax-192.mp3
+CULTURE CONGOLAISE | https://listen.radioking.com/radio/581915/stream/642224
+DAX FM RADIO | http://master.shoutcast.com:8000/dax-fm
+DE GOEIE OUWE TIJD | https://s5.myradiostream.com:44962/listen.mp3
+DE JUKEBOX | http://s35.myradiostream.com:14472/
+DE TIJDLOZE | http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3
+DEPECHE MODE RADIO | https://c2.radioboss.fm:18494/stream
+DEPECHEMODE.BE | https://c2.radioboss.fm:8494/stream
+DMUSIC | https://stream.dmusic.be/listen/dmusic/radio.mp3
+DOOBEESUMMER | http://stream.noordzee105.be:8000/zomer
+DOPNOT RADIO | https://stream.sendfm.com/listen/dopnot/radio.mp3?type=http
+ELISA FM | https://radiohuis.com/ElisaFM
+ELISA FM, BRUGGE, BE | http://stream.vbro.be:9200/ElisaFM
+EMOTION | http://stream.radioemotion.be/;stream.mp3
+ENJOY | https://flux.radioflow.fr/enjoyradio/stream?t=1793895586668
+EQUINOXE, LA RADIO DÉCOUVERTE | https://stream.equinoxenamur.be/Equinoxe.mp3
+EVENTBE RADIO | https://eventbe.radioca.st/stream
+EXTRAFM | https://cast5.my-control-panel.com/proxy/marcel/stream
+FAMILIE RADIO ENJOY FM | https://live.radiostudio.be/enjoyfm
+FAMILIERADIO ENJOY FM | http://live.radiostudio.be/enjoyfm
+FAMILY RADIO (BELGIË/BELGIQUE/BELGIEN) | http://www.clubfmserver.be:8000/family.mp3
+FG-XTRA | https://stream.rcs.revma.com/w33p2cfap98uv
+FG.BE - VLAANDEREN | http://radiofg.impek.com/fga
+FG.BE - XTRA | http://stream.rcs.revma.com/w33p2cfap98uv
+FIËSTA RADIO | https://media1.hostin.cc/fiestaradio.mp3
+FLASH FM | https://flashfm.ice.infomaniak.ch/flashfm-128.mp3
+FM GOUD LIMBURG | https://stream.fmgoud.be/fm-goud-noord-limburg
+FM GOUD MAASLAND | https://stream.fmgoud.be/fm-goud-maasland
+FM GOUD TENERIFE | https://stream.fmgoud.be/fm-goud-tenerife
+FREQUENCE EGHEZEE | http://stream.fr-eghezee.be:8054/FE
+FRÉQUENCE PLUS ANDENNE | http://frequenceplusandenne.ice.infomaniak.ch/frequenceplusandenne-192.mp3
+FUN RADIO | https://funradiobe.ice.infomaniak.ch/funradiobe-high.mp3
+GALAXIE BELGIUM | https://listen.radioking.com/radio/583019/stream/643364
+GAVEROMROEP | http://s43.myradiostream.com:18192/
+GEEL FM | http://geelfm.nsupdate.info:8080/geelfm.mp3
+GOEIEDAG RADIO | https://stream.goeiedagradio.be/
+GOLD FM | http://stream.goldfm.be:1061/station.mp3
+GOLDEN COUNTRY SONGS | https://goldencountry-radiohosting.radioca.st/stream
+GOLDIES RADIO | http://goldiesradio.radioca.st:8565/stream
+GOODIES | https://goodies.stream.laut.fm/goodies
+GOTHVILLE RADIO | http://streams.radio.co/s62583474c/listen
+GRAND PRIX RADIO | https://eu-playerservices.streamtheworld.com/api/livestream-redirect/GPRDANCEAAC.aac?lsid=app%3Abrowser-1732200021666izj9zpla1
+GRANDPRIX RADIO - BE | https://playerservices.streamtheworld.com/api/livestream-redirect/GPRDANCE.mp3
+GRK | https://grk.level27.be/;stream.mp3
+HET IS VLOMS - AFFLIGEM , BE (NEW STREAM) | https://cast1.torontocast.com:4605/stream
+HIT RADIO KEERBERGEN | https://sterrenradio-radiohosting.radioca.st/stream?1651837093071=
+HITRADIO ORLANDO | https://stream.laut.fm/webradioorlando
+IBP MUSIC RADIO | https://listen.radioking.com/radio/431675/stream/485456
+IMEP RADIO | https://listen.radioking.com/radio/621970/stream/684037
+IMPACT FM | https://impactfm.ice.infomaniak.ch/impactfm-64.aac
+INSIDE RADIO | https://n19a-eu.rcs.revma.com/cm96zpmrmm0uv
+INSTRUMENTAL RADIO | https://listen.openstream.co/4097/audio
+INSTRUMENTAL RADIO, BE | http://streams.shoutcastsolutions.com:8599/stream
+INSTRUMENTALS FOREVER | http://quincy.torontocast.com:1910/stream
+INSTRUMENTALS FOREVER (64KBP) | http://quincy.torontocast.com:1920/stream
+INSTRUMENTALS FOREVER [AAC 64 KBIT] | https://quincy.torontocast.com:1925/stream
+ISLAM EN FRANÇAIS | http://104.7.66.64:8099/stream/1/
+JESS FM - MENEN, BE | http://95.85.21.223:8000/1
+JESUS' SPOUSE RADIO (JSR) | https://listen.radioking.com/radio/754016/stream/820880
+JMFM | https://samcloud.spacial.com/api/listen?sid=116882&rid=214688
+JOE | https://streams.radio.dpgmedia.cloud/redirect/joe_fm/aac
+JOE 80S & 90S | https://icecast-qmusicbe-cdp.triple-it.nl/joe_80s_90s.mp3
+JOE - ALL THE WAY | https://playerservices.streamtheworld.com/api/livestream-redirect/JOE.mp3
+JOE BE | https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3
+JOE CHRISTMAS | https://audio-streaming.joe.be/joe-christmas.aac
+JOE EASY | https://streams.radio.dpgmedia.cloud/redirect/joe_easy/mp3
+JOE GOLD | https://streams.radio.dpgmedia.cloud/redirect/joe_gold/mp3
+JOE LAGE LANDEN | https://icecast-qmusicbe-cdp.triple-it.nl/joe_lage_landen.mp3
+JOE TOP 2000 | https://streams.radio.dpgmedia.cloud/redirect/top2000/mp3
+JOUW RADIO | http://luister.jouwradio.be/
+JOVANI RADIO | https://ec1.everestcast.host:1555/stream
+K I F | https://broadcast.sksgroup.com/kif_aac
+KERSTRADIO NOORDZEE | http://stream.noordzee105.be:8000/krn
+KETNET HITS | http://icecast.vrtcdn.be/ketnetradio-high.mp3
+KIDZIK RADIO | https://listen.radioking.com/radio/324793/stream/372748
+KINROOI WEBRADIO | https://cast3.asurahosting.com/proxy/kinrooiw/stream
+KIOSK RADIO | https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b
+KIX EEKLO, BE | http://stream.radiokix.be:10460/live.aac
+KL85 WEBRADIO | http://s19.myradiostream.com:18068/
+KLARA | http://icecast.vrtcdn.be/klara-high.mp3
+KLARA CONTINUO | http://icecast.vrtcdn.be/klaracontinuo-high.mp3
+KOMILFOO FM | http://komilfoo.radioca.st:8195/stream
+KOMILFOO FM - 106.9 FM AARSCHOT | http://eu1.reliastream.com:8033/;
+LA CIBLE | https://quincy.torontocast.com:3195/stream
+LA CLASSICA | https://stream.laclassica.be:18023/stream2
+LA PREMIÈRE - BRUXELLES | http://radios.rtbf.be/laprem1erebxl-128.mp3
+LA RADIO LE FRANCO-BELGE | https://listen.radioking.com/radio/239824/stream/283783
+LAZER HOT HITS | https://streaming.servicehosting.eu/listen/lazer_hot_hits/radio.mp3
+LE CENTRE FM | https://lecentrefm.ice.infomaniak.ch/lecentrefm-acc.aac
+LE MEILLEUR DE NOSTALGIE | http://stream.rcs.revma.com/r9gvhg43ehuvv
+LEHABS RADIO | https://stream.zeno.fm/v4ney0hn5z3uv
+LEM'ON | https://listen.radioking.com/radio/377572/stream/428077
+LFM RADIO | https://stream.lfmradio.be/lfm
+LIBELLE RADIO | https://stream.libelle.be/libelle_livestream.aac?FLID=5
+LN RADIO | http://stream.rcs.revma.com/th89pet3pzzuv
+LOKALE RADIO LANAKEN | http://s2.ssl-stream.com:8070/1;
+LOUÏZ | https://louizradio.ice.infomaniak.ch/louizradio-128.aac
+M789 | https://listen.radioking.com/radio/407248/stream/459655
+MAGIC RADIO HERENTALS | http://shoutcast.movemedia.eu/pdgfm
+MAX FM | https://direct.maxfm.be:8000/maxfm
+MAX FM 92.9 - ATH, BE | http://direct.maxfm.be:8000/maxfm
+MAXIMUM FM | http://stream.rcs.revma.com/vnmbzemrmm0uv
+MAXIRADIO | https://webradiobe.be/listen/maxiradio/maxiradio128.mp3
+MEGAMUSIC | https://listen.radioking.com/radio/185788/stream/227893
+MELINDA FM | http://stream.decibelhuis.be:8000/1
+MENENSE RADIO | https://stream.zeno.fm/m0ybgwmffphvv
+MENT55 | https://stream.rcs.revma.com/84srhsh3axcwv
+MENTPOPRADIO | https://stream.rcs.revma.com/uus43hh3axcwv
+MIG | https://cast1.torontocast.com:2645/stream
+MINT RADIO | https://mint.ice.infomaniak.ch/mint-mp3-128.mp3
+MIXX FM CHARLEROI | https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3
+MNM | http://icecast.vrtcdn.be/mnm-high.mp3
+MNM HITS | http://icecast.vrtcdn.be/mnm_hits-high.mp3
+MOOI RADIO 106.6 FM MECHELEN,BE | http://mooiradio.live-streams.nl/
+MOOYZO | http://play.mooyzo.be/mooyzo.mp3
+MOOYZO (MP3) | https://play.mooyzo.be/mooyzo.mp3
+MUSIQ3 JAZZ RTBF | https://radios.rtbf.be/wr-m3-jazz-128.mp3
+MUST FM | https://stream.rcs.revma.com/cm96zpmrmm0uv
+MYNOISE DRONE ZONE | http://dronezone-mynoise.radioca.st/stream
+MYNOISE PURE NATURE | https://purenature-mynoise.radioca.st/stream
+MYNOISE SIREN SONGS | http://sirensongs-mynoise.radioca.st/stream
+MYNOISE SPACE ODYSSEY | http://spaceodyssey-mynoise.radioca.st/stream
+MÉLODIE FM | http://188.165.35.60:8008/;
+MÉTROPOLE RADIO | http://metropoleradio.ice.infomaniak.ch/metropoleradio-192.mp3
+NOORDZEE GOLD | http://stream.noordzee105.be:8000/gold
+NOSTALGIE 60 | https://stream.rcs.revma.com/q04c62u3ehuvv
+NOSTALGIE 80'S | https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAF80.mp3
+NOSTALGIE 90 | https://stream.rcs.revma.com/wq4dq533ehuvv
+NOSTALGIE BELGIQUE | https://stream.rcs.revma.com/5gd04cwptg0uv
+NOSTALGIE CAMPING | https://stream.rcs.revma.com/8cshgmq4ehuvv
+NOSTALGIE CINEMA | https://stream.rcs.revma.com/urds0v43ehuvv
+NOSTALGIE EXTRA (WHAT A FEELING) | https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3
+NOSTALGIE EXTRA RELAX | https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFRELAX_SC
+NOSTALGIE ITALIA | https://stream.rcs.revma.com/81ta7143ehuvv
+NOSTALGIE LOVE1 | https://stream.rcs.revma.com/53zabb43ehuvv
+NOSTALGIE NEW WAVE | https://n03.rcs.revma.com/52g2hx43ehuvv
+NOSTALGIE PLUS | https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEPLUS.mp3
+NOSTALGIE VLAANDEREN | https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWHATAFEELING.mp3?dist=radiobrowser
+NRJ BELGIQUE | https://stream.rcs.revma.com/xh00fwuptg0uv
+NRJ BELGIË | https://playerservices.streamtheworld.com/api/livestream-redirect/NRJBELGIE.mp3?dist=radiobrowser
+NÉO RADIO | http://carina.streamerr.co:8006/stream
+OILSJT MJOEZIK | https://stream.oilsjtmjoezik.be/?1739170252723
+OMROEP NETELAND | http://media1.hostin.cc/omroepneteland.mp3
+OMROEP VOEREN - VROENHOVEN, BE | http://stream.omroepvoeren.be/radio/8000/radio.mp3
+ONE WORLD RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.aac
+ONE WORLD RADIO - TOMORROWLAND | http://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.aac
+ONIB DJ RADIO | https://play.radioking.io/onib-dj-radio/643364?ver=699277
+OPSINJOOR VOLKSRADIO | https://media2.hostin.cc/volksradio.mp3
+PHARE FM BELGIQUE | https://str0.creacast.com/pharefm_mons
+POPPI | https://stream.laut.fm/radiopoppi
+PROS | https://stream4.audiostreamen.nl/radiopros
+PUMP’HIT | https://pstnet3.shoutcastnet.com:10614/stream
+PURE FM - 128 | http://radios.rtbf.be/pure-128.mp3
+PXL RADIO | https://live.radiostudio.be/hfl
+Q MUSIC BELGIË | https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/aac
+Q-ALLSTARS | https://streams.radio.dpgmedia.cloud/redirect/qbe_allstars/mp3
+Q-FOUTE RADIO | https://icecast-qmusicbe-cdp.triple-it.nl/q-foute-radio.aac?aw_0_1st.skey=1691506785&aw_0_1st.playerid=site-player
+Q-FOUTE RADIO BE | https://streams.radio.dpgmedia.cloud/redirect/foute_radio_be/mp3
+QMUSIC | https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3
+QMUSIC BE | https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.aac
+QMUSIC FOUTE RADIO | https://audio-streaming.qmusic.be/q-foute-radio.aac
+QMUSIC MAXIMUM HITS | https://audio-streaming.qmusic.be/q-maximum-hits.aac
+QMUSIC Q-ALLSTARS | https://icecast-qmusicbe-cdp.triple-it.nl/q-allstars.aac
+QUINDO | https://stream.quindo.be/high.mp3
+QURAN | http://serverkw.quran-uni.com:8238/;*.mp3
+R-TEAMRADIO | https://r-team.stream.laut.fm/r-team
+R.O.L OLDIES JUKEBOX RADIO - LANAKEN, BE | http://listen.openstream.co/4628/audio
+RADIO 1 | https://icecast.vrtcdn.be/radio1-mid.mp3
+RADIO 2 | https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
+RADIO 2 BENE BENE | http://icecast.vrtcdn.be/radio2_benebene-high.mp3
+RADIO 100% | http://live2.radiostudio.be:8000/pros
+RADIO 700 | https://stream.radio700.eu/radio700-live/mp3-192?ref=radiobrowser
+RADIO 4910 | https://radio7.pro-fhi.net:19073/stream.mp3
+RADIO - PARADISIO | https://listen.radioking.com/radio/697661/stream/762602
+RADIO ACCENT | https://www.clubfmserver.be/accent.mp3
+RADIO AIR LIBRE | http://streaming.domainepublic.net:8000/radioairlibre.mp3
+RADIO AKTIEF! | http://www.clubfmserver.be:8000/aktief.mp3
+RADIO ALMA BRUX 101.9FM | http://shoutcast2.wirelessbelgie.be:8310/;stream.mp3
+RADIO ALPINE BELGIUM | https://mediaserv74.live-streams.nl/proxy/radioalpine/radioalpine
+RADIO ANTIGOON | https://shoutcast2.wirelessantwerpen.be/antigoon
+RADIO APOLLO | https://radioapollo.beheerstream.nl/8004/stream
+RADIO APPOLO | https://loa.beheerstream.nl:8004/stream
+RADIO ATLANTIS BE | https://webradiobe.be/listen/atlantis/Atlantis128.mp3
+RADIO ATLANTIS GENT | https://cast1.asurahosting.com/proxy/willy/stream
+RADIO BAHENA - BAARLE-HERTOG, BE | http://stream.bahena.be:8000/bahena.mp3
+RADIO BARBIER | https://server6.radio-streams.net/proxy/barbierv/stream
+RADIO BENELUX | https://remote.radiobenelux.be/mp3
+RADIO BENELUX BERINGEN, BE | http://remote.radiobenelux.be/MP3
+RADIO BEVERLAND | http://livestream.beverland.info:8009/Beverland
+RADIO BIKAMUA | https://listen.radioking.com/radio/13779/stream/26204
+RADIO BINGO | https://audiostreamen.nl/radiobingo256
+RADIO BINGO - ROESELAERE, BE | http://audiostreamen.nl:8044/stream/1/
+RADIO BONHEUR | http://163.172.96.134:8172/
+RADIO BONHEUR (BE) | https://france1.coollabel-productions.com/proxy/radiobonheur317/stream
+RADIO BOO | https://stream03.level27.be/;stream.mp3https://stream03.level27.be/;stream.mp3
+RADIO CAMPUS | http://streamer.radiocampus.be/stream.mp3
+RADIO CAMPUS BXL 92.1 [AAC+] | https://streamer.radiocampus.be/stream.aacplus
+RADIO CENTRAAL | http://streams.movemedia.eu/centraal
+RADIO CENTRAAL 106.7FM | http://streams.movemedia.eu:8530/
+RADIO CHEVAUCOIR | https://radio10.pro-fhi.net/flux-nqjpklks/stream
+RADIO CHRISTINA 106.1 FM - HEIST O/D BERG , BE | http://shoutcast2.wirelessbelgie.be:8100/;
+RADIO CONTACT | http://radiocontact.ice.infomaniak.ch/radiocontact-mp3-128.mp3
+RADIO CONTINU - THE ORIGINAL | https://streams.dutchmediacenter.nl/listen/radiocontinu/live
+RADIO DE MUSKETIERS - LIMBURG, BE | https://demusketiers.beheerstream.nl/8022/stream
+RADIO DEMERSTAD | https://stream.radiodemerstad.be/radiodemerstad.mp3
+RADIO DENDRIA | https://mediaknooppunt.streampartner.nl/live
+RADIO DON QUICHOTTE | https://listen.radioking.com/radio/498304/stream/555433
+RADIO EAGLE | http://centova1.dribbcast.com:4438/stream
+RADIO EMOTION BELGIQUE | https://stream1.dgnet.be/1
+RADIO EXPRES BELGIUM | http://www.clubfmserver.be:8000/expres.mp3
+RADIO EXTREMIX | https://srv.webradiomanager.fr:1370/stream
+RADIO FG ANTWERPEN | https://stream.rcs.revma.com/5wesqhfap98uv
+RADIO FOREST | http://15424.cloudrad.io:9182/live
+RADIO GEMINI | https://stream.radiogemini.be/proxy/gemini
+RADIO GOLDEN FLASH | https://listen.openstream.co/7425/audio
+RADIO GOMPEL 105,6 FM , MOL, BE | http://caster05.streampakket.com:8916/stream.mp3
+RADIO HOESELT | https://caster04.streampakket.com/proxy/8874/stream
+RADIO HOUTEM | https://caster05.streampakket.com/proxy/9022/stream
+RADIO IMMO | https://radio.immo/stream/immo.be.mp3?sid=
+RADIO INTERNATIONAAL | https://listen.openstream.co/7400/audio
+RADIO INTERNAZIONALE | http://str01.fluidstream.net/fluid06.mp3
+RADIO JUDAICA | https://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
+RADIO JUDAÏCA BRUXELLES | http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
+RADIO KAMIEL | http://live.radiostudio.be/kamiel
+RADIO KOMPAS | https://mediaserv33.live-streams.nl:8052/live
+RADIO LAND VAN WAAS | http://stream.rlvw.be:8480/stream
+RADIO LICHTAART - LICHTAART, BE | http://radiolichtaartaac.beheerstream.nl:8108/stream
+RADIO LIMBEL | https://stream.laut.fm/radiolimbel
+RADIO LRL | https://s2.ssl-stream.com/radio/8070/live.mp3
+RADIO LUDO | https://live.radiostudio.be/ludo
+RADIO M FM | http://149.202.22.75:8248/;
+RADIO MAGIC EUROP | http://s4.yesstreaming.net:7162/stream
+RADIO MARIA | http://stream.radiomaria.be:8000/RadioMaria-96
+RADIO MARIA BELGIUM | http://dreamsiteradiocp.com:8042/stream
+RADIO MARTEL EN TETE | https://listen.radioking.com/radio/101989/stream/140782
+RADIO MEDIA 107 FM (NEW STREAM) | https://as.fm1.be/media
+RADIO MELINDA - MIDDELKERKE, BE | https://vps.melindafm.be:8443/1
+RADIO MEMORY | https://live.radiostudio.be/radiomemory
+RADIO METEOR | https://streams.movemedia.be/meteor
+RADIO METEOR AALTER.BE | http://streams.movemedia.be/meteor
+RADIO MINERVA | http://streaming.radiominerva.be/minerva
+RADIO MOETOEN | http://shoutcast2.wirelessantwerpen.be:8412/radiomoetoen
+RADIO MOETOEN - VILVOORDE, BE | http://shoutcast2.wirelessantwerpen.be:8412/;
+RADIO MOL | https://radiomol.ice.infomaniak.ch/radiomol-192.mp3
+RADIO MONZA | http://stream1.intronic.nl/radiomonza
+RADIO MONZA - 106.5FM KINROOI, BE | http://streaming.intronic.nl/radiomonza
+RADIO MUSIC SAMBRE | http://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3
+RADIO NINOF | https://radioninof.stream.laut.fm/radioninof
+RADIO NINOVE | https://radioninove.streamer.radioninove.be/
+RADIO NOORDERKEMPEN 106.2 - 107.8 FM | http://streams.movemedia.eu:8350/;
+RADIO NOORDZEE (48K) | http://stream.noordzee105.be:8000/noordzee_48
+RADIO NOORDZEE (192K) | http://stream.noordzee105.be:8000/noordzee_192
+RADIO NOORDZEE INFO | http://stream.noordzee105.be:8000/noordzee_info
+RADIO NOVA | https://nova.dzradio.nl/nova
+RADIO ONLY MUSIC | https://onlymusic.stream.laut.fm/onlymusic
+RADIO OOST-WEST | https://icecast.movemedia.be/oostwest
+RADIO OPSINJOOR | https://icecast.movemedia.be/opsinjoor
+RADIO PALERMO | https://zenasrp.com/radio/8000/radio.mp3
+RADIO PALLIETER | http://s39.myradiostream.com:14494/listen.mp3
+RADIO PALOMA | https://ex52.voordeligstreamen.nl/8054/stream
+RADIO PALOMA POPPEL,BE | http://ex52.voordeligstreamen.nl/8054/stream
+RADIO PARADISE | https://phoebe.streamerr.co:3445/stream
+RADIO PARK FM | http://streams.movemedia.eu:8054/
+RADIO PARKIES | https://stream.radioparkies.com/listen/parkies/stream.mp3
+RADIO PASSION FM | https://radiopassionfm.ice.infomaniak.ch/radiopassionfm-32.mp3
+RADIO PHÉBUS | https://listen.radioking.com/radio/763067/stream/830111
+RADIO PLUS | https://radio2.pro-fhi.net:19073/stream
+RADIO PLUS GENT | http://live.radiostudio.be/plus
+RADIO PRIMA | https://live.radioprima.be:8000/web.mp3
+RADIO PSJC | https://listen.radioking.com/radio/41725/stream/78286
+RADIO PURE MUSIC | https://stream-52.zeno.fm/ndf785ewftzuv
+RADIO QUARTZ | http://manager2.streaming-ingenierie.fr:8026/;stream.mp3
+RADIO QUI CHIFEL | http://5.39.80.55:8000/
+RADIO RAND | http://s44.myradiostream.com:8612/listen.m4a
+RADIO REFLEX | http://shoutcast2.wirelessbelgie.be:8510/
+RADIO RGR 2 | https://media1.hostin.cc/rgr2.mp3
+RADIO RGR CLASSIC HITS ROTSELAAR, BE | https://stream1.rgrfm.be/
+RADIO RGR DANCE ROTSELAAR, BE | https://stream2.rgrfm.be/
+RADIO ROYA - BRUGGE, BE | https://server-26.stream-server.nl:18632/stream
+RADIO RUBY - GENT, BE | https://ruby.stream.laut.fm/ruby
+RADIO SALAMANDRE ASBL | http://radiosalamandre.ice.infomaniak.ch/radiosalamandre.aac
+RADIO SCORPIO - LEUVEN, BE | http://stream.radioscorpio.be/stream
+RADIO SINGJAAL | https://mscp2.live-streams.nl:8202/radiosingjaal
+RADIO STAD | https://shoutcast2.wirelessantwerpen.be/stad/live
+RADIO STAR | https://stream.radiostar.be/
+RADIO STARS 98.5 FM | http://ks393340.kimsufi.com:8000/RadioStars-Ant
+RADIO STARS 98.5 FM & DAB+ (BELGIUM) | http://stream.radiostars.be:8000/RadioStars.mka
+RADIO STARS FM & DAB+ | https://proxy.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
+RADIO SUD | https://streaming.domainepublic.net/radiosud.mp3
+RADIO SUNSHINE 97,5 OSTBELGIEN | https://stream.radio-sunshine.info/live
+RADIO SUPERSTAR BELGIUM | http://95.216.112.183:8000/stream
+RADIO TAMARA | http://audiostreamen.nl:8006/
+RADIO TEQUILA - DEINZE 105.1 FM | http://s5.myradiostream.com:43942/stream
+RADIO TRL | http://stream.radiotrl.be:8000/RadioTRL
+RADIO TX | http://janus.shoutca.st:8675/stream
+RADIO UNISSONS© | https://listen.radioking.com/radio/407869/stream/460312
+RADIO UTOPIA BAAL, BE | http://radioutopia.beheerstream.nl:8030/stream
+RADIO VALENCIA 105 FM - MEER, BE | https://stream.radiovalencia.be/
+RADIO VIBRATION | https://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high.mp3
+RADIO VICTORIA | https://streamer1.radiovictoria.be/
+RADIO VINTAGE PLUS | https://radio2.pro-fhi.net/radio/9039/stream.mp3
+RADIO VIVANTE FM | https://radio.pro-fhi.net:19361/stream
+RADIO VRW | http://mediaserv38.live-streams.nl:8009/stream.nsv
+RADIO VRW 104.9 FM -WELLEN, BE | http://mediaserv38.live-streams.nl:8009/stream
+RADIO WFM 105.4 - WESTERLO, BE | https://mcp-2.mm-stream.nl:8126/WFM
+RADIO YUJEN BRIAG - POWER STATION | https://play.radioking.io/iujenbriagburgas/524027
+RADIO ZRO | https://stream.zro.be/zro.mp3
+RADIO ZUIDRAND | https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3.
+RADIO ZUIDRAND - HOVE, BE | https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3
+RADIO ЮЖЕН БРЯГ - БУРГАС : [POWER STATION] | https://listen.radioking.com/radio/454916/stream/524027
+RADIOFUNVLAANDEREN | https://radiofunvlaanderen.stream.laut.fm/radiofunvlaanderen
+RADIOPIRATE.ORG | https://listen.radioking.com/radio/743653/stream/810181
+RADIOSPINNER - ATMOSPHERIC BREAKS | https://tower.hayva.ru/5jwuo-96
+RADIOVLAAMSEARDENNEN | https://mediaserv73.live-streams.nl:18033/stream
+RADYO GAR | https://gargara.net/listen/zana/radio.mp3
+RAINY DAY (MYNOISE RADIO) | http://rainyday.radio.mynoise.net/
+RBL | https://radios.rtbf.be/laprem1ere-128.mp3
+RBS GOLD RADIO | https://caster04.streampakket.com/proxy/8090/stream
+RBS RADIO | http://streams.movemedia.eu/rbs
+RBS REGIONAAL | https://streams.movemedia.eu/rbs
+RCF BRUXELLES | http://rcf.streamakaci.com/rcfbruxelles.mp3
+RCF LIÈGE | https://n04-eu2.rcs.revma.com/w3nwm093h3nwv?rj-ttl=5&rj-tok=AAABoZ2t8TUAqSwSwytjIXBY3Q
+RCF SUD BELGIQUE | http://rcf.streamakaci.com/rcfsudbe.mp3
+RCM'B | https://listen.radioking.com/radio/187990/stream/230149
+REGGAE CONNECTION | https://stream.zeno.fm/fqwxrqhtknruv
+RGR CLASSIC | https://media1.hostin.cc/rgr-classic-hits.mp3
+RGR FM 106.5FM HEIST OP DEN BERG, BE | http://uplink.intronic.nl/rgrfm
+RLO | http://94.23.27.6:8286/stream
+RNK- HIT RADIO NOORDERKEMPEN | https://icecast.movemedia.be/noorderkempen
+ROA | https://radioourtheambleve.radioca.st/%20
+ROCKFM ONLINE | http://streams.movemedia.eu:8440/
+ROWYNA MUSIC (NS) | http://server7.radio-streams.net:8157/stream
+ROWYNA MUSIC (NW.STRM) | https://server7.radio-streams.net/proxy/rowynamu/stream
+RTBF - MUSIQ3 BAROQUE | https://radios.rtbf.be/wr-m3-baroque-128.mp3
+RTBF CLASSIC 21 | https://radios.rtbf.be/classic21-64.aac
+RTBF CLASSIC 21 - 60'S | https://radios.rtbf.be/wr-c21-60-128.mp3
+RTBF CLASSIC 21 - 80'S | https://radios.rtbf.be/wr-c21-80-128.mp3
+RTBF CLASSIC 21 - 90'S | https://radios.rtbf.be/wr-c21-90-128.mp3
+RTBF CLASSIC 21 - METAL | https://radios.rtbf.be/wr-c21-metal-128.mp3
+RTBF CLASSIC 21 - REGGAE | https://radios.rtbf.be/wr-eventradio-128.mp3
+RTBF CLASSIC 21 - ROUTE 66 | https://radios.rtbf.be/wr-c21-route66-128.mp3
+RTBF CLASSIC 21 - SOUL POWER | https://radios.rtbf.be/wr-c21-soul-128.mp3
+RTBF CLASSIC 21 - UNDERGROUND | https://radios.rtbf.be/wr-c21-underground-128.mp3
+RTBF JAM. | https://radios.rtbf.be/jam-128.mp3
+RTBF LA PREMIÈRE | https://radios.rtbf.be/laprem1ere-64.aac
+RTBF MIX | http://radio.rtbf.be/mix/aac-128/fl
+RTBF MUSIQ3 | https://radios.rtbf.be/musiq3-128.aac
+RTBF PURE FM | https://radios.rtbf.be/pure-64.aac
+RTBF TARMAC | https://radios.rtbf.be/tarmac-128.mp3
+RTBF TIPIK | https://radio.rtbf.be/tipik/mp3-160/me
+RTBF VIVA+ | https://radios.rtbf.be/vivaplus-128.mp3
+RTBF VIVACITÉ BRUXELLES | https://radios.rtbf.be/vivabxl-64.aac
+RTBF VIVACITÉ CHARLEROI | https://radios.rtbf.be/vivacharleroi-64.aac
+RTBF VIVACITÉ HAINAUT | https://radios.rtbf.be/vivahainaut-64.aac
+RTBF VIVACITÉ LIÈGE | https://radios.rtbf.be/vivaliege-64.aac
+RTBF VIVACITÉ LUXEMBOURG | https://radios.rtbf.be/vivalux-64.aac
+RTBF VIVACITÉ NAMUR & BRABANT WALLON | https://radios.rtbf.be/vivanamurbw-64.aac
+SCORPIO | https://stream.radioscorpio.be/stream
+SEA FUN | https://seafun.radioca.st/stream
+SEVEN RADIO | https://7fm.ice.infomaniak.ch/radio7fm-192.aac
+SINTERKLAASRADIO | https://stream.laut.fm/zuidrandse-radio
+SMART RADIO CITY | https://live.smartradio.city/listen/city/radio.mp3
+SOUNDTRACKFM | https://ais6.live-streams.nl:18033/soundtrackfm
+SPORT FM HOESELT | https://s11.ssl-stream.com/ssl/sportfm/stream
+STADRADIO TIENEN | http://shoutcast2.wirelessantwerpen.be:8414/;stream.mp3
+STADSRADIO HALLE | https://mscp2.live-streams.nl:8132/live
+STADSRADIO OMMELAND | http://54.36.89.71:8754/ommeland
+STADSRADIO VLAANDEREN | http://randstad.wirelessbelgie.be:8330/stream.mp3
+STAR FM BELGIUM | https://shoutcast2.wirelessbelgie.be/starfm
+STEREO FM | https://icecast.movemedia.be/stereofm
+STUDIO BRUSSEL | http://icecast.vrtcdn.be/stubru-mid.mp3
+STUDIO BRUSSEL - VUURLAND | http://icecast.vrtcdn.be/stubru_tgs.aac
+STUDIO BRUSSEL DE JAREN NUL | http://icecast.vrtcdn.be/stubru_dejarennul.aac
+STUDIO BRUSSEL UNTZ | http://icecast.vrtcdn.be/stubru_untz.aac
+STUDIO BRUSSEL ZWARE GITAREN | http://icecast.vrtcdn.be/stubru_bruut-high.mp3
+STUDIO GRENSSTAD | https://caster.hosting078.nl:1175/stream
+STUDIO JESSA | https://caster05.streampakket.com/proxy/8692/stream
+STUDIO NEAU | https://studioneau.out.airtime.pro/studioneau_a
+SUDRADIO WEB BEL | https://stream1.sudradio.be/sudradio-web-bel
+SUNSET RADIO | https://whsh4u-clients.com/proxy/cuntwjvs?mp=%2Fstream
+THE FUNKY CHANNEL | http://cast3.my-control-panel.com:8170/stream
+THE WORLD FOR JESUS CHRIST | https://listen.radioking.com/radio/113059/stream/152191
+TIP!K | https://radios.rtbf.be/pure-128.mp3
+TIPIK À L'ANCIENNE (RTBF) | http://radio.rtbf.be/tipik-al/mp3-128/rb
+TO DANCE STATION | https://stream.laut.fm/todancestation
+TOMORROWLAND - DAYBREAK SESSIONS | http://playerservices.streamtheworld.com/api/livestream-redirect/OWR_DAYBREAK_ADP.aac
+TOMORROWLAND ONE WORLD RADIO - ANTHEMS | https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac
+TOMORROWLAND OWL | https://25503.live.streamtheworld.com/OWR_INTERNATIONAL.mp3
+TOP100 GERMANY | https://top100germany.stream.laut.fm/top100germany
+TOP 2 | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZILLION.mp3
+TOP (BAM) | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPBAM.mp3
+TOP RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3
+TOP RADIO DANCE | http://str.topradio.be/topradio.mp3
+TOP RETRO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETRO.mp3
+TOP TECHNO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSPINNING.mp3
+TOPBAM | https://29347.live.streamtheworld.com/TOPBAM.mp3
+TOPHITRADIO | https://stream.laut.fm/tophitradio
+TOPRADIO FM | https://str.topradio.be/topradio.mp3
+TOPRADIO RETRO | https://str.topradio.be/topradioretroarena.mp3
+TOPRADIO TOPRETROARENA | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac
+TOPSCHAAMTELOOS | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSCHAAMTELOZEAAC.aac
+TOTAL DJ RADIO BELGIQUE | https://stream.zeno.fm/45cpsfuwpv8uv
+TRADCAN | https://dc1.serverse.com/proxy/wiupfvnu?mp=/TradCan
+TRENDY FM | http://stream.trendyfm.be/
+TROSFM | http://s16.myradiostream.com:9362/listen.mp3
+TRUDOFM | http://45.85.191.114:8073/stream
+TSF RADIO ALLROUND | http://ec5.yesstreaming.net:3430/stream
+TURKUAZ FM 107.8 SERAING, BE | http://stream.lfmradio.be/turkuaz
+ULTRASON | http://broadcast.infomaniak.ch/ultrason-high.mp3
+UNDR | https://stream.rcs.revma.com/cmrzxrv3q98uv
+UP RADIO | http://upradio.ovh:8054/up-low
+URGENT.FM | http://urgentstream.radiostudio.be:8000/live
+VBRO2 | https://streams.radiohuis.com/vbro2
+VBRO EVERGREEN | http://stream.vbro.be:9400/evergreen
+VBRO RADIO | http://stream.vbro.be:9100/vbro
+VERSUZ RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPVERSUZ.mp3
+VIBRATION.FM BE | http://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high
+VILLA BOTA | https://caster04.streampakket.com/proxy/8186/stream
+VLAAMSE WONDERJAREN | https://cast1.torontocast.com:3305/stream
+VRT - NWS | http://progressive-audio.vrtcdn.be/content/fixed/11_11niws-snip_hi.mp3
+VRT - RADIO 2 (ANTWERPEN) | http://icecast.vrtcdn.be/ra2ant-high.mp3
+VRT - RADIO 2 (LIMBURG) | http://icecast.vrtcdn.be/ra2lim-high.mp3
+VRT - RADIO 2 (VLAAMS-BRABANT) | http://icecast.vrtcdn.be/ra2vlb.aac
+VRT KLARA | https://icecast.vrtcdn.be/klara.aac
+VRT KLARA CONTINUO | https://vrt.streamabc.net/vrt-klaracontinuo-mp3-128-6851541?sABC=6ns30rr3%230%236o7o9721r626s2oq7s0rq59121rp27p1%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1794313955
+VRT MNM | https://icecast.vrtcdn.be/mnm.aac
+VRT MNM HITS | https://icecast.vrtcdn.be/mnm_hits-high.mp3
+VRT NWS HQ | https://icecast.vrtcdn.be/vrtnws-high.mp3
+VRT RADIO 1 | http://icecast.vrtcdn.be/radio1-high.mp3
+VRT RADIO 1 (LOW) | http://icecast.vrtcdn.be/radio1-mid.mp3
+VRT RADIO 1 CLASSICS | http://icecast.vrtcdn.be/radio1_classics-high.mp3
+VRT RADIO 1 CLASSICS / AAC | http://icecast.vrtcdn.be/radio1_classics.aac
+VRT RADIO 1 NWS | https://progressive-audio.vrtcdn.be/content/fixed/11_11niws-snip_hi.mp3
+VRT RADIO 2 | http://icecast.vrtcdn.be/radio2_relax.aac
+VRT RADIO 2 ANTWERPEN -AAC | http://icecast.vrtcdn.be/ra2ant.aac
+VRT RADIO 2 OOST-VLAANDEREN | http://icecast.vrtcdn.be/ra2ovl-high.mp3
+VRT RADIO 2 UNWIND | http://icecast.vrtcdn.be/radio2_unwind-high.mp3
+VRT RADIO 2 WEST-VLAANDEREN | http://icecast.vrtcdn.be/ra2wvl-high.mp3
+VRT RADIO BENE | http://icecast.vrtcdn.be/radiobene.aac
+VRT STUDIO BRUSSEL | https://icecast.vrtcdn.be/stubru.aac
+VRT VERKEER | https://progressive-audio.vrtcdn.be/content/fixed/11verk_ondemand_128.mp3
+WABISABI RADIO | https://s4.radio.co/sd1a7a0223/listen
+WARM FM | http://stream05.warm.fm:9002/warm
+WBRS BELGIUM | https://a3.asurahosting.com:7370/radio.mp3
+WEBRADIO ATLANTIS - ZANDVLIET, BE | https://zyrmuuzd.beheerstream.nl:8048/stream
+WILLY - AAC | https://streams.radio.dpgmedia.cloud/redirect/willy_be/aac
+WILLY CLASS X | https://icecast-qmusicbe-cdp.triple-it.nl/willy-class-x.aac
+WILLY CLASSIX | https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/mp3
+WILLY CLASSX - AAC | https://streams.radio.dpgmedia.cloud/redirect/willy_be_class_x/aac
+WILLY RADIO | https://icecast-qmusicbe-cdp.triple-it.nl/willy.mp3
+WRADIO | http://stream.wradio.es:9000/;stream/1
+XBEAT | https://radio.xbeat.org/stream1
+YOLO - LIFE IS LIKE A DANCE | https://streamingv2.shoutcast.com/yolo-life-is-like-a-dance
+YOUFM | https://youfm.ice.infomaniak.ch/youfm-96.aac
+YOUFM 106.9 MONS, BE | http://youfm.ice.infomaniak.ch/youfm-96
+ZEN GARDEN (MYNOISE RADIO) | http://zengarden.radio.mynoise.net/
+ZENFM | http://str.topradio.be/zenfm.mp3
+ZOE.RADIO | https://stream.zoe.radio/
+ZZROCK | https://axtran.radioca.st/stream
+’T IS VLOMS | https://c38.radioboss.fm/stream/246

@@ -1,0 +1,259 @@
+1 ROCK BULGARIA | http://31.13.223.148:8000/1_rock.mp3
+ANTENNA WEB SOFIA | https://tinyurl.com/Antenna-Web-Sofia
+ARHEA ORG | http://stream.zeno.fm/na6nbx6qqwzuv
+AVTO RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
+BAD ROCK RADIO 1 | https://play-radio0.jump.bg:7028/live
+BADROCK CLASSIC ROCK | https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock
+BADROCK GOLDEN ERA | https://streams.badrockradio.net/golden-era
+BADROCK HARD & HEAVY | https://streams.badrockradio.net/hard-heavy
+BADROCK RADIO | https://streams.badrockradio.net/national?station=badrock
+BADROCK RADIO NATIONAL | https://streams.badrockradio.net/national?station=badrock-national
+BALKAN RADIO | https://samcloud.spacial.com/api/listen?sid=99064&m=sc&rid=175019&t=ssl
+BAR FRIENDS PERNIK | http://79.98.108.170:8278/autodj
+BEREZKA | https://listen.radioking.com/radio/568073/stream/627956
+BG ESTRADA | https://play.global.audio/bgestradahi.aac
+BG ESTRADA | https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_L.aac?dist=onlineradiobox
+BG METAL RADIO | https://stream.zeno.fm/f9hky6qs6s8uv
+BG RADIO | http://stream.radioreklama.bg/bgradio128
+BLADE RADIO | https://listen.nobexradio.com/station_bladeradio
+BNR HORIZONT | https://play.global.audio/testb.aac?dist=RADIOPLAY
+BNR STARA ZAGORA | http://82.103.99.99:8000/radiosz
+BRAILLE FM | http://play-radio0.jump.bg:8181/live
+BRIEFLEY RADIO | https://listen.radioking.com/radio/772229/stream/839543
+BTV RADIO | https://cdn.bweb.bg/radio/btv-radio.mp3
+BUMERANG FM | http://185.20.88.1:8010/
+CHANOVE | http://radio.chanove.com:8000/stream
+CHERVENIAT PAPAGAL | https://stream-64.zeno.fm/80qzq207rm0uv?zs=_xFVUn2nS3qDiPZ-lCCmIQ
+CHRISTMAS SOUL & JAZZ / G-TUNES | https://radio.g-tunes.app/christmas.mp3
+CITY HIPHOP R&B | https://play.global.audio/cityrabhi.aac
+CITY HIPHOP RAB | https://play.global.audio/cityrab.aac
+CITY K-POP | https://play.global.audio/citykpophi.aac
+CITY LATIN | https://play.global.audio/citylatinhi.aac
+CITY RADIO | http://play.global.audio/city64
+CITY RADIO | http://play.global.audio/cityhi.aac
+CLASSIC FM | https://cdn.bweb.bg/radio/classic-fm.mp3
+CODA RADIO | https://radio.jump.bg/proxy/feed82?mp=/coda
+DARIK NOSTALGIE | https://a10.asurahosting.com:7600/radio.mp3
+DARK WAVE RADOMIR | https://dwrstream.eu/
+DELUXE RADIO BULGARIA / HQ | https://play.radiomaxxfm.com/deluxe-high
+DJ ZONE HOUSE RADIO 24/7 | https://stream.djzone.mobi/djzone
+E-VOLUTIONMEDIA | https://cast4.my-control-panel.com/proxy/rosen/stream
+EASY RADIO | https://live.easyradio.bg/aac?type=.mp3
+EASY RADIO BG | https://live.easyradio.bg/192?type=.mp3
+EILO AMBIENT & CHILL RADIO | https://eilo.org/streamer.php?ch=ambient
+EILO DRUM & BASS RADIO | https://eilo.org/streamer.php?ch=drum
+EILO DUBSTEP RADIO | https://eilo.org/streamer.php?ch=dubstep
+EILO EARTH & BEAT RADIO | https://eilo.org/streamer.php?ch=earthbeat
+EILO HARD TECHNO RADIO | https://eilo.org/streamer.php?ch=hard
+EILO HOUSE RADIO | https://eilo.org/streamer.php?ch=house
+EILO JAZZ, FUNK & SOUL RADIO | https://eilo.org/streamer.php?ch=jazzfunksoul
+EILO MIXOTIC RADIO | https://eilo.org/streamer.php?ch=mixotic
+EILO PSYCHEDELIC RADIO | https://eilo.org/streamer.php?ch=psychedelic
+EILO RADIO - PROGRESSIVE RADIO | https://eilo.org/streamer.php?ch=progressive
+EILO TECHNO RADIO | https://eilo.org/streamer.php?ch=techno
+EILO TRANCE RADIO | https://eilo.org/streamer.php?ch=trance
+ENERGY 90S | https://play.global.audio/energy-90s
+ENERGY NRJ BULGARIA | http://play.global.audio/nrj128
+ENERGY NRJ BULGARIA 00S ONLY | http://play.global.audio/energy-00s.aac
+ENERGY NRJ BULGARIA 00S ONLY (AAC 128) | https://play.global.audio/energy-00shi.aac
+ENERGY NRJ BULGARIA 90S ONLY | http://play.global.audio/energy-90s
+ENERGY NRJ BULGARIA 90S ONLY (AAC 128) | https://play.global.audio/energy-90shi.aac
+ENERGY NRJ BULGARIA 90S ONLY (AAC) | http://play.global.audio/energy-90s.aac
+EQUESTRIA RADIO | https://stream.zeno.fm/u49px795kuhvv
+ETERNAL RADIO | http://79.98.108.170:8217/stream
+EXTREME DEEP HOUSE RADIO | https://whsh4u-panel.com/proxy/yfryujzw/stream
+EYE SEE CHAOS RADIO STATION | https://radio.eyeseechaos.net/listen/eye_see_chaos_radio/radio.mp3
+FEELINGS RADIO | https://cast2.radiohost.ovh:2200/proxy/feelingsradio?mp=%2Fstream
+FOLK MIX | https://listen.radiofolkmix.com/folkmixios
+FOLK RADIO NAZDRAVE | http://78.83.177.106:8000/;
+FOLKBG | http://listen.folkbg.net:8002/folkbg
+FOLKBG PLAYER 2 | http://folkbg.ombadmin.com:8001/folkbg
+FRED FILM RADIO(БЪЛГАРСКИ ЕЗИК) | https://s10.webradio-hosting.com/proxy/fredradiobg/stream
+FUSION7 | https://radio.palamarka.com/listen/fusion7/radio.mp3
+GLARUS RETRO FM | https://radio.comnet.bg:12301/radio-glarus-retro.mp3
+HIT FM BULGARIA | https://play.hitfmbg.com/hitfm-high
+HOT DANCE | http://listen.hotget.net:810/
+HOT FM VRATSA | http://77.76.184.254:8000/tx320
+HOT HITS FM | https://live.hothitsfm.com/stream
+HOUSE VENTURE RADIO | https://imperia.dedyn.io/stream2.aac
+INTERHIT | https://play.123castbg.eu:18425/stream
+INTERNACIONAL 1 | https://play-radio0.jump.bg:7598/;
+JAZZ FM | https://web.static.btv.bg/radio/jazzfm-radio-proxy/index.php
+JAZZ FM - SOFIA | https://cdn.bweb.bg/radio/jazz-fm.mp3
+KATRA FM | https://live.katrafm.com/
+KISS LOUNGE RADIO | https://nova-radio.neterra.tv/kiss
+KOLEDNOTO RADIO | https://play.global.audio/radio1-koleda.aac
+LELE MALE | http://79.98.108.170:8332/;stream.mp3
+LOZENETS RADIO | https://c18.radioboss.fm/stream/784
+MAGIC FM | https://nova-radio.neterra.tv/magicfm
+MAGIC PARTY | https://nova-radio.neterra.tv/magicparty
+MAXX FM BULGARIA / HQ | https://play.radiomaxxfm.com/maxx-high
+MAYA BURGAS | http://rnmediagroup.com:9000/;
+METRO COUNTRY ROCK | https://radio.jump.bg/proxy/feed104?mp=/MSRR
+METRO DANCE RADIO | https://radio.jump.bg/proxy/predp?mp=/MDR
+METRO DANCE XTRA RADIO | https://radio.jump.bg/proxy/servicech1?mp=%2FMDRXTRA
+METRO HITS RADIO | https://eu1.reliastream.com/proxy/mhr?mp=/MHR
+METRO LOVE 00S | https://eu1.reliastream.com/proxy/metroplusc?mp=/MLR2K
+METRO LOVE 2K RADIO | https://radio.jump.bg/proxy/feed81?mp=%2FMLR2K
+METRO LOVE 80S | https://eu1.reliastream.com/proxy/love80?mp=/MLR80S
+METRO LOVE 90S PLUS | https://eu1.reliastream.com/proxy/love80?mp=/MLR90S
+METRO LOVE HITS | https://eu1.reliastream.com/proxy/service?mp=/service
+METRO LOVE XMAS RADIO | https://radio.jump.bg/proxy/feedyyy02?mp=/MLR70S
+METRO TOP RADIO | https://eu1.reliastream.com/proxy/mgr?mp=/MGR
+METRO URBAN HITS | https://eu1.reliastream.com/proxy/metroxmas?mp=/MCR
+METRO VIRTUOSO HITS | https://eu1.reliastream.com/proxy/mvr?mp=/MVR
+MHT RADIO PETRICH | https://mht.hopto.org:8444/stream/1
+MIXX | https://radio.comnet.bg:12301/radio-mixx.mp3
+MUZAICA RADIO | https://radio.muzaica.fm:9000/stream
+N-JOY BG | https://cdn.bweb.bg/radio/njoy.mp3
+NJS RADIO - NEW JACK SWING | https://stream.njsradio.com/njs
+NOTE FM | https://sc.mpbnl.nl/notefm.mp3
+NOTE PARTY | http://stream.zeno.fm/ux3k5mabt18uv
+NOVA BULGARIA | http://31.13.223.148:8000/nova.mp3
+NOVA NEWS | http://149.13.0.80/novanews.mp4
+NOVA NEWS (AAC 128) | https://play.global.audio/novanewshi.aac
+NOVANEWS BULGARIA | https://play.global.audio/novanews.aac
+OFFBEAT | https://offbeat.out.airtime.pro/offbeat_a
+ONLINE DJ RADIO 64 | http://play-radio11.jump.bg:8000/stream64_autodj
+ONLINEDJRADIO | https://play.onlinedjradio.com:7000/live
+PETIPOLK RADIO | https://cast4.my-control-panel.com/proxy/anatoli1/stream
+POWER FM 91.1 | http://a1.virtualradio.eu:8000/powerfm.mp3
+R1 MELODIC DUBSTEP | https://stream.zeno.fm/xcaubmtj5dquv
+RADIO 1 | http://stream.metacast.eu/radio1128
+RADIO 1 (РАДИО 1 -ЕДНО РУСЕ0 -RUSE 88.9 FM | https://28933.live.streamtheworld.com/RADIO_1AAC_H.aac
+RADIO 1 BULGARIA | https://play.global.audio:80/radio164
+RADIO 1 ROCK | http://play.global.audio/radio1rockhi.aac
+RADIO 1 ROCK (AAC 128) | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
+RADIO 1 РАДИО 1 КЛАСИЧЕСКИТЕ ХИТОВЕ | http://stream.radioreklama.bg/radio164
+RADIO 3:16 | https://stream.3-16.bg:8010/radio.mp3
+RADIO 865 | http://94.26.60.47:3690/live
+RADIO 999 | http://62.204.158.5:8081/live
+RADIO ATLANTIC | https://c32.radioboss.fm:8853/stream
+RADIO AXE PROJECT | http://79.98.108.170:8004/autodj
+RADIO BEATPORT | http://79.98.108.170:8014/autodj
+RADIO BEINSA DUNO | http://87.252.182.193:8000/;
+RADIO BELLA | https://online.radiobella.com/listen/radio.bella/radio.mp3
+RADIO BGRADIO | https://play.global.audio/bgradio128
+RADIO BIG BOSS | https://141.147.25.113:8000/radio.mp3
+RADIO CITY | http://play.global.audio/city128
+RADIO CONTACT | https://listen.radioking.com/radio/490082/stream/546899
+RADIO DANCE WITH ME | http://g5.turbohost.eu:8002/stream128
+RADIO DANCE WITH ME (MP3 320) | http://g5.turbohost.eu:8002/stream320
+RADIO DOBRUDJA | http://5.104.174.128:8000/radiodobrudja
+RADIO DOLCE VITA | https://streamer2.atlantis.bg:8443/dolcevita
+RADIO EL SHADA | https://stream-40.zeno.fm/hku46gxdexquv?zs=d8gnzJrzS0GpfjuXp_Lx_Q
+RADIO EL SHADAI | https://stream.zeno.fm/hku46gxdexquv
+RADIO ENERGY | https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac
+RADIO EURONEWS BULGARIA | https://play.euronews.bg/euronews-high
+RADIO EVANGELIE | http://79.98.108.170:8078/autodj
+RADIO FAMILY | http://a1.virtualradio.eu:8000/family.mp3
+RADIO FAVORIT | http://79.98.108.170:8235/stream
+RADIO FM + | http://193.108.24.21:8000/fmplus?file=.mp3
+RADIO FOCUS | https://focusradio.dataserv.cc/1?station=focus
+RADIO FOLK 91.6 | http://83.97.65.98:8000/
+RADIO FRESH -RUSE 93,6 FM | https://streamer2.atlantis.bg:8443/fresh
+RADIO FRESH! | http://193.108.24.21:8000/fresh
+RADIO GAMMA | http://g5.turbohost.eu:8003/gama128
+RADIO GLOBE | http://79.98.108.170:8019/autodj
+RADIO HASHOVE | http://79.98.108.173:8006/radioxashove
+RADIO HELIKON | http://radio.helikon.bg:9000/live_128
+RADIO HORO | http://g5.turbohost.eu:8020/stream256
+RADIO HUSHOVE | http://79.98.108.173:8006/radioxaschove
+RADIO JEGA | http://g5.turbohost.eu:8004/stream
+RADIO JUGOMANIA | https://s8.yesstreaming.net:17051/autodj
+RADIO LAGOSHEVTSI | https://radio.vidinlan.com/mp3
+RADIO MAIA | https://radio.rn-tv.com:8000/stream/1/
+RADIO MAXX FM BULGARIA | http://play.radiomaxxfm.com:8000/maxx-high?ver=583633
+RADIO MEGA HIT | http://sunaer-stream.com:7824/
+RADIO MELODIA SILISTRA | http://g5.turbohost.eu:8010/stream128
+RADIO MELODY | http://193.108.24.6:8000/melody?file=.mp3
+RADIO METRONOM | http://radiometronom.com:8010/
+RADIO MILENA BG | https://stream.zeno.fm/a3xmp50makhvv
+RADIO MIXX BULGARIA | http://83.97.65.98:9000/;
+RADIO MUSIC BG | http://79.98.108.170:8243/stream
+RADIO N-JOY | https://cdn.btv.bg/radio/njoy.mp3
+RADIO NET | https://icecast.haskovo.net:9443/
+RADIO NOSTALGIA | https://sc.mpbnl.nl/radionostalgia.mp3
+RADIO NOVA | https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac
+RADIO ORGAZAM FOLK | https://ams-pioneer02.dedicateware.com:1185/stream
+RADIO ORV | http://radio.orvmedia.com:8005/stream
+RADIO OXFM | https://mpc.my-control-panel.eu:8002/stream;
+RADIO PARTY MIX | https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
+RADIO PIANICA | http://mpc1.mediacp.eu:8024/
+RADIO POWERPLAY | http://player.radio-powerplay.com:1300/stream
+RADIO RASHI ONLINE | https://s2.free-shoutcast.com/stream/18214
+RADIO RETRO FOLK | http://79.98.108.170:8053/
+RADIO RETRO SAMOKOV | https://radio.jump.bg/proxy/stanimi1/radioRETRO
+RADIO REZONANS | http://88.87.10.53:8000/*.ogg
+RADIO ROMANTIC | https://g5.turbohost.eu/proxy/romantic/stream
+RADIO RUSE | https://radio.ruse.bg:8010/radioruse
+RADIO SLADKO IZKUSHENIE | http://g5.turbohost.eu:8006/autodj
+RADIO SLAVI | http://79.98.108.170:8043/;
+RADIO SLAVIANSKA PARODIA | http://79.98.108.170:8033/autodj
+RADIO STRIMONIKA | https://play-radio0.jump.bg:7666/stream
+RADIO TETEVEN | http://g5.turbohost.eu:8001/teteven
+RADIO TOMEKO | http://79.98.108.170:8024/live
+RADIO TUTURUTKA 97.4 EVROPA | https://stream.zeno.fm/uc2rmbyhvd5uv
+RADIO VEGA + | http://88.80.96.25:3050/;?1705023133784
+RADIO VEGA PLUS | http://88.80.96.25:40070/vega.mp3
+RADIO VERONIKA | http://play.global.audio/veronikahi.aac
+RADIO VICTORIA BULGARIA | http://play.radiomaxxfm.com:8000/victoriafm
+RADIO VIDIN | http://89.106.110.85:8000/
+RADIO VIVA - RUSE (MP3 192) | http://stream.radioextra-bg.net:8000/viva
+RADIO VIVA -RUSE | http://stream.radioextra-bg.net:8000/viva-eurodance
+RADIO WINBET | http://79.98.108.170:8010/autodj
+RADIO ZARA | https://www.radiozara.bg/play
+RADIO ZONE MIX | http://79.98.108.170:8036/autodj
+RADIO ZORANA SOFIA | https://radio.jump.bg/proxy/radio12/stream
+RADIOADRENALINA | https://ssl22.radyotelekom.com/8386/stream
+RADIOPLAY CAFE | https://play.global.audio/cafehi.aac
+RADIOTO.BG | https://radio.jump.bg/proxy/radiotobg2?mp=/stream
+RADIOXASCHOVE | http://79.98.108.173:8006/
+RAIMOS DISCO RADIO | http://a1.virtualradio.eu:8000/discoradio
+RAIMOS ROCK RADIO | http://a1.virtualradio.eu:8000/rockradio
+RILA FOLK | https://play-radio6.jump.bg:7016/play;
+ROSEN DIMITROV | https://stream.sweetradio.online:8001/HD
+SHINE | http://caster05.streampakket.com:9320/stream
+SMOOTH ONE RADIO | https://radio.jump.bg/proxy/servicech1?mp=/SMOOTHONE
+SOULFREAK - SOULFUL HOUSE RADIO | https://soulfreak.djzone.mobi/soulfreak
+STREAM HOUSE RADIO | http://79.98.108.170:8018/autodj
+SUNNY BEACH RADIO | https://sunny-beachradio.stream.laut.fm/sunny-beachradio
+SWEET RADIO | https://stream.sweetradio.online:8001/live
+TANGRA MEGA ROCK | http://stream-bg-01.radiotangra.com/Tangra-high.aac
+TEST NRJ SERGIO IP | http://149.13.0.80/energy-90s
+THE VOICE | https://nova-radio.neterra.tv/thevoice
+THE VOICE OF BULGARIA | https://nova-radio.neterra.tv/voiceofbg
+TURBO LOUNGE | http://79.98.108.170:8115/autodj
+ULTRA BLAGOEVGRAD | http://88.80.96.25:3060/
+ULTRA PERNIK | http://88.80.96.25:8020/;
+VANILLA | https://play.global.audio/vanillahi.aac
+VEGA+ SANDASKI | http://88.80.96.25:8040/
+VERONIKA 6 BEZ 10 | https://play.global.audio/6bez10.aac
+VERONIKA 6 BEZ 10 (AAC 128) | https://play.global.audio/6bez10hi.aac
+VESELINA FOLK | https://nova-radio.neterra.tv/veselinafolk
+VESELINA RETRO | https://nova-radio.neterra.tv/veselinaretro
+VICTORIA RADIO | https://play.radiomaxxfm.com/victoriafm
+VIVA ROCK | https://streamer2.atlantis.bg:8443/zrocknew
+VOCAL MIX RADIO | http://79.98.108.170:8015/autodj
+XRAYDIO 1 – YOUR KALEIDOSCOPE OF SOUNDS | https://xraydio.ddns.net/live
+XRAYDIO 2 – YOUR VINTAGE JUKEBOX | https://xraydio.ddns.net/jukebox
+XRAYDIO 3 – YOUR ROCK & ROLL PARTNER IN CRIME | https://xraydio.ddns.net/xraydio3
+Z-ROCK ALT | http://193.108.24.6:8000/zrock
+ZETRA | https://radio.jump.bg/proxy/etzetrap/;stream/1
+ZONE | http://79.98.108.170:8036/live
+ZORANA FM | https://play-radio7.jump.bg:7000/stream
+БГ РАДИО | http://mpc1.mediacp.eu:8024/;
+ДАРИК РАДИО (DARIK RADIO) | https://a12.asurahosting.com/listen/darik_radio/radio.mp3?station=darik-radio
+КОЛЕДНО РАДИО | https://play.global.audio/radio1-koledahi.aac
+ОБЩИНСКО РАДИО РАЗГРАД | http://stream.radioextra-bg.net:8000/razgrad
+РАДИО BULGARIA ON AIR РУСЕ 103.9 FM | https://live.radio.bgonair.bg/RadioBOA
+РАДИО FM+ (FM PLUS) | https://pulsar.atlantis.bg:8443/fmplusnew?station=fmplus
+РАДИО FM+ РУСЕ 94.4 FM | https://pulsar.atlantis.bg:8443/fmplusnew
+РАДИО TV9 | http://88.80.96.25:30500/stream.nsv
+РАДИО ULTRA | http://88.80.96.25:40070/ultra.mp3
+РАДИО БГ РУСЕ 97.4 FM | https://a12.asurahosting.com/listen/darik_radio/radio.mp3
+РАДИО ЖЕГА 96 | http://g5.turbohost.eu:8004/stream96
+РАДИО КАНОН - RADIO KANON | http://79.98.108.170:8059/stream
+РАДИО СЕВТОПОЛИС | https://radio.jump.bg/proxy/radio123/
+РАДИО ФОЛК 91.5 | https://radio.comnet.bg:12301/radio-folk.mp3
+������ ������� | https://play-radio0.jump.bg:7146/;stream

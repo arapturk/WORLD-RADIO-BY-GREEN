@@ -1,0 +1,96 @@
+AQUARELLE FM | http://93.115.137.75:8000/aquarellefm.mp3
+CITY FM | https://live.cityfm.md:8001/cityfm
+CRUCIAL VELOCITY RADIO | http://ais-sa2.cdnstream1.com/1369_128
+DANCE FM | https://stream.mmgmoldova.md:8443/dancefm
+DANCE FM MOLDOVA | http://37.233.41.76:8000/dancefm
+DEEPNOVA RADIO | https://a8.asurahosting.com:8820/radio.mp3
+DEEPNOVA RADIO - DANCENOVA | https://a3.asurahosting.com/listen/dance_house_hits/radio-192.mp3%20(320kbps%20MP3)
+ECO FM | http://188.138.204.98:8080/ecoFM
+EUROPA PLUS MOLDOVA | http://217.26.167.180:8081/broadwave.mp3
+FOCUL DIN VATRĂ | https://aiciascult.eu/radio
+GLOWWAVE-FM | https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1
+HALIZ GAGAUZ RADIOSU - GRT | http://s02.radio-tochka.com:8020/radio?type=.mp3
+HIT FM 2000S HITS | https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac
+HIT FM BEST HITS | https://radio3.dixi.md/listen/hit_fm_best_hits/hitfm_besthits128.aac
+HIT FM CHIȘINĂU 101.7 FM | https://stream.dixi.md:9443/HitFM
+HIT FM DANCE | https://radio4.dixi.md/listen/hit_fm_dance_hits/hitfmdancehits128.aac
+HIT FM DRIVE MODE | https://radio7.dixi.md/listen/hit_fm_drive_mode/hitfmdrivemode128.aac
+HIT FM EUROVISION HITS | https://radio7.dixi.md/listen/hit_fm_eurovision_hits/eurovisionhits.aac
+HIT FM HOT HITS | https://radio3.dixi.md/listen/hit_fm_hot_hits/hitfm_hothits128.aac
+HIT FM K-POP HITS | https://radio3.dixi.md/listen/kpop_hits/kpop_hits.aac
+HIT FM LATINO HITS | https://radio4.dixi.md/listen/hit_fm_latino_hits/radio.mp3
+HIT FM ORCHESTRAL CLASSICS | https://radio7.dixi.md/listen/orchestral-classics/orchestral-classics.aac
+HIT FM SUMMER HITS | https://radio4.dixi.md/listen/hit_fm_summer_hits/hitfmsummerhits128.aac
+HIT FM TRANCE HITS | https://radio3.dixi.md/listen/hit_fm_trance/trance128.aac
+HIT FM TRICOLOR DE HITURI | https://radio3.dixi.md/listen/hit_fm_tricolour/hitfmtricolor128.aac
+HIT FM РУССКИЙ ХИТ | https://radio3.dixi.md/listen/hit_fm_russkoe_hitovoe/hitfm_ruhit128.aac
+IMAGO.FM | https://radio.imago.fm:8007/_a
+JURNAL FM | https://audio.jurnalfm.md/hq
+KISS FM CHIȘINĂU | https://dc.digi.live.kissfm.ro/kissfm.chisinau
+KISS FM MOLDOVA | https://live.kissfm.md/kissfm.chisinau
+LOVE PRO DJ RADIO CHISINAU | http://live.prodjradio.net:8000/;
+LOVE RADIO | https://stream.mmgmoldova.md:8443/lovefm
+LOVE RADIO MOLDOVA | http://37.233.41.76:8000/lovefm
+MASTER CLASS FM | https://myradio24.org/master1
+MASTER CLASS FM (MD) | https://listen3.myradio24.com/master1
+MEGAPOLIS FM | https://megapolisfm.md:8443/886
+MUZ FM | https://live.muzfm.md//muzfmhd
+MUZ FM MOLDOVA | https://live.muzfm.md/muzfm
+NEBULA-RADIO | http://myradio24.org/donsergio
+RADIO 7 | https://radio7.md/stream/mountr7.mp3
+RADIO AI NOȘTRI | https://s5.radio.co/sfd9f42d1d/listen
+RADIO DAR | https://radiodar.md/stream.php
+RADIO FRESH MD | https://stream-151.zeno.fm/ttofovumhg1vv?zs=3vmFlLhiROOIFik2GUoxgw
+RADIO LOGOS | http://asculta.logos.md:10000/live
+RADIO MOLDOVA | http://radiolive.trm.md:8000/RC-Actualitati
+RADIO MOLDOVA MUZICAL | http://radiolive.trm.md:8000/RM-muzical-256
+RADIO NOROC | https://stream.noroc.tv/radionoroc_128
+RADIO NOROC MOLDOVA | https://stream.noroc.tv/radionoroc_aac
+RADIO ONE | https://radio1.md/r1
+RADIO PLAI | https://stream.radioplai.md/live
+RADIO RECORD MOLDOVA | http://212.56.220.74:8000/RecordMD
+RADIO RELAX - FUNK & SOUL | https://radio1.dixi.md/listen/relax_funk_soul/relaxfunkandsoul128.aac
+RADIO RELAX - JAZZ & BLUES | https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
+RADIO RELAX - LO-FI | https://radio8.dixi.md/listen/relax_lofi/relax_lofi128.aac
+RADIO RELAX - NATURE | https://radio8.dixi.md/listen/relax_ice_arena/relaxicearena128.aac
+RADIO RELAX - SANREMO | https://radio8.dixi.md/listen/relax_sanromero/relax_sanromero128.aac
+RADIO RELAX - SWEET DREAMS | https://radio1.dixi.md/listen/sweet_dreams/radio.aac
+RADIO RELAX - TRICOLOR | https://radio1.dixi.md/listen/relax_tricolor/relaxtricolor128.aac
+RADIO RELAX - VERSIUNI ACUSTICE | https://radio8.dixi.md/listen/relax_acoustic_version/relax_acousticversion128.aac
+RADIO RELAX - VINOPIZZA | https://radio2.dixi.md/listen/relax_vinopizza/vinopizza.aac
+RADIO RELAX - WEEKEND FĂRĂ GRIJI | https://radio8.dixi.md/listen/relax_weekend/relax_weekend.aac
+RADIO RELAX - À LA PARIS | https://radio2.dixi.md/listen/a_la_paris/stream.aac
+RADIO RELAX MOLDOVA | https://stream.dixi.md:9443/RadioRelax
+RADIO RETRO FM | https://radio5.dixi.md/listen/station3/radio_retro128.aac
+RADIO RFI MOLDOVA | https://asculta.radiorfi.ro/live.mp3
+RADIO ROKS (MOLDOVA) - CLASSIC ROCK | https://radio5.dixi.md/listen/classic_rock/roks_classic_rock128.aac
+RADIO ROKS (MOLDOVA) - HARD'N'HEAVY | https://radio5.dixi.md/listen/roks_hardnheavy/roks_hardnheavy.aac
+RADIO ROKS (MOLDOVA) - INDIE ROCK | https://radio6.dixi.md/listen/indie_rock/indie_rock.aac
+RADIO ROKS (MOLDOVA) - NEW ROCK | https://radio6.dixi.md/listen/new_rock/new_rock128.aac
+RADIO ROKS (MOLDOVA) - POP ROCK | https://radio6.dixi.md/listen/pop_rock/pop_rock.acc
+RADIO ROKS (MOLDOVA) - ROCK BALLADS | https://radio6.dixi.md/listen/rock_ballads/rockballads128.aac
+RADIO ROKS (MOLDOVA) - ROCK TRICOLOR | https://radio5.dixi.md/listen/roks_tricolor/roks_tricolor128.aac
+RADIO ROKS (MOLDOVA) - WORKOUT | https://radio6.dixi.md/listen/workout_rock/workout.aac
+RADIO ROKS - ACOUSTIC ROCK | https://radio6.dixi.md/listen/acoustic/radio.aac
+RADIO ROKS MOLDOVA | https://stream.dixi.md:9443/Roks
+RADIO STUDENTUS | http://radiolive.studentus.md:8000/live
+RADIO VINTAGE | https://live.radiovintage.md/vintage_main
+RADIO ZUM4 | https://streams.radiozum.md/listen/zum4/ZUM4
+RADIO ZUM 1 | https://streams.radiozum.md/listen/zum1/ZUM1
+RADIO ZUM 2 | https://streams.radiozum.md/listen/zum2/ZUM2
+RADIOBEAT | https://ssl.omegahost.ro/9998/stream
+REALITATEA FM | https://radio.realitatea.group/realitatea
+RECORD | https://air.radiorecord.md/RecordMD
+RECORD 80'S | https://air.radiorecord.md/record80.aacp
+RECORD BIG HITS | https://air.radiorecord.md/bighits.aacp
+RECORD ROCK | https://air.radiorecord.md/rock.aacp
+RETRO FM MOLDOVA | https://efir.retrofm.md:8000/retro
+SEX SOUND RADIO | https://sexsoundradio.com:8000/radio.mp3
+SMILE FM | https://sonicssl.namehost.ro/8050/;
+SOUNDADS | https://radio-soundads.webdelo.com/listen/soundads/radio.mp3
+VIBEFM | https://stream.radio.co/s6a544f6c9/listen
+VOCEA BASARABIEI | https://stream.noroc.tv/radiovb_aac
+XTREAM DANCE | https://radio-srv1.11one.ru/xradio.mp3
+XTREAM RADIO | https://stream.zeno.fm/z35nzzcnuqruv
+ZDOB SI ZDUB РАДИО | https://stream02.pcradio.biz/Zdob_si_Zdub-med
+НОВОЕ РАДИО | https://stream.newradio.md/stream

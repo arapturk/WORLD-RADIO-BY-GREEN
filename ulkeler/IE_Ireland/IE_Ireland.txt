@@ -1,0 +1,195 @@
+8RADIO | https://stream.rcast.net/66127
+8RADIO.COM | https://securestreams.autopo.st:1035/
+92.5 PHOENIX FM | https://audio-edge-5r6yd.cdg.o.radiomast.io/cfee4afe-9f7e-4902-84bd-807f6b5d1c02
+98FM DANCE | https://edge.audioxi.com/98DANCE
+[ VINYL STACKS ] | https://vinylstacks.uncool.club/vinyl-stacks.mp3
+ABC 80S DUBLIN - NEUER STREAM | https://cast3.torontocast.com:1750/stream
+AFTERHOURS FM ON MIXLIVE.IE | http://fr.ah.fm:8000/192k/stream/1
+ALL 80S | https://all80s.radioca.st/stream
+AMBIENT LOUNGE ON MIXLIVE.IE | https://listen.openstream.co/6273/audio
+AMBIENT LOUNGE ON MIXLIVE.NET | https://free.rcast.net/200707
+BALLINA KILLALOE LOCAL | https://streaming.live365.com/a89412
+BASS STATION DNB ON MIXLIVE.IE | https://listen.openstream.co/6518/audio
+BEAT 102 103 | https://stream.audioxi.com/BEAT
+BEAT 102-103 | http://stream.audioxi.com/BEATAAC
+BEAT 102-103 | https://live-bauerie.sharp-stream.com/BEAT
+BFBS NORTHERN IRELAND | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs4.aac
+BIGGEST DISCO RADIO | https://s5.radio.co/s823d25743/low
+BIRDHILL RADIO | https://w42pfn4y.hostingenergy.com/
+BOB FM | https://bobfm-seanashmore.radioca.st/stream
+BRIAN DALY | https://uksoutha.streaming.broadcast.radio:28140/lifefm
+C103 WEST | https://wg.cdn.tibus.net/C103West
+CEOL FM | http://ceol.fm:8000/live
+CHILLOUT ESSENTIALS ON MIXLIVE.IE | https://listen.openstream.co/6516/audio
+CHILLOUT ESSENTIALS ON MIXLIVE.NET | https://free.rcast.net/200704
+CHRISTMAS FM | https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esAdblock0724411&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1671316064&aw_0_req.gdpr=false
+CHRISTMAS FM CLASSICAL | https://christmasfm.cdnstream1.com/2549_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448390
+CHRISTMAS FM CLASSICAL & CAROLS | https://christmasfm.cdnstream1.com/2549_128.mp3?
+CHRISTMAS FM CLASSICS | https://christmasfm.cdnstream1.com/2550_128.mp3?listenerId=94d1ac3bf877b65e4e17cd7e9bfec132&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448283
+CHRISTMAS FM IRELAND | https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esTrackblock097016&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448019
+CIRCLE OF WHITE LIGHT RADIO | https://eu4.fastcast4u.com/proxy/cowlradio?mp=/1
+CLARE FM | https://playerservices.streamtheworld.com/api/livestream-redirect/CLARE_FM.mp3?dist=web
+CLAREMORRIS COMMUNITY | https://s2.radio.co/sddd96b52a/listen
+CLASSIC HITS 4FM | http://stream.audioxi.com/CLASSIC
+CLASSIC HITS 80S | https://edge7.audioxi.com/CH80S
+CLONMELLON COMMUNITY RADIO | https://eu8.fastcast4u.com/proxy/ccr?mp=/1
+CLUB FM DUBLIN | https://c6.radioboss.fm:8225/stream
+CLUB FM DUBLIN DUBLINS HOTTEST DANCE MIX | https://c6.radioboss.fm:8225/autodj
+COMMUNITY RADIO YOUGHAL | http://142.132.158.102:8221/stream
+COOL FM BELFAST | https://stream-al.hellorayo.co.uk/coolfm.mp3?direct=true&aw_0_1st.skey=1602676850&rp_source=1
+CORK'S 96 FM | https://wg.cdn.tibus.net/96fm
+CORK'S REDFM | https://live-bauerie.sharp-stream.com/RED
+CRC FM | https://visual.shoutca.st/stream/crcfm
+CRUIZE RADIO ONLINE | http://centauri.shoutca.st:8965/stream.nsv
+DANCE NATION RADIO | https://uksoutha.streaming.broadcast.radio/dancenationradio?1786022890575=
+DDM RADIO IRELAND | http://93.107.98.107:8000/;stream.nsv
+DEEPHOUSE RADIO | https://deephouse-radio.com/api/stream/free
+DOWNDA ROAD | https://downdaroad.out.airtime.pro/downdaroad_b
+DUBLIN DIGITAL RADIO | https://dublin-digital-radio.radiocult.fm/stream
+DUBLIN SOUTH | https://dublinsouthfm.radioca.st/live
+DUBLIN'S 98FM | https://stream.audioxi.com/98
+DUBLIN'S FM104 | https://wg.cdn.tibus.net/fm104MP3128
+DUBLIN'S Q102 | https://onic.dublin.live.stream.broadcasting.news/stream-q102
+DUNDALK FM | http://80.249.249.245:8000/;?1485109331489
+EAST COAST FM | https://playerservices.streamtheworld.com/api/livestream-redirect/EAST_COAST_FM.mp3
+EIST | https://eist-radio.radiocult.fm/stream
+ENERGY 106 BELFAST NORTHERN IRELAND | https://stream1.hippynet.co.uk:8189/Studio
+FINN VALLEY FM | http://visual.shoutca.st:8000/;
+FLIRT FM 101.3 | https://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
+FM104 | https://wg.cdn.tibus.net/fm104MP3128?aw_0_1st.playerId=wireless-website&listenerid=79ac2cc9cb7616aca4d7286d94dd9291&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&aw_0_1st.octave_permutive=%5B%2282977%22%5D&_=472417
+FREE FM IRELAND | https://rocafmadrid.radioca.st/stream
+FREEDOM FM | https://edge3.audioxi.com/FREEDOMFM
+FUNKY ASS TUNES | https://ams1.reliastream.com/proxy/john12/stream
+GALWAY BAY FM | https://gbfm.tibus.stream/stream1-aac
+GEM NEW WAVE RADIO | https://gemradionw.radioca.st/;stream.nsv
+GLOBAL IRISH | https://s3.radio.co:80/s05b500bb8/listen
+GOCOM RADIO | https://stream-57.zeno.fm/6rx2z8u2um0uv?zs=1dODRfWFRzyrlJXub0Ru6Q
+GRAVITY HITS | https://live.btsstream.com/stream/gravityhits
+HALLOWEEN FM | https://christmasfm.cdnstream1.com/2552_64.aac
+HEARTBEAT FM | http://cast5.magicstreams.gr:8010/stream
+HIGHLAND RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/HIGHLAND_RADIO.mp3
+HITMIX RADIO IRELAND | https://a8.asurahosting.com:7180/radio.mp3
+IGNORERADIO SHOEGAZE | https://sp1.autopo.st/8026/stream
+IRADIO | https://live-bauerie.sharp-stream.com/IRADNWAAC
+IRELAND'S CLASSIC HITS | https://stream.audioxi.com/CLASSIC
+IRELAND'S LOVE RADIO | https://stream.btsstream.com:8092/loveradio.aac
+IRISH COUNTRY MUSIC RADIO | http://streaming.galaxywebsolutions.com:7502/stream
+IRISH PUB RADIO | http://23.81.35.187:8026/stream
+JAZZ RADIO IRELAND | https://carina.streamerr.co:8116/stream
+KFM 97.6 | https://live-bauerie.sharp-stream.com/KFM?_=668840
+LIFFEY SOUND 96.4 FM | http://stream.liffeysoundfm.ie:8000/listen.pls.mp3
+LIMERICK'S LIVE 95FM | https://wg.cdn.tibus.net/Live95fm
+LIVE95 LIMERICK | https://live.onic.ie/stream-live95
+LIVE95FM | https://wg.cdn.tibus.net/Live95fm?aw_0_1st.playerId=wireless-website&listenerid=48213c18339e02bbc93dc6ed298c2192&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&_=796350
+LIVE IRELAND | https://lynx.prostreaming.net/proxy/liveireland/stream
+LIVEIRELAND | http://lynx.prostreaming.net:8058/;
+LMFM | https://wg.cdn.tibus.net/LMFM?aw_0_1st.playerId=wireless-website&listenerid=94d1ac3bf877b65e4e17cd7e9bfec132&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&_=284507
+LOUGHREA COMMUNITY RADIO | http://stream1.hippynet.co.uk/stream/loughrea
+LOUTH MEATH FM | https://wg.cdn.tibus.net/LMFM
+MIDLANDS 103 | https://playerservices.streamtheworld.com/api/livestream-redirect/MIDLANDS_103.mp3
+MIDWEST RADIO [AAC] | https://playerservices.streamtheworld.com/api/livestream-redirect/MIDWEST_RADIOAAC.aac
+MIDWEST RADIO [MP3] | http://direct.sharp-stream.com/midwestfmie.mp3
+MINIMAL & DEEP-TECH ON MIXLIVE.NET | https://free.rcast.net/200710
+MINIMAL & TECHNO ON MIXLIVE.IE | https://listen.openstream.co/6521/audio
+MINIMAL & TECHNO ON MIXLIVE.NET | https://free.rcast.net/200701
+MIX PULSE FM | https://stream.zenolive.com/zh3zvrzszwzuv.aac
+MIXLIVE - DEEP PLANET | https://listen.openstream.co/6524/audio
+MIXLIVE - HOUSE & TECHNO CLASSICS | https://listen.openstream.co/6519/audio
+MIXLIVE - PROGRESSIVE & TECH-HOUSE | https://strw3.openstream.co/939
+MIXLIVE - TRANCE ILLUSION | https://listen.openstream.co/6522/audio
+MIXLIVE - TRANSIT UNDERGROUND | https://listen.openstream.co/6523/audio
+MIXLIVE.IE - INSOMNIAFM | http://635.cloudrad.io:8092/;stream
+MIXLIVE.NET - PSYBIENT SUNSET | https://listen.openstream.co/6517/audio
+MPB RADIO 2 | https://sc.mpbnl.nl/radio2.mp3
+MPB RADIO 2 90S & 00S | https://sc.mpbnl.nl/radio2-90s00s.mp3
+NEAR FM | http://stream11.shoutcastsolutions.com:8114/stream
+NEWSTALK | https://stream.audioxi.com/NT
+NEWSTALK IRELAND | https://edge.audioxi.com/NT
+NEWSTALK IRELAND AAC | https://live-bauerie.sharp-stream.com/NTAAC
+NORTHERN SOUND | http://19983.live.streamtheworld.com/NORTHERN_SOUND_SC
+OCEAN FM | https://securestreams.autopo.st:1209/sligo
+ONIC 80S | https://live.onic.ie/stream-80s?_=184336
+ONIC ALTERNATIVE | https://live.onic.ie/stream-alternative?_=623178
+ONIC CLASSICAL | https://live.onic.ie/stream-classical?_=954716
+ONIC COUNTRY | https://live.onic.ie/stream-country?_=267164
+ONIC GOLD | https://live.onic.ie/stream-gold?_=718030
+ONIC HITS | https://live.onic.ie/stream-hits?_=408214
+ONIC KIDS | https://live.onic.ie/stream-kids?_=661229
+ONIC MOVIES | https://live.onic.ie/stream-movies?_=55552
+ONIC PRIDE VIBES | https://live.onic.ie/stream-pride-vibes?_=895437
+ONIC RNB | https://live.onic.ie/stream-rnb?_=890764
+ONIC ROCK | https://live.onic.ie/stream-rock?_=630901
+OPEN-STAGE PROJECT ON MIXLIVE.IE | https://listen.openstream.co/6525/audio
+OVER THE WEST ONLINE RADIO | https://fast.citrus3.com:8302/stream
+PHANTOM RADIO IRELAND | https://streaming05.liveboxstream.uk/proxy/prienter?mp=/stream&_=1739569292206
+PHEVER DUBLIN | http://uk1.internet-radio.com:8200/live
+PHEVER RADIO | https://uk1.internet-radio.com/proxy/phever?mp=/live
+PLANET RADIO ACC | https://media.planetradio.ie/radio/8000/ACC
+PLANETRADIOIE | https://media.planetradio.ie/radio/8000/OnAir
+PLAYFM DUBLIN | https://stream.playfmdublin.com/radio192.mp3
+POWER FM | http://war.powerfm.org:8000/powerfm.mp3
+PROGRESSIVE & TECH-HOUSE ON MIXLIVE.IE | https://listen.openstream.co/6520/audio
+PSYBIENT SUNSET ON MIXLIVE.NET | https://free.rcast.net/64142
+Q102 | https://wg.cdn.tibus.net/q102MP3128
+RABBITHOLE RADIO | http://stream.zeno.fm/c88dha3fmzzuv
+RADIO CENZURA | http://live.radiocenzura.pl:8000/radio.mp3
+RADIO CORCA BAISCINN | http://178.33.135.245:3074/stream?1586883419361
+RADIO KERRY | https://27743.live.streamtheworld.com/RADIO_KERRY_SC
+RADIO LEINSTER | http://xt.stream.ie/leinster
+RADIO MARIA | https://dreamsiteradiocp2.com/proxy/rmirlanda2?mp=/stream
+RADIO MARIA IRELAND | http://dreamsiteradiocp2.com:8014/live
+RADIO NORTH 846 AM REDCASTLE, IRELAND | https://usa6.fastcast4u.com/proxy/ljohns03?mp=/stream
+RADIO NOVA 100 | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3
+RADIO PSYCHOBILLY | http://radio-psychobilly.stream.laut.fm/radio-psychobilly
+RADIO SIAMSA | https://cast02.siamsa.ie/radio/8000/radio.mp3
+RADIO ZODIAC IRELAND | http://www.radioking.com/play/radio-zodiac-ireland
+RADIOCRACKLE | https://radio.fi-x.ie/stream.mp3
+RAIDIÓ NA LIFE | http://beryl.streamguys.com:5010/live
+RAIDIÓ RÍ-RÁ | http://icy-zurich.mpbnl.nl/rrr
+RANA SUNDI | https://base44.app/api/apps/6a1fdf6444e437e5f3a701be/files/mp/public/6a1fdf6444e437e5f3a701be/1189115bf_AmordeAltavoz1.mp3
+REDROCK | https://stream.zeno.fm/6wkae5vugtzuv
+RETRONOW | http://retronow.radioca.st/stream
+REWIND | https://christmasfm.cdnstream1.com/2551_128.mp3
+RTE 2 FM | https://icecast.rte.ie/2fm
+RTÉ GOLD | http://icecast.rte.ie/gold
+RTÉ LYRIC FM | http://icecast.rte.ie/lyric
+RTÉ RADIO 1 | http://icecast.rte.ie/radio1
+RTÉ RAIDIO NA GAELTACHTA | https://25553.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTA.mp3?tdsdk=rte
+SCARIFF BAY COMMUNITY RADIO | https://s4.radio.co/s87ac5cf5a/listen
+SHANNON SIDE FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM.mp3
+SHUFFLE RADIO | https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
+SMOOTH GOLD RADIO IRELAND | https://az10.yesstreaming.net:8000/radio.mp3
+SOLID GOLD RADIO IRELAND | https://az11.yesstreaming.net:8020/radio.mp3
+SOUTH EAST RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIO.mp3
+SPIN1038 | https://live-bauerie.sharp-stream.com/SP
+SPIN 103.8 | https://live-bauerie.sharp-stream.com/SP?aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.premium=false&aw_0_1st.bauerie_covatic=9999
+SPIN SOUTH WEST | https://edge.audioxi.com/SW
+SPIN SOUTH WEST | https://live-bauerie.sharp-stream.com/SW
+ST. ITAS HOSPITAL RADIO | http://uk2.streamingpulse.com:8042/stream
+STUDIO 15 - STRADBALLY | https://stream.zeno.fm/ny52cgqpdg8uv
+SUGUD RADIO – THE FREQUENCY OF LIFE | https://a4.asurahosting.com:8650/radio.mp3
+SUNSHINE 106.8 | https://live-bauerie.sharp-stream.com/SUN?_=808250
+SUNSHINE SOUL | https://live-bauerie.sharp-stream.com/SSOULAAC
+THE 90S NETWORK | http://uk1.streamingpulse.com:7020/stream
+THE BEST MIX WNSR | https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558
+THE ZONE - DUBLIN | https://uk1.internet-radio.com/proxy/thezone/stream
+TIMEWARP IRELAND | https://broadcast.shoutstream.co.uk:8052/stream
+TIPP FM | https://playerservices.streamtheworld.com/api/livestream-redirect/TIPP_FM.mp3
+TIPPERARY HOSPITAL RADIO CLONMEL | https://de2.streamingpulse.com/ssl/THRCL
+TIPPERARY MID WEST COMMUNITY RADIO | https://rsstreaming.com/proxy/tippmwr/stream?type=.mp3
+TODAY EVANGELHO LINE ONLINE | https://stream2.svrdedicado.org/8474/stream
+TODAY FM | https://stream.audioxi.com/TD
+TODAY FM 80S | https://live-bauerie.sharp-stream.com/T80
+TODAY FM 90S | https://live-bauerie.sharp-stream.com/T90
+TOTAL COUNTRY INCHICORE | https://totalcountry.radioca.st/stream
+TRANCEPULSE | https://stream.trance.ie/aac256
+TRANCEPULSE DUBLIN | https://stream.trance.ie:8443/stream
+UCBI WORSHIP | https://stream.btsstream.com/stream/iworship
+UNIVERSITY COLLEGE CORK | https://stream.btsstream.com:8060/ucc.mp3
+WEST CORK FM | http://lyra.shoutca.st:8147/live
+WIRED 99.9 | https://s2.radio.co/sf0986595a/listen
+WLR FM | https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FM.mp3
+WMR RADIO ONLINE | https://c2.radioboss.fm:18291/stream
+XT ALTERNATIVE | https://xt.stream.ie:8443/xt
+XT INDEPENDENT ALTERNATE | http://xt.stream.ie/xt
+ZENITH CLASSIC ROCK | http://91.189.64.188:3644/zenith64

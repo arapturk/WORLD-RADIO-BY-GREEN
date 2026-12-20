@@ -1,21 +1,20 @@
-Ankara Havalari | http://37.247.98.8/stream/30/;
-Aşk FM | http://yayin.asymedya.com:8020/;
+ANKARA HAVALARİ | http://37.247.98.8/stream/30/;
+AŞK FM | http://yayin.asymedya.com:8020/;
 GİMSA RADYO | http://yayin1.canliyayin.org:9482/stream
-Harbi Damar FM | https://stream.zeno.fm/0mhfv2bgkf9uv
-Heart FM Turkiye | https://live.heartfm.com.tr/listen/heart_fm/128.aac
-Mihr Radio Ankara | https://radio.mihr.com/radio/8020/radyoankara
-ODTÜ | https://stream.radyoodtu.com.tr/canli
-RadioTEDU | https://stream.radiotedu.com/radio
-RadioTEDU Classic | https://stream.radiotedu.com/classic
-RadioTEDU Energize | https://stream.radiotedu.com/energize
-RadioTEDU Jazz | https://stream.radiotedu.com/cazz
-RadioTEDU Lo-Fi | https://stream.radiotedu.com/lofi
-RadioTEDU Rock | https://stream.radiotedu.com/rock
-Radyo Bilkent | https://stream.netradyom.com/listen/radyobilkent/radio.mp3
-Radyo ilef | https://radyoilef.ankara.edu.tr/live
-Radyo Mavi Denizim | https://live.radyositesihazir.com/8076/stream
-Radyo ODTU | http://stream.radyoodtu.com.tr/;
-Radyo ODTU - Rock | http://stream.radyoodtu.com.tr/rock
-Radyo Odtu Easy | https://stream3.radyoodtu.com.tr:8000/easy
-Radyovizyon FM 93.0 | https://stream.netradyom.com/radio/9300/radio.mp3
-Vizyon Pulse | https://stream.netradyom.com/radio/7050/radio.mp3
+HARBİ DAMAR FM | https://stream.zeno.fm/0mhfv2bgkf9uv
+HEART FM TURKİYE | https://live.heartfm.com.tr/listen/heart_fm/128.aac
+MİHR RADIO ANKARA | https://radio.mihr.com/radio/8020/radyoankara
+RADİOTEDU | https://stream.radiotedu.com/radio
+RADİOTEDU CLASSIC | https://stream.radiotedu.com/classic
+RADİOTEDU ENERGİZE | https://stream.radiotedu.com/energize
+RADİOTEDU JAZZ | https://stream.radiotedu.com/cazz
+RADİOTEDU LO-Fİ | https://stream.radiotedu.com/lofi
+RADİOTEDU ROCK | https://stream.radiotedu.com/rock
+RADYO BİLKENT | https://stream.netradyom.com/listen/radyobilkent/radio.mp3
+RADYO İLEF | https://radyoilef.ankara.edu.tr/live
+RADYO MAVİ DENİZİM | https://live.radyositesihazir.com/8076/stream
+RADYO ODTU | http://stream.radyoodtu.com.tr/;
+RADYO ODTU - ROCK | http://stream.radyoodtu.com.tr/rock
+RADYO ODTU EASY | https://stream3.radyoodtu.com.tr:8000/easy
+RADYOVİZYON FM 93.0 | https://stream.netradyom.com/radio/9300/radio.mp3
+VİZYON PULSE | https://stream.netradyom.com/radio/7050/radio.mp3

@@ -1,3 +1,2 @@
-Kastamonu Radyo 37 | http://yayin1.yayindakiler.com:3192/;?type=mp3
-Kastamonu Radyo 37 | http://yayin1.yayindakiler.com:3192/;?type=mp3?
-Radyo 37 | https://radyo.yayindakiler.com:3192/stream
+KASTAMONU RADYO 37 | http://yayin1.yayindakiler.com:3192/;?type=mp3
+RADYO 37 | https://radyo.yayindakiler.com:3192/stream

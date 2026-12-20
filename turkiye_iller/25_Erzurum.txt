@@ -1,3 +1,3 @@
-Dadaş Fm Erzurum | https://sslyayin.netyayin.net:8084/stream/;stream.mp3
-imaj fm | https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3
-Radyo Ritim | https://sslyayin.netyayin.net/erzurumritm
+DADAŞ FM ERZURUM | https://sslyayin.netyayin.net:8084/stream/;stream.mp3
+İMAJ FM | https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3
+RADYO RİTİM | https://sslyayin.netyayin.net/erzurumritm

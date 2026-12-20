@@ -1,0 +1,15 @@
+92.1 CAPITAL FM | http://cfm.albaservers.com:8010/
+GLAM RADIO | https://stream.glamradio.fm:8443/glamradio
+KLAN KOSOVA FM | http://s4.radio.co/sd1d1904dc/listen
+RADIO CRITERIA | https://www.radiocriteria.com/stream
+RADIO DUKAGJINI | http://s6.voscast.com:8824/;stream.mp3
+RADIO HELIX 104.4 FM | https://radyo1.radyo-dinle.tc:8276/stream
+RADIO K4 SHQIP | http://fm.radiokfor.com:8080/;
+RADIO KOSOVA 1 | http://82.114.72.2:8088/
+RADIO KOSOVA 2 | http://82.114.72.2:8098/
+RADIO KOSOVA E LIRE | http://quasar.shoutca.st:8018/
+RADIO PLUS | https://cast2.my-control-panel.com/proxy/radiopl1/stream
+RADIO ZËRI I SHTIMES | http://radio.1dhe1.com:8090/stream
+RADYO HISAR | https://a8.asurahosting.com:6920/radio.mp3
+RTK RADIO KOSOVA 1 | http://82.114.72.2:8088/;.mp3
+RTK RADIO KOSOVA 2 | http://82.114.72.2:8098/;stream.mp3

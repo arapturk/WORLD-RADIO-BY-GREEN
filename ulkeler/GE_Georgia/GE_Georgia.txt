@@ -1,0 +1,21 @@
+HERETI FM | http://iis.ge:8000/hereti.mp3
+JUKEBOX 94.3 | https://stream.radiojukebox.ge/stream.ogg
+KSPX SPARKX RADIO NETWORK | https://stream.zeno.fm/ydlthtqj9fkvv
+LF RADIO | https://rtn.cdnstream1.com/2582_96.aac
+MUTANT RADIO | https://listen.radioking.com/radio/282820/stream/328621
+RADIO AMRA | https://streamer.radio.co/s34b5469e0/listen
+RADIO PUNJAB | https://stream.zeno.fm/c30rk1318s5tv
+SOOTHING JAZZ | http://213.238.180.199:8020/soothingjazz
+SOUTH 93.5 | https://ais-sa1.streamon.fm/7081_24k.aac
+VIKENTIS RADIO | https://servidor33-3.brlogic.com:7210/live
+WRUU 107.5 FM | https://listen.wruu.org/stream
+WUGA | https://wuga-ice.streamguys1.com/live-mp3
+АРАДИО SPUTNIK АҦСНЫ | https://icecast-rian.cdnvideo.ru/voicesuh
+ᲗᲑᲘᲚᲘᲡᲘ FM (TBILISI FM) | http://iis.ge:8000/radiotbilisi.mp3
+ᲠᲐᲓᲘᲝ ᲐᲭᲐᲠᲐ (RADIO ADJARA) | https://edge.mixlr.com/channel/bzorq
+ᲠᲐᲓᲘᲝ ᲘᲛᲔᲓᲘ (RADIO IMEDI) | https://tv.cdn.xsg.ge/radioimedi/stream01/shoutcast
+ᲠᲐᲓᲘᲝ ᲞᲐᲚᲘᲢᲠᲐ (RADIO PALITRA) | https://radiostream.palitra.ge/stream.mp3
+ᲠᲐᲓᲘᲝ ᲞᲝᲖᲘᲢᲘᲕᲘ (RADIO POSITIVE) | https://stream.radiojar.com/sr4vzamzfnruv
+ᲠᲐᲓᲘᲝ ᲡᲘᲕᲠᲪᲔ (RADIO SIVRCE) | https://proxy.streamer.mediabox.ge/ice/8000/sivrce
+ᲠᲐᲓᲘᲝ ᲥᲐᲠᲗᲣᲚᲘ | http://213.238.180.199:8010/kartuliradio
+ᲣᲪᲜᲝᲑᲘ FM (UCNOBI FM) | http://149.3.104.166:8000/stream.ogg

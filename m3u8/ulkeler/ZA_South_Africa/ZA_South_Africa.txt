@@ -1,0 +1,18 @@
+90.6 FM | https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8
+AGANANG FM | https://streaming.fabrik.fm/aganangfm/echocast/audio/low/index.m3u8?session_id=1pbxzwxy1RWaVFv&device_id=Q7fauplH
+BALLITO 88 FM - RADIO LIFE & STYLE | https://edge.iono.fm/xhls/165_high.m3u8
+CAPE TOWN CLASSIC | https://edge.iono.fm/xhls/fmr_live_high.m3u8
+FINE MUSIC RADIO | http://edge.iono.fm/xhls/fmr_live_medium.m3u8
+GAGASI FM | https://streaming.fabrik.fm/gagasi/echocast/audio/low/index.m3u8
+HEART FM | https://streaming.fabrik.fm/heartfm/echocast/audio/low/index.m3u8
+INANDA FM | https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8?session_id=F7QhCzr5lwhLx6D&device_id=gCWDK0co
+INANDA FM 884 | https://streaming.fabrik.fm/inandafm/echocast/audio/low/index.m3u8
+IZWI LOMZANSI | https://streaming.fabrik.fm/izwi/echocast/audio/index.m3u8
+KUDU FM | https://kudu.fm/hls/radio.m3u8
+PLAAS RADIO - RAD'S VIBES | https://radio.eclipse-streaming.co.za/hls/plaas_radio/live.m3u8
+UMGUNGUNDLOVU FM 107.6 | https://streaming.fabrik.fm/umgungundlovufm/echocast/audio/low/index.m3u8
+VOC | https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8?session_id=8wKfTQs6bLWBkbu&device_id=EPTf1JHg
+VOETSEK FM | https://submitjoy.co.za/radio/studio-stream/voetsek-fm/index.m3u8
+VOICE OF THE CAPE | https://streaming.fabrik.fm/voc/echocast/audio/low/index.m3u8
+YFM | http://streaming.fabrik.fm/yfm/echocast/audio/index.m3u8
+ZONE RADIO | https://edge.iono.fm/xhls/279_medium.m3u8?ref=https%3A%2F%2Fradio-browser.info&adToken=&pofToken=

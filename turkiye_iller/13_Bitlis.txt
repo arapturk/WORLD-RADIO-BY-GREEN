@@ -1,6 +1,4 @@
-Bitlis FM 98.8 | https://ssl22.radyotelekom.com:8172/;
-Radyo 13 | http://yayin1.yayindakiler.com:3050/;?type=mp3
-Radyo 13 | http://yayin1.yayindakiler.com:3050/;?type=mp3?
-Radyo 13 | https://radyo.yayindakiler.com:3050/stream?/;stream.mp3
-Radyo 13 FM 96 | https://radyo.yayindakiler.com:3050/stream
-Radyo Bi̇tli̇s Eren | https://sslyayin.netyayin.net/1313/stream
+BİTLİS FM 98.8 | https://ssl22.radyotelekom.com:8172/;
+RADYO 13 | https://radyo.yayindakiler.com:3050/stream?/;stream.mp3
+RADYO 13 FM 96 | https://radyo.yayindakiler.com:3050/stream
+RADYO Bİ̇TLİ̇S EREN | https://sslyayin.netyayin.net/1313/stream

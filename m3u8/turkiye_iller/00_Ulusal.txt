@@ -1,61 +1,53 @@
-A Haber | https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
-Akra FM | https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
-Akra FM | https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
-Best of Number 1 | https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
-Diyanet Radyo | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
-Fenomen 256 | https://live.radyofenomen.com/fenomen/256/chunks.m3u8
-Fenomen 2010'lar 256 | https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8
+A HABER | https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
+AKRA FM | https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
+BEST OF NUMBER 1 | https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
+DİYANET RADYO | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8
+FENOMEN 256 | https://live.radyofenomen.com/fenomen/256/chunks.m3u8
+FENOMEN 2010'LAR 256 | https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8
 FENOMEN AKUSTIK | https://live.radyofenomen.com/fenomenakustik/abr/fenomenakustik/128/chunks.m3u8
-Fenomen Clubbin 256 | https://live.radyofenomen.com/fenomenclubbin/256/chunks.m3u8
-FENOMEN DANS | https://live.radyofenomen.com/fenomendans/abr/fenomendans/128/chunks.m3u8
-Fenomen Dans 256 | https://live.radyofenomen.com/fenomendans/256/chunks.m3u8
+FENOMEN CLUBBIN 256 | https://live.radyofenomen.com/fenomenclubbin/256/chunks.m3u8
+FENOMEN DANS 256 | https://live.radyofenomen.com/fenomendans/256/chunks.m3u8
 FENOMEN KARISIK | https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
-Fenomen Karışık 256 | https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8
+FENOMEN KARIŞIK 256 | https://live.radyofenomen.com/fenomenkarisik/256/chunks.m3u8
 FENOMEN POP | https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
-Fenomen Pop 256 | https://live.radyofenomen.com/fenomenpop/256/chunks.m3u8
+FENOMEN POP 256 | https://live.radyofenomen.com/fenomenpop/256/chunks.m3u8
 FENOMEN TÜRK | https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
-Fenomen Türk 256 | https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8
-FULL FM | https://listen.powerapp.com.tr/powerdance/abr/playlist.m3u8
-Habertürk Radyo | https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=67dy0kx38l3a&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
-istanbulfm | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
+FENOMEN TÜRK 256 | https://live.radyofenomen.com/fenomenturk/256/chunks.m3u8
+İSTANBULFM | https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 KRAL POP ALTERNATİF 2 | https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
-Number1 Türk FM | https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
-Number One Türk Doksanlar | https://ssldyg2.radyotvonline.com/live/turkce90lar.stream/playlist.m3u8
-Power Deep | https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
-Power Gold TR | https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
-power love | https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
-Power love | https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8
-power plus | https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
-Power R&B Hip-Hop | https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
-POWER TÜRK FM | https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
+NUMBER1 TÜRK FM | https://number1.radyotvonline.net/hls/play/number1_turk_fm.m3u8
+NUMBER ONE TÜRK DOKSANLAR | https://ssldyg2.radyotvonline.com/live/turkce90lar.stream/playlist.m3u8
+POWER DEEP | https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
+POWER GOLD TR | https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
+POWER LOVE | https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
+POWER PLUS | https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
+POWER R&B HİP-HOP | https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
 POWER XL TURKEY | https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
-powerturk | https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
-Powerturk R&B Hip Hop | https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
-PowerTürk Akustik | https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
+POWERTURK | https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
+POWERTURK R&B HIP HOP | https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
+POWERTÜRK AKUSTİK | https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
 POWERTÜRK TAPTAZE | https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
-Radyo 7 Ankara | https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8
-Radyo 7 Arabesk | https://moondigitaledge2.radyotvonline.net/radyo7arabesk/playlist.m3u8
-Radyo 7 Ferdi Müslüm Orhan | https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8
-Radyo 7 Kur-an Arapça - Türkçe Meal | https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8
-Radyo 7 Kur-an Meal | https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8
-Radyo 7 Nostalji | https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8
-Radyo 7 Pop | https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8
-Radyo 7 Slow | https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8
-Radyo 7 Tasavvuf | https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8
+RADYO 7 ANKARA | https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8
+RADYO 7 ARABESK | https://moondigitaledge2.radyotvonline.net/radyo7arabesk/playlist.m3u8
+RADYO 7 FERDİ MÜSLÜM ORHAN | https://moondigitaledge2.radyotvonline.net/radyo7fmo/playlist.m3u8
+RADYO 7 KUR-AN ARAPÇA - TÜRKÇE MEAL | https://ssl4.radyotvonline.com/radyohome/kuranmeal.stream_aac/playlist.m3u8
+RADYO 7 KUR-AN MEAL | https://ssl4.radyotvonline.com/radyohome/kuranarapca.stream_aac/playlist.m3u8
+RADYO 7 NOSTALJİ | https://moondigitaledge2.radyotvonline.net/radyo7nostalji/playlist.m3u8
+RADYO 7 POP | https://moondigitaledge2.radyotvonline.net/radyo7pophit/playlist.m3u8
+RADYO 7 SLOW | https://moondigitaledge2.radyotvonline.net/radyo7slow/playlist.m3u8
+RADYO 7 TASAVVUF | https://moondigitaledge2.radyotvonline.net/radyo7tasavvuf/playlist.m3u8
 RADYO FENOMEN 2010 LAR | https://live.radyofenomen.com/fenomen2010/abr/playlist.m3u8
-Radyo Fenomen Dans | https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8
-Radyo Turkuvaz | https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
-TRT Diyanet Çocuk | https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
-TRT Memleketim FM | https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8
-TRT Nağme | https://rd-trtnagme.medya.trt.com.tr/master.m3u8
+RADYO FENOMEN DANS | https://live.radyofenomen.com/fenomendans/abr/playlist.m3u8
+RADYO TURKUVAZ | https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
+TRT DİYANET ÇOCUK | https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+TRT MEMLEKETİM FM | https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8
 TRT NAĞME | https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
-TRT Radyo 3 | http://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8
-TRT Radyo Arabi / عربي | https://radio-trtarabi.medya.trt.com.tr/master.m3u8
-TRT Radyo Haber | https://radio-trtradyohaber.live.trt.com.tr/master.m3u8
-TRT Radyo Kurdî | https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
-Trt Spor | https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8
+TRT RADYO 3 | http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
+TRT RADYO ARABİ / عربي | https://radio-trtarabi.medya.trt.com.tr/master.m3u8
+TRT RADYO KURDÎ | https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
+TRT SPOR | https://rd-trtradyo1.medya.trt.com.tr/master_128.m3u8
 TRT TSR | https://radio-trttsr.medya.trt.com.tr/master.m3u8
-TRT Türkü | https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
-TRT VOT East | https://radio-trtvoteast.medya.trt.com.tr/master.m3u8
-TRT VOT West | https://radio-trtvotwest.medya.trt.com.tr/master.m3u8
-TRT VOT World | https://radio-trtvotworld.medya.trt.com.tr/master.m3u8
+TRT TÜRKÜ | https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+TRT VOT EAST | https://radio-trtvoteast.medya.trt.com.tr/master.m3u8
+TRT VOT WEST | https://radio-trtvotwest.medya.trt.com.tr/master.m3u8
+TRT VOT WORLD | https://radio-trtvotworld.medya.trt.com.tr/master.m3u8

@@ -1,0 +1,33 @@
+80S BYLGJAN | https://icecast.visir.is/orb80s.aac
+80´S FLASH BACK | http://ice-11.spilarinn.is/80flashback
+105.5 THE HIITZ | https://stream.zeno.fm/a9ydz10hsxltv
+ANTENNA WEB AKUREYRI | https://islanda.radioantennaweb.com/Akureyri
+APPARATID | http://icecast.365net.is:8000/orbApparatid.aac
+BYLGJAN 98.9 REYKJAVIK | http://icecast.365net.is:8000/orbbylgjan.aac
+COUNTRY BYLGJAN | http://icecast.365net.is:8000/orbFmExtra.aac
+FLASHBACK 60S | https://ice-11.spilarinn.is/60flashback
+FLASHBACK 70'S | https://ice-11.spilarinn.is/70flashback
+FLASHBACK 80'S | https://ice-11.spilarinn.is/80flashback
+FLASHBACK 90'S | https://ice-11.spilarinn.is/90flashback
+FLASHBACK 91.9 FM | https://ice-11.spilarinn.is/flashback
+FM XTRA | https://ice-11.spilarinn.is/zfmextra
+FRED FILM RADIO-26 ÍSLENSKA | https://s10.webradio-hosting.com/proxy/fredradiois/stream
+GULL BYLGJAN 90.9 REYKJAVIK | http://icecast.365net.is:8000/orbGullBylgjan.aac
+K 100 | https://ice-11.spilarinn.is/kaninnmobile
+KISSFM 104.5 | https://ice-11.spilarinn.is/kissfm
+LÉTT BYLGJAN | https://icecast.visir.is/orbLettBylgjan.aac
+RADIO AKI ASGEIRSSON : TONLIST / MUSIC BY AKI ASGEIRSSON | https://kast.aki.is/radio
+RADIO BODUN 105.5 REYKJAVIK | http://radio.bodun.is:8000/stream
+RESTRO 89,5 | http://ice-11.spilarinn.is/retromobile
+RETRO | https://ice-11.spilarinn.is/retromobile
+RÁS2 | http://netradio.ruv.is/ras2.aac
+RÁS 1 | http://netradio.ruv.is/ras1.aac
+RÚV RONDÓ | http://netradio.ruv.is/rondo.mp3
+RÚV RÁS 1 | http://netradio.ruv.is/ras1.mp3
+RÚV RÁS 2 | http://netradio.ruv.is/ras2.mp3
+SEYÐISFJÖRÐUR COMMUNITY RADIO | https://seyisfjorur-community-radio.radiocult.fm/stream
+TROLLI FM 103.7 SIGLUFJORDU | http://live.trolli.is:8200/;
+VISIR "FM957" 95.7 REYKJAVIK | http://icecast.365net.is:8000/orbFm957.aac
+X977 | http://icecast.365net.is:8000/orbXid.aac
+ÚTVARP BOÐUN | https://bodun.is:8443/stream?type=.mp3
+ÚTVARP SAGA | https://stream.utvarpsaga.is/Hljodver

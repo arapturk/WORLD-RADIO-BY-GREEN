@@ -1,0 +1,51 @@
+103 (FM 103.1) | https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC.aac
+1047HIT | https://live.turadio.stream:7004/stream;
+AMOR FM 93.9 | https://player.hostingtico.com/proxy/8094
+AVANCE RADIO | https://radios.solumedia.com:6512/;
+AZUL 99.9 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac
+CLASSICS POP & ROCK | http://c9.radioboss.fm:8035/stream
+CLUB DANCE MUSIC | https://stream.zeno.fm/5x4sda9kxtzuv
+COLUMBIA ESTÉREO 92.7 FM | https://s5.radio.co/sca838cc60/listen
+CONEXIONES DEL AYER | https://stream.conexionpositivaradio.com/listen/conexiones_del_ayer/radio.mp3
+CONEXIÓN POSITIVA RADIO | https://stream.conexionpositivaradio.com/listen/conexion_positiva/radio.mp3
+CRC 89.1 RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC.aac
+DABAR RADIO | https://a1.asurahosting.com:8720/radio.mp3/;
+ELITE RADIO 88.5 FM | https://stream20.usastreams.com/8008/stream
+ESTEREO VISIÓN 98.3 FM | https://live.turadio.stream:7009/
+FARO DEL CARIBE 97.1 FM Y 1080 AM | https://sp.unoredcdn.net/8032/stream
+FRECUENCIA CCI | https://streaming.radio.co/s6729aeaac/listen
+INFLUENCIA POSITIVA RADIO | https://panel.gruponovaradial.com/listen/influencia_positiva_radio/radio.mp3
+IQ RADIO | http://rtvhd.net:9942/;stream/1
+JAZZ 95.5 FM | https://streaming.radio.co/s36bd2a451/listen
+MATCH COSTA RICA | https://stream01.cyberfuel.com:9000/stream/1/
+MCC RADIO | https://stream.zeno.fm/ufd5gasyvn0tv
+MIXIA FM LATINOAMÉRICA (MP3) | https://www.mixiafm.com/_api/radio/mp3?ed=cr
+MUNDO ROCK RADIO | https://as100.globalhost1.com/8046/stream
+NUEVE CUATRO SIETE - 94.7 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC.aac?_=819140
+ONDA DIGITAL FM SANCARLOS | https://radio.serviciosderadio.com/listen/onda_digital_fm_costa_rica/radio.aac
+OSA RADIO ONLINE | https://radioscr.digitaltvcr.xyz/listen/osaonline/osaradio
+PLANET 107.5 | https://stream20.usastreams.com/8094/stream
+RADIO 1075 | http://65.60.45.74:8400/;stream/1;
+RADIO CASINO | https://host.rowrigo.com/listen/radiocasino/radiocasino
+RADIO COLUMBIA 98.7 FM | https://s2.radio.co/s83b86382e/listen
+RADIO CRISTIANA COSTA RICA | https://stream.zeno.fm/mxvhs9rxcfhvv
+RADIO DIRIÁ | https://stream.zeno.fm/xk0xpwtc4ttvv.mp3
+RADIO DOS (2) COSTA RICA | https://s5.radio.co/sd515b7b34/listen
+RADIO FIDES 93.1 | https://stream20.usastreams.com/8004/;
+RADIO FRECUENCIA TIERRA | http://68.235.35.243:9008/stream
+RADIO GUACHI | https://stream.zeno.fm/jaovug37fhztv
+RADIO HIT | https://live.turadio.stream:7004/stream?type=http&nocache=596
+RADIO MARÍA COSTA RICA - 100.7 FM | http://dreamsiteradiocp2.com:8044/stream
+RADIO MIL RECUERDOS STEREO | https://sechin.grupocentroserver.com/radio/8060/radio.mp3
+RADIO MUSICAL 97.5 | https://live.turadio.stream:7005/stream?type=http&nocache=596
+RADIO NOSARA | https://sonicpanel.zonaradio.net/8038/stream
+RADIO OMEGA 105.1 FM | https://centova.hostingtico.com:7008/;
+RADIO PULSO DE FE 24/7 | https://pulsodefe.org/api/radio/stream
+RADIO SINFONOLA | https://live.turadio.stream:7006/
+SEÑAL RADIO ELITE | https://stream20.usastreams.com/8008/;
+SUPER RADIO 102.3 | http://superradio.rtvhd.net:8010/stream/1/
+TIQUICIA ROCK | https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
+TV RADIO GRACIA Y VERDAD | https://radio.grscr.com/listen/radio_gracia_y_verdad/radio.mp3
+URBANO 106 105.9 | https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/stream/1/
+URBANO 106 - 105.9 FM - SAN JOSÉ, COSTA RICA | https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
+VISITICAS | https://radio.triptica.com/listen/visiticas/visiticas.aac

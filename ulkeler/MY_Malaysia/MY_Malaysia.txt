@@ -1,0 +1,84 @@
+988 FM | https://28103.live.streamtheworld.com/988_FMAAC.aac
+AFO RADIO CHINESE | https://stream.rcs.revma.com/7x3gv2y4bshvv
+AFO RADIO ENGLISH | https://stream.rcs.revma.com/8150ezy4bshvv
+AI FM | https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC_SC
+ALAM MAYAFM | http://192.99.8.192:3142/;
+ALAM SENI FM | http://s1.cmesolution.my:6178/stream.mp3
+ALL FM [91.9] | https://stream.zeno.fm/srrbpsu3tbdvv
+AMBOI FM | http://amboifm.iradio.work:8000/stream
+ANASTATION | https://stream.zeno.fm/tf79rp6qg48uv
+ASYIK FM | http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3
+BAPAKKU FM | https://servidor30-2.brlogic.com:7048/live
+BFM 89.9 | https://22253.live.streamtheworld.com/BFM_SC
+BIGCOWFM大牛网络电台 / 马来西亚中文网络电台 | https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3
+CATS FM | https://stream.rcs.revma.com/51qe53rv0y3vv.m4a
+CERIAFM | http://ceriafm.iradio.work:8080/stream.nsv
+CERITERA FM | http://live.ceriterafm.my:8000/
+CITYPLUS FM | https://stream.rcs.revma.com/9ykdmcawe1bwv
+CYBER STATION | http://167.114.131.90/proxy/cyberstation?mp=/stream
+DELIMA FM | http://167.114.131.90:5610/;
+DJ DUGEM | https://stream.zeno.fm/ooaqxeogpfdvv
+DUNIA MUZIK FM | http://185.109.169.80:8009/stream
+EIGHT无限 FM | https://stream.rcs.revma.com/qp0xrd9mtd3vv
+ERA FM | https://stream.rcs.revma.com/gs7xxfmbv4uvv
+FAKHRULNOIR FM | https://stream.zeno.fm/z53ycf1iwhnvv
+FFM | http://167.114.131.90:5968/ffm
+FLY FM | https://stream.rcs.revma.com/q17aka9mtd3vv
+GEGAR MUSIK FM | http://167.114.131.90:5316/stream/1/
+GEGAR MUZIK FM | https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1
+GEMERSIK FM | http://gemersikfm.iradio.work:8000/;
+GEMPAK 3GFM | http://167.114.131.90:5232/?.mp3audio.mp3
+GOLD | https://ss1.audiorama.com.mx:6584/https://radiomalaysia.net/gold-fm.html
+GOXUAN | https://playerservices.streamtheworld.com/api/livestream-redirect/RAKITAAAC.aac
+HITZ / MALAYSIA'S #1 HIT MUSIC STATION - ALL THE HITZ, ALL THE TIME! | https://stream.rcs.revma.com/488kt4sbv4uvv
+IMPIAN FM | http://167.114.131.90:6156/stream/1/
+JAZZ LOUNGE | http://eu8.fastcast4u.com:5068/;
+KCFM RADIO | http://www.kcfm.org:8000/stream
+KELANTAN FM | https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac
+KENINGAU FM | http://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3
+KLASIK FM 101,1 MHZ | http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3
+LANGKAWI FM | http://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3
+LITE FM MALAYSIA | https://stream.rcs.revma.com/bn4ex8sbv4uvv
+LTFM RADIO | http://live.ltfmonline.com:8000/stream
+LTR FM RADIO MUSIC | https://stream.zeno.fm/p1ddt1trwchvv
+MACCFM.MY | https://listen.radioking.com/radio/560261/stream/619850
+MANIS FM | https://stream.rcs.revma.com/nzgauqq1v7zuv
+MIB RADIO | https://stream.zeno.fm/bm557kzmr18uv
+MIX2MAXFM | https://cast3.my-control-panel.com/proxy/mix2maxfm/live
+MUSIC VAULT FM | https://stream.zeno.fm/zqxbxkviipcvv
+MY KAMPUS RADIO | https://usa10.fastcast4u.com/voicespl
+NASHEED FM | http://stereo.nasyidfm.com:8000/
+NASIONAL FM 88,5 MHZ | http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3
+NASYID FM | http://stereo.nasyidfm.com:8000/stream.nsv
+PBN RADIO NURANI | https://stream.zeno.fm/2uyfsr25sm0uv
+PINE NET | http://167.114.131.90:5744/stream
+RAAGA | https://n06.rcs.revma.com/1ut6qwtbv4uvv
+RADIO ANNUR | https://listen.radioannurmainj.my/proxy/radioannur/stream
+RADIO IRAS FM | http://167.114.131.90:5300/stream
+RADIO KLASIK (KLASIK NASIONAL) | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIKAAC_SC
+RADIO KLATE KITO | http://s6.voscast.com:9748/
+RADIO KLATEKITA | http://s6.voscast.com:9748/stream.nsv
+RADIO KPKT | http://listen.kpkt.gov.my:8000/stream
+RADIO MAYA ONLINE | http://s1.cmesolution.my:5266/
+RADIO MPSEPANG | https://listen.radioking.com/radio/668203/stream/732199
+RADIO ROCFM | http://cloud.tujuh.my:8000/stream
+RADIO ROSAK | https://radiorosak.radioca.st/stream
+RED FM | https://22273.live.streamtheworld.com/RED_FMAAC.aac
+RENTAK PELANGI MUZIKFM | http://stream.tujuh.my/proxy/rpmfm/stream
+REPAIR SEGALA | https://stream.zeno.fm/0245ew03ekhvv
+SABAH FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac
+SABAH VFM 92.7 | https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac
+SANDAKAN FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC
+SKYCHATZFM | http://java.skychatz.org:8080/;stream/1
+SLOW ROCK 90' | https://stream.zeno.fm/hiut6cwfoneuv
+STAY.FM | https://stayfm.com:8443/archive
+SUARA RAKYAT FM | http://s9.voscast.com:7670/
+SURIA FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3
+TERENGGANU FM | https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC
+THR GEGAR | https://stream.rcs.revma.com/5k0z5ssbv4uvv
+TMM2 FM | https://stream.zeno.fm/mq0pxfsf0chvv
+TRAXX FM | https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC
+WADAH FM | https://19183.live.streamtheworld.com/WARNA942FMAAC.aac
+WAI FM BIDAYUH | http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
+WAI FM IBAN | http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3
+WHEELERZ NET RADIO | http://167.114.131.90:5448/stream/

@@ -1,0 +1,65 @@
+1LIVE DIGGI | https://wdr-radio.ard-mcdn.de/wdr/radio/1livediggi/hls/master.m3u8
+90S90S ROCK (HLS) | https://streams.90s90s.de/rock/mp3-192/streams.90s90s.de/play.m3u8
+ACOUSTIC - ATOMICRADIO | https://listen.atomic.radio/acoustic.m3u8
+ANTENNE BRANDENBURG FRANKFURT ODER (AAC) | https://antbrb-frankfurt.akamaized.net/hls/live/2017000-b/rbb_antbrb-frankfurt/192/seglist.m3u8
+ARD DOLBY ATMOS TEST | https://dolby-europe-public.s3.eu-west-1.amazonaws.com/munich/WDR/AoN/stream_AAC_EAC3JOC.m3u8
+BACKLINK BROADCAST | https://streaming.live365.com/a13541/playlist.m3u8
+BAYERN 1 OBERBAYERN (HLS 96) | https://br-radio.ard-mcdn.de/br/radio/b1obb/hls/96/seglist.m3u8
+BAYERN 1 OBERBAYERN (HLS 192) | https://br-radio.ard-mcdn.de/br/radio/b1obb/hls/192/seglist.m3u8
+BAYERN 2 (HLS 96) | https://br-radio.ard-mcdn.de/br/radio/b2/hls/96/seglist.m3u8
+BAYERN 2 (HLS 192) | https://br-radio.ard-mcdn.de/br/radio/b2/hls/192/seglist.m3u8
+BAYERN 3 (HLS 96) | https://br-radio.ard-mcdn.de/br/radio/b3/hls/96/seglist.m3u8
+BAYERN 3 (HLS 192) | https://br-radio.ard-mcdn.de/br/radio/b3/hls/192/seglist.m3u8
+BIBEL TV MUSIK | https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/bibeltv03/bibeltv03.stream_1/chunks.m3u8
+BR24 (HLS 96) | https://br-radio.ard-mcdn.de/br/radio/br24/hls/96/seglist.m3u8
+BR24 (HLS 192) | https://br-radio.ard-mcdn.de/br/radio/br24/hls/192/seglist.m3u8
+BR-KLASSIK (HLS 96) | https://br-radio.ard-mcdn.de/br/radio/brklassik/hls/96/seglist.m3u8
+BR-KLASSIK (HLS 192) | https://br-radio.ard-mcdn.de/br/radio/brklassik/hls/192/seglist.m3u8
+DEUTSCHE WELLE TV | https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+DIE SENDUNG MIT DER MAUS ZUM HÖREN | https://wdrhf.akamaized.net/hls/live/2028167/diemaus/master.m3u8
+DOPEPHONK - ATOMICRADIO | https://listen.atomic.radio/dopephonk.m3u8
+DW ESPAÑOL (LD) | https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream01/streamPlaylist.m3u8
+FIGHTCLUB - ATOMICRADIO | https://listen.atomic.radio/fightclub.m3u8
+FUNKLUST | https://w1.funklust.de:1937/webstream/funklust_aac.stream/chunklist_w1168470025.m3u8
+GAMING - ATOMICRADIO | https://listen.atomic.radio/gaming.m3u8
+H!GH GERMANY - ATOMICRADIO | https://listen.atomic.radio/highgermany.m3u8
+HITRADAR - ATOMICRADIO | https://listen.atomic.radio/hitradar.m3u8
+HITSHISTORY - ATOMICRADIO | https://listen.atomic.radio/hitshistory.m3u8
+HR1 192K AAC | https://hlshr1.akamaized.net/hls/live/2016533/hr1osthessen/192/seglist.m3u8
+HR3 RHEIN-MAIN | https://hlshr3.akamaized.net/hls/live/2016536/hr3rheinmain/master.m3u8
+KPOP - ATOMICRADIO | https://listen.atomic.radio/kpop.m3u8
+LIGHT CHANNEL TV | https://streamer1.streamhost.org/salive/lctvde/chunklist_w507503087.m3u8
+MDR AKTUELL | https://radio-hls.mdr.de/hls/live/2112901/mdr-284340-0-hls/index.m3u8
+MDR JUMP - IM OSTEN ZU HAUSE UND IMMER DEINE LIEBLINGSHITS! | https://mdr-radio-hls.akamaized.net/hls/live/2112904/mdr-284320-0-hls/index.m3u8
+MDR KLASSIK | https://radio-hls.mdr.de/hls/live/2112906/mdr-284350-0-hls/index.m3u8
+MDR KULTUR | https://radio-hls.mdr.de/hls/live/2112903/mdr-284310-0-hls/index.m3u8
+MDR KULTUR 192 AAC | https://mdr-radio-hls.akamaized.net/hls/live/2112903/mdr-284310-0-hls/192/seglist.m3u8
+MDR SACHSEN – DAS SACHSENRADIO | https://mdr-radio-hls.akamaized.net/hls/live/2112890/mdr-284280-3-hls/index.m3u8
+MDR SACHSEN-ANHALT DESSAU | https://radio-hls.mdr.de/hls/live/2112896/mdr-284290-1-hls/index.m3u8
+MDR SACHSEN-ANHALT HALLE | https://radio-hls.mdr.de/hls/live/2112894/mdr-284290-2-hls/index.m3u8
+MDR SACHSEN-ANHALT MAGDEBURG | https://radio-hls.mdr.de/hls/live/2112893/mdr-284290-0-hls/index.m3u8
+MDR SACHSEN-ANHALT STENDAL | https://radio-hls.mdr.de/hls/live/2112895/mdr-284290-3-hls/index.m3u8
+MDR SACHSEN-ANHALT – DAS RADIO WIE WIR | https://mdr-radio-hls.akamaized.net/hls/live/2112894/mdr-284290-2-hls/index.m3u8
+MDR SCHLAGERWELT | https://mdr-radio-hls.akamaized.net/hls/live/2112911/mdr-990701-0-hls/index.m3u8
+MDR SPUTNIK - EINFACH DIE BESTE MUSIK - DEINE LIEBLINGSMUSIK | https://mdr-radio-hls.akamaized.net/hls/live/2112905/mdr-284330-0-hls/index.m3u8
+MDR THÜRINGEN MITTEL- UND WESTTHÜRINGEN | https://radio-hls.mdr.de/hls/live/2112898/mdr-284300-0-hls/index.m3u8
+MDR THÜRINGEN NORDTHÜRINGEN | https://radio-hls.mdr.de/hls/live/2112900/mdr-284300-2-hls/index.m3u8
+MDR THÜRINGEN OSTTHÜRINGEN | https://radio-hls.mdr.de/hls/live/2112899/mdr-284300-1-hls/index.m3u8
+MDR THÜRINGEN SÜDTHÜRINGEN | https://radio-hls.mdr.de/hls/live/2112902/mdr-284300-3-hls/index.m3u8
+MDR THÜRINGEN – DAS RADIO | https://mdr-radio-hls.akamaized.net/hls/live/2112899/mdr-284300-1-hls/index.m3u8
+N-JOY HQ | https://ndr-radio.ard-mcdn.de/ndr/radio/njoy/hls/192/seglist.m3u8
+NDR 2 - NIEDERSACHSEN J | https://ndr-radio.ard-mcdn.de/ndr/radio/ndr2nds/hls/master.m3u8
+RADIOEINS-192KBIT/S-AAC | https://radioeins.akamaized.net/hls/live/2016930/rbb_radioeins/192/seglist.m3u8
+RADIOGAGA - AI RADIO | https://radiogaga.ai/hls/stream.m3u8
+RAVE - ATOMICRADIO | https://listen.atomic.radio/rave.m3u8
+RBB 88.8 HOHE QUALITÄT | https://rbb888.akamaized.net/hls/live/2017003/rbb_rbb888/master.m3u8
+REMIX - ATOMICRADIO | https://listen.atomic.radio/remix.m3u8
+SONNENKLAR TV | http://euvia.cdn.ses-ps.com/HLS-Live/stream1/streamPlaylist.m3u8
+SYNTHWAVE - ATOMICRADIO | https://listen.atomic.radio/synthwave.m3u8
+WDR4 AACHEN UND REGION | https://wdr-radio.ard-mcdn.de/wdr/radio/wdr4ac/hls/master.m3u8
+WDR4 SÜDWESTFALEN | https://wdr-radio.ard-mcdn.de/wdr/radio/wdr4swf/hls/master.m3u8
+WDR 3 (ADAPTIVE BITRATE) | https://wdrhf.akamaized.net/hls/live/2027994/wdr3/master.m3u8
+WDR 5 [AAC] | https://wdrhf.akamaized.net/hls/live/2027996-b/wdr5/192/seglist.m3u8
+WDR COSMO ADAPTIVE | https://wdrhf.akamaized.net/hls/live/2027997/cosmo/master.m3u8
+WELT TV LIVE | https://welt.personalstream.tv/v1/master.m3u8
+YOU-FM | https://hlsyoufm.akamaized.net/hls/live/2016538/youfm/master.m3u8

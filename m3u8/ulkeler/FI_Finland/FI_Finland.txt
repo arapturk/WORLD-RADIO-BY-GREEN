@@ -1,0 +1,21 @@
+AITO ISKELMÄ | https://aud-stream-aitoiskelma.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+CLASSIC HITS | https://aud-stream-classichits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+EASY HITS | https://aud-stream-easyhits.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+GROOVE FM | https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+HAPPY HOLIDAYS! (JOULURADIO) | https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8
+HITMIX | https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+JOULURADIO | https://aud-stream-jouluradio01.nm-elemental.nelonenmedia.fi/master.m3u8
+KANTRIRADIO | https://aud-stream-kantriradio.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+KAUNEIMMAT JOULULAULUT | https://aud-stream-jouluradio03.nm-elemental.nelonenmedia.fi/master.m3u8
+LOOP | https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+NAVAHANG TV | https://hls.navahang.live/hls/stream.m3u8
+POPJOULU (JOULURADIO) | https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8
+RADIO KALEVA | https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
+RADIO ROCK | https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8
+RADIO ROCK CLASSICS | https://ext-stream-pl01.nm-elemental.nelonenmedia.fi/HEC/index.m3u8
+RADIO ROCK LITE | https://ext-stream-pl02.nm-elemental.nelonenmedia.fi/HEI/index.m3u8
+RADIO ROCK METAL | https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f08900cb040536f41dd5f29b64e7b/ext-stream-pl03/5f01c140-d4e5-497b-a0ad-18b71ff4d83d/0.m3u8
+RADIO SUOMIPOP | https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+ROUHEA JOULU | https://aud-stream-jouluradio06.nm-elemental.nelonenmedia.fi/master.m3u8
+YLE KLASSINEN (HLS) | https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8
+YLE RADIO SUOMI KAJAANI | https://yleradiolive5.akamaized.net/hls/live/20000882/ylers-kajaani/256/variant.m3u8

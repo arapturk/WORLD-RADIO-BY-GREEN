@@ -1,0 +1,27 @@
+DR P1 (AAC) | https://drliveradio2.akamaized.net/hls/live/2118698/p1/masterab.m3u8
+DR P2 (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p2/masterab.m3u8
+DR P3 (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p3/masterab.m3u8
+DR P4 BORNHOLM (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4bornholm/masterab.m3u8
+DR P4 ESBJERG (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4esbjerg/masterab.m3u8
+DR P4 FYN (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4fyn/masterab.m3u8
+DR P4 KØBENHAVN (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4kobenhavn/masterab.m3u8
+DR P4 MIDT-VEST (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4midtvest/masterab.m3u8
+DR P4 NORDJYLLAND (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4nordjylland/masterab.m3u8
+DR P4 SJÆLLAND (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4sjaelland/masterab.m3u8
+DR P4 SYD (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4syd/masterab.m3u8
+DR P4 TREKANTEN (AAC) | https://drliveradio2.akamaized.net/hls/live/2118698/p4trekanten/masterab.m3u8
+DR P4 ØSTJYLLAND (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p4ostjylland/masterab.m3u8
+DR P5 BORNHOLM (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5bornholm/masterab.m3u8
+DR P5 ESBJERG (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5esbjerg/masterab.m3u8
+DR P5 ESBJERG AAC 320 KBPS | https://drliveradio2.akamaized.net/hls/live/2118698/p5esbjerg/playlist-320000.m3u8
+DR P5 FYN (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5fyn/masterab.m3u8
+DR P5 KØBENHAVN (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5kobenhavn/masterab.m3u8
+DR P5 MIDT-VEST (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5midtvest/masterab.m3u8
+DR P5 NORDJYLLAND (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5nordjylland/masterab.m3u8
+DR P5 SJÆLLAND (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5sjaelland/masterab.m3u8
+DR P5 SYD | https://drliveradio.akamaized.net/hls/live/2022411/p5syd/masterab.m3u8
+DR P5 SYD (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5syd/masterab.m3u8
+DR P5 TREKANTEN (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5trekanten/masterab.m3u8
+DR P5 ØSTJYLLAND (AAC) | https://drliveradio1.akamaized.net/hls/live/2097651/p5ostjylland/masterab.m3u8
+DR P6 BEAT (AAC) | https://drliveradio2.akamaized.net/hls/live/2118698/p6/masterab.m3u8
+DR P8 JAZZ (AAC) | https://drliveradio2.akamaized.net/hls/live/2118698/p8/masterab.m3u8

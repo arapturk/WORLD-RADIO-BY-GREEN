@@ -1,0 +1,15 @@
+ARANDUKA 87.9 FM PARAGUAY | http://tigocloud.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
+EMISORAS PARAGUAY 106.1 | https://rds3.desdeparaguay.net/movemisoras/movemisoras.stream/playlist.m3u8
+EXCLUSIVA FM 103.7 FM | https://rds3.desdeparaguay.net/movexclusiva/movexclusiva.stream/playlist.m3u8
+MONUMENTAL AM | https://mdstrm.com/audio/62d81ca6a459e4082203c95b/live.m3u8
+RADIO AMOR 95.9FM | https://copaco.desdeparaguay.net/movamor/movamor.stream/playlist.m3u8
+RADIO ASPEN 102.7 FM | https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
+RADIO ASPEN PARAGUAY | https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557
+RADIO CANAL 100.1 FM | https://rds3.desdeparaguay.net/movcanal100/movcanal100.stream/playlist.m3u8
+RADIO CHACHO BOREAL | https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/chunklist_w1397196983.m3u8
+RADIO CONQUISTADOR 89.1 FM | https://tigocloud.desdeparaguay.net/movconquistador/movconquistador.stream/chunklist_w1215257311.m3u8
+RADIO TAPIRACUAI 88.7 FM | https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8
+RADIO VENUS 105.1 FM PARAGUAY | https://tigocloud.desdeparaguay.net/movvenus/movvenus.stream/playlist.m3u8
+RQP PARAGUAY | https://ddycmnicl95kp.cloudfront.net/live/ekhafm3q14dj/master.m3u8
+SIN FRONTERAS 98.5 FM | http://tigocloud.desdeparaguay.net/movsinfronteras/movsinfronteras.stream/playlist.m3u8
+VIBRAS 92.7FM | https://rds3.desdeparaguay.net/movvibras/movvibras.stream/playlist.m3u8

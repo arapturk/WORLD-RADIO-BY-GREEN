@@ -1,0 +1,12 @@
+MIXIA FM LATINOAMÉRICA | https://mixiafm.floot.app/_cdn/senal/mixia-fm-latam.m3u8
+NUEVA Q | https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8?property=aiir
+OVACIÓN (620 AM) | https://5c3fb01839654.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8
+RADIO CAPITAL | https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/live.m3u8
+RADIO CORAZÓN | https://mdstrm.com/audio/5fada514fc16c006bd63370f/live.m3u8
+RADIO DISNEY PERÚ | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_PER_LMAAC.m3u8
+RADIO LA ZONA URBANA | https://mdstrm.com/audio/5fada54116646e098d97e6a5/live.m3u8
+RADIO MEGAMIX – TOCAMOS DE TODO | https://mdstrm.com/audio/5fada56fe4e09508207a7951/live.m3u8
+RADIO NACIONAL 103.9 FM. DONDE NADIE MÁS LLEGA | http://cdnhd.iblups.com/hls/0773874174fd4eba8bb9eff741d190dc.m3u8
+RADIO NACIONAL DEL PERÚ | https://cdnhd.iblups.com/hls/0773874174fd4eba8bb9eff741d190dc.m3u8
+RADIO OXÍGENO | https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8
+RPP MUNDIAL (PERÚ) | https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/5faee885eb830d06cf22ed4a/playlist.m3u8?listeningSessionID=636caa560fe65225_1006885_YNhDxhXb__0000001B3Ny&downloadSessionID=0&aid=5faaeb72f92d7b07dfe10181&dnt=true&uid=4KOWgzZ9nfekeotUYauzmeKrOQfRCQma&sid=LhXvvJVKZUrLvqSvYiI4DFZ2YiVMf0Uw&pid=GhVrREycHyvqzg9XezY4IhgwwgiPzsgQ&ref=audioplayer.pe&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1669158810445&ot=-57RkzEDB4oSQczBsPKIMw&proto=https&pz=us&cP=128000&awCollectionId=5faaeb72f92d7b07dfe10181&aw_0_1st.playerId=audioplayer_web&liveId=5faee885eb830d06cf22ed4a&referer=https%3A%2F%2Faudioplayer.pe%2F&propertyName=audioplayer_web&propertyType=web-app&propertyVersion=v0.0.199

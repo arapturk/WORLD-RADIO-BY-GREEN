@@ -1,7 +1,6 @@
-Erzincan Cem Radyo | https://erzincan.80.yayin.com.tr/stream
-Erzincan Nostalji Radyo | https://erzincannostalji.ozelip.com/8238/stream
-Erzincan Radyo Tek | http://yayin2.yayindakiler.com:4202/;?type=mp3
-Erzincan Radyo Tek | http://yayin2.yayindakiler.com:4202/;?type=mp3?
+ERZİNCAN CEM RADYO | https://erzincan.80.yayin.com.tr/stream
 ERZİNCAN FM | https://sslyayin.netyayin.net:10943/
+ERZİNCAN NOSTALJİ RADYO | https://erzincannostalji.ozelip.com/8238/stream
+ERZİNCAN RADYO TEK | http://yayin2.yayindakiler.com:4202/;?type=mp3
 RADYO 24 | https://24arabesk.80.yayin.com.tr/
-Radyo 2000 Erzincan | https://radyo.yayindakiler.com:3030/stream?/;stream.mp3
+RADYO 2000 ERZİNCAN | https://radyo.yayindakiler.com:3030/stream?/;stream.mp3

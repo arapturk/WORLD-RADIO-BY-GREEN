@@ -1,0 +1,57 @@
+AFIA FM 93.0 DAKAR | https://stream.zeno.fm/skjrn6kzzxptv
+ALLODAKAR RADIO TAMTAM | https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3644495_SC
+ANTENNA WEB DAKAR | https://tinyurl.com/AntennaWebDakar
+BAMTAARE FM 103.4 DODEL | https://stream.zeno.fm/n1mugn1am1duv
+CENTRAL FM 107.1 THIÉS | https://stream.zeno.fm/t2e45xqkunhvv
+DAKAR MUSIQUE | http://listen.senemultimedia.net:8090/stream
+DIASSING FM 93.9 MARSASSOUM | https://stream.zeno.fm/veaguaqvvk8uv
+FM SÉNÉGAL 103.1 DAKAR | https://stream-154.zeno.fm/t8gcyq6ts0quv
+GMS FM 89.3 ZIGUINCHOR | https://myfm.acan.group/radio/8140/radio.mp3?1690707378
+H24 | http://listen.senemultimedia.net:8070/stream
+H24 SENEGAL | https://listen.senemultimedia.net:8072/stream
+K-RADIOTV | https://listen.radioking.com/radio/732929/stream/799172
+LAMP FM | https://stream.zenolive.com/q631qfx62neuv
+LEER GI FM - DIOURBEL | https://listen.radioking.com/radio/715058/stream/780707
+LOVE FM 107.3 DAKAR | https://stream.zeno.fm/7cru7g7rcwzuv
+MEDINABAYEKAFFRINE | https://stream.zeno.fm/w4v1hckvewwtv
+METRAF FM 103.7 DAKAR | https://stream.zeno.fm/66yrv69ffv8uv
+NUMBERONE FM 88.6 | https://listen.radioking.com/radio/635833/stream/698611
+OR FM 89.6 ORKADIÉRÉ | https://stream.zeno.fm/gy7fpc2am1duv
+POROKHANE FM | https://betelgeuse.dribbcast.com/proxy/mamediarra?mp=%2Fstream
+RADIO AI | https://a13.asurahosting.com/listen/radio_ai/radio.mp3
+RADIO AL FAYDA | https://usa5.fastcast4u.com/proxy/lyartech?mp=%2F1
+RADIO AL FAYDA 90.1 KAOLACK | https://usa5.fastcast4u.com/proxy/lyartech?mp=/stream/1/
+RADIO AS SAMADYYA | https://betelgeuse.dribbcast.com/proxy/assamadyya?mp=%2Fstream
+RADIO CARREFOUR | https://stream.zeno.fm/dm1hymk3qzzuv
+RADIO CORAN AFRIQUE | https://stream.zeno.fm/hnp45knerm0uv
+RADIO DAKAR CITY | https://listen.senemultimedia.net/proxy/rdc?mp=%2F1
+RADIO DAKAR INTERNATIONALE | https://stream.zeno.fm/p2k4mazed2zuv
+RADIO DE L'AVENIR | https://listen.radioking.com/radio/507895/stream/565552
+RADIO FULBE FM 102.6 DAKAR | https://stream.zeno.fm/e0grbn8e3rquv
+RADIO FULBE INTERNATIONALE | https://listen.radioking.com/radio/20674/stream/53398
+RADIO FUTURS MEDIAS | https://stream.zenolive.com/kuk0syz5puquv
+RADIO KAWANDÉ | https://stream.zeno.fm/7ns6amt68qruv
+RADIO KEUR MASSAR | https://stream.keurmassar.info/
+RADIO NASROULAHI FM | https://betelgeuse.dribbcast.com/proxy/nasroulahi?mp=%2Fstream
+RADIO NDIARÉME FM | https://betelgeuse.dribbcast.com/proxy/diaremefm?mp=%2Fstream
+RADIO OXY JEUNES 103.4 PIKINE | http://s9.voscast.com:7994/;stream.nsv
+RADIO TERANGA | https://listen.radioking.com/radio/434078/stream/487952
+RADIO THIOSSANE | https://stream.radiothiossane.com/
+RADIO TOUBA CA KANAM INTERNATIONAL | https://betelgeuse.dribbcast.com/proxy/toubacakanam/stream
+RADIO URUM-BI | https://listen.radioking.com/radio/4735/stream/12887
+RADIO XIISA | https://stream.zeno.fm/cynrezdwtzzuv
+RAJO FONDATION FINATAWA | https://listen.radioking.com/radio/675301/stream/739549
+REWMI FM | https://stream.zeno.fm/nkzsqg16t8quv
+REWMI FM 97.5 DAKAR | https://stream-61.zeno.fm/nkzsqg16t8quv
+RTS 92.5 RSI | https://10gb1.acangroup.org:8000/rsi
+RTS KAOLACK 103 | https://stream.zeno.fm/2fkd4h0ts1duv.m4a
+RTS MATAM 89.1 | https://stream.zeno.fm/kxud8vhqt1duv
+RTS TAMBACOUNDA 92.0 | https://stream.zeno.fm/nqxg7p8pt1duv
+SILABAA RADIO | https://listen.radioking.com/radio/534524/stream/593036
+SUD FM | https://stream.zenolive.com/rq40edfn3reuv.mp3
+SUD FM SEN RADIO | http://stream.zenolive.com/rq40edfn3reuv
+TIMTIMOL FM 91.9 OUROSSOGUI | https://stream.zeno.fm/4yx608hnu1duv
+WAAR FI FM 104.9 SÉBIKHOTANE | https://stream.zeno.fm/rmg4rfewweruv
+ZIG FM 100.3 KOLDA | https://stream.zeno.fm/akh0t25nc18uv
+ZIG FM 100.8 ZIGUINCHOR | https://stream.zeno.fm/zfdk0c69d3quv
+ZIK FM | https://stream.zeno.fm/z97k8ry9sxquv

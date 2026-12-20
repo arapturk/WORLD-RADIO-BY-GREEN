@@ -1,0 +1,8 @@
+ART BERRY MUSIC | https://stream.artberry.eu/public/stream8434/index.m3u8
+BNR - HRISTO BOTEV | https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
+DEEP HOUSE RADIO | https://home.radionrg.com/hls/deephouse/live.m3u8
+HOUSE MUSIC RADIO | https://home.radionrg.com/hls/housemusic/live.m3u8
+RADIO NRG | https://home.radionrg.com/hls/live/live.m3u8
+RADIO VESELINA BULGARIA | https://bss1.neterra.tv/veselina/veselina.m3u8
+RADIO VITOSHA | https://bss1.neterra.tv/vitosha/vitosha.m3u8
+THE VIBE RADIO | https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8

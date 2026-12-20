@@ -1,0 +1,6 @@
+AL JAZEERA | http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
+ASIAFM | https://live.ximalaya.com/radio-first-page-app/live/999/64.m3u8?transcode=ts
+MUJHE | http://web.archive.org/web/20201128210604if_/https://adultswim-vodlive.cdn.turner.com/live/squidbillies/stream_7.m3u8
+NICK JR. 102.9 FM WAYBACK MACHINE | http://web.archive.org/web/20200815210240if_/https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream_7.m3u8
+RADIO AZADI (RFE/RL) | https://rferl-ingest.akamaized.net/hls/live/2121749/axia01/master.m3u8
+RRR | https://www.tdtchannels.com/lists/radio.m3u8

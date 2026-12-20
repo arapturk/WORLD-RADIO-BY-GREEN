@@ -1,0 +1,5 @@
+MBC KOOL FM | https://radio.mbconline.xyz/hls/koolfm.m3u8
+MBC RADIO MAURICE | https://radio.mbconline.xyz/hls/radiomaurice.m3u8
+MBC RADIO MAURITIUS | https://radio.mbconline.xyz/hls/radiomauritus.m3u8
+MBC RM1 | https://radio.mbcplay.tv/koolfm.m3u8
+MBC RM2 | https://radio.mbcplay.tv/bestfm.m3u8

@@ -1,0 +1,235 @@
+92 FM (PORTO ALEGRE) | https://1592747t.ha.azioncdn.net/primary/92fm.sdp/playlist.m3u8
+ALECE FM | https://streaming.viralmidia.com/hls/audio/stream.m3u8
+ANTENA SUL FM 102.7 | https://5a2b083e9f360.streamlock.net/antenasulfmhd/antenasulfmhd.stream/playlist.m3u8
+ATLÂNTIDA (SANTA MARIA) | http://222747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_sma.sdp/playlist.m3u8
+ATLÂNTIDA - ATL | http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp-live/atl_poa.sdp/playlist.m3u8
+BANDNEWS FM 93.3 PORTO ALEGRE | https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_POAAAC.m3u8
+BANDNEWS FM SP | https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+CARAPEBUS FM | https://5a57bda70564a.streamlock.net/carapebushd/carapebushd.stream/playlist.m3u8
+CBN RIO DE JANEIRO 92.5 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u8
+CHAMAMENTO FM | https://5a2b083e9f360.streamlock.net/chamamento/chamamento.stream/playlist.m3u8
+CIDADE FM TUPACIGUARA | https://5a2b083e9f360.streamlock.net/radiorural/radiorural.stream/playlist.m3u8
+CLUBE FM 101,5 CURITIBA | https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8
+COLONIAL FM | https://5a2b083e9f360.streamlock.net/radiocolonialhd/radiocolonialhd.stream/playlist.m3u8
+DIFUSORA FM 91 | https://stmv3.voxtvhd.com.br/radiodifusora8006/radiodifusora8006/playlist.m3u8
+GAÚCHA SERRA | https://liverdgauserra.rbsdirect.com.br/primary/gau_serra.sdp/chunklist_b32baa2b-bdde-45e8-bf11-b64cac697b0a.m3u8
+IMPARSOM FM GOVERNADOR VALADARES | http://wz3.dnip.com.br/imparsomhd/imparsomhd.stream/playlist.m3u8
+ITAPEMA 102.3 FM | https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa-446f-93bf-3e12816c36a0.m3u8
+JOVEM PAN FLORIANÓPOLIS | http://wz5.dnip.com.br/jfloripa/jfloripa.stream/chunklist_w2047482307.m3u8
+LIBERDADE101 | https://stmv1.srvstm.com/jorge5119/jorge5119/playlist.m3u8
+NATIVA FM 95.3 SÃO PAULO | https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8
+NRG RÁDIO ENERGIA | https://ec5.yesstreaming.net:1370/hls/stream_7_aac.m3u8
+NUEVO TIEMPO | https://streamradio.novotempo.com/CDN-RADIO-ES/smil:radionuevotiempo.smil/playlist.m3u8
+PNS NOVO SOM | https://ec5.yesstreaming.net:1370/hls/stream_8_aac.m3u8
+RADIO BOA VISTA 96.5 PARACATU, MG | http://wz3.dnip.com.br/sc_boavi/sc_boavi.stream/playlist.m3u8
+RADIO CIDADE JF | http://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8
+RADIO FEMA FM | https://0pzsvasns6.zoeweb.tv/z497-live/stream/playlist.m3u8
+RADIO TRANS MUNDIAL | https://video.midiaserverbr.com:3975/live/rtmbrlive.m3u8
+RÁDIO 94 FM 94.7 MHZ (LAVRAS - MG) | http://wz5.dnip.com.br:1935/riograndefmhd/riograndefmhd.stream/chunklist_w2010560414.m3u8
+RÁDIO AGRESTE FM 98.7 | https://5a57bda70564a.streamlock.net/agrestefmhd/agrestefmhd.stream/playlist.m3u8
+RÁDIO ALTERNATIVA-1 FM | https://5a57bda70564a.streamlock.net/alternativa1fmhd/alternativa1fmhd.stream/playlist.m3u8
+RÁDIO ALÔ FM 96,7 MHZ (JUIZ DE FORA - MG) | http://wz3.dnip.com.br/energiafmjf1/energiafmjf1.stream/playlist.m3u8
+RÁDIO ATLÂNTIDA 94.3 FM - PORTO ALEGRE | https://playerservices.streamtheworld.com/api/livestream-redirect/RBS_RADIOSAAC.m3u8
+RÁDIO BANDEIRANTES 90.9 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8?dist=radios.com.br
+RÁDIO BANDEIRANTES - SÃO PAULO | https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.m3u8
+RÁDIO CALDAS FM | https://5a57bda70564a.streamlock.net/radiocaldasfm/radiocaldasfm.stream/playlist.m3u8
+RÁDIO CAPITAL DO PAPEL 101,9 FM | https://5a57bda70564a.streamlock.net/capitaldopapelpr/capitaldopapelpr.stream/playlist.m3u8
+RÁDIO CATEDRAL FM 102,3 MHZ (JUIZ DE FORA - MG) | https://5a2b083e9f360.streamlock.net//catedral/catedral.stream/playlist.m3u8
+RÁDIO CIDADE DE VITÓRIA FM | https://5a57bda70564a.streamlock.net/rcvit/rcvit.stream/playlist.m3u8
+RÁDIO COMUNITÁRIA FM CIDADE | https://5a57bda70564a.streamlock.net/fmcidadepbhd/fmcidadepbhd.stream/playlist.m3u8
+RÁDIO CORAÇÃO 95.7 FM | https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8
+RÁDIO CRISTO VIVE | https://5a2b083e9f360.streamlock.net/cristovive/cristovive.stream/playlist.m3u8
+RÁDIO DIÁRIO DO SERTÃO | https://5a2b083e9f360.streamlock.net/pdsertao/pdsertao.stream/playlist.m3u8
+RÁDIO FMZ | https://soibcalonb.zoeweb.tv/z421-live/z421-live.stream/playlist.m3u8
+RÁDIO FORRÓ TRADICIONAL | https://forrotradicional.com.br/hls/radioforrotradicional/baixo.m3u8
+RÁDIO GAÚCHA | https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
+RÁDIO GOIÁS 104.9 FM | https://5a2b083e9f360.streamlock.net/goiasfmradio/goiasfmradio.stream/playlist.m3u8
+RÁDIO IBITURUNA FM | https://5a2b083e9f360.streamlock.net/ibiturunafm/ibiturunafm.stream/playlist.m3u8
+RÁDIO JORNAL DE RECIFE 90.3 FM | https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
+RÁDIO JUVENTUDE | https://5a57bda70564a.streamlock.net/juventudefm/juventudefm.stream/playlist.m3u8
+RÁDIO KBOING 100.3 FM | https://stream.knbcdn.com.br/kboing-fm/kbostream/playlist.m3u8
+RÁDIO MAANAIM | https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
+RÁDIO MARUMBY | http://wz4.dnip.com.br/marumbyaac/marumbyaac.stream/playlist.m3u8
+RÁDIO MEC AM | https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8
+RÁDIO MEC FM | https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8
+RÁDIO MELODIA GOSPEL | https://5a2b083e9f360.streamlock.net/melodiagospel/melodiagospel.stream/playlist.m3u8
+RÁDIO MENSAGEM | http://wz3.dnip.com.br:1935/radiomensagemhd/radiomensagemhd.stream/playlist.m3u8
+RÁDIO NACIONAL ALTO SOLIMÕES | https://radionacionalaltosolimoes-stream.ebc.com.br/ebc/radionacionalaltosolimoes/playlist.m3u8
+RÁDIO NACIONAL AMAZÔNIA | https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8
+RÁDIO NACIONAL BRASÍLIA AM | https://radionacionalbrasilia-stream.ebc.com.br/index.m3u8
+RÁDIO NACIONAL BRASÍLIA FM | https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8
+RÁDIO NACIONAL RIO DE JANEIRO | https://radionacionalrio-stream.ebc.com.br/ebc/radionacionalriodejaneiro/playlist.m3u8
+RÁDIO NACIONAL SÃO LUÍS | https://radionacionalfmsl-stream.ebc.com.br/index.m3u8
+RÁDIO NACIONAL SÃO PAULO | https://radionacionalfmsp-stream.ebc.com.br/ebc/radionacionalfmsp/playlist.m3u8
+RÁDIO NOVA PARANAIBA | https://5a2b083e9f360.streamlock.net/paranaibaamhd/paranaibaamhd.stream/playlist.m3u8
+RÁDIO NOVO TEMPO | https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
+RÁDIO PITANGA | https://5a57bda70564a.streamlock.net/pitanga/pitanga.stream/playlist.m3u8
+RÁDIO POMBAL FM | http://wz6.dnip.com.br/pombalfmhd/pombalfmhd.stream/playlist.m3u8
+RÁDIO PONTE NOVA | https://5a57bda70564a.streamlock.net/pontenova/pontenova.stream/playlist.m3u8
+RÁDIO PONTE NOVA FM 89.7 MHZ (PONTE NOVA - MG) | http://wz1.dnip.com.br:1935/pontenova/pontenova.stream/playlist.m3u8
+RÁDIO Q FM 97.9 MHZ 9 (VIÇOSA - MG) | http://wz6.dnip.com.br/lfm979/lfm979.stream/playlist.m3u8
+RÁDIO SENADO | https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
+RÁDIO SENADO (BRASÍLIA) | https://www12.senado.leg.br/radiosenado/fmaac/chunklist_w490874864.m3u8
+RÁDIO SÃO JOÃO BATISTA | https://5a2b083e9f360.streamlock.net/rbatista/rbatista.stream/playlist.m3u8
+RÁDIO VALE DO SOL | https://5a2b083e9f360.streamlock.net/rdpaplicativo/rdpaplicativo.stream/playlist.m3u8
+RÁDIO VERDINHA 92.5 FM | https://5a1c76baf08c0.streamlock.net/z18-live/stream/playlist.m3u8
+RÁDIO VERTENTES FM | https://5a2b083e9f360.streamlock.net/vertentesfm/vertentesfm.stream/playlist.m3u8
+RÁDIO VIDEIRA FM 88.5 | https://5a2b083e9f360.streamlock.net/radiovideira/radiovideira.stream/playlist.m3u8
+SÃO CARLOS FM | https://5a57bda70564a.streamlock.net/saocarlos/saocarlos.stream/playlist.m3u8
+TERRA GAÚCHA | https://5a57bda70564a.streamlock.net/terragaucha/terragaucha.stream/playlist.m3u8
+VAGALUME VIBE | https://stream.vagalume.fm/hls/14623883771774082279/aac.m3u8
+VAGALUME.FM - #DEPRÊ | https://stream.vagalume.fm/hls/1522261529679510/aac.m3u8
+VAGALUME.FM - ACÚSTICO | https://stream.vagalume.fm/hls/14634980201914128847/aac.m3u8
+VAGALUME.FM - ADRENALINA | https://stream.vagalume.fm/hls/1523038897499421/aac.m3u8
+VAGALUME.FM - BLUES | https://stream.vagalume.fm/hls/1470154942300080/aac.m3u8
+VAGALUME.FM - BOSSA NOVA | https://stream.vagalume.fm/hls/1470154964926375/aac.m3u8
+VAGALUME.FM - BREEZE | https://stream.vagalume.fm/hls/1470679981257760/aac.m3u8
+VAGALUME.FM - BRITPOP | https://stream.vagalume.fm/hls/1524768774460488/aac.m3u8
+VAGALUME.FM - CARNAVAL 2020 - SKOL BEATS | https://stream.vagalume.fm/hls/1487264817696485/aac.m3u8
+VAGALUME.FM - CARNAVAL (CLÁSSICOS) | https://stream.vagalume.fm/hls/1470155159402151/aac.m3u8
+VAGALUME.FM - CHILLOUT MUSIC | https://stream.vagalume.fm/hls/1527177966837363/aac.m3u8
+VAGALUME.FM - CLASSIC R&B | https://stream.vagalume.fm/hls/1467745876337223/aac.m3u8
+VAGALUME.FM - CLIMA DE COPA! | https://stream.vagalume.fm/hls/1528745033453663/aac.m3u8
+VAGALUME.FM - CLÁSSICOS DE NATAL | https://stream.vagalume.fm/hls/1512495299422539/aac.m3u8
+VAGALUME.FM - COUNTRY CLÁSSICOS | https://stream.vagalume.fm/hls/1520958056484488/aac.m3u8
+VAGALUME.FM - COUNTRY HITS | https://stream.vagalume.fm/hls/1470155128108369/aac.m3u8
+VAGALUME.FM - COVERS | https://stream.vagalume.fm/hls/1471296944879557/aac.m3u8
+VAGALUME.FM - DANCE MUSIC | https://stream.vagalume.fm/hls/1470161190169185/aac.m3u8
+VAGALUME.FM - DEEP HOUSE MIX | https://stream.vagalume.fm/hls/1470426692759789/aac.m3u8
+VAGALUME.FM - DIA DOS NAMORADOS | https://stream.vagalume.fm/hls/1528233925925603/aac.m3u8
+VAGALUME.FM - DISCO | https://stream.vagalume.fm/hls/1474491605823572/aac.m3u8
+VAGALUME.FM - DISNEY HITS | https://stream.vagalume.fm/hls/1520610897818233/aac.m3u8
+VAGALUME.FM - DIVAS DO SERTANEJO | https://stream.vagalume.fm/hls/1520610884317212/aac.m3u8
+VAGALUME.FM - DRAG! | https://stream.vagalume.fm/hls/1527618221411704/aac.m3u8
+VAGALUME.FM - ELETRÔNICA | https://stream.vagalume.fm/hls/146411300413492499/aac.m3u8
+VAGALUME.FM - EXPERIMENTAL | https://stream.vagalume.fm/hls/1470154835494468/aac.m3u8
+VAGALUME.FM - FAVORITAS DO VAGALUME | https://stream.vagalume.fm/hls/1534365009290224/aac.m3u8
+VAGALUME.FM - FAXINA SEM SOFRÊNCIA | https://stream.vagalume.fm/hls/1694718144598267/aac.m3u8
+VAGALUME.FM - FESTA DE ANO NOVO | https://stream.vagalume.fm/hls/1482937761512611/aac.m3u8
+VAGALUME.FM - FESTA DE ANO NOVO 2017 | https://stream.vagalume.fm/hls/1514401831294954/aac.m3u8
+VAGALUME.FM - FESTA DE CRIANÇA - INTERNACIONAL | https://stream.vagalume.fm/hls/1491501256193510/aac.m3u8
+VAGALUME.FM - FESTA DE FORMATURA | https://stream.vagalume.fm/hls/1477328157403419/aac.m3u8
+VAGALUME.FM - FLASHBACK | https://stream.vagalume.fm/hls/1466093644316377539/aac.m3u8
+VAGALUME.FM - FLASHBACK BRASIL | https://stream.vagalume.fm/hls/151742478997108/aac.m3u8
+VAGALUME.FM - FOCA NO ESTUDO | https://stream.vagalume.fm/hls/1523543144368951/aac.m3u8
+VAGALUME.FM - FOLK | https://stream.vagalume.fm/hls/1470155259220668/aac.m3u8
+VAGALUME.FM - FORRÓ | https://stream.vagalume.fm/hls/147015501223418/aac.m3u8
+VAGALUME.FM - FUNK | https://stream.vagalume.fm/hls/1470154922349875/aac.m3u8
+VAGALUME.FM - FÉRIAS | https://stream.vagalume.fm/hls/1474482422796242/aac.m3u8
+VAGALUME.FM - GOSPEL | https://stream.vagalume.fm/hls/14658544132100453351/aac.m3u8
+VAGALUME.FM - GOSPEL INTERNACIONAL | https://stream.vagalume.fm/hls/1470245767122628/aac.m3u8
+VAGALUME.FM - GRAMMY 2017 | https://stream.vagalume.fm/hls/1484590662935344/aac.m3u8
+VAGALUME.FM - HALLOWEEN | https://stream.vagalume.fm/hls/1477074894405450/aac.m3u8
+VAGALUME.FM - HARD ROCK | https://stream.vagalume.fm/hls/1521216096352408/aac.m3u8
+VAGALUME.FM - HARDCORE & METALCORE | https://stream.vagalume.fm/hls/1474034184429476/aac.m3u8
+VAGALUME.FM - HEARTBREAK | https://stream.vagalume.fm/hls/1475692353902158/aac.m3u8
+VAGALUME.FM - HEAVY METAL | https://stream.vagalume.fm/hls/1479752883943544/aac.m3u8
+VAGALUME.FM - HITS - ANTIGOS, MAS NEM TANTO | https://stream.vagalume.fm/hls/147396460892793/aac.m3u8
+VAGALUME.FM - HITS ANOS 80 | https://stream.vagalume.fm/hls/1507663468882713/aac.m3u8
+VAGALUME.FM - HITS ANOS 90 | https://stream.vagalume.fm/hls/1514919045178434/aac.m3u8
+VAGALUME.FM - INDIE | https://stream.vagalume.fm/hls/14641399081415544330/aac.m3u8
+VAGALUME.FM - INDIE POP | https://stream.vagalume.fm/hls/1475866463227696/aac.m3u8
+VAGALUME.FM - J-POP | https://stream.vagalume.fm/hls/1475776167864381/aac.m3u8
+VAGALUME.FM - JAZZ | https://stream.vagalume.fm/hls/14635148092037245616/aac.m3u8
+VAGALUME.FM - JOVEM GUARDA | https://stream.vagalume.fm/hls/1520610873192520/aac.m3u8
+VAGALUME.FM - K-POP | https://stream.vagalume.fm/hls/14660048951600695455/aac.m3u8
+VAGALUME.FM - LANÇAMENTOS | https://stream.vagalume.fm/hls/1476469524740247/aac.m3u8
+VAGALUME.FM - LATINA | https://stream.vagalume.fm/hls/1478199774246251/aac.m3u8
+VAGALUME.FM - LETRAS CONHECIDAS (NACIONAIS) | https://stream.vagalume.fm/hls/1521491976152594/aac.m3u8
+VAGALUME.FM - LIGHT | https://stream.vagalume.fm/hls/1465325318422939937/aac.m3u8
+VAGALUME.FM - LIV | https://stream.vagalume.fm/hls/1519409864627543/aac.m3u8
+VAGALUME.FM - LO-FI BEATS | https://stream.vagalume.fm/hls/1528731664462844/aac.m3u8
+VAGALUME.FM - LOLLAPALOOZA BRASIL 2017 | https://stream.vagalume.fm/hls/1489431633302472/aac.m3u8
+VAGALUME.FM - LOLLAPALOOZA BRASIL 2018 | https://stream.vagalume.fm/hls/1519940414228077/aac.m3u8
+VAGALUME.FM - LOVE MIXTAPE | https://stream.vagalume.fm/hls/1474916798454831/aac.m3u8
+VAGALUME.FM - MADE IN BRASIL | https://stream.vagalume.fm/hls/1475171877276322/aac.m3u8
+VAGALUME.FM - METAL SINFÔNICO | https://stream.vagalume.fm/hls/1477592024431906/aac.m3u8
+VAGALUME.FM - MONDAY | https://stream.vagalume.fm/hls/1522179349368851/aac.m3u8
+VAGALUME.FM - MPB | https://stream.vagalume.fm/hls/1470154983100588/aac.m3u8
+VAGALUME.FM - MTV MIAW 2018 | https://stream.vagalume.fm/hls/1523303095223467/aac.m3u8
+VAGALUME.FM - MÚSICA ELETRÔNICA BRASILEIRA | https://stream.vagalume.fm/hls/152911357157777/aac.m3u8
+VAGALUME.FM - MÚSICAS CATÓLICAS | https://stream.vagalume.fm/hls/1520610908163452/aac.m3u8
+VAGALUME.FM - MÚSICAS PARA JANTAR A DOIS | https://stream.vagalume.fm/hls/1520884616242465/aac.m3u8
+VAGALUME.FM - MÚSICAS PARA RELAXAR | https://stream.vagalume.fm/hls/1487701935336993/aac.m3u8
+VAGALUME.FM - MÚSICAS QUE FIZERAM HISTÓRIA | https://stream.vagalume.fm/hls/1477328440623592/aac.m3u8
+VAGALUME.FM - MÚSICAS VIRAIS | https://stream.vagalume.fm/hls/1520610946872575/aac.m3u8
+VAGALUME.FM - NATAL | https://stream.vagalume.fm/hls/1478284883245533/aac.m3u8
+VAGALUME.FM - NATAL NACIONAL | https://stream.vagalume.fm/hls/1512580334801040/aac.m3u8
+VAGALUME.FM - NOSTALGIA (ANOS 2000) | https://stream.vagalume.fm/hls/1524081924608496/aac.m3u8
+VAGALUME.FM - O MELHOR DE ADELE | https://stream.vagalume.fm/hls/1524166942596130/aac.m3u8
+VAGALUME.FM - O MELHOR DE ANITTA | https://stream.vagalume.fm/hls/1554491399247327/aac.m3u8
+VAGALUME.FM - O MELHOR DE ARCTIC MONKEYS | https://stream.vagalume.fm/hls/1526052328949111/aac.m3u8
+VAGALUME.FM - O MELHOR DE BEYONCÉ | https://stream.vagalume.fm/hls/1524166820939567/aac.m3u8
+VAGALUME.FM - O MELHOR DE BOB MARLEY | https://stream.vagalume.fm/hls/1524167056721891/aac.m3u8
+VAGALUME.FM - O MELHOR DE BON JOVI | https://stream.vagalume.fm/hls/165577643598331/aac.m3u8
+VAGALUME.FM - O MELHOR DE BRUNO MARS | https://stream.vagalume.fm/hls/149858723873431/aac.m3u8
+VAGALUME.FM - O MELHOR DE BTS | https://stream.vagalume.fm/hls/1618433870850629/aac.m3u8
+VAGALUME.FM - O MELHOR DE CHARLIE BROWN JR. | https://stream.vagalume.fm/hls/1496775483807602/aac.m3u8
+VAGALUME.FM - O MELHOR DE COLDPLAY | https://stream.vagalume.fm/hls/1495654405992111/aac.m3u8
+VAGALUME.FM - O MELHOR DE ED SHEERAN | https://stream.vagalume.fm/hls/1495569735124775/aac.m3u8
+VAGALUME.FM - O MELHOR DE EMINEM | https://stream.vagalume.fm/hls/1655777517712999/aac.m3u8
+VAGALUME.FM - O MELHOR DE GREEN DAY | https://stream.vagalume.fm/hls/1498156439621697/aac.m3u8
+VAGALUME.FM - O MELHOR DE GUNS 'N ROSES | https://stream.vagalume.fm/hls/1498674064969547/aac.m3u8
+VAGALUME.FM - O MELHOR DE JOHN MAYER | https://stream.vagalume.fm/hls/1491848189504196/aac.m3u8
+VAGALUME.FM - O MELHOR DE JUSTIN BIEBER | https://stream.vagalume.fm/hls/1495566261351323/aac.m3u8
+VAGALUME.FM - O MELHOR DE KATY PERRY | https://stream.vagalume.fm/hls/1495652324424489/aac.m3u8
+VAGALUME.FM - O MELHOR DE LANA DEL REY | https://stream.vagalume.fm/hls/1618433844888212/aac.m3u8
+VAGALUME.FM - O MELHOR DE LED ZEPPELIN | https://stream.vagalume.fm/hls/1498245335241623/aac.m3u8
+VAGALUME.FM - O MELHOR DE LEGIÃO URBANA E RENATO RUSSO | https://stream.vagalume.fm/hls/1495571049862105/aac.m3u8
+VAGALUME.FM - O MELHOR DE LINKIN PARK | https://stream.vagalume.fm/hls/1500578866216038/aac.m3u8
+VAGALUME.FM - O MELHOR DE MADONNA | https://stream.vagalume.fm/hls/1524166883702216/aac.m3u8
+VAGALUME.FM - O MELHOR DE MAROON 5 | https://stream.vagalume.fm/hls/1524166899459398/aac.m3u8
+VAGALUME.FM - O MELHOR DE MICHAEL JACKSON | https://stream.vagalume.fm/hls/1498504131678502/aac.m3u8
+VAGALUME.FM - O MELHOR DE NIRVANA | https://stream.vagalume.fm/hls/1498151997992567/aac.m3u8
+VAGALUME.FM - O MELHOR DE PARAMORE | https://stream.vagalume.fm/hls/1618433830478191/aac.m3u8
+VAGALUME.FM - O MELHOR DE PINK FLOYD | https://stream.vagalume.fm/hls/1498583990653093/aac.m3u8
+VAGALUME.FM - O MELHOR DE QUEEN | https://stream.vagalume.fm/hls/1498761012966340/aac.m3u8
+VAGALUME.FM - O MELHOR DE RED HOT CHILI PEPPERS | https://stream.vagalume.fm/hls/1498587049275183/aac.m3u8
+VAGALUME.FM - O MELHOR DE RIHANNA | https://stream.vagalume.fm/hls/1495655520843402/aac.m3u8
+VAGALUME.FM - O MELHOR DE SHAKIRA | https://stream.vagalume.fm/hls/1618433857708722/aac.m3u8
+VAGALUME.FM - O MELHOR DE SKANK | https://stream.vagalume.fm/hls/1534352328636564/aac.m3u8
+VAGALUME.FM - O MELHOR DE TAYLOR SWIFT | https://stream.vagalume.fm/hls/1618433809265385/aac.m3u8
+VAGALUME.FM - O MELHOR DE THE BEATLES | https://stream.vagalume.fm/hls/1497301149923842/aac.m3u8
+VAGALUME.FM - O MELHOR DE U2 | https://stream.vagalume.fm/hls/1497039009964147/aac.m3u8
+VAGALUME.FM - PARA ANIMAR | https://stream.vagalume.fm/hls/1529521496416843/aac.m3u8
+VAGALUME.FM - PARA MALHAR | https://stream.vagalume.fm/hls/1507143889433932/aac.m3u8
+VAGALUME.FM - PARA TRABALHAR | https://stream.vagalume.fm/hls/1489516250733476/aac.m3u8
+VAGALUME.FM - PARA VIAJAR | https://stream.vagalume.fm/hls/1508779923321353/aac.m3u8
+VAGALUME.FM - POP | https://stream.vagalume.fm/hls/14660050141766497579/aac.m3u8
+VAGALUME.FM - POP ANOS 90 | https://stream.vagalume.fm/hls/1478022035646498/aac.m3u8
+VAGALUME.FM - POP NACIONAL | https://stream.vagalume.fm/hls/1470169276225492/aac.m3u8
+VAGALUME.FM - POP ROCK | https://stream.vagalume.fm/hls/1506975770142563/aac.m3u8
+VAGALUME.FM - POP ROCK BRASIL | https://stream.vagalume.fm/hls/14671417541091220806/aac.m3u8
+VAGALUME.FM - POWER POP | https://stream.vagalume.fm/hls/1470431300600900/aac.m3u8
+VAGALUME.FM - PRIDE | https://stream.vagalume.fm/hls/1527621626787962/aac.m3u8
+VAGALUME.FM - PUNK POP | https://stream.vagalume.fm/hls/14660052232033106219/aac.m3u8
+VAGALUME.FM - PUNK ROCK | https://stream.vagalume.fm/hls/1470155080752829/aac.m3u8
+VAGALUME.FM - R&B | https://stream.vagalume.fm/hls/14660055301134442883/aac.m3u8
+VAGALUME.FM - RAP E HIP HOP | https://stream.vagalume.fm/hls/1470155107337444/aac.m3u8
+VAGALUME.FM - RAP NACIONAL | https://stream.vagalume.fm/hls/1502918825904272/aac.m3u8
+VAGALUME.FM - REGGAE | https://stream.vagalume.fm/hls/1465840912218182609/aac.m3u8
+VAGALUME.FM - REGGAETON | https://stream.vagalume.fm/hls/1528731816330561/aac.m3u8
+VAGALUME.FM - RETROSPECTIVA 2016 | https://stream.vagalume.fm/hls/1482178650187418/aac.m3u8
+VAGALUME.FM - RETROSPECTIVA 2021 | https://stream.vagalume.fm/hls/1640854340750015/aac.m3u8
+VAGALUME.FM - RETROSPECTIVA 2022 | https://stream.vagalume.fm/hls/1672069353949387/aac.m3u8
+VAGALUME.FM - ROCK | https://stream.vagalume.fm/hls/1464201608479108132/aac.m3u8
+VAGALUME.FM - ROCK - DAS RAÍZES AO PROGRESSIVO | https://stream.vagalume.fm/hls/1475867272151401/aac.m3u8
+VAGALUME.FM - ROCK - DE BOWIE AO SÉCULO 21 | https://stream.vagalume.fm/hls/1476127912612917/aac.m3u8
+VAGALUME.FM - ROCK BALLADS | https://stream.vagalume.fm/hls/1464720376206867533/aac.m3u8
+VAGALUME.FM - ROCK CLÁSSICO | https://stream.vagalume.fm/hls/14647977281792658143/aac.m3u8
+VAGALUME.FM - ROMÂNTICO | https://stream.vagalume.fm/hls/1470155219129532/aac.m3u8
+VAGALUME.FM - SAMBA E PAGODE | https://stream.vagalume.fm/hls/147015499779090/aac.m3u8
+VAGALUME.FM - SERTANEJO HITS | https://stream.vagalume.fm/hls/14619606471054026608/aac.m3u8
+VAGALUME.FM - SERTANEJO RAIZ | https://stream.vagalume.fm/hls/1486574587925026/aac.m3u8
+VAGALUME.FM - SERTANEJO ROMÂNTICO | https://stream.vagalume.fm/hls/1499715905423293/aac.m3u8
+VAGALUME.FM - SERTANEJO SOFRÊNCIA | https://stream.vagalume.fm/hls/1529095568377255/aac.m3u8
+VAGALUME.FM - SEXYBACK | https://stream.vagalume.fm/hls/1520623923815366/aac.m3u8
+VAGALUME.FM - SUMMER | https://stream.vagalume.fm/hls/14649773061696635722/aac.m3u8
+VAGALUME.FM - SURF & RELAX | https://stream.vagalume.fm/hls/1529016796595333/aac.m3u8
+VAGALUME.FM - TEMAS DE SÉRIES E DESENHOS | https://stream.vagalume.fm/hls/1473105774228701/aac.m3u8
+VAGALUME.FM - TODATEEN | https://stream.vagalume.fm/hls/1508333521145139/aac.m3u8
+VAGALUME.FM - TOP 50 BRASIL | https://stream.vagalume.fm/hls/147017028452123/aac.m3u8
+VAGALUME.FM - TOP 50 INTERNACIONAL | https://stream.vagalume.fm/hls/1470170299760930/aac.m3u8
+VAGALUME.FM - TRILHAS SONORAS DE VIDEO GAMES | https://stream.vagalume.fm/hls/1473452803616954/aac.m3u8
+VAGALUME.FM - VELHA GUARDA E OUTRAS BOSSAS | https://stream.vagalume.fm/hls/1477499745841352/aac.m3u8
+РАДИО V | https://5a2b083e9f360.streamlock.net/trasvideira/trasvideira.stream/playlist.m3u8

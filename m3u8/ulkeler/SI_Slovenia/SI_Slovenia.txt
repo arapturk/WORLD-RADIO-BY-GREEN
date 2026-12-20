@@ -1,0 +1,2 @@
+RADI FRAJER | https://stream2.nextmedia.si/hls/frj/128k/frj-128.m3u8
+RADIO CENTER GEN X | https://stream2.nextmedia.si/hls/gex/live.m3u8

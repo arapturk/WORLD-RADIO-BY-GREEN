@@ -1,0 +1,14 @@
+ORADIO RTV NOVI SAD | http://212.200.230.50:1935/oradio/oradio/oradio/playlist.m3u8
+RADIO BEOGRAD 2 LINK 2 | https://rtsradio-live.morescreens.com/RTS_2_002/playlist.m3u8
+RADIO BEOGRAD 202 | https://rtsradio-live.morescreens.com/RTS_2_004/playlist.m3u8
+RADIO BG1 | https://rtsradio-live.morescreens.com/RTS_2_001/playlist.m3u8
+RADIO S | https://53be5ef2d13aa.streamlock.net/asmedia/radios/playlist.m3u8
+RADIO S3 | http://edge-rs-01.maksnet.tv/asmedia/pingvin/chunklist_w12686921.m3u8
+RTV - RADIO NOVI SAD 1 | http://212.200.230.50:1935/rns1/prviprogram/livestream/stream.m3u8
+RTV - RADIO NOVI SAD 2 (ÚJVIDÉKI RÁDIÓ) | http://212.200.230.50:1935/rns2/drugiprogram/livestream/stream.m3u8
+RTV - RADIO NOVI SAD 3 | http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
+БЛОК РАДИО (BLOK RADIO) | https://stream.blokradio.com/hls/blok_radio/live.m3u8
+РАДИО БЕОГРАД - 1 | https://rtsradio-live.morescreens.com/RTS_2_001/audio/chunklist.m3u8
+РТС - РАДИО БЕОГРАД - 2 | https://rtsradio-live.morescreens.com/RTS_2_002/audio/chunklist.m3u8
+РТС - РАДИО БЕОГРАД - 202 | https://rtsradio-live.morescreens.com/RTS_2_004/audio/chunklist.m3u8
+РТС - РАДИО БЕОГРАД - ЏУБОКС | https://rtsradio-live.morescreens.com/RTS_2_006/audio/chunklist.m3u8

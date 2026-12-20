@@ -1,0 +1,37 @@
+((BEU)) | https://stream.beufm.kz/beufm
+ASPAN FM | http://77.240.38.228:8000/aspanfm
+ASTANA FM | https://icecast.vgtrk.cdnvideo.ru/vestifm_aac_64kbps
+DARHAN RADIO | https://stream.darhanradio.com/live
+ENERGY FM 102.2 ALMATY | http://89.219.34.117:8008/NEWENERGY
+GFM | https://music.geometryfm.ru/radio/8010/geometryfm320
+GREEN DANCE KAZACHSTAN | https://listen.radio-greendance.su/listen/green_dance/green_dance
+JCP WORSHIP | http://141.133.179.125:1060/stream
+LOVE RADIO | https://stream.gakku.kz:8443/love128.mp3
+LOVE RADIO KAZAKHSTAN | https://stream.gakku.tv:8443/love128.mp3
+LUX FM KAZAKHSTAN | https://service.luxfm.kz/bc/live
+MUZZONE RADIO | https://stream4.rcast.net/74046
+NS-ROCK | https://icecast.ns.kz/radions
+PALMERA BLANCA RADIO - DAYSTREAM | https://daystream.palmerablanca.com/daystream-128.mp3
+PIONER FM | https://live.zhanafm.kz:8443/pionerfm
+QAZAQ RADIOSY | https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
+RADIO 90 EURODANCE | https://myradio24.org/5967
+RADIO AZAMAT | https://listen4.myradio24.com/8162
+RADIO BULBUL | https://radiobulbul.stream.laut.fm/radiobulbul
+RADIO LUX FM | https://icecast.luxfm.kz/luxfm
+RADIO NOSTALGIE (KAZAKHSTAN) | https://listen7.myradio24.com/alexx333
+RADIO TENGRI FM | http://91.201.214.229:8000/tengrifm
+RADIO TMK | https://a4.radioheart.ru:9036/RH13170
+RUSSIAN DANCE RADIO | https://lux-radio.com:8015/stream
+SHALQAR | https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio
+SVETILO.ONLINE - ДУХОВНО - ОСОЗНАННОЕ | https://streams.svetilo.online/listen/svetilo.online/radio.mp3
+SYNTHWAVE CLUB | https://stream.zeno.fm/hutw7c7q9c0uv
+ZHULDUZ RADIO | http://91.201.214.229:8000/zhulduz
+АЙСЫН FM | https://listen.myrh.ru/balalarfm
+ЖАҢА LOUNGE | https://live.zhanafm.kz:8443/zhanalounge
+ЖАҢА MIX | https://live.zhanafm.kz:8443/zhanamix
+ЖАҢА ROCK | https://live.zhanafm.kz:8443/zhanarock
+РАДИО 7 СЕМЕЙ | https://listen2.myradio24.com/8334
+РАДИО CLASSIC | https://radio-streams.kaztrk.kz/classic/classic/icecast.audio
+РАДИО NS ПАВЛОДАР | https://service.ns.kz/bc/live
+РАДИО SANA | https://listen4.myradio24.com/radiosana
+РАДИО КН | https://myradio24.org/8134

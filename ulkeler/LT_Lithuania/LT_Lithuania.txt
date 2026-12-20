@@ -1,0 +1,95 @@
+-=POWER=- | https://cast1.my-control-panel.com/proxy/eventas/stream
+AUDIOMASTERING.LT | http://radio.audiomastering.lt:8000/hq
+AUTOPOSTAS RADIO | https://185.80.131.47/listen/autopostas/radio.mp3
+BEVEIK RADIJAS | https://halo.streamerr.co/listen/beveikradijas/radio.mp3
+CHRISTMAS RADIO | https://stream.zeno.fm/xevy5qiypbqvv
+COOL RADIO | https://c34.radioboss.fm:9058/stream
+DRAUGYSTĖS RADIJAS | http://213.226.189.174:8000/radio.mp3
+EASY FM | https://netradio.ziniur.lt/easyfm.mp3
+ESTAKADA99 | https://live.e99.live/main
+EUROPEAN HIT RADIO | https://stream.ehr.lt:8443/ehr
+FRED FILM RADIO-24 LIETUVIŲ KALBA | https://s10.webradio-hosting.com/proxy/fredradiolt/stream
+FRÉQUENCE PROTESTANTE | https://freqpro.streamakaci.com/frequenceprotestante.mp3
+GERAS2 FM | https://stream.goldfm.lt/gerasfm.mp3
+GERAS FM | http://stream.goldfm.lt/gerasfm.aac
+GOLD FM | https://stream.goldfm.lt/goldfm.mp3
+KAPSAI | http://91.211.246.42:8000/Kapsai-HD
+KELYJE KAUNAS | http://212.95.45.82:8014/stream
+KELYJE KLAIPĖDA | http://212.95.45.82:8024/stream
+LALUNA [AAC] | http://radio.m-1.fm/laluna/high
+LALUNA [MP3] | http://radio.m-1.fm/laluna/mp3
+LIFE CHILL MUSIC | https://usa6.fastcast4u.com/proxy/wsjfhd?mp=/1
+LIUTERONŲ RADIJAS | https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3
+M-1 DANCE | https://radio.m-1.fm/m-1dance/aac
+M-1 PLIUS | http://radio.m-1.fm/m1plius/mp3
+M-1 RADIO | https://stream.m-1.fm/m1/mp3
+MANO FM | http://klausyk.manofm.lt:8000/Icecast2
+MANO FM LT | http://stream.manofm.lt/listen?
+MANTINHO DANCE PULSE FM | https://mira.streamerr.co/listen/mantinhodancepulsefm/radio.aac
+MANTRA RADIO | https://whsh4u-panel.com/proxy/gsedemag?mp=/stream
+MARIJOS RADIJAS | http://stream.marijosradijas.lt:8001/marijosradijas.mp3
+MAZEIKIAI FM | http://91.211.246.42:8000/Mazeikiai
+MAŽEIKIŲ AIDAS | http://maidas.kli.lt:8000/admin.mp3
+MEGA FM | https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3
+MONSTERS FM | https://stream.zeno.fm/cwnt2qyr2zhvv
+MRPL | https://mrpl.babrai.com/stream
+MRPL CLASSICS | https://mrpl.babrai.com/classics.mp3
+NERINGA FM | http://185.11.24.72:8000/neringafm
+NERINGA FM – THE SOUNDTRACK OF ENDLESS HOLIDAYS | https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live
+PALANGA STREET RADIO | https://stream.palanga.live:8443/palanga128.mp3
+PATEJAGO RADIJAS | https://radio.patejago.lt/stream
+PLAY RADIO | https://n08.radiojar.com/d9cm273ystzuv
+PMR | http://pmr.lt/streams/pmr-1
+PMR.LT | https://stream.pmr.lt/pmr.mp3
+POSITIVE IMPACT RADIO | https://ec6.yesstreaming.net:1215/stream
+POWER GOLD | https://stream.powerhitradio.lt/PHR_GOLD_AAC
+POWER GOLD LT | https://n12-eu.rcs.revma.com/asdpz3qfbhuvv
+POWER HIT | https://ice2.powerhitradio.lt/PHR_AAC
+POWER HIT RADIO LT | https://ice.leviracloud.eu/phr192-mp3
+POWER LT | http://cast1.my-control-panel.com:8527/;
+POWERHITRADIO LITHUANIA | https://stream.rcs.revma.com/f31w7e0fveuvv
+PUKAS 2 | http://217.20.120.23:8000/stream
+PUKO RADIJAS | http://212.95.45.82:8000/stream
+PULSAS | https://pulsas.lt/stream
+RADIJO KLUBAS | http://didzdvaris.vinlita.lt:8009/stream.aac
+RADIJO MUSIKII | https://stream.radijo-musikii.net/radio/8000/radio.mp3
+RADIJO STOTIS FM99 | https://securestream.casthost.net:8617/fm99
+RADIJO STOTIS KELYJE | https://solid55.streamupsolutions.com/proxy/opcubjpd/stream
+RADIJO STOTIS KELYJE | https://solid55.streamupsolutions.com/proxy/ugeiluxh/stream
+RADIJO STOTIS M-1 | https://stream.m-1.fm/m1/aacp64
+RADIJO STOTIS M-1 PLIUS | https://radio.m-1.fm/m1plius/mp3
+RADIJO STOTIS RADIO3 | https://stream.rcs.revma.com/8cwskd80zxcwv
+RADIO 3 | https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg
+RADIO FIESTA | https://stream2.radiofiesta.lt/rfs128.mp3
+RADIO LIETUS | https://stream.m-1.fm/lietus/mp3
+RADIO MARIA | http://streamer.marijosradijas.lt:8001/marijosradijas.mp3
+RADIO R | https://stream1.relaxfm.lt/rrb128.mp3
+RADIO STOTIS LALUNA | https://radio.m-1.fm/laluna/mp3
+RADIO VILNIUS | https://stream.vilniusfm.lt/stream
+RADIO ZNAD WILII | https://plays.zw.lt/zw128
+RADIOCENTRAS | https://stream2.rockfm.lt/crf128.mp3
+RADIOR ENERGY | https://klausyk.radijas.lt/listen/energy/live
+RELAX FM | https://stream4.radijas.lt/relaxfm
+RELAX FM 100 HITU | https://klausyk.radijas.lt/listen/100hitu/live
+RELAX FM LIETUVA | https://stream1.relaxfm.lt/relaxfm128.mp3
+RELAX FM SENTI | https://klausyk.radijas.lt/listen/sentimentai/live
+ROCK RADIO | http://65.21.202.84:8026/stream
+START FM | https://eteris.startfm.lt/startfm.mp3
+START FM 94.2 MHZ VILNIUS [MP3] | http://eteris.startfm.lt/startfm.mp3
+SUPER FM | http://82.140.131.217:8000/superfm.mp3
+TAKTAS FM | https://c20.radioboss.fm:8752/stream
+TAU | http://radijas.tau.lt:8000/stream
+TAVO BALSAS LT | https://c18.radioboss.fm:8529/stream
+TOP FM LT | https://radio.topfm.lt/listen/topfm/topfm-320
+TRUCKERS RAVE | https://myradio24.org/eugenijus
+UPSO RADIJAS | https://klausyk.upsoradijas.lt/upsas_320
+VAIKŲ RADIJAS | http://88.119.151.74:8001/vaikuradijas
+X-RADIO | http://185.8.60.5:8000/;
+XFM RADIJAS | http://88.119.151.74:8001/xfm
+ZIP FM IS KASETES | https://klausyk.radijas.lt/listen/is-kasetes/live
+ZIPFM | https://stream2.zipfm.lt/zipfm128.mp3
+ZZZ-ROCK-ZZZ | https://play.radioking.io/zzz-rock-zzz
+ŽINIŲ RADIJAS | http://netradio.ziniur.lt:8000/ziniur.mp3
+ŽINIŲ RADIJAS [64 KBPS MP3] | http://netradio.ziniur.lt/ziniur_64.mp3
+РАДИО RDTK | https://rdtk.out.airtime.pro/rdtk_a
+РАДИО ЛЕНТА | https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250

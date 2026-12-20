@@ -1,0 +1,6 @@
+CIRCUITO EN LINEA | https://cast.uncuartocomunicacion.com/hls/circuitoenlinea/live.m3u8
+CLÁSICA FM | https://radio.soft-dg.com/clasica_fm/index.m3u8
+JOYA STEREO 97.3 FM | https://ddycmnicl95kp.cloudfront.net/live/7aqfyti3qfib/master.m3u8
+MAJESTAD FM 89.7 QUITO | https://revo3.discovr.now/majestadfm.m3u8
+RADIO LA METRO STEREO 88.5 FM QUITO / 95.7 FM GUAYAQUIL | https://ddycmnicl95kp.cloudfront.net/live/5atd83cxm3is/master.m3u8
+RADIO MAGIA SATELITAL | https://cast.uncuartocomunicacion.com/hls/magiasatelital/live.m3u8

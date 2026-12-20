@@ -1,0 +1,68 @@
+ABSOLUTE COUNTRY | http://strm112.1.fm/acountry_mobile_mp3
+AFRIRÁDIO | https://cast4.asurahosting.com/proxy/afriradi/stream
+ANTENNA WEB LUANDA | https://tinyurl.com/AntennawebAngola
+CORREIO DA KIANDA | https://audio.serv.pt/8036/stream
+EBNÉZER RÁDIO | http://08.stmip.net:10028/;;
+FM AFRO | https://stream.zeno.fm/d91bup73pf9uv
+GN RADIO - ANGOLA | https://a11.asurahosting.com:7360/angola.mp3
+KAJI FM "PAIXÃO & MÚSICA" | https://servidor13-1.brlogic.com:7010/live
+LAC - LUANDA ANTENA COMERCIAL | http://live.paineldj.com.br:8662/live
+PLATINA FM | https://stream.zeno.fm/bckqpsxrqv8uv
+RADIO FAMASTAR | http://sirius.shoutca.st:8527/stream/;
+RADIO KARIXI.COM - A SAMBA NOS TEUS OUVIDOS | https://stream.zeno.fm/fww0uref9w6tv
+RADIO KUIA BUE | https://a11.asurahosting.com:7400/radio.aac
+RADIO LUANDA | https://paineldj5.com.br:20089/stream
+RADIO LUANDA FM LINE | https://stream1.svrdedicado.org:7175/;
+RADIO NACIONAL DE ANGOLA - CANAL A | https://paineldj5.com.br:20087/stream
+RADIO VIANA AOVIVO | https://stream1.svrdedicado.org/8358/stream
+RNA - RÁDIO NGOLA YETU | https://live.paineldj.com.br/proxy/yetu?mp=/stream
+RNA CANAL INTERNACIONAL | https://live.paineldj.com.br/proxy/rnangola?mp=/stream
+RÁDIO 8000 | https://stream1.svrdedicado.org:7020/stream
+RÁDIO ADVENTUS | https://stream.zeno.fm/kxu1vjyliqguv
+RÁDIO BENGUELA | https://paineldj5.com.br:20096/stream
+RÁDIO CAZENGA | https://paineldj5.com.br:20092/stream
+RÁDIO CUANDO CUBANGO 91.4 FM | https://stream.zeno.fm/n5r034egx4zuv
+RÁDIO CUANZA NORTE | https://paineldj.com.br:20145/stream
+RÁDIO CULTURA ANGOLA | https://paineldj5.com.br:20091/stream
+RÁDIO CUQUEMA | https://radios2.justweb.pt:8034/stream
+RÁDIO D'AGOSTO 92.0 | https://live.paineldj.com.br/proxy/radio1ago?mp=/stream
+RÁDIO ECCLÉSIA DE CAXITO | https://stream.zeno.fm/y4bcgcqifbbtv
+RÁDIO ESCOLA | https://centova87.instainternet.com/proxy/cfjluanda?mp=/stream
+RÁDIO ESSENCIAL | https://servidor22-3.brlogic.com:7338/live
+RÁDIO ESTALAGEM | https://stream.zeno.fm/rsjv86wfioovv
+RÁDIO FÉ ANGOLA | http://stream.zeno.fm/gsndh1xvczetv
+RÁDIO IMETRO | https://stream.zeno.fm/p31ewqfadchvv
+RÁDIO ISPI | https://radios2.justweb.pt/8058/stream
+RÁDIO JEOVA SABAOTH | https://stream.zeno.fm/ji8igeihp1avv
+RÁDIO KAIRÓS ANGOLA | https://www.radiokairosangola.ao/livenow
+RÁDIO KAMWENHO NOTÍCIAS | https://stream.zeno.fm/e6mfzggsjsmuv
+RÁDIO KUIA BUE NOSTALGIA | https://a4.asurahosting.com:7790/radio.mp3
+RÁDIO LOBITO | https://paineldj5.com.br:20095/stream
+RÁDIO LUMBAMBA | https://stream.zeno.fm/l4feq7zw5d2uv
+RÁDIO LUNDA NORTE | https://paineldj6.com.br:20114/stream
+RÁDIO LUNDA SUL | https://paineldj6.com.br:20115/stream
+RÁDIO MAIS BENGUELA 96.3 FM | https://radios.justweb.pt/8046/stream
+RÁDIO MAIS HUAMBO | https://radios.justweb.pt/8044/stream
+RÁDIO MAIS HUÍLA | https://radios.justweb.pt/8048/stream
+RÁDIO MALANGE | https://paineldj6.com.br:20116/stream
+RÁDIO MARANATA | https://azura4.cmaudioevideo.com:8450/radio.aac
+RÁDIO MARGINAL | https://stream-radio-marginal-by.newsgen.io/rmlive.mp3
+RÁDIO MARIA ANGOLA | https://dreamsiteradiocp5.com/proxy/rmangola?mp=/stream
+RÁDIO MFM | https://centova87.instainternet.com/proxy/radiomfm?mp=/live
+RÁDIO MORENA COMERCIAL | https://stream.zeno.fm/yda95lbllawtv
+RÁDIO NACIONAL DE ANGOLA - RÁDIO 5 | https://paineldj5.com.br:20088/stream
+RÁDIO NAMIBE | https://paineldj6.com.br:20118/stream
+RÁDIO NEW BAND | https://rnb.radionewband.ao:8445/rnb-lq
+RÁDIO NOSSO TEMPO | https://ssl.srvstm.com:6756/NossoTempo
+RÁDIO NOVA 102.5 FM | https://stream.zeno.fm/0k4sknvq1p8uv
+RÁDIO NXT FM 98.7 | https://stream.zeno.fm/wnez02wihrevv
+RÁDIO ONDJO YETU | https://stream.zeno.fm/my2frbh3wx7vv
+RÁDIO ROMÂNTICA | https://paineldj5.com.br:20129/stream
+RÁDIO SAMBILA | https://stream.zeno.fm/4uwoveqkmitvv
+RÁDIO SOLIDÁRIA | https://link.radio.br:16052/stream
+RÁDIO STTOP FM | https://wz7.servidoresbrasil.com:8478/stream
+RÁDIO SUCUPIRA | https://stream2.svrdedicado.org:8048/stream
+RÁDIO VALERFM | https://stream.zeno.fm/qz19u05s538uv
+RÁDIO VIANA | https://paineldj5.com.br:20093/stream
+RÁDIO VIBRAR ANGOLA | https://stream.zeno.fm/ousf94tzyhkuv
+ZANGO FM 98.1 | https://servidor26-5.brlogic.com:7036/live

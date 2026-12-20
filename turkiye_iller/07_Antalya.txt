@@ -1,4 +1,3 @@
-Radio Antalya | https://my.radiolize.com/radio/8000/radio.mp3
-RADYO ANTALYA | https://sslyayin.netyayin.net:8036/
-Radyo Manavgat | https://sslyayin.netyayin.net/8355/;
-Radyo Tulu | http://yayin2.canliyayin.org:8248/;*.mp3
+RADIO ANTALYA | https://my.radiolize.com/radio/8000/radio.mp3
+RADYO MANAVGAT | https://sslyayin.netyayin.net/8355/;
+RADYO TULU | http://yayin2.canliyayin.org:8248/;*.mp3

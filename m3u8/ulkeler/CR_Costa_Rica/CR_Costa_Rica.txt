@@ -1,0 +1,3 @@
+RADIO MONUMENTAL 93.5 FM | https://ddycmnicl95kp.cloudfront.net/live/zbzsy31mnb4q/master.m3u8
+RADIO UNIVERSIDAD 96.7 FM | https://r90.letio.com/io/?gs=8120&gsm=8120&type=live.m3u8
+TELETICA RADIO | https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8

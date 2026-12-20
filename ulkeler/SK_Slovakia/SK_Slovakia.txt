@@ -1,0 +1,131 @@
+80S 90S DANCE RADIO | https://stream.zeno.fm/9vqrmoduiistv
+80S 90S PARTY MIX RADIO | https://stream.zeno.fm/b4wkbpdn6s8uv
+80S 90S PARTY RADIO | https://stream.zeno.fm/bdh16ndn6s8uv
+897 | https://c34.radioboss.fm:8106/stream
+897 DANCE | http://c34.radioboss.fm:8106/stream
+AIRADIO.WOLRD | https://listen.radioking.com/radio/709946/stream/775490
+BB FM RÁDIO | http://stream.bbfm.sk/bbfm128.mp3
+CLASSIC ROCK RADIO | https://stream.zeno.fm/gvz5q869n98uv
+DETSKÉ RÁDIO | http://stream.21.sk/detskeradio-192.mp3
+DOBRÉ RÁDIO | https://stream.dobreradio.sk/dobreradio.mp3
+DUFLO RADIO | http://stream.zeno.fm/kxwhyvz2fm0uv
+EUROPA 2 | https://stream.bauermedia.sk/europa2.mp3
+EUROPA 2 - FITNESS | https://stream.bauermedia.sk/fitness-hi.aac
+EUROPA 2 - RADIO SHOW | https://stream.bauermedia.sk/radio-show-hi.aac
+EUROPA 2 - TOP 40 | https://stream.bauermedia.sk/top-40-hi.aac
+EUROPA 2 - ZVUK ULICE | https://stream.bauermedia.sk/zvuk-ulice-hi.aac
+FIT FAMILY RADIO | https://solid67.streamupsolutions.com/proxy/reqsithw/stream
+FRED FILM RADIO-25 SLOVENČINA | https://s10.webradio-hosting.com/proxy/fredradiosk/stream
+FRESH RÁDIO | https://icecast2.radionet.sk/freshradio.sk
+FUN RADIO CHILL | https://stream.funradio.sk:8000/chill128.mp3
+FUN RADIO CZ | http://stream.funradio.sk:8000/cs128.mp3
+FUN RÁDIO | http://stream.funradio.sk:8000/fun128.mp3
+FUN RÁDIO 80-90 | http://stream.funradio.sk:8000/80-90-128.mp3
+FUN RÁDIO DANCE | http://stream.funradio.sk:8000/dance128.mp3
+FUN RÁDIO VIANOCE | https://stream.funradio.sk:8000/xmas128.mp3
+FUNRÁDIO MILENIÁLKY | http://stream.funradio.sk:8000/milenialky128.mp3
+G-RADIO | http://88.212.34.18:8050/mp3midband
+HITRÁDIO SLOVAKIA | https://hitradioslovakia.stream.laut.fm/hitradioslovakia
+HOUSE RADIO | http://stream.zeno.fm/qm8e21gta18uv
+INFOVOJNA | http://159.69.219.5:8010/aac
+INFOVOJNA 2 | https://stream2.infovojna.com:8000/live
+JEMNÉ MELÓDIE | http://stream.bauermedia.sk/melody-hi.mp3
+JUBILANTI | http://109.71.67.102:8000/beta_jubilanti.mp3
+MELODY - BEST OF 80S | https://stream.bauermedia.sk/best-of-80s-hi.aac
+MELODY - FILMOVÉ HITY | https://stream.bauermedia.sk/filmove-hity-hi.aac
+MELODY - NAJKRAJŠIE SLAĎÁKY | https://stream.bauermedia.sk/najkrajsie-sladaky-hi.aac
+MELODY - OLDIES PARTY | https://stream.bauermedia.sk/oldies-party-hi.aac
+MELODY - ČESKOSLOVENSKÁ DISKOTÉKA | https://stream.bauermedia.sk/ceskoslovenska-diskoteka-hi.aac
+METALSCENA NETRADIO | https://listen.radioking.com/radio/263218/stream/308365
+MIRJAM RÁDIO - MÁRIA RÁDIÓ FELVIDÉK | http://193.87.81.131:8081/MariaRadioFelvidek
+MIXING OF PARTICULATE SOLIDS RADIO 1 | https://streaming.live365.com/a39774
+MÁRIA RÁDIÓ | https://dreamsiteradiocp5.com/proxy/rmslo?mp=%2Fstream
+NUCROOZE (189AAC) | https://stream.nucrooze.com/listen/nucrooze/radio.aac
+PARTY MIX RADIO | http://stream.zeno.fm/rw6ckefezs8uv
+PARTY RADIO | https://mpc1.mediacp.eu/stream/partyradio
+PÁTRIA RÁDIÓ | https://icecast.stv.livebox.sk/patria_128.mp3
+RADIO BASAVEL | https://stream.zeno.fm/6gd9c6yn4nhvv
+RADIO BELA | http://65.109.81.84:8855/live
+RADIO EKSPRES | https://stream.nextmedia.si/proxy/ekspres1?mp=/stream
+RADIO EXPRES | https://stream.bauermedia.sk/128.mp3
+RADIO EXTRA | http://live.topradio.cz:8000/extra192
+RADIO KIKS ČESKOSLOVENSKO | https://online.radiokiks.sk:8000/kiks_czsk.mp3
+RADIO METROPOLITAN | https://mpc2.mediacp.eu:8214/stream
+RADIO SLOVENSKO | https://icecast.stv.livebox.sk/slovensko_128.mp3
+RADIO SUITA | https://radioserver.online/proxy/radiosuita/radiosuita.mp3
+RADIO TATRAS INTERNATIONAL | http://s32.myradiostream.com:10486/
+RADIO VIVA | http://stream.sepia.sk:8000/viva128.mp3
+RADIO X64 | https://stream.radiox.sk:8443/radiox_64.mp3
+RADIO X 256 | https://stream.radiox.sk:8443/radiox_256.mp3
+RADIO X METAL | https://stream.radiox.sk:8443/metal.mp3
+RADIO X ĽUDOVKY (UNIZA) | https://stream.radiox.sk:8443/ludovky.mp3
+RADIO ZABAVA | https://stream.zeno.fm/eyac00cx1nhvv
+REGINA VÝCHOD | https://icecast.stv.livebox.sk/regina-ke_128.mp3
+REPETE | http://stream.rusyn.fm/rusyny-low.mp3
+RTVS R JUNIOR | https://icecast.stv.livebox.sk/junior_128.mp3
+RUSYN FM | http://stream.rusyn.fm/rusyny.mp3
+RÁDIO 7 | https://play.radio7.sk/128
+RÁDIO AETTER | http://stream.aetter.sk:8000/aetter
+RÁDIO BESTFM | https://stream3.bestfm.sk:8000/160.aac
+RÁDIO BETA | http://109.71.67.102:8000/beta_live_high.mp3
+RÁDIO BETA 80-90 | http://109.71.67.102:8000/beta_80a90.mp3
+RÁDIO BETA - ČESKÉ A SLOVENSKÉ HITY | http://109.71.67.102:8000/beta_cspop.mp3
+RÁDIO DEVÍN | https://icecast.stv.livebox.sk/devin_128.mp3
+RÁDIO DYCHOVKA | https://stream.zeno.fm/0rfe16umv98uv
+RÁDIO EXPRES - BEST OF 90S | https://stream.bauermedia.sk/best-of-90s-hi.aac
+RÁDIO EXPRES - DETSKÉ HITY | https://stream.bauermedia.sk/detske-hity-hi.aac
+RÁDIO EXPRES - LOVESONGS | https://stream.bauermedia.sk/lovesongs-hi.aac
+RÁDIO EXPRES - MILLENNIALS | https://stream.bauermedia.sk/millennials-hi.aac
+RÁDIO FM | http://live.slovakradio.sk:8000/FM_256.mp3
+RÁDIO FOLK | https://mpc1.mediacp.eu/stream/demo2
+RÁDIO FRONTINUS | http://stream.frontinus.sk:8000/frontinus128.mp3
+RÁDIO JAZZ | http://stream.sepia.sk:8000/jazz128.mp3
+RÁDIO KIKS | https://online.radiokiks.sk:8000/kiks_hq.mp3
+RÁDIO KIKS - BIG 80S | https://online.radiokiks.sk:8000/kiks_big80s.mp3
+RÁDIO KIKS - BIG 90S | https://online.radiokiks.sk:8000/kiks_big90s.mp3
+RÁDIO KIKS - ROCK MUSIC | https://online.radiokiks.sk:8000/kiks_rock.mp3
+RÁDIO KOŠICE | http://stream.ecce.sk:8000/radiokosice-128.mp3
+RÁDIO KOŠICE BA | http://176.102.98.74:8000/radiokosice-ba-128.mp3
+RÁDIO LASKARO | https://servidor38-1.brlogic.com:7204/live
+RÁDIO LITERA | https://icecast.stv.livebox.sk/litera_128.mp3
+RÁDIO LOGOS | http://radioserver.online:8824/;
+RÁDIO LUMEN | http://audio.lumen.sk:8000/live128.mp3
+RÁDIO MELODY | https://stream.bauermedia.sk/melody-hi.mp3
+RÁDIO MÁRIA SLOVENSKO | https://dreamsiteradiocp5.com/proxy/radiomariaslomp3?mp=/stream.mp3
+RÁDIO PARÁDA | https://extra.mediacp.eu/stream/RadioParada,o.z.
+RÁDIO PYRAMÍDA | https://icecast.stv.livebox.sk/klasika_128.mp3
+RÁDIO REGINA ZÁPAD | https://icecast.stv.livebox.sk/regina-ba_128.mp3
+RÁDIO RELAX INTERNATIONAL | https://stream.relaxfm.ee/international
+RÁDIO ROCK | https://stream.bauermedia.sk/rock-hi.mp3?aw_0_req.gdpr=false
+RÁDIO ROCK - CLASSIC ROCK | https://stream.bauermedia.sk/classic-rock-hi.aac
+RÁDIO ROCK - GRUNGE 90S | https://stream.bauermedia.sk/grunge-90s-hi.aac
+RÁDIO ROCK - HARD ROCK | https://stream.bauermedia.sk/hard-rock-hi.aac
+RÁDIO ROCK - ROCKOVÉ BALADY | https://stream.bauermedia.sk/rockove-balady-hi.aac
+RÁDIO RSI | https://icecast.stv.livebox.sk/rsi_128.mp3
+RÁDIO SEBASTIÁN | https://s2.ssl-stream.com/listen/radiosebastian/radio.mp3
+RÁDIO SITY | https://radiosity.online:8000/aac
+RÁDIO TOPOLČANY | http://80.242.44.249:8000/
+RÁDIO VLNA | http://stream.radiovlna.sk/vlna-hi.mp3
+RÁDIO VLNA 60-70 | https://stream.radiovlna.sk/gold-hi.mp3
+RÁDIO VLNA CLASSIC ROCK | http://stream.radiovlna.sk:8000/rock-hi.mp3
+RÁDIO VLNA OLDIES PARTY | https://stream.radiovlna.sk/party-hi.mp3
+RÁDIOLOKÁL | https://mpc1.mediacp.eu/stream/radiolokal/stream.mp3
+SKY RÁDIO | http://stream.skyradio.sk:8000/sky128
+SLLOBODNÝ VYSIELAČ | http://159.69.219.5:8010//aac
+SLOBODNÝ VYSIELAČ | http://vysielanie.online/radio/8020/SV128.mp3
+SRO1 RÁDIO SLOVENSKO | http://live.slovakradio.sk:8000/Slovensko_128.mp3
+SRO1 RÁDIO SLOVENSKO (256K) | http://live.slovakradio.sk:8000/Slovensko_256.mp3
+SRO2 RÁDIO REGINA STRED | http://icecast.stv.livebox.sk/regina-bb_128.mp3
+SRO2 RÁDIO REGINA VÝCHOD | http://icecast.stv.livebox.sk/regina-ke_128.mp3
+SRO2 RÁDIO REGINA ZÁPAD | http://icecast.stv.livebox.sk/regina-ba_128.mp3
+SRO3: RÁDIO DEVÍN | http://icecast.stv.livebox.sk/devin_128.mp3
+SRO5 RÁDIO PÁTRIA /RSI | http://live.slovakradio.sk:8000/Patria_128.mp3
+SRO6 RADIO SLOVAKIA INTERNATIONAL | http://icecast.stv.livebox.sk/rsi_128.mp3
+SRO8 RÁDIO LITERA | http://icecast.stv.livebox.sk/litera_128.mp3
+SRO9 RÁDIO JUNIOR | http://live.slovakradio.sk:8000/Junior_128.mp3
+SRO9 RÁDIO JUNIOR (256K) | http://live.slovakradio.sk:8000/Junior_256.mp3
+SUBFM | http://stream.subfm.sk/subfm
+TOP RÁDIO | https://solid1.streamupsolutions.com/proxy/vhhggmih/stream
+TT RÁDIO | https://solid33.streamupsolutions.com/proxy/mujdmamw/trnavske
+ZÁHORÁCKE RÁDIO | http://live.zahorackeradio.sk:8080/zr128.mp3
+ČESKOSLOVENSKÉ RADIO | http://live.topradio.cz:8000/csradio128

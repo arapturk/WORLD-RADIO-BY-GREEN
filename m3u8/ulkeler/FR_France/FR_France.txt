@@ -1,0 +1,61 @@
+5SENS RADIO | https://radio.5sens.fr/radio/stream.php
+ANGEL CITY FC / I HEART RADIO | https://stream.revma.ihrhls.com/zc9419/hls.m3u8
+DUNKERQUE STREET RADIO | https://azuracast.conceptradio.fr/hls/dunkerque_street_radio/live.m3u8
+EUROPE 2 CENTRE | https://europe2.lmn.fm/europe2-37000/playlist.m3u8
+EUROPE 2 MAINE ET LOIRE | https://europe2.lmn.fm/europe2-49000/playlist.m3u8
+EUROPE 2 PAYS DE LA LOIRE | https://europe2.lmn.fm/europe2-44000/playlist.m3u8
+EUROPE 2 RADIO OFFICIEL | https://europe2.lmn.fm/europe2-57600/playlist.m3u8?aw_0_1st.playerid=lagardereappEurope2
+FIP (BOSE) | https://stream.radiofrance.fr/fip/fip.m3u8?id=radiofranceBose
+FIP CULTES | https://stream.radiofrance.fr/fipcultes/fipcultes_hifi.m3u8
+FIP NOUVEAUTÉS | https://stream.radiofrance.fr/fipnouveautes/fipnouveautes.m3u8
+FIP TOUT NOUVEAU | https://stream.radiofrance.fr/fipnouveautes/fipnouveautes_hifi.m3u8?id=radiofrance
+FRANCE24 ESPAÑOL | http://static.france24.com/live/F24_ES_LO_HLS/live_audio.m3u8
+FRANCE24 FRANÇAIS | http://static.france24.com/live/F24_FR_LO_HLS/live_audio.m3u8
+FRANCE CULTURE (NO PUB) | https://stream.radiofrance.fr/franceculture/franceculture.m3u8
+FRANCE CULTURE (SANS PUB) | https://stream.radiofrance.fr/franceculture/franceculture.m3u8?id=radiofranceBose
+FRANCE INTER (BOSE) | https://stream.radiofrance.fr/franceinter/franceinter.m3u8?id=radiofranceBose
+FRANCE INTER - LA MUSIQUE INTER | https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter_hifi.m3u8?id=radiofrance
+FRANCE MUSIQUE (BOSE) | https://stream.radiofrance.fr/francemusique/francemusique.m3u8?id=radiofranceBose
+FRANCE MUSIQUE B.O. FILMS | https://stream.radiofrance.fr/francemusiquelabo/francemusiquelabo_hifi.m3u8
+FRANCE MUSIQUE LA JAZZ HIFI SANS PUB | https://stream.radiofrance.fr/francemusiquelajazz/francemusiquelajazz_hifi.m3u8
+FRANCE MUSIQUE OCORA MONDE | https://stream.radiofrance.fr/francemusiqueocoramonde/francemusiqueocoramonde_hifi.m3u8
+FRÉQUENCE 3+ 90'S DANCE | https://hls.net-radio.fr/Frequence3Plus-2/Frequence3Plus-2.m3u8
+FRÉQUENCE 3+ 2000'S DANCE | https://hls.net-radio.fr/Frequence3Plus-3/Frequence3Plus-3.m3u8
+FRÉQUENCE 3+ BASSE FIDÉLITÉ | https://hls.net-radio.fr/Frequence3Plus-15/Frequence3Plus-15.m3u8
+FRÉQUENCE 3+ CHAMBRE 404 | https://hls.net-radio.fr/Frequence3Plus-20/Frequence3Plus-20.m3u8
+FRÉQUENCE 3+ COLLECTOR | https://hls.net-radio.fr/Frequence3Plus-1/Frequence3Plus-1.m3u8
+FRÉQUENCE 3+ FRENCH COLLECTOR | https://hls.net-radio.fr/Frequence3Plus-5/Frequence3Plus-5.m3u8
+FRÉQUENCE 3+ K7 AUTOREVERSE | https://hls.net-radio.fr/Frequence3Plus-9/Frequence3Plus-9.m3u8
+FRÉQUENCE 3+ LA PLAYLIST DÉDÉ | https://hls.net-radio.fr/Frequence3Plus-4/Frequence3Plus-4.m3u8
+FRÉQUENCE 3+ LE POÈTE DE SERVICE | https://hls.net-radio.fr/Frequence3Plus-13/Frequence3Plus-13.m3u8
+FRÉQUENCE 3+ POLAROID 70 | https://hls.net-radio.fr/Frequence3Plus-17/Frequence3Plus-17.m3u8
+FRÉQUENCE 3+ POPXPERIENCE BY ADRIEN TOMA | https://hls.net-radio.fr/Frequence3Plus-8/Frequence3Plus-8.m3u8
+FRÉQUENCE 3+ REBOOT | https://hls.net-radio.fr/Frequence3Plus-10/Frequence3Plus-10.m3u8
+FRÉQUENCE 3+ REVEIL 80 | https://hls.net-radio.fr/Frequence3Plus-6/Frequence3Plus-6.m3u8
+FRÉQUENCE 3+ SCOPITONE | https://hls.net-radio.fr/Frequence3Plus-21/Frequence3Plus-21.m3u8
+FRÉQUENCE 3+ SUNSET LOUNGE | https://hls.net-radio.fr/Frequence3Plus-16/Frequence3Plus-16.m3u8
+FRÉQUENCE 3+ ULTRA TUBES DE NOËL | https://hls.net-radio.fr/Frequence3Plus-12/Frequence3Plus-12.m3u8
+FRÉQUENCE 3+ VINYLE | https://hls.net-radio.fr/Frequence3Plus-7/Frequence3Plus-7.m3u8
+HENRI DÈS | https://radiohenrides.radiohls.infomaniak.com/radiohenrides/manifest.m3u8
+ICI AZUR | https://stream.radiofrance.fr/fbazur/fbazur_hifi.m3u8?id=radiofrance
+ICI BREIZH IZEL | https://stream.radiofrance.fr/fbbreizizel/fbbreizizel.m3u8
+ICI NORD | https://stream.radiofrance.fr/fbnord/fbnord_midfi.m3u8
+ICI PICARDIE | https://stream.radiofrance.fr/fbpicardie/fbpicardie_lofi.m3u8
+INFORADIO | https://inforadio-1.radiohls.infomaniak.com/inforadio-1/manifest.m3u8
+LA BAROQUE-SANS PUB | https://stream.radiofrance.fr/francemusiquebaroque/francemusiquebaroque_hifi.m3u8
+LA RADIO SOUS LA CERISE | https://laradio.souslacerise.fr/radio.m3u8
+LCI | https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8?audioId=1
+LE GRAND STUDIO RTL | https://live.m6radio.quortex.io/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/legrandstudiortl/130/audio-64000/index.m3u8
+MON PETIT FRANCE INTER | https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8
+MON TOUT PETIT FRANCE INTER | https://stream.radiofrance.fr/monpetitfranceinter/monpetitfranceinter_hifi.m3u8?id=radiofrance
+MUGEN RADIO | https://mugenradio.com/hls/live.m3u8
+MUSIQUE D'INTER | https://stream.radiofrance.fr/franceinterlamusiqueinter/franceinterlamusiqueinter.m3u8?id=radiofranceBose
+RADIO BALISES | https://stream.radios.bzh/hls/radiobalises/live.m3u8
+RADIO BOA | https://stream.radios.bzh/hls/boa/aac_hifi.m3u8
+RADIO-FRANCE-LA BAROQUE | https://stream.radiofrance.fr/francemusiquebaroque/francemusiquebaroque.m3u8?id=radiofranceBose
+RFM - 100% NEW WAVE | http://stream.rfm.fr/rfm-wr12.aac/playlist.m3u8
+RMC | https://hls-rmc.nextradiotv.com/no_ssai/128k/media.m3u8
+RMC GOLD | https://hls-rmcgold.nextradiotv.com/ssai/192k/media.m3u8
+RTL 100% FRANCE | https://live.m6radio.quortex.io/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl100pc80/130/audio-64000/index.m3u8
+RTL 100% HITS | https://live.m6radio.quortex.io/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl/201/audio-64000/index.m3u8
+RTL LA COLLECTION GEORGES LANG | https://live.m6radio.quortex.io/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl-georges-lang/130/audio-64000/index.m3u8

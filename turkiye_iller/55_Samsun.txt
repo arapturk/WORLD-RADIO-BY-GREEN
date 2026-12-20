@@ -1,5 +1,5 @@
-Barış FM 103.2 | https://barisfm.ozelip.com:9588/stream
+BARIŞ FM 103.2 | https://barisfm.ozelip.com:9588/stream
 MERKEZ FM SAMSUN TURKEY | http://uydu.radyotvyayini.com:8016/
-OMÜ Radyo | https://omuradyo.ozelip.com/8042/stream
-Radyo Gerçek | https://radyogercek.ozelip.com:8368/
-Tempo FM 101.5 | https://live.radyo.in/8062/stream
+OMÜ RADYO | https://omuradyo.ozelip.com/8042/stream
+RADYO GERÇEK | https://radyogercek.ozelip.com:8368/
+TEMPO FM 101.5 | https://live.radyo.in/8062/stream

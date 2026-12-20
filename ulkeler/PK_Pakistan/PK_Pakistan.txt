@@ -1,0 +1,71 @@
+101PESHAWAR | https://whmsonic.radio.gov.pk:8070/relay?type=http&nocache=9
+AAN FM RADIO 91.60 KHANEWAL | http://fusion.shoutca.st:8266/stream
+AK RADIO TRARKHAL | https://whmsonic.radio.gov.pk:8076/relay?type=http&nocache=9
+ALL4MASTI | http://stream.zeno.fm/bahhkuge5zhvv
+AWAM FM 94 KHUSHAB | https://server.mediacast4u.stream/8010/stream
+BAHAWAL PUR MW STATION | https://whmsonic.radio.gov.pk:8088/stream?type=http&nocache=4
+CITY FM 89 | https://radio.cityfm89.com/stream
+DHANAK | https://whmsonic.radio.gov.pk:7007/stream?type=http&nocache=12
+DJLIVE | https://stream.rcast.net/71089
+DOSTII4EVER FM | https://stream.zeno.fm/srioe7d4q8uuv
+EXTERNAL SERVICES | https://whmsonic.radio.gov.pk:7006/stream
+FM | http://canada1.reliastream.com:8191/stream
+FM 93 CHITRAL | https://whmsonic.radio.gov.pk:8066/relay
+FM 93 FAISALABAD | https://whmsonic.radio.gov.pk:8022/relay
+FM 93 KARACHI | https://whmsonic.radio.gov.pk:7022/stream
+FM 93 LAHORE | https://whmsonic.radio.gov.pk:8088/stream
+FM 93 MIANWALI | https://whmsonic.radio.gov.pk:8028/relay
+FM 93 MULTAN | https://whmsonic.radio.gov.pk:8032/stream
+FM 93 RAWALPINDI | https://whmsonic.radio.gov.pk:8036/relay
+FM 100 PAKISTAN | http://162.244.80.118:4900/;stream.mp3
+FM 100 PAKISTAN GUJRAT | http://162.244.80.118:4900/stream.mp3?ver=682776
+FM 100 PAKISTAN HYDERABAD | http://162.244.80.118:3024/stream.mp3?ver=517748
+FM 100 PAKISTAN ISLAMABAD | http://162.244.80.118:4900/stream.mp3?ver=604498
+FM 100 PAKISTAN JHELUM | http://162.244.80.118:4900/stream.mp3
+FM 100 PAKISTAN KARACHI | http://162.244.80.118:3024/stream.mp3?ver=349829
+FM 101 | https://whmsonic.radio.gov.pk:7008/stream?type=http&nocache=12
+FM 101 ISLAMABAD | https://whmsonic.radio.gov.pk:7008/stream
+FM 101 KARACHI | https://whmsonic.radio.gov.pk:8048/stream
+FM 101 KHAIRPUR | https://whmsonic.radio.gov.pk:8054/stream
+FM 101 LARKANA | https://whmsonic.radio.gov.pk:8050/stream
+FM 101 MITHI | https://whmsonic.radio.gov.pk:8052/stream
+FM 101 SARGODHA | https://whmsonic.radio.gov.pk:8040/relay
+FM.92 | http://s33.myradiostream.com:13872/listen.m4a
+FRIENDCHATZONE RADIO | https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3
+FUNCAFE | https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe=
+FUNCHATCORNER RADIO | https://panel.radiochatcorner.com/listen/funchatcorner/radio.mp3
+HIGHRISE 24/7 RADIO - PAKISTAN | http://78.154.103.2:9326/stream
+HOT FM 105 | http://172.93.237.106:8000/listen.mp3
+HOT FM KARACHI | http://172.93.237.106:8000/
+HOT FM NAWABSHAH | https://stream.zeno.fm/t961q1d0vp6vv/
+HUM FM 106.2 | https://server.mediacast4u.stream/8002/stream
+JEAY FM LARKANA | https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream
+KOMPIS FM | https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1
+LIBERTY BEATS RADIO | https://cast5.my-control-panel.com/proxy/libertybeats/stream
+LIFE STYLE RADIO | https://cast6.asurahosting.com/proxy/lifestyleradio/stream
+LIVE | http://live.mp3quran.net:9752/
+LOVE-ISLAM-RADIO | https://stream-52.zeno.fm/f9h69cgbu68uv
+MERA FM 107.4 | https://samaakhi107-itelservices.radioca.st/stream
+MERA FM 107.4 LAHORE | https://samaalhr107-itelservices.radioca.st/stream
+MYCHATCAFE | https://stream.zeno.fm/8na18w2mcq8uv
+NCAC | https://whmsonic.radio.gov.pk:7004/stream
+PAKISTAN FM 100 | http://167.114.131.90:4238/
+PAPA JOHN'S PIZZA PAKISTAN | http://162.252.85.85:7086/
+RADIO BAKWAS | https://stream.zeno.fm/9htu0k0vsuquv
+RADIO MIRPUR | https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9
+RADIO PAKISTAN HYDERABAD MW 1008 KHZ | https://whmsonic.radio.gov.pk:8042/stream
+RADIO PAKISTAN ISLAMABAD | https://whmsonic.radio.gov.pk:7003/stream
+RADIO PAKISTAN LAHORE | https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
+RADIO PAKISTAN LAHORE NEWS AND CURRENT AFFAIR AM 1332 KHZ | https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+RADIO PAKISTAN MULTAN | https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
+RADIO PAKISTAN MULTAN MW | https://whmsonic.radio.gov.pk:8034/stream
+RADIO PAKISTAN PESHAWAR | https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9](https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9
+RADIO PAKISTAN PESHAWAR MW | https://whmsonic.radio.gov.pk:8072/relay
+RADIO PAKISTAN QUETTA MW | https://whmsonic.radio.gov.pk:8060/relay
+RADIO PAKISTAN WORLD SERVICE | https://whmsonic.radio.gov.pk:7005/stream
+RADIO PAKISTAN WS | https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
+SACHAL SPORT LIVE | http://167.114.131.90:2758/stream
+SHOPEN ANIME RADIO | https://s97.radiolize.com:8040/radio.mp3
+SINDH FM | http://167.114.131.90:2758/
+SOUTUL QURAN PBC FM 93.4 ISLAMABAD | https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+UNIVERSAL HEALTH RADIO (اردو) | https://radio.universalhealthradio.org/uhr-ur.mp3

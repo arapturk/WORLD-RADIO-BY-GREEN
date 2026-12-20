@@ -1,4 +1,2 @@
-KTU | https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3
-RADYO KTU | https://sslyayin.netyayin.net:8076/
-Trabzon Kuzey Radyo | http://yayin1.yayindakiler.com:3028/;?type=mp3
-Trabzon Kuzey Radyo | http://yayin1.yayindakiler.com:3028/;?type=mp3?
+RADYO KTU | https://sslyayin.netyayin.net/radyoktu/stream/;type=mp3
+TRABZON KUZEY RADYO | http://yayin1.yayindakiler.com:3028/;?type=mp3

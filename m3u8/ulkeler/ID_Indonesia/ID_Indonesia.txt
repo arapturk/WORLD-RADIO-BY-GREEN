@@ -1,0 +1,6 @@
+CNN INDONESIA | https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8
+FICOM CHANNEL | https://v3.siar.us/ficomchannel/live/playlist.m3u8
+GEN 103.1 FM SURABAYA NEW | http://103.246.184.62:1935/noice_genfmsby/gensbyic.stream/playlist.m3u8
+HOT 93.2 FM | https://wz.mari.co.id:1936/web_hotfm/hotfm/playlist.m3u8
+MOST 105.8 FM JAKARTA | https://wz.mari.co.id:1936/noice_mostfm/mostfm/playlist.m3u8
+VOA INDONESIA | https://voa-ingest.akamaized.net/hls/live/2035218/154_222L/playlist.m3u8

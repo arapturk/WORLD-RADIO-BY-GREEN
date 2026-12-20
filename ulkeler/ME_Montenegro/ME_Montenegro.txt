@@ -1,0 +1,51 @@
+54HOUSE.FM CLUB | https://54house.fm:9013/stream
+ANTENA M | http://radioservis.me:8010/antenamlive
+ARENA RADIO | https://radio.elmag.me/arena.mp3
+AW ANTIVARI | https://montenegro.radioantennaweb.com/Antivari
+BOKA NEWS | http://bokanews.me:8000/source?1734500086794
+BRUŠKIN | https://player.radiobruskin.me/proxy/radiobruskin/stream
+BUM RADIO PODGORICA | https://r.name.ba:7324/
+DRS | https://eu2.fastcast4u.com/proxy/mic0?mp=%2F1
+DRUGAČIJA RADIO STANICA | https://eu2.fastcast4u.com/proxy/mic0?mp=/stream
+EL RADIO PODGORICA | https://radio.elmag.me/el.mp3
+ELMAG RADIO | https://radio.elmag.me/elmag.mp3
+MAG RADIO | http://radio.elmag.me/mag.mp3
+NOVI ELMAG RADIO | http://radio.elmag.me/elmag.mp3
+PLAY RADIO MNE BALKAN | https://stream.playradio.me:8443/balkan.mp3
+PLAY RADIO MNE PARTY | https://stream.playradio.me:8443/party.mp3
+PLAY RADIO MNE ROCK | https://stream.playradio.me:8443/rock.mp3
+PLAY RADIO MNE SOFT | https://stream.playradio.me:8443/soft.mp3
+PLAY RADIO MNE URBAN | https://stream.playradio.me:8443/urban.mp3
+PLAY RADIO MONTENEGRO | https://stream.playradio.me:8443/play-me.mp3
+RADIO ANDRIJEVICA | https://mpc2.mediacp.eu/stream/andrijevica/stream
+RADIO BALKAN MUSIC (CG) | https://www.radiobalkanmusic.com/rbm/radioCG.php
+RADIO BERANE | https://stream.iradio.pro/proxy/radioberane?mp=/stream;
+RADIO BIJELO POLJE | http://136.243.134.202:8122/stream
+RADIO BUDVA | https://c8.radioboss.fm:18199/stream
+RADIO CETINJE | http://78.129.228.187:8007/stream
+RADIO D PLUS | https://radiodplus.radioca.st/xstream
+RADIO ELMAG CAFFE | https://radio.elmag.me/cafe.mp3
+RADIO ELMAG EVERGREEN | https://radio.elmag.me/evergreen.mp3
+RADIO ELMAG FOLK GOLD | https://radio.elmag.me/folkgold.mp3
+RADIO ELMAG IZVORNE I STAROGRADSKE | https://radio.elmag.me/izvorne.mp3
+RADIO ELMAG KIDS | https://radio.elmag.me/kids.mp3
+RADIO ELMAG LOVE | https://radio.elmag.me/love.mp3
+RADIO ELMAG NOSTALGIJA | https://radio.elmag.me/nostalgija.mp3
+RADIO ELMAG PARTY | https://radio.elmag.me/party.mp3
+RADIO ELMAG POP ROCK EX YU | https://radio.elmag.me/poprock.mp3
+RADIO FATIH | https://radioservis.me/radio/8070/radiofatih?1702660538716
+RADIO HERCEG-NOVI | http://s2.voscast.com:10354/
+RADIO KOTOR | https://stream.iradio.pro/proxy/radiokotor?mp=/stream
+RADIO KRŠ PODGORICA | https://stream.radiokrs.me:8443/lq.mp3
+RADIO LOLA | https://streaming.tdiradio.com/radiololame.mp3
+RADIO PORTO MONTENEGRO | https://malta1491.startdedicated.de:8443/main
+RADIO RENOME | https://r.name.ba:7316/
+RADIO S1 CRNA GORA | https://stream.radios.rs:9008/;
+RADIO S2 CRNA GORA | https://stream.radios.rs:9010/;
+RADIO S3 CRNA GORA | https://stream.radios.rs:9018/
+RADIO SARAJ | https://eu4.fastcast4u.com/proxy/stilradiomk?mp=/s
+RADIO SVETIGORA | http://svetigoralive.com:8879/;
+RADIO TIVAT | https://radio.dukahosting.com/8008/stream
+RADIO ĆIRILICA | https://halo.streamerr.co/listen/cirilica/radio.mp3
+REGGAENERACIJA MONTENEGRO | http://5.189.179.77:8000/stream
+SKADAR | http://radioservis.me:8050/radioskadar

@@ -1,0 +1,14 @@
+EFM 94 | https://atimehd2.smartclick.co.th/efm/hls/efm.m3u8
+FLEX 104.5 | https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8
+FM99 NEW | https://play-fm99.mcot.net/fm99/fm99.m3u8
+FM 95 ลูกทุ่งมหานคร | https://play-fm95.mcot.net/fm95/fm95.m3u8
+FM 100.5 MHZ MCOT NEWS NETWORK | https://play-fm1005.mcot.net/fm1005/fm1005.m3u8
+GREEN WAVE 106.5 | https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8
+MCOT CHUMPHON (AMPHOE LANG SUAN) FM 104.75 | https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8
+MCOT LOEI FM 100.00 | https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8
+MET 107 | https://play-fm107.mcot.net/fm107/fm107.m3u8
+THAIRADIO 96.5 THINKING | https://live-org-01-cdn.mcot.net/radiocdn_edge/fm965.stream_aac/chunklist.m3u8
+TOP NEWS (LIVE1 - LOW 240P) | https://live.topnews.co.th/hls/topnews_a_240.m3u8
+ช่อง 9 MCOT HD: DIGITAL TV CHANNEL 30 | https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+สถานีวิทยุกระจายเสียงแห่งประเทศไทย (AM 891 KHZ) | https://cdn-edge.iiptvcdn.com/radio_edge/51dd-90a9-c6ae-c7f7-49d4/playlist.m3u8
+สถานีวิทยุกระจายเสียงแห่งประเทศไทย (FM 92.5 MHZ) | https://cdn-edge.iiptvcdn.com/radio_edge/45d4-d521-cbfc-d686-0123/playlist.m3u8

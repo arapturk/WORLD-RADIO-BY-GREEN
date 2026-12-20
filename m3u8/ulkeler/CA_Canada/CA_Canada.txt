@@ -1,0 +1,240 @@
+00-RADIO CANADA MONTREAL | https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/adaptive_192/master.m3u8
+93.3 BEACH RADIO | https://redirect.jpbgdigital.com/CJHD.m3u8
+98.5 FM MONTREAL | https://14133.live.streamtheworld.com/CHMPFMAAC/HLS/playlist.m3u8
+98.5 FM.CA | https://playerservices.streamtheworld.com/api/livestream-redirect/CHMPFMAAC.m3u8
+101.5 TODAY RADIO | https://stream.jpbgdigital.com/CKCE/HEAAC/48k/playlist.m3u8
+104.7 THE LIZARD | https://stream.jpbgdigital.com/CKLZ/HEAAC/48k/playlist.m3u8
+106.1 CHEZ | https://rogers-hls.leanstream.co/rogers/ott1061.stream/playlist.m3u8
+570 NEWS KITCHENER | https://rogers-hls.leanstream.co/rogers/kit570.stream/playlist.m3u8
+AM 1140 | https://goldenwest.leanstream.co/goldenwest/CHRBAM.stream/playlist.m3u8
+AMAZING DISCOVERIES TV | http://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/chunklist_w817917838.m3u8
+BIG | https://stream.jpbgdigital.com/CHUB/HEAAC/48k/playlist.m3u8
+BIGWEST COUNTRY | https://stream.jpbgdigital.com/CIBW/HEAAC/48k/playlist.m3u8
+CBC MUSIC - CBH-FM - CBN-FM - ATLANTIC - HALIFAX - NS - ST. JOHN'S - NL - 102.7FM - 106.9 FM | https://cbcradiolive.akamaized.net/hls/live/2041055/ES_R2AHF/master.m3u8
+CBC MUSIC ATLANTIC | https://cbcradiolive.akamaized.net/hls/live/2041055/ES_R2AHF/adaptive_192/chunklist_ao.m3u8
+CBC MUSIC CENTRAL (WINNIPEG) - AAC STREAM | https://cbcradiolive.akamaized.net/hls/live/2041056/ES_R2CWP/adaptive_192/chunklist_ao.m3u8
+CBC MUSIC EASTERN (FORMERLY CBC RADIO 2 TORONTO) | https://cbcradiolive.akamaized.net/hls/live/2041057/ES_R2ETR/master.m3u8
+CBC MUSIC MOUNTAIN (CALGARY, CBR-FM, 102.1 FM, FORMERLY CBC RADIO 2) | https://cbcradiolive.akamaized.net/hls/live/2041058/ES_R2MED/master.m3u8
+CBC MUSIC PACIFIC | https://cbcradiolive.akamaized.net/hls/live/2041059/ES_R2PVC/master.m3u8
+CBC RADIO 1 CALGARY (CBR - 1010 AM, 99.1 FM) | https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8
+CBC RADIO 1 HALIFAX | https://cbcradiolive.akamaized.net/hls/live/2040987/ES_R1AHF/master.m3u8
+CBC RADIO 1 OTTAWA (CBO-FM) | https://cbcradiolive.akamaized.net/hls/live/2041037/ES_R1ETT/adaptive_128/chunklist_ao.m3u8
+CBC RADIO 1 TORONTO | https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
+CBC RADIO 1 VANCOUVER | https://cbcradiolive.akamaized.net/hls/live/2041050/ES_R1PVC/master.m3u8
+CBC RADIO ONE - CFGB-FM - HAPPY VALLEY-GOOSE BAY - NL - 89.5 FM | https://cbcradiolive.akamaized.net/hls/live/2041045/ES_R1NGB/master.m3u8
+CBC RADIO ONE LONDON 93.5 | https://cbcradiolive.akamaized.net/hls/live/2041029/ES_R1ELD/master.m3u8
+CBC RADIO ONE MONTRÉAL | https://cbcradiolive.akamaized.net/hls/live/2041030/ES_R1EMT/master.m3u8
+CBC RADIO ONE SASKATOON | https://cbcradiolive.akamaized.net/hls/live/2041054/ES_R1SSA/adaptive_192/chunklist_ao.m3u8
+CBC RADIO ONE WINDSOR | https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/adaptive_192/chunklist_ao.m3u8
+CFAC "SPORTSNET 960" CALGARY, AB | https://rogers-hls.leanstream.co/rogers/cal960.stream/playlist.m3u8
+CFAM 950 ALTONA, MB | https://goldenwest.leanstream.co/goldenwest/CFAMAM.stream/playlist.m3u8
+CFDV "106.7 REWIND RADIO" RED DEER, AB | https://stream.jpbgdigital.com/CFDV.m3u8
+CFDV-FM 106.7 REWIND RADIO | https://redirect.jpbgdigital.com/CFDV.m3u8?
+CFFR "660 NEWS" CALGARY, AB | https://rogers-hls.leanstream.co/rogers/cal660.stream/playlist.m3u8
+CFGP "97.7 ROCK" GRANDE PRAIRIE, AB | https://rogers-hls.leanstream.co/rogers/gra977.stream/playlist.m3u8
+CFLT "JACK 92.9" DARTMOUTH, NS | https://rogers-hls.leanstream.co/rogers/hal929.stream/playlist.m3u8
+CFMM-FM 99.1 "POWER 99" PRINCE ALBERT, SK | https://stream.jpbgdigital.com/CFMM.m3u8
+CFMY-FM 96.1 "MY 96FM" MEDICINE HAT, AB | https://stream.jpbgdigital.com/CFMY/HEAAC/48k/playlist.m3u8
+CFOB-FM "93.1 THE BORDER" FORT FRANCES, ON | https://ais-sa1.streamon.fm/7235_128k.aac/playlist.m3u8
+CFOI 104.1 "FOI FM" QUÉBEC CITY, QUÉBEC | https://cfoi.sermon.net/20591220/controller/link/action/playhls/type/live/id/100500/.m3u8
+CFQX-FM 104.1 "QX104 COUNTRY" WINNIPEG, MB | https://stream.jpbgdigital.com/CFQX.m3u8
+CFRV-FM "KISS 107.7" LETHBRIDGE, AB | https://rogers-hls.leanstream.co/rogers/let1077.stream/playlist.m3u8
+CFRY 920 AM | https://fsn-ais-relay2.leanstream.co/goldenwest/CFRYAM.stream/playlist.m3u8
+CFTR "CITY NEWS 680" TORONTO, ON | https://rogers-hls.leanstream.co/rogers/tor680.stream/playlist.m3u8
+CFXO-FM 99.7 "SUN COUNTRY" HIGH RIVER, AB | https://fsn-ais-relay4.leanstream.co/goldenwest/CFXOFM.stream/playlist.m3u8
+CHAS-FM "KISS 100.5" SAULT STE. MARIE, ON | https://rogers-hls.leanstream.co/rogers/sau1005.stream/48k/playlist.m3u8
+CHAT-FM 94.5 MEDICINE HAT, AB | https://stream.jpbgdigital.com/CHAT.m3u8
+CHBN-FM "KISS 91.7" EDMONTON, AB | https://rogers-hls.leanstream.co/rogers/edm917.stream/playlist.m3u8
+CHBW 94.5 "REWIND RADIO" ROCKY MOUNTAIN HOUSE, AB | https://stream.jpbgdigital.com/CHBW/HEAAC/48k/playlist.m3u8
+CHBZ "WILD 104.7" CRANBROOK, BC | https://stream.jpbgdigital.com/CHBZ.m3u8
+CHDI "SONIC 102.9" EDMONTON, AB | http://rogers-hls.leanstream.co:8000/rogers/edm1029.stream/48k/playlist.m3u8
+CHDR-FM "102.9 REWIND RADIO" CRANBROOK, BC | https://stream.jpbgdigital.com/CHDR/HEAAC/48k/playlist.m3u8
+CHFG 101.1 "CREE RADIO" CHISASIBI,QC | https://ais-sa1.streamon.fm/7175_24k.aac/playlist.m3u8
+CHFI 98.1-TORONTO | https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8
+CHFM-FM "STAR 95.9" CALGARY, AB | https://rogers-hls.leanstream.co/rogers/cal959.stream/playlist.m3u8
+CHKF "FM 94.7" CALGARY, AB (CORRECTION) | https://5b2959fe11444.streamlock.net/radio/fm947.stream/playlist.m3u8
+CHKG-FM 96.1 "FAIRCHILD RADIO" VANCOUVER, BC | https://5b2959fe11444.streamlock.net/radio/fm961.stream/playlist.m3u8
+CHKT AM1430 FAIRCHILD | https://5b2959fe11444.streamlock.net/radio/am1430.stream/playlist.m3u8
+CHLB-FM "WILD 95.5" LETHBRIDGE, AB | https://redirect.jpbgdigital.com/CHLB.m3u8
+CHMN 106.5 "MOUNTAIN FM" CANMORE, AB | https://rogers-hls.leanstream.co/rogers/can1065.stream/playlist.m3u8
+CHNW-FM "94.3 NOW RADIO" WINNIPEG, MB | https://stream.jpbgdigital.com/CHNW.m3u8
+CHOM 97.7 MONTRÉAL | https://rogers-hls.leanstream.co/rogers/chomfm.stream/playlist.m3u8
+CHPO-FM "COUNTRY 93.1" PORTAGE LA PRAIRIE, MB | https://goldenwest.leanstream.co/goldenwest/CHPOFM.stream/playlist.m3u8
+CHPQ-FM "THE LOUNGE 99.9" PARKSVILLE, BC | https://stream.jpbgdigital.com/CHPQ.m3u8
+CHQX-FM "BEACH RADIO 101.5" PRINCE ALBERT, SK | https://stream.jpbgdigital.com/CHQX/HEAAC/48k/playlist.m3u8
+CHSJ-FM 94.1 "COUNTRY 94" SAINT JOHN, NB | https://ais-sa1.streamon.fm/7230_128k.aac/playlist.m3u8
+CHST-FM "JACK 102.3" LONDON, ON | https://rogers-hls.leanstream.co/rogers/lon1023.stream/playlist.m3u8
+CHTT "KISS 103.1" VICTORIA, BC | https://rogers-hls.leanstream.co/rogers/vic1031.stream/playlist.m3u8
+CHUB-FM 105.5 BIG 105 | https://redirect.jpbgdigital.com/CHUB.m3u8?
+CHUB-FM "BIG 105.5" RED DEER, AB | https://stream.jpbgdigital.com/CHUB.m3u8
+CHUR-FM "KISS 100.5" NORTH BAY, ON | https://rogers-hls.leanstream.co/rogers/nor1005.stream/playlist.m3u8
+CHWF-FM "THE WOLF 106.9" NANAIMO, BC | https://stream.jpbgdigital.com/CHWF.m3u8
+CHWK-FM 89.5 "JR COUNTRY" CHILLIWACK, BC | https://stream.jpbgdigital.com/CHWK.m3u8
+CHWV-FM 97.3 "THE WAVE" SAINT JOHN, NB | https://ais-sa1.streamon.fm/7227_128k.aac/playlist.m3u8
+CHWY-FM 106.7 "BIG 106" WEYBURN, SK | https://hel-ais-relay1.leanstream.co/goldenwest/CHWYFM.stream/playlist.m3u8
+CHYM 96.7 | https://rogers-hls.leanstream.co/rogers/kit967.stream/playlist.m3u8
+CIBH 88.5 "THE BEACH" PARKSVILLE, BC | https://stream.jpbgdigital.com/CIBH/HEAAC/48k/playlist.m3u8
+CIBW-FM "BIG WEST COUNTRY 92.9" DRAYTON VALLEY, AB | https://stream.jpbgdigital.com/CIBW.m3u8
+CIDD 97.7 CARLYLE LAKE, SK | https://ais-sa1.streamon.fm/7176_32k.aac/playlist.m3u8
+CIFM-FM 98.3 KAMLOOPS, BC | https://stream.jpbgdigital.com/CIFM/HEAAC/48k/playlist.m3u8
+CIKR "K-ROCK 105.7" KINGSTON, ON | https://rogers-hls.leanstream.co/rogers/kin1057.stream/playlist.m3u8
+CIKT-FM "98.9 REWIND RADIO" GRANDE PRAIRIE, AB | https://stream.jpbgdigital.com/CIKT/HEAAC/48k/playlist.m3u8
+CIKZ "COUNTRY 106.7" KITCHENER, ON | https://rogers-hls.leanstream.co/rogers/kit1067.stream/playlist.m3u8
+CIMG-FM "THE EAGLE 94.1" SWIFT CURRENT, SK | https://lax-live2-ais-relay1.leanstream.co/goldenwest/CIMGFM.stream/playlist.m3u8
+CIND 88.1 FM TORONTO, ON | http://cob-ais.leanstream.co/cob/CINDFM.stream/playlist.m3u8
+CINI-FM 95.3 MISTISSINI, QC | https://ais-sa1.streamon.fm/7091_32k.aac/playlist.m3u8
+CIOC "OCEAN 98.5" VICTORIA, BC | https://rogers-hls.leanstream.co/rogers/vic985.stream/playlist.m3u8
+CISL "SPORTSNET 650" RICHMOND, BC | http://radioamd-i.akamaihd.net/hls/live/562166/cisl/master.m3u8
+CISQ 107.1 "MOUNTAIN FM" SQUAMISH, BC | https://rogers-hls.leanstream.co/rogers/squ1071.stream/playlist.m3u8
+CITI 92.1 | https://rogers-hls.leanstream.co/rogers/win921.stream/playlist.m3u8
+CIUP-FM "UP 99.3" EDMONTON, AB | https://stream.jpbgdigital.com/CIUP.m3u8
+CIXM-FM 105.3 "XM105FM" WHITECOURT, AB | https://stream.jpbgdigital.com/CIXM.m3u8
+CJAQ "JACK 96.9" CALGARY, AB | https://rogers-hls.leanstream.co/rogers/cal969.stream/playlist.m3u8
+CJAV-FM "THE PEAK 93.3" PORT ALBERNI, BC | https://stream.jpbgdigital.com/CJAV.m3u8
+CJAW MIX 103.9 FM | https://lax-live2-ais-relay1.leanstream.co/goldenwest/CJAWFM.stream/playlist.m3u8
+CJAW-FM "MIX 103.9" MOOSE JAW, SK | https://goldenwest.leanstream.co/goldenwest/CJAWFM.stream/playlist.m3u8
+CJAX "JACK 96.9" VANCOUVER, BC | https://rogers-hls.leanstream.co/rogers/van969.stream/playlist.m3u8
+CJBZ-FM 93.3."B-93" LETHBRIDGE, AB | https://stream.jpbgdigital.com/CJBZ.m3u8
+CJCL SPORTSNET 590 THE FAN (ALT STREAM) | https://rogers-hls.leanstream.co/rogers/tor590_alt.stream/48k/playlist.m3u8
+CJCQ-FM 97.9 "Q98" NORTH BATTLEFORD, SK | https://stream.jpbgdigital.com/CJCQ.m3u8
+CJCY 102.1 MEDICINE HAT, AB | https://rogers-hls.leanstream.co/rogers/med1021.stream/playlist.m3u8
+CJDL "COUNTRY 107.3" TILLSONBURG, ON | https://rogers-hls.leanstream.co/rogers/til1073.stream/playlist.m3u8
+CJEL-FM "EAGLE 93.5" WINKLER, MB | https://hel-ais-relay1.leanstream.co/goldenwest/CJELFM.stream/playlist.m3u8
+CJET-FM "CITY NEWS 101.1" SMITH FALLS, ON | https://rogers-hls.leanstream.co/rogers/ott1011.stream/playlist.m3u8
+CJET-FM COUNTRY 92.3 | https://rogers-hls.leanstream.co/rogers/ott923.stream/48k/playlist.m3u8
+CJHD "93.3 BEACH RADIO" NORTH BATTLEFORD, SK | https://stream.jpbgdigital.com/CJHD.m3u8
+CJIB 107.5 FM VERNON, BC | http://redirect.jpbgdigital.com/CJIB.m3u8
+CJIB-FM "BEACH RADIO 107.5" VERNON, BC | https://stream.jpbgdigital.com/CJIB.m3u8
+CJJR 93.7 "JR COUNTRY" VANCOUVER, BC | https://stream.jpbgdigital.com/CJJR/HEAAC/48k/playlist.m3u8
+CJLS-FM "Y95" 95.5 YARMOUTH, 93.5 DIGBY, 96.3 SHELBURNE, NS | https://ais-sa1.streamon.fm/7228_128k.aac/playlist.m3u8
+CJMX-FM "KISS 105.3" SUDBURY, ON | https://rogers-hls.leanstream.co/rogers/sud1053.stream/playlist.m3u8
+CJNB 1050 "SASKATCHEWAN COUNTRY" NORTH BATTLEFORD, SK | https://redirect.jpbgdigital.com/CJNB.m3u8
+CJNC 97.9 NORWAY HOUSE, MB | https://ais-sa1.streamon.fm/7036_24k.aac/playlist.m3u8
+CJNI "NEWS 95.7" HALIFAX, NS | https://rogers-hls.leanstream.co/rogers/hal957.stream/playlist.m3u8
+CJNS-FM 102.3 MEADOW LAKE, SK | https://stream.jpbgdigital.com/CJNS.m3u8
+CJOK "COUNTRY 93.3" FORT MCMURRAY, AB | https://rogers-hls.leanstream.co/rogers/for933.stream/playlist.m3u8
+CJQM-FM "COUNTRY 104.3" SAULT STE. MARIE, ON | https://rogers-hls.leanstream.co/rogers/sau1043.stream/playlist.m3u8
+CJQQ "92.1 ROCK" TIMMINS, ON | https://rogers-hls.leanstream.co/rogers/tim921.stream/playlist.m3u8
+CJRL-FM 89.5 "THE LAKE" KENORA, ON | https://ais-sa1.streamon.fm/7229_128k.aac/playlist.m3u8
+CJRQ-FM "92.7 ROCK" SUDBURY, ON | https://rogers-hls.leanstream.co/rogers/sud927.stream/playlist.m3u8
+CJRX "106.7 ROCK" LETHBRIDGE, AB | https://rogers-hls.leanstream.co/rogers/let1067.stream/playlist.m3u8
+CJSN 1490 SHAUNAVON, SK | https://vin-live2-ais-relay1.leanstream.co/goldenwest/CJSNAM.stream/playlist.m3u8
+CJUK-FM "99.9 THE BAY" THUNDER BAY, ON | https://ais-sa1.streamon.fm/7237_128k.aac/playlist.m3u8
+CJVR COUNTRY | https://redirect.jpbgdigital.com/CJVR.m3u8
+CJVR-FM 105.1 MELFORT, 100.3 HUMBOLDT, 106.3 WASKESIU, SK | https://stream.jpbgdigital.com/CJVR.m3u8
+CJXR 107.7 "COUNTRY 107" STEINBACH, MB | https://goldenwest.leanstream.co/goldenwest/CJXRFM.stream/playlist.m3u8
+CJXX-FM "BIG COUNTRY 93.1" GRAND PRAIRIE, AB | https://stream.jpbgdigital.com/CJXX.m3u8
+CJZN 91.3 FM VICTORIA, BC | http://stream.jpbgdigital.com/CJZN/HEAAC/48k/playlist.m3u8
+CKAT "COUNTRY 600" NORTH BAY, ON | https://rogers-hls.leanstream.co/rogers/nor600.stream/playlist.m3u8
+CKBI 900 PRINCE ALBERT, SK | https://stream.jpbgdigital.com/CKBI/HEAAC/48k/playlist.m3u8
+CKBY "92.3 COUNTRY" SMITH FALLS, ON | https://rogers-hls.leanstream.co/rogers/ott923.stream/playlist.m3u8
+CKBZ-FM 100.1 "B-100" KAMLOOPS, BC | https://stream.jpbgdigital.com/CKBZ/HEAAC/48k/playlist.m3u8
+CKCE-FM 101.5 "TODAY RADIO" CALGARY, AB | https://stream.jpbgdigital.com/CKCE.m3u8
+CKCL-FM 107.1 "CLASSICAL 107" WINNIPEG, MB | https://fsn-ais-relay3.leanstream.co/goldenwest/CKCLFM.stream/playlist.m3u8
+CKDR-FM 92.7 DRYDEN, ON | https://ais-sa1.streamon.fm/7231_128k.aac/playlist.m3u8
+CKDV "99.3 REWIND RADIO" PRINCE GEORGE, BC | https://stream.jpbgdigital.com/CKDV.m3u8
+CKER 101.7 "WORLD FM" EDMONTON, AB | https://rogers-hls.leanstream.co/rogers/edm1017.stream/playlist.m3u8
+CKFT MIX 107.9 FM | https://hel-ais-relay3.leanstream.co/goldenwest/CKFTFM.stream/playlist.m3u8
+CKFX-FM "101.9 ROCK" NORTH BAY, ON | https://rogers-hls.leanstream.co/rogers/nor1019.stream/playlist.m3u8
+CKGL | http://rogers-hls.leanstream.co/rogers/kit570.stream/playlist.m3u8
+CKHY-FM 105.1 "SURGE 105" DARTMOUTH, NS | https://ais-sa1.streamon.fm/7737_128k.aac/playlist.m3u8
+CKHZ-FM "HOT COUNTRY 103.5" HALIFAX, NS | https://ais-sa1.streamon.fm/7738_128k.aac/playlist.m3u8
+CKJH "BEACH RADIO 750" MELFORT, SK | https://stream.jpbgdigital.com/CKJH/HEAAC/48k/playlist.m3u8
+CKKN 101.3 "THE RIVER" PRINCE GEORGE , BC | https://redirect.jpbgdigital.com/CKKN.m3u8
+CKKQ 100.3 "THE Q" (VICTORIA, BC) | https://stream.jpbgdigital.com/CKKQ/HEAAC/48k/playlist.m3u8
+CKKS 107.5 "KISS RADIO" CHILLIWACK, BC (CORRECTION) | https://rogers-hls.leanstream.co/rogers/van1049.stream/playlist.m3u8
+CKKS-FM 107.5 "SONIC" CHILLIWACK, BC | https://rogers-hls.leanstream.co/rogers/van1049.stream/48k/playlist.m3u8
+CKLF-FM 94.7 "STAR FM" BRANDON, MB | https://stream.jpbgdigital.com/CKLF/HEAAC/48k/playlist.m3u8
+CKLQ "Q COUNTRY" 880 & 91.5 BRANDON, MB | https://stream.jpbgdigital.com/CKLQ/HEAAC/48k/playlist.m3u8
+CKLR-FM 97.3 "THE EAGLE" COURTENAY, BC | https://stream.jpbgdigital.com/CKLR.m3u8
+CKLZ-FM 104.7 "THE LIZARD" KELOWNA, BC | https://stream.jpbgdigital.com/CKLZ.m3u8
+CKMH "105.3 ROCK" MEDICINE HAT, AB | https://rogers-hls.leanstream.co/rogers/med1053.stream/playlist.m3u8
+CKMQ-FM 101.1 "Q101" MERRITT, BC | https://stream.jpbgdigital.com/CKMQ.m3u8
+CKMR-FM 104.5 "MORE COUNTRY" STRATHMORE, AB | https://bhs-live2-ais-relay1.leanstream.co/goldenwest/CKMRFM.stream/playlist.m3u8
+CKMW-FM "COUNTRY 88.9" WINKLER, MB | https://hel-ais-relay1.leanstream.co/goldenwest/CKMWFM.stream/playlist.m3u8
+CKNI 91.9 "THE BEND" MONCTON, NB | https://ais-sa1.streamon.fm/7232_128k.aac/playlist.m3u8
+CKNO - 102.3FM NOW! RADIO | https://redirect.jpbgdigital.com/CKNO.m3u8
+CKNO-FM "NOW 102.3" EDMONTON, AB | https://stream.jpbgdigital.com/CKNO/HEAAC/48k/playlist.m3u8
+CKOB "FM 106.9 MAURICIE" TROIS-RIVIERES, QC | https://playerservices.streamtheworld.com/api/livestream-redirect/CKOBFMAAC.m3u8
+CKOT-FM "EASY 101.3" TILLSONBURG, ON | https://rogers-hls.leanstream.co/rogers/til1013.stream/playlist.m3u8
+CKPK 102.7 FM VANCOUVER, BC | http://stream.jpbgdigital.com/CKPK.m3u8
+CKQC "COUNTRY 107.1" ABBOTSFORD, BC | https://rogers-hls.leanstream.co/rogers/abb1071.stream/playlist.m3u8
+CKQQ-FM "BEACH RADIO 103.1" KELOWNA, BC | https://stream.jpbgdigital.com/CKQQ.m3u8
+CKQV-FM 103.3 "Q104" VERMILLION BAY, ON | https://ais-sa1.streamon.fm/7808_96k.aac/playlist.m3u8
+CKRC-FM "MAGIC 103.5" WEYBURN, SK | https://vin-live2-ais-relay1.leanstream.co/goldenwest/CKRCFM.stream/playlist.m3u8
+CKSR "STAR 98.3" CHILLIWACK, BC | https://rogers-hls.leanstream.co/rogers/chi983.stream/playlist.m3u8
+CKSW 570 SWIFT CURRENT, SK | https://lax-live1-ais-relay1.leanstream.co/goldenwest/CKSWAM.stream/playlist.m3u8
+CKTG-FM 105.3 "COUNTRY 105" THUNDER BAY, ON | https://ais-sa1.streamon.fm/7238_128k.aac/playlist.m3u8
+CKUV-FM "THE EAGLE 100.9" OKOTOKS, AB | https://goldenwest.leanstream.co/goldenwest/CKUVFM.stream/playlist.m3u8
+CKVX-FM 104.9 "COUNTRY 104" KINDERSLEY, SK | https://hel-ais-relay3.leanstream.co/goldenwest/CKVXFM.stream/playlist.m3u8
+CKWD-FM "WILD 95.3" CALGARY, AB | https://stream.jpbgdigital.com/CKWD.m3u8
+CKWV-FM 102.3 "THE WAVE" NANAIMO, BC | https://stream.jpbgdigital.com/CKWV.m3u8
+CKWX "NEWS 1130" VANCOUVER, BC | https://rogers-hls.leanstream.co/rogers/van1130.stream/playlist.m3u8
+CKY "KISS 102.3" WINNIPEG, MB | https://rogers-hls.leanstream.co/rogers/win1023.stream/playlist.m3u8
+CKYX "97.9 ROCK" FORT MCMURRAY, AB | http://rogers-hls.leanstream.co:8000/rogers/for979.stream/48k/playlist.m3u8
+ICI MUSIQUE CLASSIQUE (ALBERTA) | https://rcavliveaudio.akamaized.net/hls/live/2007000/MUSE/master.m3u8
+ICI MUSIQUE OTTAWA | https://rcavliveaudio.akamaized.net/hls/live/2006986/M-7OOTT0_OTT/adaptive_128/chunklist_ao.m3u8
+ICI PREMIÈRE GASPÉSIE-ÎLES-DE-LA-MADELEINE | https://rcavliveaudio.akamaized.net/hls/live/2006951/P-2QMAT0_MAT/playlist.m3u8
+ICI PREMIÈRE TORONTO | https://rcavliveaudio.akamaized.net/hls/live/2006973/P-2OTOR0_TOR/adaptive_128/chunklist_ao.m3u8
+ICI RADIO-CANADA PREMIÈRE MONTRÉAL | https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/playlist.m3u8
+ICI RADIO-CANADA PREMIÈRE NOUVEAU-BRINSWICK | https://rcavliveaudio.akamaized.net/hls/live/2006952/P-2EMCT0_MCT/master.m3u8
+JACK FM HALIFAX | https://rogers-hls.leanstream.co/rogers/hal929.stream/48k/playlist.m3u8
+JAMMIN VIBEZ: CARIBBEAN CHRISTMAS MIX | https://radio.jamminvibezonline.ca/hls/christmas/live.m3u8
+JAMMIN VIBEZ: CLASSIC OLDIES MIX | https://radio.jamminvibezonline.ca/hls/oldies/live.m3u8
+JAMMIN VIBEZ: REGGAE CLASSICS MIX | https://radio.jamminvibezonline.ca/hls/reggae/live.m3u8
+K-ROCK 105.7 KINGSTON'S ROCK STATION | https://rogers-hls.leanstream.co/rogers/kin1057.stream/playlist.m3u8?environment=web&args=app_03
+KISS 105.3 OTTAWA - 90'S TO NOW! (WORKING STATION) | http://rogers-hls.leanstream.co:8000/rogers/ott1053.stream/48k/playlist.m3u8
+MAGIC 103 | https://hel-ais-relay3.leanstream.co/goldenwest/CKRCFM.stream/playlist.m3u8
+MOUNTAIN FM | https://rogers-hls.leanstream.co/rogers/squ1071.stream/48k/playlist.m3u8
+NEWSTALK 770 AM CALGARY | http://corus-hls.leanstream.co/corus/CHQRAM.stream/playlist.m3u8
+OCEAN 98.5 | https://rogers-hls.leanstream.co/rogers/vic985.stream/48k/playlist.m3u8
+OTTAWA KISS 105.3 FM (CISSFM) | https://rogers-hls.leanstream.co/rogers/ott1053.stream/48k/playlist.m3u8
+PASKONG PINOY TV | https://tv.77-216-152-19.sslip.io/public/1/live/stream.m3u8
+POWER 99 | https://stream.jpbgdigital.com/CFMM/HEAAC/48k/playlist.m3u8
+POWER 104 | https://redirect.jpbgdigital.com/CKLZ.m3u8?player_type=web&device_id=@uuid@&member_id=@memberid@
+Q98 | https://stream.jpbgdigital.com/CJCQ/HEAAC/48k/playlist.m3u8
+QX 104 FM - CFQX-FM | https://stream.jpbgdigital.com/CFQX/HEAAC/48k/playlist.m3u8
+RADIO CANADA ICI MUSIQUE (COLOMBIE-BRITANNIQUE-YUKON, GRAND NORD) VANCOUVER, BC | https://rcavliveaudio.akamaized.net/hls/live/2006996/M-7BVAN0_VAN/master.m3u8
+RADIO CANADA ICI MUSIQUE (ESTRIE) SHERBROOKE, QC | https://rcavliveaudio.akamaized.net/hls/live/2006989/M-7QSHE0_SHE/master.m3u8
+RADIO CANADA ICI MUSIQUE (MANITOBA) WINNIPEG, MB | https://rcavliveaudio.akamaized.net/hls/live/2006998/M-7MWIN0_WIN/master.m3u8
+RADIO CANADA ICI MUSIQUE (MAURICIE-CENTRE-DU-QUÉBEC) TROIS-RIVIERES, QC | https://rcavliveaudio.akamaized.net/hls/live/2006992/M-7QTRV0_TRV/master.m3u8
+RADIO CANADA ICI MUSIQUE (NORD DE L'ONTARIO) SUDBURY, ON | https://rcavliveaudio.akamaized.net/hls/live/2006990/M-7OSUB0_SUB/master.m3u8
+RADIO CANADA ICI MUSIQUE (NOUVEAU-BRUNSWICK) MONCTON, NB | https://rcavliveaudio.akamaized.net/hls/live/2006980/M-7EMCT0_MCT/master.m3u8
+RADIO CANADA ICI MUSIQUE (SAGUENAY-LAC-SAINT-JEAN) SAGUENAY, QC | https://rcavliveaudio.akamaized.net/hls/live/2006988/M-7QSAG0_SAG/master.m3u8
+RADIO CANADA ICI MUSIQUE (SASKATCHEWAN) REGINA, SK | https://rcavliveaudio.akamaized.net/hls/live/2022748/M-7SREG0_REG/master.m3u8
+RADIO CANADA ICI MUSIQUE - BAS-SAINT-LAURENT, CÔTE-NORD, GASPÉSIE-ÎLES-DE-LA-MADELEINE (RIMOUSKI, QC) | https://rcavliveaudio.akamaized.net/hls/live/2006987/M-7QRIM0_RIM/master.m3u8
+RADIO CANADA ICI MUSIQUE - MONTRÉAL, QC | https://rcavliveaudio.akamaized.net/hls/live/2006979/M-7QMTL0_MTL/master.m3u8
+RADIO CANADA ICI MUSIQUE - OTTAWA, ON | https://rcavliveaudio.akamaized.net/hls/live/2006986/M-7OOTT0_OTT/master.m3u8
+RADIO CANADA ICI MUSIQUE - QUÉBEC CITY, QC | https://rcavliveaudio.akamaized.net/hls/live/2006650/M-7QQUE0_QUE/master.m3u8
+RADIO CANADA ICI MUSIQUE ALBERTA (EDMONTON, AB) | https://rcavliveaudio.akamaized.net/hls/live/2006999/M-7AEDM0_EDM/master.m3u8
+RADIO CANADA ICI PREMIÈRE (ABITIBI-TÉMISCAMINGUE) ROUYN-NORANDA, QC | https://rcavliveaudio.akamaized.net/hls/live/2006955/P-2QROU0_ROU/master.m3u8
+RADIO CANADA ICI PREMIÈRE (ALBERTA) EDMONTON | https://rcavliveaudio.akamaized.net/hls/live/2006949/P-2AEDM0_EDM/master.m3u8
+RADIO CANADA ICI PREMIÈRE (BAS-SAINT-LAURENT) RIMOUSKI, QC | https://rcavliveaudio.akamaized.net/hls/live/2006651/P-2QRIM0_RIM/master.m3u8
+RADIO CANADA ICI PREMIÈRE (COLOMBIE-BRITANNIQUE-YUKON, GRAND NORD) VANCOUVER, BC | https://rcavliveaudio.akamaized.net/hls/live/2006975/P-2BVAN0_VAN/master.m3u8
+RADIO CANADA ICI PREMIÈRE (CÔTE-NORD) SEPT-ILES, QC | https://rcavliveaudio.akamaized.net/hls/live/2006970/P-2QSEP0_SEP/master.m3u8
+RADIO CANADA ICI PREMIÈRE (ESTRIE) SHERBROOKE, QC | https://rcavliveaudio.akamaized.net/hls/live/2006971/P-2QSHE0_SHE/master.m3u8
+RADIO CANADA ICI PREMIÈRE (GASPÉSIE-ÎLES-DE-LA-MADELEINE) MATANE, QC | https://rcavliveaudio.akamaized.net/hls/live/2006951/P-2QMAT0_MAT/master.m3u8
+RADIO CANADA ICI PREMIÈRE (MANITOBA) WINNIPEG, MB | https://rcavliveaudio.akamaized.net/hls/live/2006977/P-2MWIN0_WIN/master.m3u8
+RADIO CANADA ICI PREMIÈRE (MAURICIE-CENTRE-DU-QUÉBEC) TROIS-RIVIERES, QC | https://rcavliveaudio.akamaized.net/hls/live/2006974/P-2QTRV0_TRV/master.m3u8
+RADIO CANADA ICI PREMIÈRE (NORD DE L'ONTARIO) SUDBURY, ON | https://rcavliveaudio.akamaized.net/hls/live/2006972/P-2OSUB0_SUB/master.m3u8
+RADIO CANADA ICI PREMIÈRE (NOUVELLE-ÉCOSSE, TERRE-NEUVE-ET-LABRADOR) HALIFAX, NS | https://rcavliveaudio.akamaized.net/hls/live/2006950/P-2EMCT2_HAL/master.m3u8
+RADIO CANADA ICI PREMIÈRE (OTTAWA-GATINEAU) OTTAWA, ON | https://rcavliveaudio.akamaized.net/hls/live/2006652/P-2OOTT0_OTT/master.m3u8
+RADIO CANADA ICI PREMIÈRE (SAGUENAY-LAC-SAINT-JEAN) SAGUENAY, QC | https://rcavliveaudio.akamaized.net/hls/live/2006969/P-2QSAG0_SAG/master.m3u8
+RADIO CANADA ICI PREMIÈRE (SASKATCHEWAN) REGINA, SK | https://rcavliveaudio.akamaized.net/hls/live/2006954/P-2SREG0_REG/master.m3u8
+RADIO CANADA ICI PREMIÈRE (ÎLE-DU-PRINCE-ÉDOUARD) CHARLOTTETOWN, PE | https://rcavliveaudio.akamaized.net/hls/live/2006948/P-2EMCT3_CHR/master.m3u8
+RADIO CANADA ICI PREMIÈRE - MONTRÉAL, QC | https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/master.m3u8
+RADIO CANADA ICI PREMIÈRE QUEBEC CITY, QC | https://rcavliveaudio.akamaized.net/hls/live/2006953/P-2QQUE0_QUE/master.m3u8
+RADIO CANADA ICI PREMIÈRE TORONTO, ON | https://rcavliveaudio.akamaized.net/hls/live/2006973/P-2OTOR0_TOR/master.m3u8
+RADIO CANADA ICI PREMIÈRE WINDSOR, ON | https://rcavliveaudio.akamaized.net/hls/live/2006976/P-2OWDR0_WDR/master.m3u8
+SPORTSNET 590 THE FAN | https://rogers-hls.leanstream.co/rogers/tor590.stream/playlist.m3u8
+SPORTSNET 650 VANCOUVER | http://rogers-hls.leanstream.co/rogers/van650.stream/playlist.m3u8
+STAINBAH ONLINE AM 1250 | https://goldenwest.leanstream.co/goldenwest/CHSMAM.stream/playlist.m3u8?args=app_02
+SUN COUNTRY | https://goldenwest.leanstream.co/goldenwest/CFXOFM.stream/playlist.m3u8
+SUN COUNTRY 97.7 FM (HIGH RIVER, CFXO-FM) | https://hel-ais-relay3.leanstream.co/goldenwest/CFXOFM.stream/playlist.m3u8
+THE EAGLE | https://stream.jpbgdigital.com/CKLR/HEAAC/48k/playlist.m3u8
+THE PEAK | https://stream.jpbgdigital.com/CKPK/HEAAC/48k/playlist.m3u8
+THE ZONE | https://redirect.jpbgdigital.com/CJZN.m3u8?np=1&player_type=%E2%80%A6c-4195-8657-fe1a081fb529&member_id=null&starttime=1608617530
+UP! 99.3 | https://stream.jpbgdigital.com/CIUP/HEAAC/48k/playlist.m3u8
+WILD 94.5 | https://stream.jpbgdigital.com/CHAT/HEAAC/48k/playlist.m3u8
+XM | https://stream.jpbgdigital.com/CIXM/HEAAC/48k/playlist.m3u8
+Z103.5 TORONTO | https://hil-streamb1-ais-relay1.streamb.live/SB00222/playlist.m3u8?listeningSessionID=6853f111005cc1ce_40625769_PB3oUJ69_aGlsLXN0cmVhbWIxLWFpcy1yZWxheTEuc3RyZWFtYi5saXZlOjgwMDA!_000000fr4xn&downloadSessionID=0

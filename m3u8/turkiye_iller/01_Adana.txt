@@ -1,4 +1,3 @@
-Radyo Altın Şarkılar | https://moondigitaledge.radyotvonline.net/altinsarkilar/playlist.m3u8
-Show 90’lar | https://listen.radyotvonline.net/hls/play/show_90lar.m3u8
-Show Akustik | https://listen.radyotvonline.net/hls/play/show_akustik.m3u8
-TRT Çukurova | https://radio-trtcukurova.medya.trt.com.tr/master.m3u8
+SHOW 90’LAR | https://listen.radyotvonline.net/hls/play/show_90lar.m3u8
+SHOW AKUSTİK | https://listen.radyotvonline.net/hls/play/show_akustik.m3u8
+TRT ÇUKUROVA | https://radio-trtcukurova.medya.trt.com.tr/master.m3u8

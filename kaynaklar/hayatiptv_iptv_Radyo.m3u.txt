@@ -189,7 +189,6 @@ Ezgi FM | http://yayin.yayindakiler.com:3044/;?type=mp3?
 Sivas FM | http://yayin1.canliyayin.org:8180/;?type=mp3?
 Tokat Özlem FM | http://yayin.turkiletisim.com.tr:1080/;?type=mp3?
 Trabzon Kuzey Radyo | http://yayin1.yayindakiler.com:3028/;?type=mp3?
-Sorgun FM	92.5 | http://radyovetv.com:8001/;?type=mp3?
 Oğuz FM	99.9 | http://radyo.yayin.com.tr:5892/;?type=mp3?
 Demokrat FM | http://yayin1.yayindakiler.com:3122/;?type=mp3?
 Keskin FM | http://yayin1.canliyayin.org:8286/;?type=mp3?

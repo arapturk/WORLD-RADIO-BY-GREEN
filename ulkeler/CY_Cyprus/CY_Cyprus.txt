@@ -1,0 +1,64 @@
+ACTIVE 107.4 | https://securestreams3.autopo.st:1417/active
+ANT1 CYPRUS | https://r1.cloudskep.com/radio2/ant1fm/icecast.audio
+ASTRA FM | https://securestreams2.autopo.st:1106/stream
+AW RADIO LARNACA | https://cyprus.radioantennaweb.com/Larnaca
+BARKING CATS | https://stream.radiojar.com/metdnagugs8uv
+BFBS CYPRUS | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac
+BITRRCORD | https://c10.radioboss.fm:18095/stream
+BUTTERFLY RADIO CYPRUS | https://stream.zeno.fm/5a5phs9qkkhvv
+BUTTERFY RADIO GREEK | https://stream.zeno.fm/qq324f8k3uhvv
+CAPITAL RADIO | https://radyo1.radyo-dinle.tc/8256/stream
+CAPITAL TURK | https://radyo1.radyo-dinle.tc/8210/stream
+COOL RADIO 91.6 | http://live3.istoikona.net/proxy/cooleradio/stream
+CYPRUSFUNKSTATION | http://philae.shoutca.st:8201/stream
+DANCE FM | https://live.enerjiplay.com/stream/dancefm
+DIESI CYPRUS 101.1 | http://r1.cloudskep.com/radio/diesi/icecast.audio
+ENERJI | https://live.enerjiplay.com/stream/enerji
+FEELGOOD.FM | https://radio.feelgood.fm/mp3
+GREEK LAIKA NONSTOP RADIO | https://radio.greeklaika.com/listen/greek_laika_nonstop_radio/radio.mp3
+GUABA RADIO | https://eco.onestreaming.com/proxy/guaba/stream
+HABIBI FM | https://stream.zeno.fm/3mpx1mjmusctv
+JUJUBE RADIO CHINESE CLASSICS | https://jujuberadio.com/chinese
+JUJUBE RADIO CLASSIC ROCK | https://jujuberadio.com/classicrock
+JUJUBE RADIO DANCE HITS | https://jujuberadio.com/dance
+JUJUBE RADIO HITS | https://jujuberadio.com/live
+JUJUBE RADIO LOVE SONGS | https://jujuberadio.com/love
+JUJUBE RADIO PARTY CLASSICS | https://jujuberadio.com/partyclassics
+KANALI6 (106.00 / 98.6 / 107.00 / 106.9) LEMESOS CYPRUS ALTERNATIVE STREAM | http://live3.istoikona.net:8372/stream/2/Title1=Kanali
+KANALI 7 | http://live.kanali7.com:4012/stream.mp3
+KIBRIS SIM RADYO | http://88.255.211.12:8000/stream.mp3
+KISS FM 89.0 - 88.5 | https://securestreams3.autopo.st:1417/89FM
+KISS FM CYPRUS 89.0 | http://r1.phileradio.com:8193/89FM
+KLIK FM - PAPHOS | http://eco.onestreaming.com:8310/;
+LUGARADIO | https://91.200.41.23:8443/192/stream
+MIX4ME | https://s10.webradio-hosting.com/proxy/mix4me/stream
+MIXFM CYPRUS | https://link.radiojar.com/c27wx6pdh8vtv
+NJOY RADIO | https://stream.radiojar.com/mg7kftnzka3vv
+NRG TÜRKÇE RAP | https://live.nrgplay.com/stream/turkcerap
+OLD TOWN RADIO | https://stream.radiojar.com/3emwf2xgam8uv
+PLAY FM | https://radyo.playfm.com.tr/listen/playfm/playfm.mp3
+POLITIS 107.6 FM | https://cdn.istoikona.com/politis/live/icecast.audio
+PROTO LIVE | http://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+RADIO REYMOD | https://server.streamcasthd.com:7092/;
+RADIO ROCKLINEWORLD | https://listen.radioking.com/radio/80332/stream/118495
+RADIO SFERA | https://netradio.live24.gr/sfera4132
+RADIO T.O.A | https://live3.istoikona.net/proxy/radiotoa/stream
+RADIO TURBO21 | https://radioturbo21.com/radio/stream
+RADIO ΔΊΕΣΗ 101.1 FM | https://r1.cloudskep.com/radio/diesi/icecast.audio
+RADIOSAMA | https://radio.radiosama.org/sama_64
+RADYO SIM | https://live.enerjiplay.com/stream/radyosim
+ROCK FM CYPRUS | http://live3.istoikona.net:8278/;
+SPORT FM CYPRUS | http://sportfm-cyprus.live24.gr/sportfm-cyprus
+STUDIO64 ΡΑΔΙΌΦΩΝΟ | https://c16.radioboss.fm:8459/stream
+SUPER FM 104.8 | http://eco.onestreaming.com:8175/
+SUPER SPORT FM | https://r1.cloudskep.com/radio3/supersportfm/icecast.audio
+TETARTO LIVE | http://r1.cloudskep.com/cybcr/cybc4/icecast.audio
+TRITO LIVE | http://r1.cloudskep.com/cybcr/cybc3/icecast.audio
+VIVA FM 104.3 | https://stream1.themediasite.co.uk/8060/stream
+YDÜ FM | https://live.enerjiplay.com/stream/campusydu
+ZENITH | https://live3.istoikona.net:9836/stream
+ZUCCA RADIO | http://95.217.120.122/
+Ι.Μ. ΛΕΜΕΣΟΎ | http://93.109.209.123:9080/stream.mp3
+ΠΡΩΤΟ LIVE | https://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+ΡΆΔΙΟ ΆΓΙΟΣ ΔΗΜΉΤΡΙΟΣ ΑΚΡΟΠΌΛΕΩΣ - ΚΎΠΡΟΣ 93.3 | http://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio
+ΡΆΔΙΟ ΝΑΥΆΓΙΟ | https://radio-navagio.com/stream

@@ -1,2 +1,2 @@
-HKÜ Radyo 106.8 | https://radio.hku.edu.tr/listen/hku_radyo/radio.mp3
-İhya Fm | https://radyo.yayin.com.tr:2727/stream
+HKÜ RADYO 106.8 | https://radio.hku.edu.tr/listen/hku_radyo/radio.mp3
+İHYA FM | https://radyo.yayin.com.tr:2727/stream

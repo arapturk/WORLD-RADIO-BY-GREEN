@@ -1,0 +1,11 @@
+ALDAN: HITT RADIO | https://streaming.radio.co/s4d14b9fcc/listen
+FM1 88,7 | https://stream-secure.midlar.fo/fm1-128
+FM98,7 | http://lindinlow.stream.fo:8000/high
+FM 1 | http://stream.midlar.fo/fm1-128
+KRINGVARP FØROYA (KVF) | http://netvarp.kringvarp.fo:443/uvhm
+KVF2 | http://netvarp.kringvarp.fo:4443/kvf2_2
+KVF - TINGVARP | http://netvarp.kringvarp.fo:4443/tingvarp
+LINDIN: KRISTILIGT KRINGVARP | https://high.lindin.fo/
+NORÐLÝSIÐ | https://liveradio.stream.fo/listen/nordlysid/web
+SJEY: KRISTILIGT RADIO | https://lurta.sjey.fo/high_aac
+VOXPOP | https://stream-secure.midlar.fo/voxpop-128

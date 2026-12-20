@@ -1,0 +1,33 @@
+ACCESS RADIO TARANAKI 104.4FM | https://live.accessmedia.nz/Taranaki.stream_aac/playlist.m3u8
+ARROW FM | https://live.accessmedia.nz/ArrowFM.stream/playlist.m3u8
+BRIAN FM 105.6 NELSON NZ | https://ais-sa1.streamon.fm/7358_128k.aac/playlist.m3u8
+BRIAN FM WHANGANUI | https://ais-sa1.streamon.fm/7100_128k.aac/playlist.m3u8
+BURN 729 | https://23093.live.streamtheworld.com/NZME_226AAC/HLS/playlist.m3u8
+COAST ACCESS RADIO | https://live.accessmedia.nz/Coast.stream_aac/playlist.m3u8
+COAST ACCESS RADIO MP3 | https://live.accessmedia.nz/Coast.stream/playlist.m3u8
+COAST FM | https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_07AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6193&terminalId=162&territory=NZ
+FREE FM 89 HAMILTON | https://live.accessmedia.nz/FreeFM.stream_aac/chunklist_w1448621681.m3u8
+FRESH FM | https://live.accessmedia.nz/Fresh.stream_aac/playlist.m3u8
+GOLD SPORT AM | http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_06AAC.m3u8
+IHEARTCOUNTRY NEW ZEALAND | https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_09AAC.m3u8
+MANAWATU PEOPLE'S | https://live.accessmedia.nz/MPR.stream_aac/playlist.m3u8
+MPR MANAWATU PEOPLE'S RADIO | https://live.accessmedia.nz/MPR.stream/playlist.m3u8
+NEWSTALK ZB CHRISTCHURCH | http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_41AAC.m3u8
+NEWSTALK ZB WELLINGTON | http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_31AAC.m3u8
+OAR 105.4FM DUNEDIN | https://live.accessmedia.nz/Otago.stream/playlist.m3u8
+OAR FM - OTAGO ACCESS RADIO | https://live.accessmedia.nz/Otago.stream_aac/chunklist_w1332745084.m3u8
+PLAINS FM 96.9 | https://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
+PLANET FM 104.6 - AAC | https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
+PLANET FM 104.6 - MP3 | https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8
+RADIO HAWKES BAY | https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8
+RADIO KIDNAPPERS | https://live.accessmedia.nz/Kidnappers.stream_aac/playlist.m3u8
+RADIO SOUTHLAND | https://live.accessmedia.nz/Southland.stream/chunklist_w1501837953.m3u8
+RADIO WANAKA | https://27273.live.streamtheworld.com/NZME_83AAC/HLS/playlist.m3u8
+RNZ NATIONAL | https://radionz.streamguys1.com/national/national/national/national-mainstream/chunks.m3u8
+SPORT NATION - AAC | https://sen.streamguys1.com/SENZ-AAC/playlist.m3u8
+THE EDGE | https://digitalstreams.mediaworks.nz/edge_net/playlist.m3u8
+THE HITS | https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_71AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6204&terminalId=162&territory=NZ
+THE ROCK | https://digitalstreams.mediaworks.nz/rock_net/playlist.m3u8
+THE SOUND | https://digitalstreams.mediaworks.nz/sound_net/playlist.m3u8
+WELLINGTON ACCESS RADIO | https://live.accessmedia.nz/Wellington.stream/playlist.m3u8
+ZM WELLINGTON (NEW) | https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_33AAC.m3u8

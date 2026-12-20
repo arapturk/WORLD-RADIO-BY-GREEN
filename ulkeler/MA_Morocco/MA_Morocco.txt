@@ -1,0 +1,65 @@
+ACHKID FM | https://stream.zeno.fm/7nqu31p6xg0uv
+ADWAAFM | http://stream.zeno.fm/5bxh2nh0x1zuv?1681882617017
+ANTENNA WEB RABAT | https://tinyurl.com/AntennaWebRabat
+ASWAT FM | http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3
+ATLANTIC RADIO | https://atlantic-sonic.nindohost.net:9300/stream
+AZIZ MUSTAPHI | https://d3ctxlq1ktw2nl.cloudfront.net/production/2022-0-3/240607172-44100-2-afb2485b0c30e.mp3
+BLDI | http://beldifm.hf.ma/radio/8000/radio.mp3
+CAP RADIO | https://listen.radioking.com/radio/710810/stream/776366
+CAP RADIO MAROC | https://listen.radioking.com/radio/710810/stream/776360
+FAYROZ | https://stream.zeno.fm/zv3e5wykprhvv.mp3
+HASHTAG RADIO MOROCCO | https://listen.radioking.com/radio/592426/stream/653230
+HIT RADIO | https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3
+HITS 1 MAROC | https://player.maroc.hits1radio.com/
+LA CONFISERIE SONORE | https://listen.radioking.com/radio/115108/stream/157846
+MA VIE QUE J'ADORE ! | https://listen.radioking.com/radio/706877/stream/772337
+MA:-HIT RADIO MAROC | https://stream.zeno.fm/une3a02mb
+MA:-RADIO SAWT ALAMAL | https://stream.zeno.fm/d4u7zbqh5qruv
+MARRAKECH PLUS | https://cast5.my-control-panel.com/proxy/marrakec/stream
+MED RADIO | http://medradio.ice.infomaniak.ch/medradio-128.mp3
+MEDI1 HITS | https://cdn.live.easybroadcast.io/medi1radio/Hits
+MEDI1 TARAB | https://cdn.live.easybroadcast.io/medi1radio/Tarab
+MEDINA FM | https://medinafm.ice.infomaniak.ch/medinafm-64.mp3
+MEDINA FM (128 KBPS) | https://medinafm.ice.infomaniak.ch/medinafm-128.mp3
+MEDINA FM AMAZIGH (128 KBPS) | https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3
+MEDINA FM ANDALOU (128 KBPS) | https://medinaandalou.ice.infomaniak.ch/medinaandalou-128.mp3
+MEDINA FM NOSTALGIE (128 KBPS) | https://medinanachat.ice.infomaniak.ch/medinanachat-128.mp3
+MEDINA FM TARAB (128 KBPS) | https://medinatarab.ice.infomaniak.ch/medinatarab-128.mp3
+MFM RADIO | https://a5.asurahosting.com:7980/radio.mp3
+MRC:-HIP HOP SOUL RADIO RADIO MUSIC | https://stream.zeno.fm/k7cdrm450s8uv
+MRC:-RADIO ADWAA ATFAL 4 | https://stream.zeno.fm/8wrs2bh0x1zuv
+MRC:-RADIO ADWAA FM 2 | https://stream.zeno.fm/5bxh2nh0x1zuv
+MRC:-RADIO ADWAA MUSIC 3 | https://stream.zeno.fm/x4451xh0x1zuv
+MRC:-RADIO PLUS | https://stream.radio.co/s8cc7a5da4/listen
+MRC:-SAWT AL AMAL | http://stream.zeno.fm/qgw73bqh5qruv
+NESS RADIO | https://radio.nessradio.net:8212/nessradio-hd
+NRJ SANTE | https://listen.radioking.com/radio/597841/stream/658903
+ONLY RAI | http://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3
+R212 RADIO | https://listen.radioking.com/radio/330070/stream/390475
+RADIO ADWAA FM 6 | https://stream.zeno.fm/tvxvud2kpm0uv
+RADIO ATBIR | https://stream-156.zeno.fm/bqdbb6hd0neuv?zs=VGAZo-zKSX-08bLa8RiUVg
+RADIO AZAWAN | https://az-maroc.ice.infomaniak.ch/az-maroc-64.aac
+RADIO AZAWAN (192 KBPS) | https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3
+RADIO AZROU LIVE | https://stream.zeno.fm/nzdw7gqc0s8uv
+RADIO MARRAKECH | https://listen.radioking.com/radio/654328/stream/717928
+RADIO MARS | https://radiomars.ice.infomaniak.ch/radiomars-128.mp3
+RADIO NADOR | https://stream.zeno.fm/cfuk22ssv4zuv
+RADIO PLENITUDES VIE | https://listen.radioking.com/radio/443582/stream/497990
+RADIO PLUS | https://hosting.studioradiomedia.fr:3040/stream
+RADIO PLUS AGADIR FM 92.4 | https://stream-158.zeno.fm/bqdbb6hd0neuv
+RADIO SAWT ALAMAL | https://stream.zeno.fm/qgw73bqh5qruv
+RADIO STAR MAROC FM | https://a2.asurahosting.com:6100/radio.mp3
+RADIOSTARMAROC1 | https://hq2.stationhq.io/11/stream?_ic2=1
+RAP LBELDI MAROC - HIP HOP MUSIC FROM MOROCCO FR AR | https://stream.zeno.fm/ivdufrl7q0quv
+RIM | https://streaming.rimradio.ma/live
+RMN-RADIO MAROC NEWS | https://stream.zeno.fm/nefhp3q9fc9uv
+SKYROCK CASABLANCA | https://icecast.skyrock.net/s/casa_aac_64k
+TARAB RADIO | https://stream.zeno.fm/fy8achbq97zuv
+U DANCE | https://udance.ice.infomaniak.ch/udance-128.aac
+U RADIO | https://uradio-aac.ice.infomaniak.ch/uradio.aac
+YABILADI AZAWAN AMAZIGH | https://radio.yabiladi.com:9002/;stream.mp3
+YABILADI CHAABI MAROC | https://radio.yabiladi.com:8102/;stream.mp3
+YABILADI RADIO | https://radio.yabiladi.com:8002/;stream.mp3
+ZINE BLADI | https://asmaki.ma:8000/radio.mp3
+© XGLITE™® XGLITE RADIO FM WEB STATION. | http://109.169.15.21:10467/
+جلسات أدبية | https://eu8.fastcast4u.com/proxy/jalasatadabiya?mp=/stream

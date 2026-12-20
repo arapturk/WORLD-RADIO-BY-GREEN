@@ -1,0 +1,93 @@
+18K | http://112.121.151.133:8147/live
+88 NICE PEAK | http://rcp2.plathong.net:9924/
+88.5 MHZ. VOICE OF NAVY | http://rcp.plathong.net:7346/;?type=http&nocache=283
+89.75 RADIO TRIP | http://media.login.in.th:1150/
+90.5 DELIGHT | https://cdn-th2.livestreaming.in.th/shoutcast/8895
+90.5 SMART NEWS มิติข่าว | http://live3.smartbomb.co.th:8624/;stream.mp3
+93.5 TOP RADIO FM | https://a10.asurahosting.com:8250/radio.mp3
+94 BANGKOK SMILE | http://fm94.tv5.co.th:8000/fm94ch3
+97QFM | https://cdn-th2.livestreaming.in.th/shoutcast/8610
+102 | http://media.login.in.th:1100/
+104 GREEN FM | https://radio14.plathong.net/7072/stream.mp3
+106 FAMILY NEWS RADIO | https://radio11.plathong.net/7138/;stream.mp3
+106 YES RADIO | https://4096.radio2.thzhost.com/;stream
+8090 MUSIC | https://8090music.duckdns.org/listen/8090_music/radio.mp3
+BANGKOK COMMUNITY RADIO | https://bcr.radiocult.fm/stream
+BANMAI RADIO | https://radio10.plathong.net/7590/;stream.mp3?type=http
+BEATS FM | https://radio14.plathong.net/7208/;stream.mp3
+BKK.FM | https://rsas.bkk.fm/radio
+BLUEWAVE 97 | https://80sv2.hostpleng.com/?url=http://112.121.151.133:8109/stream
+BLUEWAVE 97 (CR) | http://112.121.151.133:8109/live
+CAPITOL.FM | http://atlanticthai.primcast.com:5898/
+CHIANG MAI RADIO 93.75 | http://112.121.151.133:8124/live
+CHILI RADIO THAILAND | https://stream.chiliradio.app/chiliclassics
+CITY RADIO PATTAYA | https://media.onair.one:8200/stream/1/?v=1769497160087
+COOL FAHRENHEIT | https://coolism-web3rd.cdn.byteark.com/stream/1/
+DONTREESEASON MODERN 9875 FM | https://80.hostpleng.com/api.php?url=http://112.121.150.133:8203/live
+FABULOUS 103 | https://fabulous.thailandstreaming.net/fabulous.mp3
+FARCLUBRADIO | https://radio14.plathong.net/7030/stream.mp3
+FM 93.50 MHZ บ้านใหม่ เรดิโอ | https://radio10.plathong.net/7590/;stream.mp3
+FM 96 MHZ. ZAAB NEWS RADIO | https://sapircast.caster.fm:17039/aRsGW
+FM 100.5 MCOT NEWS NETWORK | http://rstream.mcot.net:8000/fm1005
+FM 103 MHZ คนลูกทุ่ง | http://fm94.tv5.co.th:8000/armystream
+FRIENDS BANGKOK | https://c14.radioboss.fm:8369/stream
+GOLD RADIO | https://streaming.live365.com/a94344
+GOOD FM THAILAND | https://a.hostpleng.cloud/8062/live.mp3
+GREAT 93 FM | https://radio.vpsthai.net/proxy/chydhnxz/stream/1/
+HUAHIN RADIO | https://radio10.plathong.net/7008/stream.mp3
+IBESTRADIO | https://radio11.plathong.net/7040/stream.mp3
+ISAN FM 98 | http://radio11.plathong.net:8900/stream.mp3
+JAKKAJEE RADIO STATION | https://inter.lannaradio.com/radio/8020/radio.mp3
+JS 100 | http://103.246.19.203:8004/stream
+KEANGUN RADIO เขียนกันเรดิโอ | https://radio9.plathong.net/7054/;stream.mp3
+KHONRRAKRADIO | https://radio14.plathong.net/7338
+KONSURIN RADIO | https://radio10.plathong.net/7230/stream.mp3
+KRB RADIO 1 | https://radio1.ohmi-design.com/8086/;
+KRB RADIO 2 | https://nontawat3664.i234.me:8443/stream
+KRB RADIO 3 | https://pakeefm.org/stream/300006/
+LOOKTUNG EINGDOI | https://radio.garden/api/ara/content/listen/8n_MZrpC/channel.mp3
+LOOKTUNG EINGDOI STATION เพลงลูกทุ่ง เพื่อชีวิต | https://inter.lannaradio.com/radio/8000/radio.aac
+LOVE RADIO 93 FM | https://media.onair.one:8090/onair
+MAZZ | http://radio1.comgig.com:4096/stream.m4a
+MCOT RADIO BURIRAM 92.0 FM | http://rstream.mcot.net:9050/
+MCOT RADIO CHIANGMAI | http://rstream.mcot.net:9066/
+MCOT อุดรธานี | http://rstream.mcot.net:9044/;.mp3
+MJURADIO FM 95.50 MHZ | https://hp2.hostpleng.cloud/9000/stream
+MOMMAEMRADIO | https://radio.garden/api/ara/content/listen/JQQSk8M9/channel.mp3?r=1&1722272627481
+MUN FORWARD 103 | https://cdn-th2.livestreaming.in.th/shoutcast/8730
+MUN FORWARD XTRA 88 | https://cdn-th2.livestreaming.in.th/shoutcast/8795
+NORTHEASTENJOYMUSIC | https://radio10.plathong.net/7084/stream.mp3
+ONAIRPLUS / CITY RADIO PATTAYA | https://media.onair.one:8200/
+PATANI FM | https://radio.patani.cc/live
+PHUKET GLOBAL RADIO | https://radio.spectrummediasolutions.co.uk/listen/phuket_global_radio/radio.mp3
+PHUKET LIVE 89.5 | https://4118.radio4.thzhost.com/
+RAD RADIO | http://radio1.serverradio.net:8592/;?type=http
+RADIO BTR | https://cp11.serverse.com/proxy/radiohappyplus?mp=%2Fstream&1697437438930=
+RADIO RED PHUKET | https://stream.chiliradio.app/radiored
+RADIO SAMUI ONLINE | https://stream.mixadance.fm/radiosamui
+RADIO TRIP PHUKET 89.75 | http://media.login.in.th:1150/stream.nsv
+REQUESTRADIO INTER (ALT) | https://ozone2.javmemory.com/Inter.mp3
+REQUESTRADIO STRING (ALT) | https://ozone2.javmemory.com/Music.mp3
+REQUESTRADIO ลูกทุ่ง (ALT) | https://ozone2.javmemory.com/Forlife.mp3
+SMOOTH 105.5 (RSTREAM) | http://rstream.mcot.net:8000/fm1055
+SORAYA RADIO | https://radio14.plathong.net/7146/stream.mp3
+SUKSON | http://stream.pjcdn.com:9000/SuksonRadio?t=1461247913065
+SUNSHINE RADIO | https://cdn-th2.livestreaming.in.th/shoutcast/8030
+SUNSHINE RADIO PATTAYA | https://cdn-th2.login.in.th/shoutcast/8030
+SURF RADIO | https://stream.surf.radio/surf1025
+TALAY 90.25FM | https://stream.talay.asia/talay
+THAI MUSLIM RADIO | https://radio12.plathong.net/7234/stream.mp3
+THESPOT.FM | https://rsas.bkk.fm/spot
+THREE TOPS | http://myradio.plathong.net:8068/
+TOP VIEWPOINT RADIO 93.75 FM. | https://radio9.plathong.net/7146/stream.mp3
+TRAFFIC PRO | http://122.155.16.48:8955/stream.mp3
+VOICE OF NAVY | https://radio12.plathong.net/7346/stream.mp3
+VOICE OF NAVY FM 88.5 MHZ. | http://rcp.plathong.net:7346/
+VYBE 103.5 | https://radio14.plathong.net/7154/;stream.mp3
+YESTERDAY 106.5 | http://radio2.comgig.com:4122/stream.mp4
+ลูกทุ่งแม็กซาโก้HTTPS://THAINETRADIO.COM:8014 | https://thainetradio.com:8014/
+วพท. AM 792KHZ กรุงเทพฯ | https://radio9.plathong.net/7162/;
+สถานีวิทยุจังหวัดทหารบกลพบุรี AM 1197 KHZ. STEREO | https://mdr13.ddns.net/radio/am1197
+สบายดี เรดิโอ | https://radio9.plathong.net/7264/stream.mp3
+สวท.แพร่ FM 91 MHZ | https://radio-org-01-ott.prd.go.th/pre_fm91
+สวพ.91 | http://122.155.16.48:8955/;stream.mp3

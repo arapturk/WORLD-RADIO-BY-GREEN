@@ -1,0 +1,179 @@
+1-NRK JAZZ | http://cdn0-47115-liveicecast0.dna.contentdelivery.net/jazz_mp3_h
+1FM | https://lyd.1fm.no/1fm_hq
+1FM MOLDE | https://s2.radio.co/s914ffa700/listen?rp_source=1&=&&___cb=962597539110953
+BYGDERADIO VEST | http://radio.bygderadiovest.no:8000/radio
+CLIAMP EDM PULSE | https://radio.cliamp.stream/edm/stream
+CLIAMP LOFI HIP HOP RADIO | https://radio.cliamp.stream/lofi/stream
+CLIAMP NCS CHILL | https://radio.cliamp.stream/ncs-chill/stream
+CLIAMP NCS DRUM & BASS | https://radio.cliamp.stream/ncs-dnb/stream
+CLIAMP NCS DUBSTEP | https://radio.cliamp.stream/ncs-dubstep/stream
+CLIAMP NCS HOUSE | https://radio.cliamp.stream/ncs-house/stream
+CLIAMP NCS PHONK | https://radio.cliamp.stream/ncs-phonk/stream
+CLIAMP NCS POP | https://radio.cliamp.stream/ncs-pop/stream
+CLIAMP NCS RADIO | https://radio.cliamp.stream/ncs/stream
+CLIAMP NCS TRAP | https://radio.cliamp.stream/ncs-trap/stream
+CLIAMP SYNTHWAVE NIGHTS | https://radio.cliamp.stream/synthwave/stream
+DANSEBAND 2 | https://stream.zeno.fm/wrx3pc66ng0uv
+DUEN RADIO | https://streams.radio.co/s07e510a23/listen
+ELVERUMSRADIOEN | https://lyd.radioene.no/elverum.mp3
+FM101 | http://ipradio.no:8000/FM101
+FM 8000 | https://radio8000.radioca.st/radio8000
+FNF.FM | https://eu6.fastcast4u.com/proxy/arrahm00?mp=%2F1
+GUDBRANDSDALS RADIOEN | https://lyd.radioene.no/gdal.mp3
+GUOVDAGEAINNU LAGASRADIO | https://streaming.radio.co/s5b773f8d3/listen
+GYLNE HITS | http://comet.shoutca.st:8692/
+HAMAR RADIOEN | https://lyd.radioene.no/hamar.mp3
+HARRYS RADIO | https://mpc1.mediacp.eu:8208/stream
+HEADCLEANER | https://headcleaner.stream.laut.fm/headcleaner
+HISTORYRADIO.ORG | http://stream.radiojar.com/6bmecgg3wd5tv
+ICPRM RADIO NORWAY | https://stream.zenolive.com/71be2x2429duv
+INTER FM | https://stream.interfm.no/interfm_mq
+JÆREN MISJONSRADIO | https://stream.theradiohub.com/JMRadio/hq
+JÆRRADIOEN | https://audio.jaerradioen.no/jaerradioen_hq
+KLEM FM | https://p7.p4groupaudio.com/P07_MM
+MC | https://server4p.com/8012/stream
+METAL EXPRESS RADIO | http://s39.myradiostream.com:11590/stream
+MISJONSRADIOEN AGDER | http://5195.cloudrad.io:8136/
+NEA RADIO | http://nettradio.nearadio.no:8000/stream
+NETTVY RADIO | https://nettvy.no/radio/stream
+NF RADIO | https://player.nfradio.fr/listen/nf_radio/radio.mp3
+NKR P1+ | http://lyd.nrk.no/nrk_radio_p1pluss_mp3_h
+NOREA PLUSS RADIO | https://audio.cloudrad.io/b4c9bc7a/live
+NORSK COUNTRY RADIO | http://s6.voscast.com:10258/
+NORSK POP | https://live-bauerno.sharp-stream.com/norskpop_no_mp3
+NORTH & BEYOND | http://stream.laut.fm/north-beyond
+NRJ NORGE | https://live-bauerno.sharp-stream.com/kiss_no_mp3
+NRK ALLTID NYHETER | https://lyd.nrk.no/nrk_radio_alltid_nyheter_mp3_h
+NRK FOLKEMUSIKK | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/folkemusikk
+NRK JAZZ | https://lyd.nrk.no/nrk_radio_jazz_mp3_h
+NRK KLASSISK RADIO | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/klassisk_mp3_h
+NRK MP3 | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/mp3_mp3_h
+NRK NYHETER | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/nyheter_aac_h
+NRK NYHTER (MP3 - HI) | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/nyheter
+NRK P1 BUSKERUD | https://lyd.nrk.no/nrk_radio_p1_buskerud_mp3_h
+NRK P1 BUSKERUD (AAC HIGH) | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk13_aac_h
+NRK P1 FINNMARK | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk2_mp3_h
+NRK P1 HEDMARK OG OPPLAND | https://lyd.nrk.no/nrk_radio_p1_hedmark_og_oppland_mp3_h
+NRK P1 HORDALAND | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk8_mp3_h
+NRK P1 HORDALAND (HØY KVALITET AAC) | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk8_aac_h
+NRK P1 INNLANDET | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk14_mp3_h
+NRK P1 MØRE OG ROMSDAL | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk6_mp3_l
+NRK P1 NORDLAND | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk4
+NRK P1 OSLO OG AKERSHUS | https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_mp3_m
+NRK P1 ROGALAND | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk9
+NRK P1 SOGN OG FJORDANE | https://lyd.nrk.no/nrk_radio_p1_sogn_og_fjordane_mp3_h
+NRK P1 SOGN OG FJORDANE (HØY KVALITET AAC) | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk7
+NRK P1 SOGN OG FJORDANE (HØY KVALITET MP3) | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk7
+NRK P1 STOR-OSLO | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_mp3_h
+NRK P1 SØRLANDSSENDINGEN | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk10_mp3_h
+NRK P1 TELEMARK | https://lyd.nrk.no/nrk_radio_p1_telemark_mp3_h
+NRK P1 TROMS | https://lyd.nrk.no/nrk_radio_p1_troms_mp3_h
+NRK P1 TROMS (HØY KVALITET AAC) | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk3_aac_h
+NRK P1 TRØNDELAG | https://lyd.nrk.no/nrk_radio_p1_trondelag_mp3_h
+NRK P1 VESTFOLD | https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk12
+NRK P1 ØSTFOLD | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk15
+NRK P1+ (MP3) | https://lyd.nrk.no/nrk_radio_p1pluss_mp3_h?_hdr=0
+NRK P2 | https://lyd.nrk.no/nrk_radio_p2_mp3_h
+NRK P3 | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h
+NRK P3 MUSIKK | https://lyd.nrk.no/icecast/mp3/high/bkaen3z6bl/p3musikk?1768728185
+NRK RADIO_SUPER | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/radio_super
+NRK SPORT | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sport_aac_h
+NRK SÁPMI | https://cdn0-47115-liveicecast0.dna.contentdelivery.net/sapmi_mp3_h
+NRK TRØNDELAG | https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/p1_dk5
+ORDENTLIG RADIO | https://stream.oradio.no/oradio_hq
+P4 NORGE (AAC HQ) | https://p4.p4groupaudio.com/P04_AH
+P4 NORGE (MP3 128K) | https://p4.p4groupaudio.com/P04_MM
+P4 – LYDEN AV NORGE | https://p4.p4groupaudio.com/P04_MH
+P5 HITS | https://p5.p4groupaudio.com/P05_MH
+P5 HITS (MP3 128K) | https://p5.p4groupaudio.com/P05_MM
+P5 NONSTOP HITS | https://p5n.p4groupaudio.com/P05AMM
+P5 NONSTOP HITS (AAC HQ) | https://p5n.p4groupaudio.com/P05AAH
+P6 ROCK | https://p6.p4groupaudio.com/P06_MH
+P6 ROCK (MP3 128K) | https://p6.p4groupaudio.com/P06_MM
+P7 | https://radio.p7.no/listen/p7_kristen_riksradio/kristen_riksradio
+P7 KLEM | https://p7.p4groupaudio.com/P07_MH
+P7 KLEM (AAC HQ) | https://p7.p4groupaudio.com/P07_AH
+P7 KRISTEN POP | https://radio.p7.no/listen/p7_kristen_pop/kristen_pop
+P7 KRISTEN RIKSRADIO | https://radio.p7.no/radio/8020/kristen_riksradio?1616927958=
+P8 POP | https://p8.p4groupaudio.com/P08_MH
+P8 POP (MP3 128K) | https://p8.p4groupaudio.com/P08_MM
+P9 RETRO (MP3 128K) | https://p9.p4groupaudio.com/P09_MH
+P10 COUNTRY | https://p10.p4groupaudio.com/P10_MM
+P10 COUNTRY (AAC HQ) | https://p10.p4groupaudio.com/P10_AH
+P11 DANCE (AAC HQ) | https://p11.p4groupaudio.com/P11_AH
+P11 DANCE (MP3 128K) | https://p11.p4groupaudio.com/P11_MM
+P11 DANCE (MP3 192K) | https://p11.p4groupaudio.com/P11_MH
+P12 HITMIX (AAC HQ) | https://nrj.p4groupaudio.com/NRJ_AH
+P12 HITMIX (MP3 128K) | https://nrj.p4groupaudio.com/NRJ_MM
+P24-7 JULERADIOEN | https://live-bauerno.sharp-stream.com/station17_no_mp3
+P24-7 KOS | https://live-bauerno.sharp-stream.com/p247kos_no_hq?direct=true
+P24-7 MIX | https://live-bauerno.sharp-stream.com/p247mix_no_mp3
+PIRATRADIOEN | https://listen.radioking.com/radio/139750/stream/179842
+PTRO | https://stream.zeno.fm/z8cp1nqwhnruv
+RADIO102 | https://stream.radio102.no/radio102_hq
+RADIO 2 BERGEN | https://stream.radio.co/s81da37707/listen
+RADIO 3 | https://stream.radio3.no/Radio3Bodo128
+RADIO 3 BODØ | https://stream.radio3.no/Radio3Bodo48?rp_source=1&=&&___cb=322377588283394
+RADIO 3,16 | https://streaming.radio.co/se326fb378/listen
+RADIO 3,16 - HELE NORGES KRISTNE RADIOKANAL | https://streaming.radio.co:80/se326fb378/listen
+RADIO ASKØY | https://radioaskoy.radioca.st/sender
+RADIO ATLANTIC | https://audio.jaerradiogruppen.no/atlantic_hq
+RADIO BARDUFOSS | https://stream.bardufoss.no/radiobardufoss192
+RADIO DSF - FINNMARK | https://lyd.radiodsf.no/dsf_hq
+RADIO GRENLAND | https://audio.jaerradiogruppen.no/grenland_hq
+RADIO HALLINGDAL | http://audio.visto.no/radiohallingdal
+RADIO HAUGALAND 96 | https://stream.theradiohub.com/?server=radioip.no&port=443&type=mp3&mount=rh.mp3
+RADIO JUL I INNLANDET | https://lyd.radioene.no/jul.mp3
+RADIO KONGSVINGER | https://lyd.radioene.no/kongsvinger.mp3
+RADIO KOS | https://lyd.radiokos.no/kos_lq
+RADIO L | http://stream.radio-l.no:5100/radiol128
+RADIO L LILLESAND | https://stream.radio-l.no/rlihq
+RADIO LATIN-AMERIKA | https://stream.radiolatinamerika.no/latam_hq
+RADIO LOVSANG | https://uksoutha.streaming.broadcast.radio/radio-lovsang?1795976272008=
+RADIO LYNGDAL | http://live.radiolyngdal.com/rly_mq
+RADIO MODUM | http://media.radiomodum.no/radio_modum_mp3
+RADIO NORDSJO | https://audio.jaerradiogruppen.no/nordsjo_hq
+RADIO NOREA PLUSS MEDIEMISJON | http://149.202.22.75:8168/
+RADIO NORGE | https://live-bauerno.sharp-stream.com/radionorge_no_mp3
+RADIO NOVA | http://stream.radionova.no/mp3
+RADIO P24-7 FUN | https://live-bauerno.sharp-stream.com/station10_no_aac
+RADIO RANA | https://lyttradio.no/live.mp3
+RADIO RANDSFJORD | http://stream.radiorandsfjord.no/randsfjord128.mp3
+RADIO REHOBOTH | https://audio.rehoboth.no/rehoboth_mq
+RADIO REVOLT | https://direkte.radiorevolt.no/revolt.aac
+RADIO RJUKAN | https://stream.radiorjukan.no/rjukan_hq
+RADIO ROCK (NO) | https://live-bauerno.sharp-stream.com/radiorock_no_mp3
+RADIO ROCK NORWAY AAC | https://live-bauerno.sharp-stream.com/radiorock_no_aac
+RADIO ROX | https://live-nors.sharp-stream.com/nors13.mp3
+RADIO SOTRA | https://streaming.radiosotra.no:8443/radiosotra
+RADIO SUNNMØRE | https://lyd.radiosunnmore.no/sunnmore_hq
+RADIO TOTEN | https://lyd.radioene.no/radiototen-mp3
+RADIO TROMSO | https://stream.radio3.no/radiotromso
+RADIO TROMSØ HITS | https://stream.rthits.no/rthits192
+RADIO TROPOLI | https://radio.roganett.com/listen/radio_tropoli/radio.mp3
+RADIO TRØNDELAG | https://nettradio.radiotrondelag.no:8443/radio_trondelag
+RADIO TØNSBERG | https://audio.jaerradiogruppen.no/tonsberg_hq
+RADIO VEST | https://stream.radiovest.no/radiovest
+RADIO VINYL | https://live-bauerno.sharp-stream.com/vinyl_no_mp3
+RADIO VINYL OSLO | http://live-bauerno.sharp-stream.com/vinyl_no_mp3
+RADIO Z | https://straumod.blindeforbundet.no/radio.mp3
+RADIO ÅLESUND | https://audio.radioaalesund.no/aalesund_mq
+RADIO ØST | https://stream.radio-ost.no/radioost_hq
+RADIORAKEL FM 99.3 | https://stream.radiorakel.no/fm993.mp3
+RADIOS | https://lyd.radios.no/radios_hq
+RADIOSIGNAL | https://streamer.radio.co/sd0ae56707/listen
+RADIOSTAVANGER | https://driver.radiostavanger.no/listen/radiostavanger/lav
+RADIØ BØ | https://nettradio.radiobo.com/radiobo-high
+SABBATH RADIO | https://listen.radioking.com/radio/460760/stream/516014
+SCANSAT | https://stream.scansat.no/scansat_hq
+SCANSAT RADIO (SCANDINAVIAN SATELLITE RADIO) | https://stream.rcast.net/67165
+SOLØR RADIOEN | https://lyd.radioene.no/solor.mp3
+STUDENTRADIOEN | https://radio.srib.no/listen/studentradioen_i_bergen/srib.mp3
+SØRLANDSRADIOEN | https://nettradio.sorlandsradioen.no/sorlandsradioen_hq
+THE BEAT | https://live-nors.sharp-stream.com/nors17.mp3
+THUTHI FM | https://streams.radio.co/s790fe269d/listen
+TOPP 40 | http://live-bauerno.sharp-stream.com/top40_no_mp3
+TRYSILRADIOEN | https://lyd.radioene.no/trysil.mp3
+TUBE TAMIL FM RADIO டியூப் தமிழ் எஃப்.எம் பண்பலை ரேடியோTUBE | http://s2.voscast.com:12084/;stream1619441439791/1
+TUNE TRIBE RADIO | https://tunetriberadio.com:8556/listen/tune_tribe_radio/radio.mp3
+ØSTERDALSRADIOEN | https://lyd.radioene.no/osterdal.mp3

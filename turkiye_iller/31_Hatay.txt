@@ -1,7 +1,6 @@
+95.1 TEMPO RADYO HATAY | https://sslyayin.netyayin.net/tempo/stream
 101.4 HATAY TEMPO FM | https://sslyayin.netyayin.net:1215/stream
 ANTAKYA RENK FM HATAY | https://radyo.yayindakiler.com:3016/renk
-Hatay Akdeniz FM | http://yayin.netyayin.net:7077/;?type=mp3
-Hatay Akdeniz FM | http://yayin.netyayin.net:7077/;?type=mp3?
-Hatay Asya Radyo | https://sslyayin.netyayin.net/asya/stream
-Hatay Radyo Akdeniz | http://yayin.netyayin.net:7077/stream.nsv
-Mega Radyo FM 97.7 | https://dinle.megaradyoiskenderun.com/8024/stream
+HATAY AKDENİZ FM | http://yayin.netyayin.net:7077/stream.nsv
+HATAY ASYA RADYO | https://sslyayin.netyayin.net/asya/stream
+RADYO MEGA | https://dinle.megaradyoiskenderun.com/8024/stream

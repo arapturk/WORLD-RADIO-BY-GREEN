@@ -1,0 +1,3 @@
+FM957 | https://live.visir.is/hls-radio/fm957/playlist.m3u8
+RONDÓ | https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
+ÍSLENSKA BYLGJAN | https://live.visir.is/hls-radio/fmx/playlist.m3u8

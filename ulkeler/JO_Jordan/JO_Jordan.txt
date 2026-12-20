@@ -1,0 +1,24 @@
+AIN FM | https://radio.ainfm.site/ainfm
+ALNAS FM | http://stream.zeno.fm/yawenmfp64zuv
+BLISS FM 104.3 | https://bliss1-alrayamedia.radioca.st/;
+DRDCHATI RADIO | https://radio.gorlk.net/drdchati
+FABULOUSXM | http://s3.voscast.com:9830/;stream.mp3
+FUSHA FM 102.9 - JORDAN ACADEMY OF ARABIC | https://eu9.fastcast4u.com/proxy/arabicla?mp=/1
+FYROZZZZ | https://stream.zeno.fm/k1o5gpvancntv
+HAYAT FM | https://dc1.serverse.com/proxy/kjxwtpdt/stream
+JEISH FM 107.9 | https://jeishfm-alrayamedia.radioca.st/;
+JU FM 94.9 - UNIVERSITY OF JORDAN RADIO | https://stream.streamgenial.stream/42t0df9z0f8uv
+MAZAJ FM | https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3
+MOOD FM | https://securestreams2.autopo.st:1241/live
+NAI FM 101.5 | https://naifm.radioca.st/;
+NOON FM 103.1 | https://radionoon.radioca.st/;
+PLAY 99.5 FM | https://play995.radioca.st//stream
+RABEE AL QLOUB | http://radio-ssl.com:8006/stream
+RADIO AL-BALAD 92.5 راديو البلد | http://s3.voscast.com:8964/stream
+RADIO FANN FM 104.2 | http://45.63.116.205:8000/stream2
+RADIO HALA | https://hala-alrayamedia.radioca.st/;
+ROTANA RADIO 99.9 FM JORDAN | http://45.63.116.205:8000/stream
+TTU FM - TAFILA TECHNICAL UNIVERSITY | http://fm.ttu.edu.jo:88/broadwavehigh.mp3
+WATAR FM | https://securestreams2.autopo.st:1243/live
+YAQEEN FM 103.7 | http://45.63.116.205:8000/stream4
+YARMOUK UNIVERSITY FM | https://yufm.yu.edu.jo/broadwave.mp3

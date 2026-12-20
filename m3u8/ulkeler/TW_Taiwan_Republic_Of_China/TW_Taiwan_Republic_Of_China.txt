@@ -1,0 +1,16 @@
+A-LINE RADIO | http://202.39.43.67:1935/live/RA000001/chunklist.m3u8
+ALIAN96.3 原住民族廣播電台 | https://streamipcfapp.akamaized.net/live2/_definst_/fm963/playlist.m3u8
+B&B RADIO 幫幫廣播網 | https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8
+GOGO RADIO FM 104.3(桃園) | https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/playlist.m3u8
+HTTPS://WWW.CSBC.COM.TW | http://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/playlist.m3u8
+LOVE RADIO 羅東廣播電台 | https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm903/playlist.m3u8
+NEEDS RADIO 全球華語廣播網 | https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
+RTI 臺灣之音 | https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
+STARS RADIO星蹤之愛廣播網 | https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/stars/playlist.m3u8
+人人電台 好事聯播網FM98.9 | http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
+桃園GO GO104.3 | https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8
+正聲廣播電台FM104 | https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/chunklist_w872521607.m3u8
+民本廣播 AM 1296 | https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/playlist.m3u8
+民本電台-1 | https://stream.ginnet.cloud/live0115lo-89xv/_definst_/fm881/playlist.m3u8
+臺北電台AM | https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/am/playlist.m3u8
+警察廣播電臺 - 新竹分臺 AM 1512 | https://stream.pbs.gov.tw/live/SCS/playlist.m3u8

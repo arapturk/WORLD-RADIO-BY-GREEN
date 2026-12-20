@@ -1,0 +1,27 @@
+AVTORADIO - MOSCOW (STREAM 2) | https://hls-01-gpm.hostingradio.ru/avtoradio495/playlist.m3u8
+AVTORADIO - SARATOV | https://hls-01-gpm.hostingradio.ru/avtoradio8452/64/playlist.m3u8
+COMEDY RADIO IRKUTSK | https://hls-01-gpm.hostingradio.ru/comedyradio7/playlist.m3u8
+DANCEHITS80 | http://dancehits80.denvs.ru:8080/index.m3u8
+DETI.FM - RADIO FOR KIDS (MOSCOW) | https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
+DFM EMOTION 98.3 | https://turbo-stream.ru/t/gta-emotion-98-3/256k.m3u8
+DFM FLASH FM | https://turbo-stream.ru/t/gta-flash-fm/256k.m3u8
+DFM HANDS UP | https://hls-01-dfm.hostingradio.ru/handsup/playlist.m3u8?n=d2b9415be72edcb20ce0
+DFM PIONEER | https://hls-01-dfm.hostingradio.ru/pioneer/playlist.m3u8
+EUROPA PLUS 128AAC | http://hls-02-europaplus.emgsound.ru/11/128/playlist.m3u8
+EUROPA PLUS K-POP | https://hls-01-europaplus-kpop.emgsound.ru/europaplus-kpop/112/playlist.m3u8
+EUROPAPPLUS FRESH | http://hls-01-fresh.emgsound.ru//9//playlist.m3u8
+GANGSTA DEEP BY DFM.RU | https://hls-01-dfm.hostingradio.ru/gangstadeep/playlist.m3u8
+MOYCHAY | https://r.moychay.ru/radio.m3u8
+RADIO GROZNY | https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8
+RADIO RBC — MOSCOW | https://hls-01-rbc.hostingradio.ru/rbc-fed0/playlist.m3u8
+RADIO RECORD DISCO FUNK | https://hls-01-radiorecord.hostingradio.ru/record-discofunk/112/playlist.m3u8
+RCMDEEP | https://h.getradio.me/rcmdeep/hls.m3u8
+RT ESPAÑOL | https://rt-esp.rttv.com/dvr/rtesp/playlist_64Kb.m3u8
+SHANSON TV / ШАНСОН ТВ | https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
+SOUNDPARK DEEP | https://h.getradio.me/spdeep/hls.m3u8
+SUPER РАДИО | https://stream.salyutfm.ru:8080/hls/channel_4/playlist.m3u8
+SVOE FM | https://h.getradio.me/svoefm/hls.m3u8
+THREE ANGELS TV | http://hls.tv.3angels.ru/stream/HQ.m3u8
+МУЗЫКА2 INTERNATIONAL | http://kino-1.catcast.tv/content/37742/index.m3u8
+РЕТРО FM 70 | https://hls-01-retro70.emgsound.ru/1/128/playlist.m3u8
+РЕТРО FM 90E (RETRO FM) | https://hls-01-retro90.emgsound.ru/3/playlist.m3u8

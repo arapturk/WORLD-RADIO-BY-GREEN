@@ -1,3 +1,2 @@
-Adiyaman Asr FM | http://yayin2.yayindakiler.com:4072/;?type=mp3
-Adıyaman Radyo Tek | http://yayin1.yayindakiler.com:3102/;?type=mp3
-Adıyaman Radyo Tek | http://yayin1.yayindakiler.com:3102/;?type=mp3?
+ADIYAMAN RADYO TEK | http://yayin1.yayindakiler.com:3102/;?type=mp3
+ADİYAMAN ASR FM | http://yayin2.yayindakiler.com:4072/;?type=mp3

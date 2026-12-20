@@ -1,0 +1,92 @@
+92.5 CLUB | http://158.69.200.1:8030/stream
+100.7 STEREO | https://stream20.usastreams.com/8138/stream
+102.9 RADIO ASTRAL | https://free.rcast.net/74066
+105 SALSA | https://stream.zeno.fm/mdn371ycuwzuv
+106.9 FM | http://media.dominiocreativo.com:8044/stream?type=.mp3
+ABC 100.1 | https://streaming.rcs.com.sv/proxy/abc/stream
+AURA FM 99.3 | https://stream.miradio.in/proxy/aura/stream
+C3 RADIO | https://azuracast.myautodj.com/radio/8170/radio.mp3
+COOL FM 89.3 | http://media.dominiocreativo.com:8006/coolfm
+DER KLASSIC | https://stream.zeno.fm/026ua5cft18uv
+EURO 80'S | https://stream.zeno.fm/fmrzu273ud0uv
+EXA FM | https://exa.watahosting.com/radio/8028/radio.mp3
+EXA FM EL SALVADOR | http://158.69.219.162:8028/
+FILIPENSES RADIO EL SALVADOR | https://stream.zeno.fm/4d8tqkhwe5zuv
+FM GLOBO 93.3 | http://158.69.219.162:8026/stream
+GOSPEL FM | https://ssl.rockhost.com/proxy/gospel?mp=/mp3_64
+INOLVIDABLE | https://stream.zeno.fm/2cs67xucna0uv
+LA ESTACIÓN DE LA PALABRA | https://ssl.rockhost.com/proxy/540am?mp=/mp3_128
+LA JEFA RADIO EL SALVADOR | http://stream.zeno.fm/b264csn0sy8uv
+LA MEJOR FM 98.9 | http://158.69.219.162:8024/stream
+LA POP 98.9 | https://mejor.watahosting.com/radio/8024/radio.mp3
+LA TRIBU FM | https://streamer.radio.co/s3a3c12873/listen
+LA URBANA 94.9 | https://streaming.rcs.com.sv/proxy/urbana/stream
+MEREA | https://stream.zenolive.com/5eh0tde4ud0uv.aac
+MIXIA FM LATINOAMÉRICA (MP3) | https://www.mixiafm.com/_api/radio/mp3?ed=sv
+NAYO LIVE! | https://stream.zeno.fm/wzq0aafv3gruv
+PLENITUD RADIO | https://ssl.rockhost.com/proxy/plenitud?mp=/mp3_64
+PLUS 101.3 | https://media.dominiocreativo.com:9006/;?type=http&nocache=1693284624
+PODER FM | http://195.154.33.87:7530/
+POP 98.9 FM | http://158.69.219.162:8024/start
+PUNTO 105 | https://punto105-stream2muchgroup.radioca.st/stream
+RADIO ADVENTISTA | https://cloudstream2030.conectarhosting.com/9866/stream
+RADIO BAUTISTA | https://s2.radio.co/s3a7dc3d82/listen
+RADIO CADENA YSKL LA PODEROSA | http://media.dominiocreativo.com:8000/radioyskl
+RADIO CAMPIRANA | https://sonicpanel.cloudstreaming.eu/7206/stream
+RADIO CLASICA | http://streaming.mundoclasicaupa.com:8000/radioclasica
+RADIO CRET SAN MIGUEL | https://radiocret.net:8100/stream
+RADIO CRISTIANA EL SALVADOR | https://stream.zeno.fm/62t2w9vxcfhvv
+RADIO CUSCATLÁN | http://icecasthd.net:8298/;
+RADIO DJ INTERNACIONAL | https://stream.zenolive.com/nr952x4w9s5tv
+RADIO EL BUEN PASTOR | http://max.miradio.in:8221/stream
+RADIO EL CAMINO | https://www.streamingcp.com:2000/stream/elcaminofm/;
+RADIO EL MUNDO - 93.7 FM | http://streaming.mundoclasicaupa.com:8000/radioelmundo
+RADIO EL SALVADOR DEL MUNDO | https://radio15.servidorderadio.net:7019/stream
+RADIO ESTEREO VISION | https://server2.watahosting.com/radio/8004/radio.mp3
+RADIO ESV EL SALVADOR VINTAGE | https://a6.asurahosting.com:8580/radio.mp3
+RADIO FE | https://innovaudioradio.com/radio/8000/radio.mp3?ver=296901
+RADIO FEMENINA / 102.5 FM | https://sp4.colombiatelecom.com.co/8028/stream
+RADIO FIESTA | https://sp4.colombiatelecom.com.co/8026/stream
+RADIO IZCANAL | https://radio02.com:7090/stream
+RADIO JESÚS | https://streamingned.com:7114/stream
+RADIO LA CALIENTE 90.1 FM | http://streaming.rcs.com.sv:8014/stream
+RADIO LA CHVERE 100.9 | https://streaming.rcs.com.sv/proxy/chevere/stream
+RADIO LA PAZ FM | https://stream.consultoradas.com/8042/stream
+RADIO LÁSER ESPAÑOL | https://sp4.colombiatelecom.com.co/8030/stream
+RADIO LÁSER INGLÉS | https://sp4.colombiatelecom.com.co/8032/stream
+RADIO MARIA | https://dreamsiteradiocp2.com/proxy/rmelsalvador2?mp=/stream?ver=882392
+RADIO MARÍA EL SALVADOR 107.3 FM | http://dreamsiteradiocp.com:8098/stream
+RADIO MERCADO METAPAN | https://centova.playerfullhd.com/proxy/brfrtxcf/stream
+RADIO MIX EL SALVADOR | https://stream.zeno.fm/0w3hgpmh6gruv
+RADIO NACIONAL DE EL SALVADOR - 96.9 | https://streamingcwsradio30.com/8156/stream
+RADIO PACHANGUERA | https://stream.zeno.fm/ncem6wfvgtzuv
+RADIO PALABRA QUE CAMBIA REFUGIO | https://palabraquecambiarfj-cristoviene2.radioca.st/stream
+RADIO PARRANDERA | https://stream.zeno.fm/vmbseqgdhkeuv
+RADIO PATRIOTA | http://centova.hostingelectrica.net:8090/index
+RADIO PROGRESO 90.5 FM | https://www.streamingcp.com:2000/stream/radioprogreso/
+RADIO QUE BUENA 88.9 | https://cast3.my-control-panel.com/proxy/gabriel4/stream
+RADIO RANCHERA | https://sp4.colombiatelecom.com.co/8024/stream
+RADIO RESTAURACION | https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_64
+RADIO RUMBA LATINA | https://c11.radioboss.fm:8303/stream
+RADIO SALEM 92.5 | http://streamingcontrol.com:8500/;
+RADIO SEÑORIAL | https://stream.zeno.fm/7vuxks6any8uv
+RADIO SIVAR | https://stream.zeno.fm/6bc1eaczczzuv
+RADIO SODA STEREO 105.3 FM | http://streaming.rcs.com.sv/proxy/soda/stream
+RADIO SONORA 104.5 FM | http://190.5.147.67:8000/radiosonora
+RADIO SUPRA 90.5 FM | https://stream-52.zeno.fm/cpoqmejvb7ftv?zs=r9mYF1zHSD-C0In5SO_XUg
+RADIO VARIEDADES | https://stream.zeno.fm/cep63mrpu0quv
+RADIO VERDAD 95.7 FM | https://cloudstream2036.conectarhosting.com/8168/stream
+RADIO YSKL 104.1 FM | https://media.dominiocreativo.com:8000/stream/1/
+RADIO YSUCA, 91.7 FM | https://fast.citrus3.com:8314/stream
+RADIO ZONA 503 | https://jm8n.net:7025/
+RADIOCASERASV | https://whmsonic.playerfullhd.com/8014/stream
+RESTAURACION / 100.5 FM - MISION CRISTIANA ELIM | https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_320
+SCAN 96.1 | http://158.69.200.1:8022/stream
+SOYACITY | https://stream.zeno.fm/nfwqbgfu9druv
+SUPER ESTRELLA 94.1 FM | http://streaming.rcs.com.sv/proxy/super/stream
+TAYLOR SWIFT RADIO | https://stream.zeno.fm/xiothj9jrxfvv
+TELEONDA | https://stream.zeno.fm/m7kv6639my8uv
+VOX FM | https://cast3.asurahosting.com/proxy/gabriel/stream
+XTREMEVIBES | https://c17.radioboss.fm:8162/stream
+YSAX | https://c20.radioboss.fm:18108/stream
+YXY 105.7 | http://158.69.200.1:8020/stream

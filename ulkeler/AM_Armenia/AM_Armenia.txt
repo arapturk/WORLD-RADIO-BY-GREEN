@@ -1,0 +1,13 @@
+ARMENIAN BIBLE STUDY RADIO | https://ssl.nexuscast.com:8082/stream?type=http&nocache=30722
+ARMENIAN CHRISTIAN RADIO - BASHDE RADIO | https://streams.radio.co/sa0bf8ec29/listen?sid=1
+ARMENIAN GOSPEL RADIO | https://s8.myradiostream.com/15554/listen.mp3
+LAV RADIO | https://eu.stream4cast.com/proxy/lavradio/stream
+LAV RADIO MIX | http://live.lavradio.am:8006/stream2
+LRATVAKAN RADIO | http://212.34.233.78:8000/live
+NSHKHAR | https://cast5.my-control-panel.com/proxy/mher/stream
+PUBLIC RADIO OF ARMENIA | https://eu1.stream4cast.com/proxy/publicra/stream
+RADIO ENERGY | https://eu.stream4cast.com/proxy/energyfm/stream
+RADIO MARIAM | https://live.radiomariam.am/RadioMariam
+RADIO MARSHALL | https://eu.stream4cast.com/proxy/marshallfm/stream
+XFM RADIO | https://eu.stream4cast.com/proxy/xfmradio/stream
+YEREVAN FM 101.9 | https://eu1.stream4cast.com/proxy/arradioi/stream

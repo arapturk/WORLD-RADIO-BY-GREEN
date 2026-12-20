@@ -1,0 +1,4 @@
+INTER FM 107.7 | https://inter-fm.com/hlsstream/stream.m3u8
+RADIO CHIȘINĂU | https://radiochisinau.md/hls/RChisinau.m3u8
+RADIO MOLDOVA COMRAT | https://radiolive.trm.md/hls_comrat/comrat.m3u8
+RADIO MOLDOVA TINERET | https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8

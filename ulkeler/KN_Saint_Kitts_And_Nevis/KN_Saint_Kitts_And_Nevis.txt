@@ -1,0 +1,4 @@
+2020 VISION RADIO | http://perseus.shoutca.st:8218/;
+SUGAR CITY 90.3 FM | http://104.131.13.48:8000/radio.mp3
+VON RADIO | http://vonradio.streamon.fm:8000/vonradio-24k.aac?type=.mp3/;stream.mp3
+ZIZ RADIO | http://media.slactech.com:8014/stream

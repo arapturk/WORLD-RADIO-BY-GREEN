@@ -1,0 +1,41 @@
+106.3 FM.AZ | https://audiostr.atv.az/106.3fm
+106FM | https://audiostr.atv.az/106fm
+ANTİ RADIO | https://stream.antiradio.net/radio/8000/mp3
+ARAZ FM 103.3 | https://s14.myradiostream.com/30454/listen.mp3
+ARAZ SUPERMARKET RADIO | http://5.191.241.101:8000/arazmarket
+ASAN RADIO | http://94.20.74.206:4448/stream1
+AUTOLİFE AZERBAİJAN | https://radio.autoliferadio.com:8005/radio
+AVTO FM | http://5.191.241.101:8000/avtofm
+AZADLİQ RADİOSU - RADIO LİBERTY | https://stream.radiojar.com/s90a46bpn3quv
+AĞDAM RADIO | https://a2.asurahosting.com:6650/radio.mp3
+BAKU HIT FM | https://stream.bakuradioalliance.az/hitfm
+BAKU JAZZ RADIO | https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3
+BAKU RETRO FM | https://stream.bakuradioalliance.az/retrofm
+BEST FM | https://radyo.radyoimza.com:8012/stream
+BRAVO SUPERMARKET RADIO | http://5.191.241.101:8000/bravo
+DALGA FM 92.5 | https://live.dinle.az/dalgafm
+DAY.AZ RADIO | https://radio.day.az:9443/aac128
+DAY.AZ RADIO (48 KBPS) | https://radio.day.az:9443/aac48
+DAY.AZ RADIO (192 KBPS) | https://radio.day.az:9443/aac192
+MEDİA FM CLASSIC | https://icecast.livetv.az/mediafm
+MEDİA FM JAZZ | http://icecast.livetv.az/mediajazz
+MEDİA FM MUGAM | http://icecast.livetv.az/mediamugam
+MEDİA FM RELAX | http://icecast.livetv.az/mediarelax
+NAZ RADIO | https://s2.myradiostream.com/5286/listen.mp3
+PLANETFM 88.7 | https://live.dinle.az/planetfm
+QEBELE RADIO | https://a5.asurahosting.com:8040/radio.mp3
+RADIO ENERJİ 101.1 FM | https://icecast.livetv.az/antennfm
+RADIO SPACE 104FM | https://stream.surfernetwork.com/rxzd8t0l1ivvv
+RADIO YSF | https://icecast.livetv.az/yusif
+RAHAT SUPERMARKET RADIO | http://5.191.241.101:8000/rahatmarket
+RAKEVET | https://s0.radioheart.ru:8000/RH20728
+REAL FM 107 | http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
+SAĞLAM RADIO | https://s24.myradiostream.com/:17446/listen.mp3?nocache=1717082000
+SƏN GÜNƏŞSƏN | https://a5.asurahosting.com:6560/radio.mp3
+TMB 100.5 | http://s39.myradiostream.com:5458/
+UŞAQLAR RADIO | https://a2.asurahosting.com:7660/radio.mp3
+VİNTAGE RADIO AZERBAİJAN | https://trucker.autoliferadio.com:1045/stream
+XEZER 103 FM | https://s40.myradiostream.com/22546/listen.mp3
+XEZER FM | https://s40.myradiostream.com/:22546/listen.mp3?
+YALNİZFM.COM | https://listen.radioking.com/radio/103396/stream/142219
+YURD FM | http://icecast.livetv.az/yurdfm

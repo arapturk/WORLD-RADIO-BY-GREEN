@@ -1,0 +1,6 @@
+PHOTEO CHILL, LO-FI & CLASSICAL FM | https://photeo.fm/api/broadcast/photeo-chill/playlist.m3u8
+PHOTEO CHRISTMAS FM | https://photeo.fm/api/broadcast/photeo-christmas/playlist.m3u8
+PHOTEO CLUB & DEEP HOUSE FM | https://photeo.fm/api/broadcast/photeo-club/playlist.m3u8
+PHOTEO FM - MAIN | https://photeo.fm/api/broadcast/photeo-main/playlist.m3u8
+PHOTEO GLOBAL BEATS FM | https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8
+PHOTEO SWISS & ALPINE FM | https://photeo.fm/api/broadcast/photeo-swiss/playlist.m3u8

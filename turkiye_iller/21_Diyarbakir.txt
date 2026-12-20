@@ -1,4 +1,3 @@
-Diyarbakır Can Radyo | http://yayin.yayindakiler.com:2028/;?type=mp3*.mp3
+DİYARBAKIR CAN RADYO | http://yayin.yayindakiler.com:2028/;?type=mp3*.mp3
 DİYARBAKIR DOĞAN 21 FM | http://yayin1.yayindakiler.com:3024/;?type=mp3
-DİYARBAKIR DOĞAN 21 FM | http://yayin1.yayindakiler.com:3024/;?type=mp3?
-Çağrı FM Diyarbakır | https://anadolu.liderhost.com.tr/8002/stream?/;stream.mp3
+ÇAĞRI FM DİYARBAKIR | https://anadolu.liderhost.com.tr/8002/stream?/;stream.mp3

@@ -1,3 +1,3 @@
-Gevaş Sesi Radyosu | https://live.radyositesihazir.com:8056/stream
-Radyo Dingil | https://live.sinirsizhost.com.tr/8056/;
-Star FM 95.5 | https://anadolu.liderhost.com.tr/9078/stream
+GEVAŞ SESİ RADYOSU | https://live.radyositesihazir.com:8056/stream
+RADYO DİNGİL | https://live.sinirsizhost.com.tr/8056/;
+STAR FM 95.5 | https://anadolu.liderhost.com.tr/9078/stream

@@ -1,0 +1,10 @@
+SVITLE | https://online.svitle.org/hls/svitle/default.m3u8
+РАДІО КИЇВСТАР CHILL & LOUNGE | https://radio.kyivstar.ua/stream/chill/master.m3u8
+РАДІО КИЇВСТАР ELECTRO | https://radio.kyivstar.ua/stream/elektro/master.m3u8
+РАДІО КИЇВСТАР GOLDEN HITS | https://radio.kyivstar.ua/stream/gold/master.m3u8
+РАДІО КИЇВСТАР HAPPY HITS | https://radio.kyivstar.ua/stream/sport/master.m3u8
+РАДІО КИЇВСТАР MADE IN UKRAINE | https://radio.kyivstar.ua/stream/ukraine/master.m3u8
+РАДІО КИЇВСТАР RETRO | https://radio.kyivstar.ua/stream/retromusic/master.m3u8
+РАДІО КИЇВСТАР TOP HITS | https://radio.kyivstar.ua/stream/tophits/master.m3u8
+РАДІО КИЇВСТАР URBAN | https://radio.kyivstar.ua/stream/rap/master.m3u8
+РАДІО КИЇВСТАР WORLD CHARTS | https://radio.kyivstar.ua/stream/worldchart/master.m3u8

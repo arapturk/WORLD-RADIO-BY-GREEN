@@ -1,0 +1,11 @@
+102.3 FM PORTO ALEGRE ZYD566 | http://1192747t.ha.azioncdn.net/primary/ita_poa.sdp/playlist.m3u8
+106.1 CHEZ - THE CAPITAL OF ROCK | https://rogers-hls.leanstream.co/rogers/ott1061.stream/48k/playlist.m3u8
+AL JAZEERA ARABIC | https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
+KAFA RADYO | https://moondigitaledge2.radyotvonline.net/kafaradyo/playlist.m3u8
+KFBX "NEWS RADIO 970" FAIRBANKS AK | https://stream.revma.ihrhls.com/zc5260/hls.m3u8?streamid=5260
+KHVH 830 AM "HAWAII'S NEWS STATION" | https://stream.revma.ihrhls.com/zc4748/hls.m3u8
+KRAL POP | https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u
+NO | https://ssldyg.radyotvonline.com/smil/smil:kralfm.smil/playlist.m3u8
+RADIO BEOGRAD | http://rtsradio-live.morescreens.com/RTS_2_001/audio/chunklist.m3u8
+RADYOSPOR | https://wowza1.radyotvonline.com/saran/radyospor.stream/playlist.m3u8
+ZB PLS STREAM | http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_11AAC.m3u8

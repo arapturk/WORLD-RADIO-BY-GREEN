@@ -1,0 +1,10 @@
+ALGHAD FM | http://s10.voscast.com:9410/
+MARS FM UZBEKISTAN | https://marsfm.uz/stream.php
+ORIAT FM | http://194.5.152.248:8000/fm
+QALBIM NAVOSI | http://213.230.109.7:9000/alo_low
+RADIO MARKAZ | http://mediamarkaz.com:8000/radiomarkaz
+RADIO O'ZBEGIM TARONASI | https://fm101.uz:9943/fm101_low.aac
+RADIO TABASSUM | http://tabassum.uz:9000/alo_low
+SEZAM FM | https://stream.zeno.fm/70r1uhccrchvv
+TEMP FM | https://tempradio-live.uz/streamaac
+YOSHLAR OVOZI | http://ns10.jethost.uz:8000/yoshlarovoziaac

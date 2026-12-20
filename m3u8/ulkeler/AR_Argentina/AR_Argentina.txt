@@ -1,0 +1,35 @@
+AIRE DE SANTA FE | https://mdstrm.com/audio/68c2de25a9416a333d960bb5/live.m3u8
+CIUDADANO NEWS | https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/ciudadano/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+CN RADIO ROSARIO 88.1 FM | https://stmv7.voxtvhd.com.br/elsignofish/elsignofish/playlist.m3u8
+FM HORIZONTE (REVIVAL 101.9) | https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+FUTUROCK FM | https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8
+MIXIA FM ARGENTINA | https://mixiafm.floot.app/_cdn/senal/mixia-fm-ar.m3u8
+PALACIO LIBERTAD (RADIO ONLINE) | https://radio-ar1.cdnrad.com/hls/ministerio-de-cultura/aac.m3u8
+POP RADIO 101.5 | https://popradio.stweb.tv/popradio/live/chunks.m3u8
+POP RADIO. FM 101.5. CIUDAD DE BS. AS. VERSION 3 | https://popradio.stweb.tv/popradio/live/playlist.m3u8
+RADIO CASILDA FM 91.1 | https://tecnica.nuevomundotv.com.ar:446/hls/radiocasilda_720p1900kbs/index.m3u8
+RADIO CITY FM 107.1 | https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/playlist.m3u8
+RADIO CITY JUY | https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/chunklist_w1831978817.m3u8
+RADIO CON VOS 89.9 | https://server1.stweb.tv/rcvos/live/playlist.m3u8
+RADIO DEL SOL FORMOSA | https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8
+RADIO DISNEY COSTA RICA | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_CRI_SJ_ADP.m3u8
+RADIO DISNEY PANAMÁ | https://live-us.streann.tech/disneypanama/disneypanama/playlist.m3u8
+RADIO EDUNEU 4: ROCK & POP DE ARGENTINA | https://radio.eduneu.eu/hls/radio4/live.m3u8
+RADIO FIESTA 97.1 JUJUY | https://5cd577a3dd8ec.streamlock.net/radiofiesta/live_1/playlist.m3u8
+RADIO JAI 96.3 | https://vivo.solumedia.com:19360/jaitv/jaitv.m3u8
+RADIO LA POPU SAN JUAN | https://stream.arcast.tv:8443/popusanjuan/popusanjuan.stream/playlist.m3u8
+RADIO LED (LED.FM) | https://live-ar1.cdnrad.com/hls/radio-1797/live.m3u8
+RADIO MEGA | https://mega.stweb.tv/mega983/live/playlist.m3u8
+RADIO MITRE JUJUY 106.3 FM | https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8
+RADIO PANORAMA | https://stream.arcast.com.ar/radio/sgodelestero.stream/playlist.m3u8
+RADIO PERFIL | https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/perfil/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+RADIO PERFIL 1190 AM | https://jireh-1-hls-audio-ar-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/perfil/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
+RADIO POWER MAX 104.5 | https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
+RADIO TOP RESISTENCIA | https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8
+RADIOONE | https://one.stweb.tv/one/live/playlist.m3u8
+RCK LA ROCKA 89.5 | https://live-ar1.cdnrad.com/hls/la-rocka-fm/live.m3u8
+SOL PLAY 91.5 FM | https://stream.arcast.tv:8443/fmsol/fmsol.stream/playlist.m3u8
+STUDIO 92 | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/live.m3u8
+URBANA PLAY 104.3 (10-2026) | https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8
+VALE 97.1 | http://vale.stweb.tv:1935/vale/live/playlist.m3u8
+WOX RADIO ROSARIO 88.3 FM | https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8

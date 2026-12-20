@@ -1,0 +1,31 @@
+98.4 베르디 뉴스 - VERTHI NEWS SEOUL | https://radio.verthi.me/stream/kr-news.aac
+101.6 VERTHI GLOBAL - SEOUL ENGLISH NEWS & INDIE | https://radio.verthi.me/stream/en-news.aac
+104.2 베르디 라디오 - VERTHI INDIE & CITY-POP SEOUL | https://radio.verthi.me/stream/kr-music.aac
+AFN DAEGU | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC
+AFN GO HUMPHREYS THE EAGLE | http://14623.live.streamtheworld.com/AFNP_OSNAAC_SC
+AFN HUMPHREYS | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
+AFN KUNSAN | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC
+ARA FM | http://141.164.38.238/listen/ara_fm/radio.mp3
+BIG B RADIO - KPOP | https://antares.dribbcast.com/proxy/kpop?mp=/s
+CBS 파워라디오 [MUSIC FM] | https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3
+CLASSIC ODYSSEY | http://live07.inlive.co.kr:21110/
+FLOYD SERVER (ROCK BALLAD...FROM 09/25/05) | http://1.uicl.co.kr:8000/;
+FRED FILM RADIO(한국어) | https://s10.webradio-hosting.com/proxy/fredradiokr/stream
+FREEFM.LK - KOREA SOUTH SINHALA RADIO | https://stream.zeno.fm/tghzpiblktzvv
+JEONJUFM | http://radiostream.communityradio.kr/jcfm1
+K-RADIO | https://s5.radio.co/s0a9796fe3/listen
+KOREAN CITY POP | http://65.21.61.215:8000/citypoptwo
+LISTEN.MOE KPOP (MP3) | https://listen.moe/kpop/fallback
+MAPOFM | http://onair.mapofm.net/mapofm
+OLDPOP CAFE | http://cast.oldpopcafe.net:7080/
+RADIO IA SEÚL | https://audio.kimkj.com/radio/es.mp3
+REPLAY NEWS - 한국어 5분마다 뉴스 라디오 | https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
+SCN - SEONGSEO COMMUNITY FM | http://115.85.182.39/scnfm
+SEOUL AI RADIO | https://audio.kimkj.com/radio/en.mp3
+SONEFM (SUWONFM) | http://115.85.182.39/sonefm
+THE MAESTRO RADIO – KOREA | https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3
+WOWCCM | http://wowccm.iptime.org:8000/stream/1/
+YOJOSUKNAM RADIO | https://stream.yojosuknam.com/live.mp3
+ソウルAIラジオ (SEOUL AI RADIO JAPANESE) | https://audio.kimkj.com/radio/ja.mp3
+김경진 AI RADIO (KIM KYUNG-JIN AI RADIO) | https://audio.kimkj.com/radio/live.mp3
+마포FM | http://115.85.182.39/mapofm?type=.mp3

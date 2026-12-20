@@ -1,0 +1,281 @@
+2AY ALBURY WODONGA | https://sa46.scastream.com.au/live/2ay_128.stream/playlist.m3u8
+2GB 873 SYDNEY | https://28093.live.streamtheworld.com/2GBAAC_O/HLS/playlist.m3u8
+2UE 954 AM SYDNEY | https://sa46.scastream.com.au/live/2ue_128.stream/playlist.m3u8
+96FM | https://ais-arn.streamguys1.com/au_012/playlist.m3u8
+105.7 ABC DARWIN | https://streaming.abc-cdn.net.au/audio/hls/localdarwin.m3u8?source=web
+612 ABC BRISBANE | https://streaming.abc-cdn.net.au/audio/hls/localbrisbane.m3u8?source=web
+666 ABC CANBERRA | https://streaming.abc-cdn.net.au/audio/hls/localcanberra.m3u8?source=web
+702 ABC SYDNEY | https://streaming.abc-cdn.net.au/audio/hls/localsydney.m3u8?source=web
+774 ABC MELBOURNE | https://streaming.abc-cdn.net.au/audio/hls/localmelbourne.m3u8?source=web
+891 ABC ADELAIDE | https://streaming.abc-cdn.net.au/audio/hls/localadelaide.m3u8?source=web
+936 ABC HOBART | https://streaming.abc-cdn.net.au/audio/hls/localhobart.m3u8?source=web
+1170 SEN SYDNEY | https://d11fwwlrb0wuhh.cloudfront.net/playlist.m3u8
+ABC 106.5MHZ FM MOUNT ISA QLD NORTHWEST QUEENSLAND LOCAL RADIO | https://mediaserviceslive.akamaized.net/hls/live/2038355/localmtisa/masterhq.m3u8
+ABC 540KHZ AM LONGREACH QLD WESTERN QUEENSLAND LOCAL RADIO 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038331/locallongreach/masterhq.m3u8
+ABC 612KHZ AM BRISBANE QLD QUEENSLAND LOCAL RADIO 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038304/localbrisbane/masterhq.m3u8
+ABC 702KHZ AM SYDNEY NSW LOCAL RADIO 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038302/localsydney/masterhq.m3u8
+ABC 801KHZ AM CAIRNS QLD FAR NORTH QUEENSLAND LOCAL RADIO 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038337/localcairns/masterhq.m3u8
+ABC 837KHZ AM ROCKHAMPTON QLD CENTRAL QUEENSLAND LOCAL RADIO 20231009 | https://mediaserviceslive.akamaized.net/hls/live/2038251/localcapricornia/masterhq.m3u8
+ABC AFL | https://mediaserviceslive.akamaized.net/hls/live/2038314/itinerantone/masterhq.m3u8
+ABC BALLARAT LOCAL RADIO | https://mediaserviceslive.akamaized.net/hls/live/2038263/localballarat/index.m3u8
+ABC CENTRAL COAST | https://streaming.abc-cdn.net.au/audio/hls/localcentralcoast.m3u8?source=web
+ABC CLASSIC 2 | https://streaming.abc-cdn.net.au/audio/hls/classic2.m3u8?source=web
+ABC CLASSIC 2 HLS | https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8
+ABC CLASSIC (NSW) | https://streaming.abc-cdn.net.au/audio/hls/classicfmnsw.m3u8?source=web
+ABC CLASSIC (NT) | https://streaming.abc-cdn.net.au/audio/hls/classicfmnt.m3u8?source=web
+ABC CLASSIC (QLD) | https://streaming.abc-cdn.net.au/audio/hls/classicfmqld.m3u8?source=web
+ABC CLASSIC (SA) | https://streaming.abc-cdn.net.au/audio/hls/classicfmsa.m3u8?source=web
+ABC CLASSIC (VIC) | https://streaming.abc-cdn.net.au/audio/hls/classicfmvic.m3u8?source=web
+ABC CLASSIC (WA) | https://streaming.abc-cdn.net.au/audio/hls/classicfmwa.m3u8?source=web
+ABC CLASSIC FM 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/masterhq.m3u8
+ABC CLASSIC HLS | https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/index.m3u8
+ABC CLASSIC NT HLS | https://mediaserviceslive.akamaized.net/hls/live/2038323/classicfmnt/index.m3u8
+ABC CLASSIC QLD HLS | https://mediaserviceslive.akamaized.net/hls/live/2038352/classicfmqld/index.m3u8
+ABC CLASSIC SA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/index.m3u8
+ABC CLASSIC WA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038349/classicfmwa/index.m3u8
+ABC COFFS COAST | https://streaming.abc-cdn.net.au/audio/hls/localcoffscoast.m3u8?source=web
+ABC COUNTRY | https://streaming.abc-cdn.net.au/audio/hls/abccountry.m3u8?source=web
+ABC COUNTRY 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/masterhq.m3u8
+ABC COUNTRY HLS | https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/index.m3u8
+ABC CRICKET | https://streaming.abc-cdn.net.au/audio/hls/itinerantone.m3u8
+ABC DOUBLE J (NSW) | https://streaming.abc-cdn.net.au/audio/hls/doublejnsw.m3u8?source=web
+ABC DOUBLE J (QLD) | https://streaming.abc-cdn.net.au/audio/hls/doublejqld.m3u8?source=web
+ABC DOUBLE J (SA) | https://streaming.abc-cdn.net.au/audio/hls/doublejsa.m3u8?source=web
+ABC DOUBLE J (WA) | https://streaming.abc-cdn.net.au/audio/hls/doublejwa.m3u8?source=web
+ABC DOUBLE J RADIO | https://mediaserviceslive.akamaized.net/hls/live/2038315/doublejnsw/masterhq.m3u8
+ABC JAZZ | https://streaming.abc-cdn.net.au/audio/hls/abcjazz.m3u8?source=web
+ABC JAZZ 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/masterhq.m3u8
+ABC JAZZ HLS | https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/index.m3u8
+ABC KIDS LISTEN | https://streaming.abc-cdn.net.au/audio/hls/abcextra.m3u8?source=web
+ABC LOCAL RADIO 531 SOUTH WEST WA | https://mediaserviceslive.akamaized.net/hls/live/2038338/localbunbury/index.m3u8
+ABC LOCAL RADIO 630 NORTH QUEENSLAND 20230609 | https://mediaserviceslive.akamaized.net/hls/live/2038157-b/localnorthqld/masterhq.m3u8
+ABC NEWSRADIO | https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8?source=web
+ABC NORTH COAST | https://streaming.abc-cdn.net.au/audio/hls/localnorthcoast.m3u8?source=web
+ABC RADIO ADELAIDE | https://mediaserviceslive.akamaized.net/hls/live/2038298/localadelaide/index.m3u8
+ABC RADIO ALICE SPRINGS | https://streaming.abc-cdn.net.au/audio/hls/localalicesprings.m3u8?source=web
+ABC RADIO AUSTRALIA 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038266/ramulti/masterhq.m3u8
+ABC RADIO AUSTRALIA ENGLISH | https://streaming.abc-cdn.net.au/audio/hls/raeng.m3u8?source=web
+ABC RADIO AUSTRALIA MULTILINGUAL | https://streaming.abc-cdn.net.au/audio/hls/ramulti.m3u8?source=web
+ABC RADIO BALLARAT | https://streaming.abc-cdn.net.au/audio/hls/localballarat.m3u8?source=web
+ABC RADIO BROKEN HILL | https://streaming.abc-cdn.net.au/audio/hls/localbrokenhill.m3u8?source=web
+ABC RADIO CANBERRA | https://mediaserviceslive.akamaized.net/hls/live/2038303/localcanberra/masterhq.m3u8
+ABC RADIO CAPRICORNIA | https://streaming.abc-cdn.net.au/audio/hls/localcapricornia.m3u8?source=web
+ABC RADIO CENTRAL VICTORIA | https://streaming.abc-cdn.net.au/audio/hls/localcentralvic.m3u8?source=web
+ABC RADIO CENTRAL WEST | https://streaming.abc-cdn.net.au/audio/hls/localcentralwest.m3u8?source=web
+ABC RADIO ESPERANCE | https://streaming.abc-cdn.net.au/audio/hls/localesperance.m3u8?source=web
+ABC RADIO EYRE PENINSULA | https://streaming.abc-cdn.net.au/audio/hls/localeyre.m3u8?source=web
+ABC RADIO FAR NORTH | https://streaming.abc-cdn.net.au/audio/hls/localfarnorth.m3u8?source=web
+ABC RADIO GOLD COAST | https://streaming.abc-cdn.net.au/audio/hls/localgoldcoast.m3u8?source=web
+ABC RADIO GOLDFIELDS | https://streaming.abc-cdn.net.au/audio/hls/localgoldfields.m3u8?source=web
+ABC RADIO GOULBURN MURRAY | https://streaming.abc-cdn.net.au/audio/hls/localgoulburnmurray.m3u8?source=web
+ABC RADIO GREAT SOUTHERN | https://streaming.abc-cdn.net.au/audio/hls/localgreatsouthern.m3u8?source=web
+ABC RADIO ILLAWARRA | https://streaming.abc-cdn.net.au/audio/hls/localillawarra.m3u8?source=web
+ABC RADIO KIMBERLEY | https://streaming.abc-cdn.net.au/audio/hls/localkimberley.m3u8?source=web
+ABC RADIO MELBOURNE | https://mediaserviceslive.akamaized.net/hls/live/2038300/localmelbourne/masterhq.m3u8
+ABC RADIO MID NORTH COAST | https://streaming.abc-cdn.net.au/audio/hls/localmidnorthcoast.m3u8?source=web
+ABC RADIO MIDWEST & WHEATBELT | https://streaming.abc-cdn.net.au/audio/hls/localwheatbelt.m3u8?source=web
+ABC RADIO MILDURA-SWAN HILL | https://streaming.abc-cdn.net.au/audio/hls/localmilduraswanhill.m3u8?source=web
+ABC RADIO NATIONAL (NSW) | https://streaming.abc-cdn.net.au/audio/hls/rnnsw.m3u8?source=web
+ABC RADIO NATIONAL (NT) | https://streaming.abc-cdn.net.au/audio/hls/rnnt.m3u8?source=web
+ABC RADIO NATIONAL (QLD) | https://streaming.abc-cdn.net.au/audio/hls/rnqld.m3u8?source=web
+ABC RADIO NATIONAL (TAS) | https://streaming.abc-cdn.net.au/audio/hls/rntas.m3u8?source=web
+ABC RADIO NATIONAL (VIC) | https://streaming.abc-cdn.net.au/audio/hls/rnvic.m3u8?source=web
+ABC RADIO NATIONAL (WA) | https://streaming.abc-cdn.net.au/audio/hls/rnwa.m3u8?source=web
+ABC RADIO NATIONAL HLS | https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/index.m3u8
+ABC RADIO NATIONAL QLD HLS | https://mediaserviceslive.akamaized.net/hls/live/2038353/rnqld/index.m3u8
+ABC RADIO NATIONAL SA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038333/rnsa/index.m3u8
+ABC RADIO NATIONAL WA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038354/rnwa/index.m3u8
+ABC RADIO NEW ENGLAND NORTH WEST | https://streaming.abc-cdn.net.au/audio/hls/localnewengland.m3u8?source=web
+ABC RADIO NEWCASTLE | https://streaming.abc-cdn.net.au/audio/hls/localnewcastle.m3u8?source=web
+ABC RADIO NORTH AND WEST | https://streaming.abc-cdn.net.au/audio/hls/localnorthandwest.m3u8?source=web
+ABC RADIO NORTH QUEENSLAND | https://streaming.abc-cdn.net.au/audio/hls/localnorthqld.m3u8?source=web
+ABC RADIO NORTH WEST QUEENSLAND | https://streaming.abc-cdn.net.au/audio/hls/localnorthwest.m3u8?source=web
+ABC RADIO NORTHERN TASMANIA | https://streaming.abc-cdn.net.au/audio/hls/localnorthtas.m3u8?source=web
+ABC RADIO PILBARA | https://streaming.abc-cdn.net.au/audio/hls/localpilbara.m3u8?source=web
+ABC RADIO RIVERLAND | https://streaming.abc-cdn.net.au/audio/hls/localriverland.m3u8?source=web
+ABC RADIO SHEPPARTON | https://streaming.abc-cdn.net.au/audio/hls/localshepparton.m3u8?source=web
+ABC RADIO SOUTH EAST | https://streaming.abc-cdn.net.au/audio/hls/localsoutheastsa.m3u8?source=web
+ABC RADIO SOUTH WEST | https://streaming.abc-cdn.net.au/audio/hls/localsouthwestwa.m3u8?source=web
+ABC RADIO SOUTH WEST VICTORIA | https://streaming.abc-cdn.net.au/audio/hls/localsouthwestvic.m3u8?source=web
+ABC RADIO SOUTHERN QUEENSLAND | https://streaming.abc-cdn.net.au/audio/hls/localsouthqld.m3u8?source=web
+ABC RADIO SUNSHINE COAST | https://streaming.abc-cdn.net.au/audio/hls/localsunshine.m3u8?source=web
+ABC RADIO TROPICAL NORTH | https://streaming.abc-cdn.net.au/audio/hls/localtropic.m3u8?source=web
+ABC RADIO UPPER HUNTER | https://streaming.abc-cdn.net.au/audio/hls/localupperhunter.m3u8?source=web
+ABC RADIO WESTERN PLAINS | https://streaming.abc-cdn.net.au/audio/hls/localwesternplains.m3u8?source=web
+ABC RADIO WESTERN QUEENSLAND | https://streaming.abc-cdn.net.au/audio/hls/localwestqld.m3u8?source=web
+ABC RADIO WIDE BAY | https://streaming.abc-cdn.net.au/audio/hls/localwidebay.m3u8?source=web
+ABC RADIO WIMMERA | https://streaming.abc-cdn.net.au/audio/hls/localwimmera.m3u8?source=web
+ABC TRIPLE J (NSW) | https://streaming.abc-cdn.net.au/audio/hls/triplejnsw.m3u8?source=web
+ABC TRIPLE J (NT) | https://streaming.abc-cdn.net.au/audio/hls/triplejnt.m3u8?source=web
+ABC TRIPLE J (QLD) | https://streaming.abc-cdn.net.au/audio/hls/triplejqld.m3u8?source=web
+ABC TRIPLE J (SA) | https://streaming.abc-cdn.net.au/audio/hls/triplejsa.m3u8?source=web
+ABC TRIPLE J (WA) | https://streaming.abc-cdn.net.au/audio/hls/triplejwa.m3u8?source=web
+ABC TRIPLE J HOTTEST | https://streaming.abc-cdn.net.au/audio/hls/triplejhottest.m3u8?source=web
+ABC TRIPLE J QUEENSLAND 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038347/triplejqld/masterhq.m3u8
+ABC TRIPLE J UNEARTHED | https://streaming.abc-cdn.net.au/audio/hls/triplejunearthed.m3u8?source=web
+BLADEFM | https://live.blade.fm/hls/blade/live.m3u8
+CLASSIC HITS 4BH 1116 | https://sa46.scastream.com.au/live/4bh_128.stream/playlist.m3u8
+CLUB CLASSICS | https://sa47.scastream.com.au/live/club-classics.stream/playlist.m3u8?
+DANCE HITS | https://sa46.scastream.com.au/live/2dance_128.stream/playlist.m3u8?
+DISRUPT RADIO | http://sen.streamguys1.com/DisruptRadio/playlist.m3u8
+DOUBLE J | https://mediaserviceslive.akamaized.net/hls/live/2108567/doublejnsw/v0-221.m3u8
+DOUBLE J QLD | https://mediaserviceslive.akamaized.net/hls/live/2038342/doublejqld/index.m3u8
+GOOD VIBES | https://sa46.scastream.com.au/live/7goodvibes_128.stream/playlist.m3u8?
+HIT104.7 CANBERRA | https://ais-arn.streamguys1.com/au_005/playlist.m3u8
+HIT 104.9 THE BORDER | https://sa47.scastream.com.au/live/2aay_128.stream/playlist.m3u8
+HOT 91.1 | https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_HOT91AAC.m3u8
+IHEART COUNTRY AUSTRALIA | https://ais-arn.streamguys1.com/au_027/playlist.m3u8
+INDIE & ALT | https://sa46.scastream.com.au/live/7indieandalternative_128.stream/playlist.m3u8?
+INDIE POP | https://wz0liw.scahw.com.au/live/indie-pop.stream/playlist.m3u8?
+K-ROCK 95.5 | https://playerservices.streamtheworld.com/api/livestream-redirect/GEE_KROCKAAC.m3u8
+KIDS HITS | https://wz0liw.scahw.com.au/live/kids-hits.stream/playlist.m3u8?
+LISTNR - 50S HITS (HLS) | http://wz0liw.scahw.com.au/live/50s-hits.stream/playlist.m3u8
+LISTNR - 80S NEW WAVE (HLS) | http://sa46.scastream.com.au/live/780snewwave_128.stream/playlist.m3u8
+LISTNR - 90S SOFT POP (HLS) | http://sa46.scastream.com.au/live/790ssoftpop_128.stream/playlist.m3u8
+LISTNR - 2000S NOUGHTIES (HLS) | http://sa46.scastream.com.au/live/7noughties_128.stream/playlist.m3u8
+LISTNR - 2000S NOUGHTIES HIP-HOP & RNB (HLS) | http://sa47.scastream.com.au/live/noughties-hiphop.stream/playlist.m3u8
+LISTNR - 2010S (HLS) | http://sa46.scastream.com.au/live/72010s_128.stream/playlist.m3u8
+LISTNR - 2010S DANCE (HLS) | http://sa46.scastream.com.au/live/2010s-dance.stream/playlist.m3u8
+LISTNR - 2010S POP (HLS) | http://sa46.scastream.com.au/live/2010s-pop.stream/playlist.m3u8
+LISTNR - 2020S (HLS) | http://sa46.scastream.com.au/live/2020s.stream/playlist.m3u8
+LISTNR - AFROBEATS (HLS) | http://wz0liw.scahw.com.au/live/afrobeats.stream/playlist.m3u8
+LISTNR - ALMOST ACOUSTIC (HLS) | http://sa46.scastream.com.au/live/7almostacoustic_128.stream/playlist.m3u8
+LISTNR - ALMOST ACOUSTIC: POP (HLS) | http://sa47.scastream.com.au/live/aa-pop.stream/playlist.m3u8
+LISTNR - AUSSIE DANCE | https://wz0liw.scahw.com.au/live/aussiedance_128.stream/playlist.m3u8
+LISTNR - AUSSIE DANCE (HLS) | http://sa46.scastream.com.au/live/aussiedance.stream/playlist.m3u8
+LISTNR - AUSSIE HIP HOP (HLS) | http://sa46.scastream.com.au/live/aus-hiphop.stream/playlist.m3u8
+LISTNR - AUSSIE PUB ROCK (HLS) | http://sa46.scastream.com.au/live/7mushroom50_128.stream/playlist.m3u8
+LISTNR - BIG SAD (HLS) | http://sa47.scastream.com.au/live/big-sad.stream/playlist.m3u8
+LISTNR - BILLION STREAMS CLUB | http://wz0liw.scahw.com.au/live/billion-streams.stream/playlist.m3u8
+LISTNR - BILLION STREAMS CLUB (HLS) | http://sa46.scastream.com.au/live/billion-streams.stream/playlist.m3u8
+LISTNR - BRIT ROCK ESSENTIALS (HLS) | http://sa47.scastream.com.au/live/intro-britpop.stream/playlist.m3u8
+LISTNR - BROADWAY BOUND (HLS) | http://sa47.scastream.com.au/live/broadway-bound.stream/playlist.m3u8
+LISTNR - BUDDHA (HLS) | http://sa46.scastream.com.au/live/2buddha_128.stream/playlist.m3u8
+LISTNR - CAFÉ (HLS) | http://wz0liw.scahw.com.au/live/cafe.stream/playlist.m3u8
+LISTNR - CHILL ELECTRONIC | http://wz0liw.scahw.com.au/live/chill-electronic.stream/playlist.m3u8
+LISTNR - CHILL ELECTRONIC (HLS) | http://sa46.scastream.com.au/live/chill-electronic.stream/playlist.m3u8
+LISTNR - CHILL HOUSE (HLS) | http://sa46.scastream.com.au/live/chill-house.stream/playlist.m3u8
+LISTNR - CHILL JAZZ (HLS) | http://wz0liw.scahw.com.au/live/chill-jazz.stream/playlist.m3u8
+LISTNR - CHILL POP HITS (HLS) | http://sa46.scastream.com.au/live/7chillpophits_128.stream/playlist.m3u8
+LISTNR - CHRISTMAS CLASSICS | https://sa47.scastream.com.au/live/xmasclassics.stream/playlist.m3u8
+LISTNR - CLUB CLASSICS (HLS) | http://sa47.scastream.com.au/live/club-classics.stream/playlist.m3u8
+LISTNR - COASTAL DRIVE (HLS) | http://sa46.scastream.com.au/live/coastal-drive.stream/playlist.m3u8
+LISTNR - COOLING FAN (WHITE NOISE) [SOUNDSCAPES] | http://wz0liw.scahw.com.au/live/fan_128.stream/playlist.m3u8
+LISTNR - COOLING FAN (WHITE NOISE) [SOUNDSCAPES] (HLS) | http://sa46.scastream.com.au/live/fan_128.stream/playlist.m3u8
+LISTNR - COUNTRY CLASSICS (HLS) | http://sa47.scastream.com.au/live/country-classics.stream/playlist.m3u8
+LISTNR - COWGIRL COUNTRY (HLS) | http://sa46.scastream.com.au/live/cowgirl-country.stream/playlist.m3u8
+LISTNR - CROONERS & SWOONERS (HLS) | http://wz0liw.scahw.com.au/live/crooners-n-swooners.stream/playlist.m3u8
+LISTNR - DAD ROCK | https://sa46.scastream.com.au/live/dad-rock.stream/playlist.m3u8
+LISTNR - DEEP CALM (HLS) | http://sa47.scastream.com.au/live/deep-calm.stream/playlist.m3u8
+LISTNR - DEEP HOUSE (HLS) | http://sa47.scastream.com.au/live/deep-house.stream/playlist.m3u8
+LISTNR - DRUM & BASS | https://wz0liw.scahw.com.au/live/drumnbass_128.stream/playlist.m3u8
+LISTNR - DRUM & BASS (HLS) | http://sa46.scastream.com.au/live/drumnbass.stream/playlist.m3u8
+LISTNR - EASY OFFICE VIBES (HLS) | http://wz0liw.scahw.com.au/live/easy-office-vibes.stream/playlist.m3u8
+LISTNR - ESSENTIAL EMO | http://wz0liw.scahw.com.au/live/essential-emo.stream/playlist.m3u8
+LISTNR - ESSENTIAL EMO (HLS) | http://sa46.scastream.com.au/live/essential-emo.stream/playlist.m3u8
+LISTNR - EURO SUMMER (HLS) | http://sa47.scastream.com.au/live/euro-summer.stream/playlist.m3u8
+LISTNR - FANS OF ED SHEERAN (HLS) | http://wz0liw.scahw.com.au/live/fans-of-ed-sheeran.stream/playlist.m3u8
+LISTNR - FANS OF FISHER (HLS) | http://sa47.scastream.com.au/live/fisher.stream/playlist.m3u8
+LISTNR - FANS OF LADY GAGA (HLS) | http://wz0liw.scahw.com.au/live/gaga.stream/playlist.m3u8
+LISTNR - FESTIVAL BANGERS | https://wz0liw.scahw.com.au/live/festivalbangers_128.stream/playlist.m3u8
+LISTNR - FESTIVAL BANGERS (HLS) | http://sa46.scastream.com.au/live/festivalbangers.stream/playlist.m3u8
+LISTNR - FIT HITS (HLS) | http://sa46.scastream.com.au/live/7fithits_128.stream/playlist.m3u8
+LISTNR - FOCUS (HLS) | http://wz0liw.scahw.com.au/live/focus.stream/playlist.m3u8
+LISTNR - FRESH FOLK HITS | http://wz0liw.scahw.com.au/live/fresh-folk.stream/playlist.m3u8
+LISTNR - FRESH FOLK HITS (HLS) | http://sa46.scastream.com.au/live/fresh-folk.stream/playlist.m3u8
+LISTNR - FUEGO LATINO (HLS) | http://sa47.scastream.com.au/live/fuego-latino.stream/playlist.m3u8
+LISTNR - GIRL POWER (HLS) | http://sa46.scastream.com.au/live/7girlpower_128.stream/playlist.m3u8
+LISTNR - GOOD VIBES (HLS) | http://sa46.scastream.com.au/live/7goodvibes_128.stream/playlist.m3u8
+LISTNR - GRACE & GLORY (HLS) | http://wz0liw.scahw.com.au/live/grace-n-glory.stream/playlist.m3u8
+LISTNR - GRUNGE (HLS) | http://wz0liw.scahw.com.au/live/grunge.stream/playlist.m3u8
+LISTNR - GUILTY PLEASURES (HLS) | http://sa46.scastream.com.au/live/7guiltypleasures_128.stream/playlist.m3u8
+LISTNR - HAPPY HITS (HLS) | http://wz0liw.scahw.com.au/live/happy-hits.stream/playlist.m3u8
+LISTNR - HARD N HEAVY (HLS) | http://sa46.scastream.com.au/live/2hardnheavy_128.stream/playlist.m3u8
+LISTNR - HEART 60S (HLS) | http://sa46.scastream.com.au/live/760shits_128.stream/playlist.m3u8
+LISTNR - HEART (HLS) | http://sa46.scastream.com.au/live/2heart_128.stream/playlist.m3u8
+LISTNR - HEART HITS (HLS) | http://sa46.scastream.com.au/live/2hearthits_128.stream/playlist.m3u8
+LISTNR - HEAVY AF (HLS) | http://wz0liw.scahw.com.au/live/heavy-af.stream/playlist.m3u8
+LISTNR - HOMEGROWN (HLS) | http://sa46.scastream.com.au/live/7homegrown_128.stream/playlist.m3u8
+LISTNR - HOT COUNTRY (HLS) | http://sa46.scastream.com.au/live/hot-country.stream/playlist.m3u8
+LISTNR - HOT GIRL WALK (HLS) | http://wz0liw.scahw.com.au/live/hot-girl-walk.stream/playlist.m3u8
+LISTNR - HOT NOW (HLS) | http://sa47.scastream.com.au/live/hot-now.stream/playlist.m3u8
+LISTNR - HYPE YOURSELF (HLS) | http://sa47.scastream.com.au/live/hype-yourself.stream/playlist.m3u8
+LISTNR - INDIE & ALT (HLS) | http://sa46.scastream.com.au/live/7indieandalternative_128.stream/playlist.m3u8
+LISTNR - INDIE POP (HLS) | http://wz0liw.scahw.com.au/live/indie-pop.stream/playlist.m3u8
+LISTNR - INDIGENOUS AUSTRALIANS (HLS) | http://sa46.scastream.com.au/live/7firstnations_128.stream/playlist.m3u8
+LISTNR - K-POP | http://wz0liw.scahw.com.au/live/k-pop.stream/playlist.m3u8
+LISTNR - K-POP (HLS) | http://sa46.scastream.com.au/live/k-pop.stream/playlist.m3u8
+LISTNR - KEY INGREDIENT (HLS) | http://sa47.scastream.com.au/live/key-ingredient.stream/playlist.m3u8
+LISTNR - KIDS HITS (HLS) | http://wz0liw.scahw.com.au/live/kids-hits.stream/playlist.m3u8
+LISTNR - LIGHT RAIN [SOUNDSCAPES] | http://wz0liw.scahw.com.au/live/lightrain_128.stream/playlist.m3u8
+LISTNR - LIGHT RAIN [SOUNDSCAPES] (HLS) | http://sa46.scastream.com.au/live/lightrain_128.stream/playlist.m3u8
+LISTNR - LOFI STUDY BEATS | http://wz0liw.scahw.com.au/live/lo-fi.stream/playlist.m3u8
+LISTNR - LOFI STUDY BEATS (HLS) | http://sa46.scastream.com.au/live/lo-fi.stream/playlist.m3u8
+LISTNR - MAIN CHARACTER ENERGY (HLS) | http://wz0liw.scahw.com.au/live/main-character-energy.stream/playlist.m3u8
+LISTNR - MODERN CLASSICS (HLS) | http://sa46.scastream.com.au/live/modern-classics.stream/playlist.m3u8
+LISTNR - MORNING YOGA (HLS) | http://sa47.scastream.com.au/live/morning-yoga.stream/playlist.m3u8
+LISTNR - MOVIE HITS (HLS) | http://wz0liw.scahw.com.au/live/movie-hits.stream/playlist.m3u8
+LISTNR - NUMBER 1S (HLS) | http://wz0liw.scahw.com.au/live/number-1s.stream/playlist.m3u8
+LISTNR - ON TOUR (HLS) | http://sa46.scastream.com.au/live/on-tour.stream/playlist.m3u8
+LISTNR - PARTY | https://wz0liw.scahw.com.au/live/party_128.stream/playlist.m3u8
+LISTNR - PARTY (HLS) | http://sa46.scastream.com.au/live/party.stream/playlist.m3u8
+LISTNR - PASSENGER PRINCESS (HLS) | http://wz0liw.scahw.com.au/live/passenger-princess.stream/playlist.m3u8
+LISTNR - POOL PARTY (HLS) | http://wz0liw.scahw.com.au/live/pool-party.stream/playlist.m3u8
+LISTNR - POP 101 (HLS) | http://wz0liw.scahw.com.au/live/pop-101.stream/playlist.m3u8
+LISTNR - POP UK (HLS) | http://sa47.scastream.com.au/live/pop-uk.stream/playlist.m3u8
+LISTNR - PRIDE | http://wz0liw.scahw.com.au/live/pride.stream/playlist.m3u8
+LISTNR - PRIDE (HLS) | http://sa47.scastream.com.au/live/pride.stream/playlist.m3u8
+LISTNR - PUMP UP (HLS) | http://wz0liw.scahw.com.au/live/pump-up.stream/playlist.m3u8
+LISTNR - PUNJABI ICONS (HLS) | http://sa47.scastream.com.au/live/punjabi-icons.stream/playlist.m3u8
+LISTNR - RAINFOREST [SOUNDSCAPES] | http://wz0liw.scahw.com.au/live/rainforest_128.stream/playlist.m3u8
+LISTNR - RAINFOREST [SOUNDSCAPES] (HLS) | http://sa47.scastream.com.au/live/rainforest_128.stream/playlist.m3u8
+LISTNR - RAP REVOLUTION | http://wz0liw.scahw.com.au/live/rap-revolution.stream/playlist.m3u8
+LISTNR - RAP REVOLUTION (HLS) | http://sa47.scastream.com.au/live/rap-revolution.stream/playlist.m3u8
+LISTNR - RAP ROYALTY (HLS) | http://sa46.scastream.com.au/live/rap-royalty.stream/playlist.m3u8
+LISTNR - RNB CHILL | http://wz0liw.scahw.com.au/live/rnb-chill.stream/playlist.m3u8
+LISTNR - RNB CHILL (HLS) | http://sa47.scastream.com.au/live/rnb-chill.stream/playlist.m3u8
+LISTNR - ROCK 101 | https://wz0liw.scahw.com.au/live/rock-101.stream/playlist.m3u8
+LISTNR - ROCK 101 (HLS) | http://sa47.scastream.com.au/live/rock-101.stream/playlist.m3u8
+LISTNR - ROCK 'N' ROAD TRIP (HLS) | http://sa47.scastream.com.au/live/7rocknroadtrip_128.stream/playlist.m3u8
+LISTNR - ROMCOM (HLS) | http://wz0liw.scahw.com.au/live/romcom.stream/playlist.m3u8
+LISTNR - RUN CLUB | http://wz0liw.scahw.com.au/live/run-club.stream/playlist.m3u8
+LISTNR - RUN CLUB (HLS) | http://sa47.scastream.com.au/live/run-club.stream/playlist.m3u8
+LISTNR - SANTA RADIO | https://sa47.scastream.com.au/live/7santa_128.stream/playlist.m3u8
+LISTNR - SLEEP (HLS) | http://wz0lic.scahw.com.au/live/sleep.stream/playlist.m3u8
+LISTNR - SOFT ROCK (HLS) | http://wz0liw.scahw.com.au/live/soft-rock.stream/playlist.m3u8
+LISTNR - SOUL DISCO (HLS) | http://sa46.scastream.com.au/live/soul-disco.stream/playlist.m3u8
+LISTNR - STRESS FREE (HLS) | http://sa47.scastream.com.au/live/7stressfree_128.stream/playlist.m3u8
+LISTNR - TOP 30 (HLS) | http://sa47.scastream.com.au/live/7top30_128.stream/playlist.m3u8
+LISTNR - TRENDING NOW (HLS) | http://sa47.scastream.com.au/live/7trendingnow_128.stream/playlist.m3u8
+LISTNR - VIRAL THROWBACKS (HLS) | http://sa46.scastream.com.au/live/viral-throwbacks.stream/playlist.m3u8
+LISTNR - WATERFALL [SOUNDSCAPES] | http://wz0liw.scahw.com.au/live/waterfall_128.stream/playlist.m3u8
+LISTNR - WATERFALL [SOUNDSCAPES] (HLS) | http://sa47.scastream.com.au/live/waterfall_128.stream/playlist.m3u8
+LISTNR - WIND DOWN (HLS) | http://wz0liw.scahw.com.au/live/wind-down.stream/playlist.m3u8
+LISTNR - WORK FROM HOME: 3PM PICK ME UP (HLS) | http://sa47.scastream.com.au/live/wfh-3pm.stream/playlist.m3u8
+LISTNR - WORK FROM HOME: 9AM COFFEE (HLS) | http://sa47.scastream.com.au/live/wfh-9am.stream/playlist.m3u8
+LISTNR - Y2K PARTY (HLS) | http://sa47.scastream.com.au/live/y2k-party.stream/playlist.m3u8
+LISTNR - YACHT ROCK (HLS) | http://sa47.scastream.com.au/live/7yachtrock_128.stream/playlist.m3u8
+LISTNR - YEAH THE GIRLS (HLS) | http://sa47.scastream.com.au/live/yeah-thegirls.stream/playlist.m3u8
+MIX 106.3 CANBERRA | https://ais-arn.streamguys1.com/au_006/playlist.m3u8
+NIGE! | https://ais-arn.streamguys1.com/au_030/playlist.m3u8
+PBS FM - MELBOURNE - 106.7 FM (48KHZ, 192KBPS AAC-LC) | https://playerservices.streamtheworld.com/api/livestream-redirect/3PBS_FMAACHIGH.m3u8
+RADIO NATIONAL NT | https://mediaserviceslive.akamaized.net/hls/live/2038332/rnnt/index.m3u8
+RADIO NATIONAL SA | https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/masterhq.m3u8
+RSN 927 RACING & SPORT | https://dg6dce7w867bz.cloudfront.net/playlist.m3u8
+RSN EXTRA | https://d1j02mmlpi2jw3.cloudfront.net/playlist.m3u8
+SAFM - ADELAIDE | https://sa47.scastream.com.au/live/5ssa_128.stream/playlist.m3u8
+SEN TRACK | https://dz6km2a0p7nzg.cloudfront.net/playlist.m3u8
+SEN TURF PERTH | https://d21j2uzdwtkre2.cloudfront.net/playlist.m3u8
+SENQ | https://d2dgwrtikgx7lx.cloudfront.net/playlist.m3u8
+STAR 106.3MHZ FM TOWNSVILLE QLD TODAYS BEST MUSIC 20220701 | https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.m3u8?
+TRIPLE J (NSW) | https://mediaserviceslive.akamaized.net/hls/live/2038308/triplejnsw/master.m3u8
+TRIPLE J (WA) | http://mediaserviceslive.akamaized.net/hls/live/2109461/triplejwa/v0-221.m3u8
+TRIPLE J HOTTEST | https://mediaserviceslive.akamaized.net/hls/live/2100183/triplejhottest/masterhq.m3u8
+TRIPLE M BRISBANE | https://sa47.scastream.com.au/live/4mmm_128.stream/playlist.m3u8?listeningSessionID=692f0d2f013be492_16910808_cXvVLSYa_NjYuODUuODkuMTcyOjgw_000000nmU6U&downloadSessionID=0
+TRIPLE M CLASSIC ROCK | https://sa47.scastream.com.au/live/2classicrock_128.stream/playlist.m3u8
+TRIPLE M COUNTRY | https://sa47.scastream.com.au/live/2country_128.stream/playlist.m3u8
+TRIPLE M MELBOURNE | https://sa47.scastream.com.au/live/3mmm_128.stream/playlist.m3u8
+TRIPLE M THE BORDER | https://sa47.scastream.com.au/live/2bdr_128.stream/playlist.m3u8
+TRIPLE M TRADIE RADIO | https://sa47.scastream.com.au/live/tradie-radio.stream/playlist.m3u8
+WSFM 101.7 SYDNEY | https://ais-arn.streamguys1.com/au_002/playlist.m3u8
+ZINC 96.1 | https://playerservices.streamtheworld.com/api/livestream-redirect/MAR_ZINC96AAC.m3u8
