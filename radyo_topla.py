@@ -55,6 +55,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
 import kaynak_siteler
+import logo_bul
 import turkiye_iller
 
 USER_AGENT = "DunyaRadyolari/1.0 (github-actions)"
@@ -391,6 +392,8 @@ def hls_kontrol(url, timeout=10):
             metin = yanit.read(65536).decode("utf-8", "replace")
         if not metin.lstrip().startswith("#EXTM3U"):
             return "ret", "m3u8 adresi liste döndürmüyor"
+        if re.search(r"(?<![a-z0-9])(240|360|480|540|576|720|1080|2160)p(?![a-z0-9])", url, re.I):
+            return "ret", "video yayını (TV), radyo değil"
         if "RESOLUTION=" in metin or re.search(r"avc1|hvc1|hev1", metin):
             return "ret", "video yayını (TV), radyo değil"
         return "ok", ""
@@ -541,6 +544,30 @@ def _guzel_ad(adlar):
     return sorted(sayac, key=anahtar)[0]
 
 
+# Türk radyolarının adlarında sık geçen İngilizce kelimeler: bunlar "KİSS" değil "KISS" yazılır
+INGILIZCE = {
+    "kiss", "virgin", "power", "radio", "hit", "hits", "music", "best", "mix", "love", "joy",
+    "metro", "show", "dance", "number", "one", "deep", "city", "club", "clubbin", "live", "gold",
+    "classic", "classics", "jazz", "rock", "pop", "chill", "lounge", "star", "fresh", "fun", "line",
+    "light", "magic", "time", "world", "kids", "smile", "flash", "fm", "plus", "max", "station",
+    "slow", "trend", "mood", "vibe", "vibes", "urban", "hip", "hop", "rap", "lite", "life", "dream",
+    "home", "radio's", "viva", "virgin's", "capital", "heart", "smooth", "relax", "party",
+}
+
+
+def buyuk_harf(ad, ulke_kodu):
+    """Radyo adını BÜYÜK HARFE çevirir; Türk radyolarında Türkçe kurala göre (i->İ, ı->I)."""
+    if ulke_kodu not in ("TR", "AZ"):
+        return " ".join(ad.upper().split())
+    kelimeler = []
+    for w in ad.split():
+        if w.lower().strip(".,!?'\"()-") in INGILIZCE:
+            kelimeler.append(w.upper())
+        else:
+            kelimeler.append(w.replace("i", "İ").replace("ı", "I").upper())
+    return " ".join(kelimeler)
+
+
 def tekillestir(liste):
     """Aynı radyonun kopyalarını birleştirir: en iyi link ana link olur, diğerleri yedek."""
     gruplar = defaultdict(list)
@@ -559,7 +586,7 @@ def tekillestir(liste):
     for kopyalar in gruplar.values():
         kopyalar.sort(key=_puan, reverse=True)
         ana = dict(kopyalar[0])
-        ana["ad"] = _guzel_ad([k["ad"] for k in kopyalar])
+        ana["ad"] = buyuk_harf(_guzel_ad([k["ad"] for k in kopyalar]), ana["ulke_kodu"])
         if not ana.get("logo"):
             ana["logo"] = next((k["logo"] for k in kopyalar if k.get("logo")), "")
         etiketler = []
@@ -940,7 +967,7 @@ def ciktilari_yaz(liste, klasor, txt_bicim="ad-link", m3u_de=False, elenenler=()
         for site, bulunan, notu in kaynak_sonuclari:
             if bulunan:
                 txt_yaz(os.path.join(kaynak_klasoru, re.sub(r"[^A-Za-z0-9._-]+", "_", site) + ".txt"),
-                        [f"{ad.replace('|', '/')} | {link}" for ad, link in bulunan])
+                        [f"{ad.replace('|', '/')} | {link}" for ad, link, _ in bulunan])
             durum.append(f"{site} | {len(bulunan)} yayın" + (f" | {notu}" if notu else ""))
         txt_yaz(os.path.join(kaynak_klasoru, "_DURUM.txt"), durum)
 
@@ -977,6 +1004,7 @@ def main():
     p.add_argument("--txt-bicim", choices=["ad-link", "sadece-link"], default="ad-link",
                    help="TXT satır biçimi: 'Radyo Adı | link' (varsayılan) veya sadece link")
     p.add_argument("--m3u", action="store_true", help="TXT'lerin yanında M3U listeleri de üret")
+    p.add_argument("--logo-arama-yok", action="store_true", help="Logosu olmayan radyolar için web sitelerini tarama")
     p.add_argument("--kaynaklar-yok", action="store_true", help="kaynaklar.txt'deki siteleri tarama")
     p.add_argument("--cikti", default=".", help="Çıktı klasörü (varsayılan: bulunduğun klasör)")
     a = p.parse_args()
@@ -1036,11 +1064,11 @@ def main():
                 print(f"  ! {site}: {notu}")
             kaynak_sonuclari.append((site, bulunan, notu))
             if ulke_kodu:
-                for ad, link in bulunan:
+                for ad, link, logo in bulunan:
                     eklenecek.append({
                         "ad": ad, "url": link, "ulke_kodu": ulke_kodu, "ulke": ulke_kodu,
                         "bolge": "", "dil": "", "etiketler": "", "codec": "?", "bitrate": 0,
-                        "web_sitesi": site_url, "logo": "", "id": f"kaynak-{site}",
+                        "web_sitesi": "", "logo": logo, "id": f"kaynak-{site}",
                         "_adaylar": [link], "_elle_il": "", "_hls": False,
                     })
         if eklenecek:
@@ -1052,6 +1080,8 @@ def main():
     once = len(liste) + len(hls_liste)
     liste = tekillestir(liste)
     hls_liste = tekillestir(hls_liste)
+    if not a.logo_arama_yok:
+        logo_bul.logolari_tamamla(liste + hls_liste, os.path.join(a.cikti, "data", "logo_onbellek.json"))
     var_olan = {(k["ulke_kodu"], ad_anahtari(k["ad"])) for k in liste}
     hls_liste = [k for k in hls_liste if (k["ulke_kodu"], ad_anahtari(k["ad"])) not in var_olan]
     print(f"  Kopyalar birleştirildi: {once} -> {len(liste) + len(hls_liste)}")

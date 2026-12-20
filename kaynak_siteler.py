@@ -90,16 +90,18 @@ def github_raw(url):
 
 
 def m3u_coz(metin):
-    """M3U listesinden (ad, link) çiftlerini çıkarır."""
-    ciftler, ad = [], ""
+    """M3U listesinden (ad, link, logo) üçlülerini çıkarır."""
+    ciftler, ad, logo = [], "", ""
     for satir in metin.splitlines():
         satir = satir.strip()
         if satir.upper().startswith("#EXTINF"):
             ad = satir.rsplit(",", 1)[-1].strip() if "," in satir else ""
             ad = re.split(r"\s+\|\s+", ad)[0]  # "Radyo Adı | Pop" -> "Radyo Adı"
+            m = re.search(r'tvg-logo="([^"]+)"', satir)
+            logo = m.group(1) if m and m.group(1).startswith("http") else ""
         elif satir.lower().startswith(("http://", "https://")):
-            ciftler.append((ad, satir))
-            ad = ""
+            ciftler.append((ad, satir, logo))
+            ad, logo = "", ""
     return ciftler
 
 
@@ -108,19 +110,19 @@ def m3u_tara(url, kontrol_fonksiyonu, kayit=print):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=30) as y:
         metin = y.read(20_000_000).decode("utf-8", "replace")
-    ciftler = [(ad, link) for ad, link in m3u_coz(metin) if not _ATLA.search(link)]
+    ciftler = [(ad, link, logo) for ad, link, logo in m3u_coz(metin) if not _ATLA.search(link)]
     gorulen, tekil = set(), []
-    for ad, link in ciftler:
+    for ad, link, logo in ciftler:
         if link not in gorulen:
             gorulen.add(link)
-            tekil.append((ad, link))
+            tekil.append((ad, link, logo))
     kayit(f"  {url}: listede {len(tekil)} link var, test ediliyor...")
     if not tekil:
         return [], "listede doğrudan yayın linki yok (hepsi m3u8/pls ya da boş)"
     with ThreadPoolExecutor(max_workers=32) as havuz:
         sonuclar = list(havuz.map(lambda c: kontrol_fonksiyonu(c[1]), tekil))
-    bulunan = [(ad or urllib.parse.urlparse(link).netloc, link)
-               for (ad, link), (durum, _) in zip(tekil, sonuclar) if durum == "ok"]
+    bulunan = [(ad or urllib.parse.urlparse(link).netloc, link, logo)
+               for (ad, link, logo), (durum, _) in zip(tekil, sonuclar) if durum == "ok"]
     kayit(f"  {len(bulunan)} çalışan MP3/AAC yayın alındı")
     return bulunan, ""
 
@@ -136,7 +138,7 @@ def site_tara(baslangic, kontrol_fonksiyonu, kayit=print):
         return m3u_tara(baslangic, kontrol_fonksiyonu, kayit)
 
     """
-    Bir siteyi tarar. Dönüş: [(radyo_adı, yayın_linki), ...]
+    Bir siteyi tarar. Dönüş: [(radyo_adı, yayın_linki, logo), ...]
     kontrol_fonksiyonu(url) -> ("ok"|"ret"|"belirsiz", açıklama)
     """
     p = urllib.parse.urlparse(baslangic)
@@ -201,6 +203,6 @@ def site_tara(baslangic, kontrol_fonksiyonu, kayit=print):
             continue
         ad = adaylar[link] or urllib.parse.urlparse(link).netloc
         sayac[ad] = sayac.get(ad, 0) + 1
-        bulunan.append((ad if sayac[ad] == 1 else f"{ad} ({sayac[ad]})", link))
+        bulunan.append((ad if sayac[ad] == 1 else f"{ad} ({sayac[ad]})", link, ""))
     kayit(f"  {site_adi}: {len(bulunan)} çalışan MP3/AAC yayın alındı")
     return bulunan, ""
