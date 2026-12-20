@@ -1,4 +1,0 @@
-Inter FM 107.7 | https://inter-fm.com/hlsstream/stream.m3u8
-Radio Chișinău | https://radiochisinau.md/hls/RChisinau.m3u8
-Radio Moldova Comrat | https://radiolive.trm.md/hls_comrat/comrat.m3u8
-Radio Moldova Tineret | https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8

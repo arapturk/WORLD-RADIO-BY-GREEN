@@ -1,5 +1,5 @@
 akouradio.com | 0 yayın | sayfalarda doğrudan yayın linki yok (link JavaScript/uygulama ile yükleniyor olabilir)
 fmstream.org | 0 yayın
 fmstream.org | 0 yayın | site açılamadı (adres yanlış ya da site erişimi engelliyor)
-hayatiptv_iptv_Radyo.m3u | 196 yayın
+hayatiptv_iptv_Radyo.m3u | 197 yayın
 netgate41_medya_Radyo.m3u | 10 yayın

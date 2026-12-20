@@ -1,9 +1,0 @@
-111 | https://oe1dd.mdn.ors.at/out/u/oe1dd/manifest.m3u8
-digitalhandwerk Radio | https://radio.digitalhandwerk.rocks/hls/live.m3u8
-Kronehit TV | https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-ORF Hitradio Ö3 (128k HLS) | https://orf-live-oe3.mdn.ors.at/out/u/oe3/q3a/manifest.m3u8
-ORF Hitradio Ö3 (290k HLS) | https://orf-live-oe3.mdn.ors.at/out/u/oe3/q4a/manifest.m3u8
-ORF Radio Wien (128k HLS) | https://orf-live-wie.mdn.ors.at/out/u/wie/q3a/manifest.m3u8
-ORF Radio Wien (290k HLS) | https://orf-live-wie.mdn.ors.at/out/u/wie/q4a/manifest.m3u8
-ORF Ö1 (128k HLS) | https://orf-live-oe1.mdn.ors.at/out/u/oe1/q3a/manifest.m3u8
-ORF Ö1 (290k HLS) | https://orf-live-oe1.mdn.ors.at/out/u/oe1/q4a/manifest.m3u8

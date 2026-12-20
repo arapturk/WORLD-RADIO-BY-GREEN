@@ -1,5 +1,0 @@
-Euronews Albania Radio | http://80.90.86.194:1935/live/inradio/playlist.m3u8
-Klan Radio 92.9 FM | https://klanradio.tvklan.al/live/klanmusicradio1/playlist.m3u8
-Ora News | https://live1.mediadesk.al/oranews.m3u8
-Radio 1 | https://livestream.radio1.al/hls/radio.m3u8
-Radio Ejani | https://live-ol.meldingcloud.com/albanianlive/am106online.m3u8?auth_key=1711939304-0-0-c9ac7fc169f869fc45f13bfb96bbe81f

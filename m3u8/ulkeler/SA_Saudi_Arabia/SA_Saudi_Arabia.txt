@@ -1,7 +1,0 @@
-Al Arabiya FM | https://fm.alarabiya.net/fm/myStream/playlist.m3u8
-Khuzama Radio 95.3 FM | https://live.kwikmotion.com/sbrksakhuzamaradiolive/khuzama/chunks.m3u8
-MBC FM | https://radio-mbcfm.mbc.net/radio-mbcfm_1.m3u8
-MBC Mood | https://radio-mbc-mood.mbc.net/radio-mbc-mood.m3u8
-Panorama FM | https://radio-panoramafm.mbc.net/radio-panoramafm_1.m3u8
-Saudia Radio 87.7 FM | https://live.kwikmotion.com/sbrksasaudiaradiolive/ksasaudiaradio/chunks.m3u8
-SBA Jeddah Radio 96.2 FM | https://live.kwikmotion.com/sbrksajeddahradiolive/ksajeddahradio/chunks.m3u8

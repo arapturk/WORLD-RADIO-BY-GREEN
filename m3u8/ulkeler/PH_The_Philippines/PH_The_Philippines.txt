@@ -1,7 +1,0 @@
-105.5 RADIO ONE | https://video.gv99-9.live/gv991video/stream.m3u8
-106.7 True FM - DWET | https://radio.tv5.com.ph/truefm/audio.stream/playlist.m3u
-Advanced Academy Radio | https://hls-stream.swifftnet.site/hls/advance-academy/index.m3u8
-CCTN TV 47 Cebu | http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8
-DepEd Radio Learning English 89.1 FM - HD3 | https://voa-ingest.akamaized.net/hls/live/2035234/160_342L/playlist.m3u8
-DWEE Islands FM 107.1 Pampanga | https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8?aws.manifestfilter=video_height:0-0
-DZEX Radyo Pilipino 1026 AM | https://radio.tv5.com.ph/truefm/audio.stream/playlist.m3u8

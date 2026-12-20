@@ -1,4 +1,0 @@
-Best Radio | http://best926live.mdc.akamaized.net/strmBest/userBest/chunks.m3u8
-http://wz0liw.scahw.com.au/live/backyard-bbq.stream/playlist.m3u8 | http://wz0liw.scahw.com.au/live/backyard-bbq.stream/playlist.m3u8
-Nea TV | https://live.neatv.gr:8888/hls/neatv_src/index.m3u8
-Radio Kriti | https://6182bfa7cd933.streamlock.net:8843/Radiokriti/Radiokriti/playlist.m3u8

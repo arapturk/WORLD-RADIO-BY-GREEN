@@ -1,8 +1,0 @@
-Al Jazeera - Arabic | http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
-Al Jazeera - English | https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
-Al Jazeera Arabic | https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
-Al Jazeera English (Audio) | https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
-Qatar Radio | https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8
-QBS Radio 97.5 | https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/playlist.m3u8
-الجزيرة صوت | https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
-قناة الجزيرة | https://live-hls-web-aja.getaj.net/AJA/06.m3u8

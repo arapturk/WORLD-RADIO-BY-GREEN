@@ -1,9 +1,0 @@
-3FM (48Kbps AAC+) | https://n07a-eu.rcs.revma.com/s1q7dc4c0znwv
-3FM (128Kbps MP3) | https://n07a-eu.rcs.revma.com/0kv9v43t87zuv
-Alive - Live Music Radio around the clock (24h Blues, Rock, Pop) | http://stream.laut.fm/alive
-Energy FM (Isle Of Man) | http://ukwesta.streaming.broadcast.radio:15580/energyfm
-EnergyFM | https://ukwesta.streaming.broadcast.radio/energyfm
-Isle of Man Free Radio | https://play.radioking.io/ian-byrne
-Manx Radio AM | https://listen-manxradio.sharp-stream.com/manxradioam.aac
-Manx Radio FM | https://listen-manxradio.sharp-stream.com/manxradiofm.aac
-Manx Radio Gold | https://listen-manxradio.sharp-stream.com/manxgoldhigh.aac

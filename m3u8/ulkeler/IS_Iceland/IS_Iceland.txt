@@ -1,3 +1,0 @@
-FM957 | https://live.visir.is/hls-radio/fm957/playlist.m3u8
-Rondó | https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
-Íslenska Bylgjan | https://live.visir.is/hls-radio/fmx/playlist.m3u8

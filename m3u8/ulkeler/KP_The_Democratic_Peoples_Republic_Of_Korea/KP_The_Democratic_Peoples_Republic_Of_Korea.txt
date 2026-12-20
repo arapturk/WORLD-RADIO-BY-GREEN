@@ -1,4 +1,0 @@
-KCBS | https://live.koryocdn.org/kcbs/index.m3u8
-KCBS 조선중앙방송 | https://stream.intchoson.com/kcbs/main_stream.m3u8
-KCBS-3 | https://live.koryocdn.org/kcbs3/index.m3u8
-Voice of Korea 조선의 소리 방송 | https://stream.intchoson.com/vok/main_stream.m3u8

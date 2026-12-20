@@ -1,2 +1,0 @@
-Khukh Tenger Radio (MNB Radio 2) | https://live.mnb.mn/hls/radio2.stream.m3u8
-Mongolyn radio (MNB Radio 1) | https://live.mnb.mn/hls/radio1.stream.m3u8

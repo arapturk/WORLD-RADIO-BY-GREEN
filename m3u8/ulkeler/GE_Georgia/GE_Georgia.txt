@@ -1,6 +1,0 @@
-Radio 2 - Tbilisi FM 100,9 | https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/index.m3u8
-ავტორადიო (Avtoradio) | https://tv.cdn.xsg.ge/cld9-0386/avtoradio/tracks-a1/mono.m3u8
-არ დაიდარდო (Ar Daidardo) | https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/tracks-a1/mono.m3u8
-რადიო კომერსანტი (Radio Commersant) | https://radio.cdn.xsg.ge/fm-commersant-95.5/tracks-a1/mono.m3u8
-რადიო ფორტუნა (Radio Fortuna) | https://tv.cdn.xsg.ge/cld9-0386/fortuna/tracks-a1/mono.m3u8
-რადიო ჩევნებური (Radio Chveneburi) | https://radio.cdn.xsg.ge/cld9-1050/chveneburi/tracks-a1/mono.m3u8

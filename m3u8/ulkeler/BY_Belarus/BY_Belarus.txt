@@ -1,3 +1,0 @@
-Pilot FM | https://edge2.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=60c1fba2-77d4-4180-ab07-4f162b47f3fc
-Pylot FM | https://edge1.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=mvmo6b6w-rxbyqldtul
-Radio Unistar | https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8

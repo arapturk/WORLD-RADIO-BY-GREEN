@@ -1,6 +1,0 @@
-Al araby | https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
-Fame FM Qatar | https://samcloud.spacial.com/api/listen?sid=122198&m=sc&rid=257535
-Qabayan Radio 94.3 FM (FLAC) | https://c2.radioboss.fm:8478/live
-Radio Olive 106.3 FM | https://osrnstream.olivesuno.com/olive1063.mp3
-Radio Uthamiyae FM | https://ssl.aloncast.com:1595/
-rede brazil live Doha | https://sonicpanel.oficialserver.com:7164/

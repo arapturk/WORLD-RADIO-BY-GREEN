@@ -1,2 +1,0 @@
-Arabica TV | http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
-mfm | https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2jtth90njc1/playlist.m3u8

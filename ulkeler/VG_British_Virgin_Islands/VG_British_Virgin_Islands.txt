@@ -1,3 +1,0 @@
-Burning Rockers | http://176.9.121.230:8000/br
-Soggy Dollar Radio | https://playerservices.streamtheworld.com/api/livestream-redirect/SAM06AAC287_SC
-Soggy Dollar Radio | https://samcloud.spacial.com/api/listen?sid=71281

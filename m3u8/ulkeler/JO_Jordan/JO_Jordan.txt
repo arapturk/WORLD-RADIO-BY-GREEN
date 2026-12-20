@@ -1,3 +1,0 @@
-JRRadio | https://jrtv-live.ercdn.net/jrradio/englishradiovideo.m3u8
-Main Jo | https://jrtv-live.ercdn.net/jrradio/jordanradiovideo.m3u8
-Quran Radio (JO) | https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8
