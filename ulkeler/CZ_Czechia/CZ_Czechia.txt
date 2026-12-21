@@ -4,7 +4,7 @@ AI REVIVAL RADIO | https://stream.airevival.eu/radio.mp3
 ALTERNATIVE TIMES RADIO | https://ice3.abradio.cz/alternative128.mp3
 ASPIRA RADIO | https://www.aspiraradio.cz/radio/8000/radio.mp3?aspira
 ASTRA RADIO | https://icecast.astraradio.cz/192
-BIKERS RADIO DOUPĚ | https://icecast7.play.cz/bikersradiodoupe128.mp3
+BIKERS RADIO DOUPE | https://icecast7.play.cz/bikersradiodoupe128.mp3
 BLACK HORNET RADIO | http://icecast2.play.cz/bhradio-192.mp3
 BOJLERROOM | https://ice4.abradio.cz/bojler_room_128.aac
 CALIMEROCLUB RADIO | http://live.topradio.cz:8000/calimero192
@@ -56,6 +56,7 @@ FUNKSTAR RADIO | https://funkstar.radioca.st/stream
 GENWAVE RADIO | https://genwave-radio.com/listen/genwave/radio.mp3
 GHOST RÁDIOS | http://servidor39.brlogic.com:8252/live?type=.m3u
 GOLD IMPULS | https://stream.sepia.sk/gold128.mp3
+HALLORADIO HULTSCHIN | http://live.halloradiohultschin.cz:8000/halloradio.mp3?type=mp3
 HANÁ | http://icecast8.play.cz/hana128.mp3
 HARDCORERADIO.CZ | https://radio.hardcoreradio.cz/listen/hardcore_radio/radio.mp3
 HELAX 93,7 | http://ice.abradio.cz/helax128.mp3
@@ -93,8 +94,9 @@ LA RADIO PLUS ANNECY | https://laradioplus.ice.infomaniak.ch/laradioplus-high.aa
 LOVE IMPULS | https://stream.sepia.sk:8000/love128.mp3
 LUC RADIO | https://cast1.torontocast.com:3800/stream
 MAX RÁDIO | https://live.topradio.cz:8443/max128
-METAL HEART | https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
+METAL HEART RADIO | https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 METALOMÁNIE | http://ice.abradio.cz/metalomanie128.mp3
+MUSIC DREAMER | https://icecast9.play.cz/music-dreamer.mp3
 NETRO LIFE RADIO 100,8 FM | https://icecast9.play.cz/netro-life-radio.mp3
 NO NAME | https://audio.cloudrad.io/97e05041/live
 NONSTOPRADIO CZ | http://stream.nonstopradio.cz:8080/
@@ -124,7 +126,7 @@ RADIO CESKY JUKEBOX | http://sc.ipip.cz:8046/
 RADIO CHILLOUT | https://ice4.abradio.cz/chillout128.mp3
 RADIO CITY FM | http://ice.abradio.cz/cityfm128.mp3
 RADIO DECHOVKA | http://37.46.208.57:8000/stream-128.mp3
-RADIO EXPRES | http://icecast5.play.cz:8000/expres128mp3
+RADIO EXPRES | https://icecast5.play.cz/expres128mp3
 RADIO FOLK | http://ice2.abradio.cz/folk64a.aac
 RADIO FONLORD | https://a5.asurahosting.com:6530/radio.mp3
 RADIO HUMOR | http://mp3stream4.abradio.cz:8000/humor128.mp3
@@ -157,7 +159,6 @@ RADIO ZEITUNG | https://stream.radiojar.com/2h1bhm7zhxquv
 RADIO.IPIP.CZ: CHERRY80 | https://icecast.beatzone.cz/radio/8630/cherry.mp3
 RADIOB | https://stream.radiojar.com/9nayamd31tzuv
 RADIOPARTY.PL | https://s2.radioparty.pl:8015/stream
-RADUO PROGLAS | http://icecast1.play.cz/proglas32aac
 RELAXACE - JEDOUCÍ VLAK | https://ice6.abradio.cz/relax-train128.mp3
 REXFM | https://stream.zeno.fm/xbr0686z8p8uv
 RFE/RL RADIO FARDA | http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21
@@ -195,6 +196,7 @@ RÁDIO IN | https://ice5.abradio.cz/inradio128.mp3
 RÁDIO JIH | http://icecast6.play.cz/jih128.mp3
 RÁDIO JIHLAVA | https://icecast3.play.cz/radiojihlava128.mp3
 RÁDIO KOLEDA | https://ice3.radia.cz/koleda_64.aac
+RÁDIO MOST | https://live.topradio.cz:8443/radiomost128
 RÁDIO NEKONEČNÝ ŠUM | https://evcast.mediacp.eu:1925/stream
 RÁDIO NOSTALGIE | https://icecast3.play.cz/radio-nostalgie128.mp3
 RÁDIO ORLICKO | https://mediaservice.radioorlicko.cz/stream192.mp3
@@ -210,6 +212,7 @@ RÁDIO TLOSKOV | https://ice3.abradio.cz/tloskov128.mp3
 RÁDIO VRATISLAVICE | https://ice4.abradio.cz/vratislavice128.mp3
 RÁDIO XAVER | https://icecast6.play.cz/radio-xaver.aac
 RÁDIO ČAS ROCK (192 KBPS) | https://icecast9.play.cz/casrock192.mp3
+RÁÁDIO PRESSTÓN | https://uksoutha.streaming.broadcast.radio/raadio-presston
 SEEJAY RADIO | http://icecast6.play.cz/seejay128.mp3
 SHINTO | https://s49.myradiostream.com/8142/listen.mp3
 SIGNÁL RÁDIO | http://icecast1.play.cz/signal128.mp3
@@ -247,6 +250,6 @@ ZUN RADIO | https://stream.wehouseradio.com/stream/1/
 ČRO RADIOŽURNÁL SPORT ADHOC STREAM 2 | https://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
 ČRO SEVER | https://rozhlas.stream/sever_high.aac
 ČRO VLTAVA | http://icecast5.play.cz/cro3-128.mp3
-ČRO WAVE | https://rozhlas.stream/wave_mp3_256.mp3
+ČRO WAVE | https://rozhlas.stream/wave_mp3_128.mp3
 ŠLÁGR RÁDIO | https://stream.slagr-radio.cz/mp3
 КРЫМ РЕАЛИИ (RUS, UKR) (OFFICIAL STREAM) | https://stream.radiojar.com/wm9sntcpn3quv

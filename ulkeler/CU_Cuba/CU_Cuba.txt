@@ -13,7 +13,6 @@ MIXIA FM LATINOAMÉRICA (MP3) | https://www.mixiafm.com/_api/radio/mp3?ed=cu
 NEONRADIOXL | http://s12.myradiostream.com:16754/listen.m4a
 PRENSA LATINA | https://cdn4.onstream.audio:9267/stream
 PRENSA LATINA - AGENCIA INFORMATIVA LATINOAMERICANA | https://cdn4.onstream.audio:9267/stream?download=false
-RADIO CADENA AGRAMONTE 105.3 MHZ | https://theonestopradio.com/stream?url=https://icecast.teveo.cu/j99xztkT
 RADIO CAMPESINA CUBANA | https://stream.laut.fm/radiocampesinacubana
 RADIO CARIBE 101.7 MHZ | https://theonestopradio.com/stream?url=https://icecast.teveo.cu/dXhtHs4P
 RADIO CASTER | https://stream.laut.fm/canalradio

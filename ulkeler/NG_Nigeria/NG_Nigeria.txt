@@ -53,6 +53,7 @@ KAM RADIO | https://listen.radioking.com/radio/587294/stream/647783
 KARIS RADIO | https://visual.shoutca.st/stream/karis/stream
 KCITY RADIO | https://radio.gotright.net/radio/8010/radio.mp3
 LEADERSHIPRADIO AFRICA | https://stream.zeno.fm/mph9pn11af1tv
+LOKALFM - FAITH+AFROBEATS | https://lokalfm.radioca.st/stream
 LSBNETWORK | https://stream.zeno.fm/nv1zxtbruy8uv
 MAGIC FM | https://radio.ifastekpanel.com:1565/stream
 MAJORFM | http://stream.zeno.fm/pkza99xshkhvv

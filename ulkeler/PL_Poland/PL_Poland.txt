@@ -7,7 +7,7 @@ AKADEMICKIE RADIO LUZ | https://stream.radioluz.pl:8443/luz_hifi.mp3?17443496898
 ALT!NEU | https://s1.slotex.pl:7430/
 ANIOL BESKIDÓW | http://media.aniolbeskidow.pl:22000/aniolbeskidow
 ANTENNA WEB SLESIA | https://tinyurl.com/Antenna-Web-SLESIA
-ANTYRADIO | https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
+ANTY RADIO | https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361
 ANTYRADIO BALLADS | https://28973.live.streamtheworld.com/ANTYRADIO.mp3?dist=myradioonline&ppid=none&gdpr=0&gdpr_consent=none
 ANTYRADIO CLASSIC ROCK | https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01
 ANTYRADIO COVERS | http://an.cdn.eurozet.pl/ANTCOV.mp3
@@ -121,6 +121,7 @@ HEIMAT | http://s1.slotex.pl:7430/type=mp3
 HERO RADIO (POLAND) | https://a2.asurahosting.com:6790/poland.mp3
 HIT RADIO | http://46.170.199.85:8000/;
 HOID RADIO | https://s3.slotex.pl/shoutcast/7476/stream?sid=1
+HOP RADIO – HOUSE OF POLAND | https://radio.houseofpoland.org/listen/hop/radio.mp3
 HOUSE OF FUNK | https://houseoffunk.eu:8443/live
 HTTP://ZT01.CDN.EUROZET.PL/ZET-OLD.MP3?REDIRECTED=01 | http://zt01.cdn.eurozet.pl/zet-old.mp3?redirected=01
 I LOVE MUSIC | https://s3.slotex.pl:7150/stream
@@ -140,7 +141,7 @@ KONIN FM | http://stream2.technologicznie.net/konin.fm
 KRDP FM - KATOLICKIE | http://s1.slotex.pl:7762/
 LADY G4A GAMING RADIO | http://stream.zeno.fm/e8wz7kbpypiuv
 LAGOON FM | http://s1.slotex.pl:7828/
-LEM FM | https://n0c.radiojar.com/2fa0gbhr9bhvv?rj-ttl=5&rj-tok=AAABh7kj8tYAECMngkiX78DmuA
+LEM FM | https://stream.radiojar.com/2fa0gbhr9bhvv
 LIFE4CLUB | https://life4club.online/listen/live/l4c.mp3
 LISTEKFM | http://stream10.hosterion.pl:8004/stream
 LPU FM | https://streaming.g-news.pl:8120/lpufm
@@ -181,7 +182,7 @@ MUSIC FAMILY | https://s3.slotex.pl:7216/stream
 MUZYCZNA OAZA | https://s3.slotex.pl:7100/stream
 MUZYCZNE RADIO | http://stream3.technologicznie.net/muzyczne_radio_192.mp3
 MUZYCZNE RADIO POLSKA | https://stream3.technologicznie.net/muzyczne_radio_192.mp3
-MUZYCZNY BEAT FM | https://s3.slotex.pl/shoutcast/7034/stream
+MUZYCZNY BEAT FM | http://s3.slotex.pl:7034/stream
 MUZYKA DWOCH SERC | http://s3.slotex.pl:7272/
 MYAISTATION | https://radio.castpol.pl:8340/radio.mp3
 NADZIEJA.FM | https://s5.radio.co/s34fca8455/listen
@@ -235,7 +236,6 @@ RADIO 90 RYBNIK | http://streams.radio90.pl:8000/radio90_128kbps_stereo.mp3
 RADIO 92,9 | http://radio.929.lu:9290/mp3
 RADIO 100 | https://s3.slotex.pl:7278/stream/
 RADIO 357 | https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
-RADIO AFERA | http://radio.afera.com.pl/afera128.mp3
 RADIO AFERA 98,6 MHZ | https://radio.afera.com.pl/afera128.mp3?no_cache=0.982752767360271
 RADIO AIN KARIM 104,4 FM | https://stream1.dabcom.pl/radioainkarim
 RADIO AKADERA | http://stream4.nadaje.com:11846/;
@@ -320,11 +320,11 @@ RADIO FIORDA | https://radiofiorda.pl/stream/
 RADIO FOREVER | http://s1.slotex.pl:7134/
 RADIO FORTE | http://s1.slotex.pl:7856/
 RADIO FRASZKA | https://s3.slotex.pl:7132/;
-RADIO FREEE | https://streaming.radio.lublin.pl:8843/radiofreeeacp
+RADIO FREEE | https://streaming.radio.lublin.pl:8843/radiofreee
 RADIO FTB CLUB | http://play.radioftb.net:8000/stream
 RADIO FTB DISCO POLO | http://play.radioftb.net:8022/
 RADIO FTM | https://s1.slotex.pl:7792/stream
-RADIO GDAŃSK | https://stream.task.gda.pl:8443/rg1
+RADIO GDANSK | http://stream.task.gda.pl:8000/rg1
 RADIO GDAŃSK REGIONY DAB2 | https://stream.task.gda.pl:8443/rg4
 RADIO GLOS | http://87.204.92.180:8000/
 RADIO GNIEZNO | http://stream3.nadaje.com:8012/;
@@ -398,6 +398,7 @@ RADIO MIRAGE - STARS CHANNEL | https://radio.castpol.pl:8020/radio.mp3
 RADIO MIRAGE PRYWATKA | https://ssl-1.radiohost.pl:7214/stream?ver=661798
 RADIO MISIEK | http://stream.zeno.fm/5hfdntgf8yzuv
 RADIO MIŁOSIERDZIE | https://eu1.fastcast4u.com/proxy/milosierdzie?mp=/1
+RADIO MOC | https://radiomoc.pl/stream.php
 RADIO MONI RAJ | https://s1.slotex.pl/shoutcast/7646/stream
 RADIO MORS | https://stream.rcs.revma.com/440942zfcg3vv
 RADIO MRĄGOWO | https://stream.radiomragowo.pl/listen/radio_mragowo/radio.mp3?t=1773333890924
@@ -410,7 +411,7 @@ RADIO NESTOLATKI | https://s1.slotex.pl/shoutcast/7306/stream
 RADIO NIEPOKALANÓW | https://stream.rcs.revma.com/p1ty3x8nh72vv
 RADIO NOTATKI | https://stream.zeno.fm/2hw0zacs6yzuv
 RADIO NOWEJ GENERACJI | https://s1.slotex.pl/shoutcast/7488/stream
-RADIO NOWY ŚWIAT | https://go-audio.toya.net.pl/63214
+RADIO NOWY ŚWIAT | https://stream.nowyswiat.online/mp3
 RADIO NOWY ŚWIAT 64K | https://stream.nowyswiat.online/aac
 RADIO NOWY ŚWIAT (128KBIT NO HTTPS) | http://stream.rcs.revma.com/ypqt40u0x1zuv
 RADIO NUTA | http://stream.rcs.revma.com/0004tehdxzzuv
@@ -428,6 +429,7 @@ RADIO ORBIT | https://s1.slotex.pl/shoutcast/7390/stream
 RADIO ORTHODOXIA | https://stream.orthodoxia.pl/stream192.mp3
 RADIO OSTROWIEC 95.2 FM | http://s1.slotex.pl:7050/stream/1/;?type=http
 RADIO PALOTTI FM | https://s1.slotex.pl:7074/stream
+RADIO PARADA 96.00 FM | http://stream4.nadaje.com:15274/live
 RADIO PARANORMALIUM | https://azuracast.paranormalium.pl/listen/radio_paranormalium/1
 RADIO PARTY - KANAŁ GŁÓWNY | https://s2.radioparty.pl:8015/stream?nocache=4171
 RADIO PASJA | http://91.232.4.33:8049/

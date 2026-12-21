@@ -26,7 +26,7 @@ DOGFM | https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3
 DR.DIO RADIO | https://drdio.studio/stream/live.mp3
 DREAMS ОДЕССА | https://myradio24.org/dreams
 EASEFM | https://stream.zeno.fm/hfd2rp0hr0hvv
-EQVE RADIO | http://myradio24.org/nazarik
+EQVE RADIO | https://myradio24.org/nazarik
 EUROPARUSSIA | http://europarussia.ru:8000/live
 FM 1 ПЕРШЕ РАДІО | http://195.138.81.134:8000/radio1-256
 FM DISCO MELODY | https://online.melodiafm.ua/MelodiaFM_Disco
@@ -42,13 +42,14 @@ HOTSWINKI | https://stream.laut.fm/hotswinki
 HROMADSKE RADIO | http://91.218.212.67:8000/stream
 INFORMATOR FM | https://main.inf.fm:8101/;?type=http&nocache=221893
 JAM PROGRESSIVE | https://jam5.uk/listen/progressiveua/radio.mp3
-JAZZ RADIO | https://online.radiojazz.ua/RadioJazz
+JAZZ RADIO | http://online.radiojazz.ua/RadioJazz
 K-POP 24 | https://lux.radio.tvstitch.com/k-pop-sd
 K-POP RADIO | https://online.radioplayer.ua/KpopRadio
 KEXXX FM | https://listen6.myradio24.com/82192
 KEXXX.ROCKS | http://listen6.myradio24.com:9000/51020
 KHARKIF SURF ROCK | http://stream-172.zeno.fm/td4yedynbwzuv
 KISS FM DIGITAL HD | https://online.kissfm.ua/KissFM_Digital_HD
+KISS FM DIGITAL SD | https://online.kissfm.ua/KissFM_Digital
 KISS FM UKRAINE HD | https://online.kissfm.ua/KissFM_Ukr_HD
 KISS FM UKRAINIAN | https://online.kissfm.ua/KissFM_Ukr
 KISSFM DEEP | https://online.kissfm.ua/KissFM_Deep_HD

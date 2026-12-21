@@ -78,6 +78,7 @@ IMPACTO FM - FRAY BENTOS | https://a3.asurahosting.com:7740/radio.mp3
 INDIE POP | https://indiepopradio.com.uy/stream
 INFO IDEAS RADIO | https://infoideas-zikoxweb2.radioca.st/stream.mp3
 INOLVIDABLES | https://streaming1.locucionar.com/proxy/inolvidables?mp=%2Fstream
+KAIROS FM URUGUAY | https://panel.streamenviron.com:8264/radiokairos
 LA BOTTEGA RADIO ONLINE | https://streaming6.locucionar.com:24048/stream
 LA CLAVE URUGUAY 92.9 FM | https://stream-151.zeno.fm/ndwvn44vebruv?zs=gsCKxmQESE6hL5yVzBYFAA
 LA DIARIA RADIO | https://radiolatina.live/8156/stream
@@ -103,7 +104,7 @@ RADIO 41 | https://stream20.usastreams.com:7008/;
 RADIO 098 | https://stream.zeno.fm/aam2ts855p8uv
 RADIO ACTIVA FLORIDA 101.1 | https://streaming1.hostingmontevideo.com:7014/;
 RADIO ACUARELA | https://onlineradiobox.com/json/uy/acuarela/play?platform=web
-RADIO BELLA UNION | https://medios.ciudaddigital.com.uy:18092/BellaUnion?_=1797628052401
+RADIO BELLA UNION | https://medios.ciudaddigital.com.uy:18092/BellaUnion
 RADIO CARMELO | https://server.laradio.online/proxy/martin_barragan05?mp=/stream
 RADIO CARVE | https://icecast21.innovanexo.com:9000/radiocarve850.mp3
 RADIO CENTENARIO | https://streamusa.netgate.com.uy/listen/centenario/centenario
@@ -129,7 +130,7 @@ RADIO FM 99.1 | https://rr5100.globalhost1.com/8454/stream
 RADIO FOLCLORISIMA URUGUAY | https://stream.zeno.fm/ds3s00u3ry8uv
 RADIO FUTURA - 91.1 FM | https://radiolatina.live:10849/
 RADIO LA ZURDA | https://radios.solumedia.com:6270/stream
-RADIO MARÍA URUGUAY | https://dreamsiteradiocp2.com/proxy/rmuruguay2?mp=%2Fstream
+RADIO MARÍA URUGUAY | http://dreamsiteradiocp.com:8088/stream
 RADIO MAS FM | https://s1.radiosenialesfm.com:8020/radio.mp3
 RADIO PATRIA | https://medios.ciudaddigital.com.uy:18052/PatriaAM
 RADIO PIPÍ CUCÚ | https://comodin.uy/radio/8000/320.mp3
@@ -157,5 +158,4 @@ SAO RADIO | https://stream.zeno.fm/thzvvyz3zqruv
 SARANDI 690 | https://radiolatina.live:10977/sarandi
 SENAL ZOE | https://panel.lifestreammedia.net:8010/stream
 SPORT 890 | https://radiolatina.live:10976/sport
-UNI RADIO 107.7 FM - MONTEVIDEO | http://uniradio.edu.uy:8008/uniradio
 ZORRILLA DE SAN MARTIN | https://server-usa2.radioseninternet.net/9312/stream

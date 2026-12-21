@@ -42,7 +42,6 @@ RADIO MEDIA + CI BOUAKÉ | https://stream.zeno.fm/geewmcac4louv
 RADIO MEDIA - YAMOUSSOUKRO | https://stream.zeno.fm/8af5wodfzkvtv
 RADIO NATIONALE CATHOLIQUE (RNC) — LA VOIX DE L'ÉVANGILE | https://dc1.serverse.com/proxy/rncapp/stream
 RADIO NUIT BLANCHE | https://free.rcast.net/73850
-RADIO PULSAR KATIOLA | https://stream10.vestaradio.com/RADIO-PULSAR-KATIOLA
 RADIO SAPHIR | https://stream.radiosaphir.com/listen/radiosaphir-106.8-fm/radio.mp3
 RADIO SOLEIL | https://stream.zeno.fm/z7fmrvt47uxvv
 RADIO TCHRATO | https://stream.zeno.fm/zcpvlsgfuvbuv

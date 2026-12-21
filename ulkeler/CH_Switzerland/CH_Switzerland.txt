@@ -271,7 +271,7 @@ RADIO 1 - FM 93.6 | https://stream.radio1.ch/128k
 RADIO 1 ZÜRICH | https://stream.radio1.ch/128k?utm_source=chatgpt.com
 RADIO 2GO | https://uksoutha.streaming.broadcast.radio/radio2go
 RADIO 3D | https://stream.laut.fm/radio3d
-RADIO 3FACH | http://stream01.3fach.ch:8001/live
+RADIO 3FACH | https://stream01.3fach.ch/live
 RADIO 24 | https://stream.streambase.ch/radio24/mp3-192/direct/
 RADIO 24 60ER HITS | https://stream.streambase.ch/60er/mp3-192/
 RADIO 24 70ER HITS | https://stream.streambase.ch/70er/mp3-192/
@@ -410,7 +410,7 @@ RADIO SRF 2 KULTUR | https://stream.srg-ssr.ch/m/drs2/aacp_96
 RADIO SRF 2 KULTUR (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf2/aac/192
 RADIO SRF 3 | http://stream.srg-ssr.ch/m/drs3/mp3_128
 RADIO SRF 3 (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf3/aac/192
-RADIO SRF 4 NEWS | https://stream.srg-ssr.ch/m/drs4news/aacp_96
+RADIO SRF 4 NEWS | http://stream.srg-ssr.ch/m/drs4news/mp3_128
 RADIO SRF 4 NEWS (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf4news/aac/192
 RADIO SRF MUSIKWELLE | http://stream.srg-ssr.ch/m/drsmw/aacp_96
 RADIO SRF VIRUS - INDIE ROCK | http://streaming.swisstxt.ch/m/drsvirus/mp3_128
@@ -552,7 +552,6 @@ TRAXX FM - ROCK | http://traxx019.ice.infomaniak.ch/traxx019-low.mp3
 TRAXX FM - SOUL | http://traxx006.ice.infomaniak.ch/traxx006-low.mp3
 TRAXX FM - TECH MINIMAL | http://traxx020.ice.infomaniak.ch/traxx020-low.mp3
 TRUE HOUSE CHILL | https://stream.truehouse.net:8443/chill
-TRUE HOUSE RADIO | https://stream.truehouse.net:8443/house
 URBN RADIO | https://dr2101.ice.infomaniak.ch/dr2103.mp3
 UZIC.CH :: TECHNO - MINIMAL :: BEST OF ELECTRONIC WITH TECHNO MINIMAL ELECTRO HOUSE AND PROGRESSIVE | https://uzic.ice.infomaniak.ch/uzic-128.aac
 VERTICAL RADIO | https://verticalradio.ice.infomaniak.ch/verticalradio-128.mp3

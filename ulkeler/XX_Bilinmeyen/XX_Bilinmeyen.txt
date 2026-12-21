@@ -186,23 +186,23 @@ BIGFM BADEN-WÜRTTEMBERG | http://streams.bigfm.de/bigfm-bw-128-mp3
 BIGFM BIGBALKAN | http://streams.bigfm.de/bigfm-balkan-128-mp3
 BIGFM BIGSES | http://streams.bigfm.de/bigfm-turkey-128-mp3
 BIGFM CHARTS | http://streams.bigfm.de/bigfm-charts-128-mp3
-BIGFM DANCE | http://streams.bigfm.de/bigfm-dance-64-aac
+BIGFM DANCE | http://streams.bigfm.de/bigfm-dance-128-mp3
 BIGFM DEUTSCH RAP | http://streams.bigfm.de/bigfm-deutschrap-64-aac
 BIGFM DEUTSCHER HIP-HOP | http://streams.bigfm.de/bigfm-dhiphopcharts-128-aac
 BIGFM DEUTSCHLAND ORIGINAL | http://streams.bigfm.de/bigfm-deutschland-128-aac?usid=0-0-H-A-D-30
-BIGFM EDM & PROGRESSIVE | http://streams.bigfm.de/bigfm-nitroxedm-64-aac
-BIGFM GROOVE NIGHT | http://streams.bigfm.de/bigfm-groovenight-128-aac
-BIGFM HIP HOP | http://streams.bigfm.de/bigfm-hiphop-128-mp3
+BIGFM EDM & PROGRESSIVE | http://streams.bigfm.de/bigfm-nitroxedm-128-aac
+BIGFM GROOVE NIGHT | http://streams.bigfm.de/bigfm-groovenight-128-mp3
+BIGFM HIP HOP | http://streams.bigfm.de/bigfm-hiphop-64-aac
 BIGFM LATIN BEATS | http://streams.bigfm.de/bigfm-latinbeats-128-mp3
 BIGFM MASHUP | http://streams.bigfm.de/bigfm-mashup-128-mp3
 BIGFM OLDSCHOOL RAP & HIP-HOP | http://streams.bigfm.de/bigfm-oldschool-128-aac
 BIGFM RAP FEATURE | http://streams.bigfm.de/bigfm-rapfeature-128-aac
 BIGFM REGGAE VIBEZ | http://streams.bigfm.de/bigfm-reggaevibes-128-mp3
 BIGFM RHEINLAND-PFALZ | http://streams.bigfm.de/bigfm-rlp-128-mp3
-BIGFM RNB | http://streams.bigfm.de/bigfm-rnb-128-mp3
+BIGFM RNB | http://streams.bigfm.de/bigfm-rnb-64-aac
 BIGFM ROCK AM RING | http://streams.bigfm.de/bigfm-rockamring-64-aac
 BIGFM SUNSET LOUNGE | http://streams.bigfm.de/bigfm-sunsetlounge-128-aac
-BIGFM URBAN CLUB BEATS | http://streams.bigfm.de/bigfm-urbanclubbeats-128-mp3
+BIGFM URBAN CLUB BEATS | http://streams.bigfm.de/bigfm-urbanclubbeats-128-aac
 BIGFM US RAP | http://streams.bigfm.de/bigfm-usrap-128-aac
 BIGFM WORLDBEATS | http://streams.bigfm.de/bigfm-worldbeats-128-mp3
 BIZWEBRADIO | http://us1.streamingpulse.com:7104/stream
@@ -358,7 +358,7 @@ FLUX FM-ELECTROFLUX | http://streams.fluxfm.de/elektro/mp3-320
 FLUX FM-KLUBRADIO | http://streams.fluxfm.de/klubradio/mp3-320
 FLUX FM-SOUND OF BERLIN | http://streams.fluxfm.de/soundofberlin/mp3-320
 FLUX FM-TECHNO UNDERGROUND | http://streams.fluxfm.de/technoug/mp3-320
-FLUXFM YOGA SOUNDS | http://fluxfm.streamabc.net/flx-yogasounds-mp3-320-4387219?sABC=6o278835%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1797752885
+FLUXFM YOGA SOUNDS | http://streams.fluxfm.de/yogasounds/mp3-320
 FM KAHOKU | http://radio.kahoku.net:8000/
 FRANCE BLEU | http://direct.francebleu.fr/live/fbbassenormandie-lofi.mp3
 FRANCE CULTURE | http://icecast.radiofrance.fr/franceculture-midfi.mp3
@@ -681,15 +681,15 @@ RADIO REGENBOGEN 101.1 FREIBURG | http://streams.regenbogen.de/rr-freiburg-64-aa
 RADIO REGENBOGEN 102.8 MANNHEIM | http://streams.regenbogen.de/rr-mannheim-64-aac
 RADIO REGENBOGEN - 90ER | http://streams.regenbogen.de/rr-90er-128-mp3
 RADIO REGENBOGEN - 90ER EURODANCE | http://streams.regenbogen.de/rr-eurodance-128-mp3
-RADIO REGENBOGEN - CHRISTMAS HITS | http://streams.regenbogen.de/rr-xmas-64-aac
+RADIO REGENBOGEN - CHRISTMAS HITS | http://streams.regenbogen.de/rr-xmas-128-mp3
 RADIO REGENBOGEN - CLASSIC ROCK | http://streams.regenbogen.de/rr-classicrock-128-mp3
-RADIO REGENBOGEN - DEUTSCH POP | http://streams.regenbogen.de/rr-deutschpop-64-aac
+RADIO REGENBOGEN - DEUTSCH POP | http://streams.regenbogen.de/rr-deutschpop-128-mp3
 RADIO REGENBOGEN - GUNS N' ROSES | http://streams.regenbogen.de/rr-gunsnroses-64-aac
 RADIO REGENBOGEN - INDIE-ROCK | http://streams.regenbogen.de/rr-indierock-128-mp3
 RADIO REGENBOGEN - JUST BLACK | http://streams.regenbogen.de/rr-justblack-64-aac
 RADIO REGENBOGEN - KINDERLIEDER | http://streams.regenbogen.de/rr-kinderlieder-64-aac
 RADIO REGENBOGEN - KONFETTI PARTY | http://streams.regenbogen.de/rr-konfettiparty-128-mp3
-RADIO REGENBOGEN - METAL | http://streams.regenbogen.de/rr-metal-64-aac
+RADIO REGENBOGEN - METAL | http://streams.regenbogen.de/rr-metal-128-mp3
 RADIO REGENBOGEN - METALLICA | http://streams.regenbogen.de/rr-metallica-128-mp3
 RADIO REGENBOGEN - MODERN ROCK | http://streams.regenbogen.de/rr-modernrock-64-aac
 RADIO REGENBOGEN - MUSICAL UND FILMHITS | http://streams.regenbogen.de/rr-musical-128-mp3
@@ -788,11 +788,11 @@ RPR1. - MAINZ | http://streams.rpr1.de/rpr-mainz-128-mp3
 RPR1. - TRIER | http://streams.rpr1.de/rpr-trier-64-aac
 RPR1.COUNTRY | http://streams.rpr1.de/rpr-country-128-mp3
 RPR1.DEUTSCH-POP | http://streams.rpr1.de/rpr-deutschpop-128-mp3
-RPR1.HEAVY METAL | http://streams.rpr1.de/rpr-metal-64-aac
+RPR1.HEAVY METAL | http://streams.rpr1.de/rpr-metal-128-mp3
 RPR1.KINDERLIEDER | http://streams.rpr1.de/rpr-kinder-128-mp3
 RPR1.NEUE DEUTSCHE WELLE | http://streams.rpr1.de/rpr-ndw-64-aac
 RPR1.OLD SCHOOL HIP-HOP | http://streams.rpr1.de/rpr-hiphop-128-mp3
-RPR1.OLDIES | http://streams.rpr1.de/rpr-oldies-128-mp3
+RPR1.OLDIES | http://streams.rpr1.de/rpr-oldies-64-aac
 RPR1.PAPPNASEN-PLAYLIST | http://streams.rpr1.de/rpr-pappnasen-128-mp3
 RPR1.SCHLAGERHITS | http://streams.rpr1.de/rpr-schlagerhits-64-aac
 RPR1.SOMMERHITS | http://streams.rpr1.de/rpr-summerfeeling-128-mp3

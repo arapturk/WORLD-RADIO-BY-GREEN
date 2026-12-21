@@ -198,6 +198,7 @@ CENA NEURAL | https://servidor22-3.brlogic.com:7380/live?source=website
 CENTRAL DJ | http://streaming.inweb.com.br/centraldj
 CENTRO OESTE FM | https://online.rco.com.br/stream
 CENTRO SUL FM | https://radiosnet.site/stream/centrosulfm
+CERRADO RÁDIO POP | https://radiosnet.site/stream/cerradoradiopop
 CIA FM | https://ice.fabricahost.com.br/ciafm
 CIDADE 97 - CAMPO GRANDE | https://radio.megadj.com.br/listen/cidade97/radio.mp3
 CIDADE AM 860 | https://streaming.livespanel.com:8860/stream
@@ -207,6 +208,7 @@ CIDADE FM DE MATÃO | https://virtues.live:8330/stream
 CIDADE FM NET | https://08.stmip.net:8718/live
 CIDADE GOSPEL | https://stream.zeno.fm/cfe8sw05buquv
 CIDADE LIVRE FM | https://radio.rochanet.net.br/radio/8000/cidadelivrefm.mp3
+CLASS FM SOROCABA | https://cast2.hoost.com.br:8248/stream
 CLASSIC DANCE HITS | https://stream.zeno.fm/7z9dmhaens8uv
 CLASSIC HITS BRASIL | https://stream.zeno.fm/ak2b4bhaps8uv
 CLASSIC HITS FM | https://stream.zeno.fm/hzarn14fns8uv
@@ -283,6 +285,7 @@ EDUCADORA FM BAHIA- 107.5 FM | https://streaming.educadorafm.ba.gov.br/stream-01
 EDUCATIVA 107,7 FM MACEIÓ | https://radio.saopaulo01.com.br/9370/stream
 EDUCATIVA FM 104,7 - CAMPO GRANDE | https://stream01.digilab.com.br/fertel/radio/icecast.audio
 EDUCATIVA INATEL - 107,9 FM | https://educativainatel.radioca.st/stream
+EFRAIM GOSPEL | https://radiosnet.site/stream/efraimgospel
 EHB ROCK - A RÁDIO ROCK | https://8245.brasilstream.com.br/stream
 EHB ROCK - A RÁDIO ROCK RJ | https://8249.brasilstream.com.br/stream
 ELDOPOP FM | http://stm10.srvstm.com:34794/stream
@@ -320,7 +323,7 @@ EX PLAY | https://player.streaminghd.net.br/ssl.php?p=7252&s=stm3
 FALL STRAW RADIO | https://derlei-bots.vanderlei-higinno2.chatgpt.site/api/listen/f2f881e7ddb246f39b7d6ec107fffa50/radio.mp3
 FAMA FM | https://8165.brasilstream.com.br/stream
 FAMÍLIA LABAREDA | https://srv2.braudio.com.br/7248/stream
-FAN FM ARACAJU | http://08.stmip.net:7114/
+FAN FM ARACAJU | https://08.stmip.net:7114/
 FAVORITA | https://stream1.svrdedicado.org/8064/stream
 FELICIDADE GOSPEL | https://radiosnet.site/stream/felicidadegospel
 FELINA | https://cp-1.owh.radio.br/listen/owh_s35466/radio-mp3
@@ -421,10 +424,11 @@ INDEPENDENTE FM | https://8563.brasilstream.com.br/stream
 INDIE 98 | http://indie.dyndns.tv:34100/indie98
 INSPIRA FM | https://stm28.xcast.com.br:8334/stream
 INSTRUMENTALES | https://protvradiostream.com:8350/live
-INTERATIVA FM | https://radio.saopaulo01.com.br:10766/stream
+INTERATIVA FM | https://stream.jmhost.com.br/radio/8200/radio
 INVICTA FM HD | https://stream2.svrdedicado.org/8306/stream
 IPDA - RÁDIO CAPITAL | https://playerservices.streamtheworld.com/api/livestream-redirect/AC_RADIOONLINEAAC_SC
 IRECÊ LÍDER FM 103.7 IRECÊ - BA | http://192.99.14.210:8223/stream?1716384253550=
+IRISMAR E MARTINHO | https://radiosnet.site/stream/irismaremartinho
 ISFM LITE ROCK | https://r16.ciclano.io/proxy/fundac16/stream
 ITAPEMA FM FLOREANOPOLIS | https://playerservices.streamtheworld.com/api/livestream-redirect/ITA_FLO.mp3
 ITARAMÃ FM | https://player.voxhd.com.br/proxy/7716
@@ -443,7 +447,9 @@ JOVEM PAN 100,9 FM FEIRA DE SANTANA | https://8046.brasilstream.com.br/stream
 JOVEM PAN 101,3 FM MARINGÁ | https://shout35.crossradio.com.br:18040/stream
 JOVEM PAN 103,1 FM CARUARU | https://cast4.audiostream.com.br:20003/jp101
 JOVEM PAN 107,5 FM BELÉM | https://radio01.zas.media/8038/stream
+JOVEM PAN - SÃO LUÍS | https://radio02.zas.media/proxy/jovempansaoluis/stream
 JOVEM PAN ARACAJU 88,7 FM | https://8060.brasilstream.com.br/stream
+JOVEM PAN BARRA BONITA FM | https://cc6.streammaximum.com/proxy/stream1243/stream
 JOVEM PAN BH | https://8062.brasilstream.com.br/mp3
 JOVEM PAN CAMPINAS | https://ssl.srvstm.com:6808/;
 JOVEM PAN FM | https://stream.zeno.fm/c45wbq2us3buv
@@ -586,7 +592,7 @@ MUSICAL FM 2 | https://9176.brasilstream.com.br/stream
 MUSIRAMA FM 92.1 MHZ ZYC709 (SETE LAGOAS - MG) | https://ice.fabricahost.com.br/musirama
 MÁQUINA DO TEMPO (INTERNACIONAL) | http://servidor28.brlogic.com:8212/live
 MÁQUINA DO TEMPO (MPB BRASIL) | http://servidor28.brlogic.com:8032/live
-MÁXIMA FM | http://stream03.dghost.com.br/radio/8210/stream
+MÁXIMA FM | https://stream03.dghost.com.br/radio/8210/stream
 MÁXIMA HITS FM | https://radio.saopaulo01.com.br/9486/stream
 MÁXIMA SPORT | https://stream1.svrdedicado.org/8256/stream
 MÚLTIPLA WEB RÁDIO | https://player.voxhd.com.br/proxy/7270/
@@ -654,6 +660,8 @@ OMEGA FM | https://webradio.amsolution.com.br/radio/8000/omega
 ON GOSPEL | https://radiosnet.site/stream/webradioongospel
 ONBL RÁDIO | https://cp-1.owh.radio.br/listen/owh_s33915/radio-mp3
 ONLINE FM | https://onlinefm.com.br/aovivo
+ONOBEAT | https://live9.livemus.com.br:27522/stream
+ONORADIO | https://trance02.stream.laut.fm/trance02
 OPARA NEWS WEB RÁDIO PENEDO | https://sv12.hdradios.net:7514/stream
 OSASCO RÁDIO WEB | https://stream.zeno.fm/a0f13b0ahv8uv
 OURO VERDE FM EASY 105.5 | https://8522.brasilstream.com.br/stream
@@ -743,6 +751,7 @@ RADIO 80'S BEST | https://stream.zeno.fm/g69brm53t8quv
 RADIO 80'S BEST 1 | https://stream.zeno.fm/ubvb8t68t8quv
 RADIO 80FM | https://centova3.transmissaodigital.com:20030/stream
 RADIO 97 NOVA FM | https://player.streamproarte.com.br/proxy/7270/stream
+RADIO 103 FM | https://ice.fabricahost.com.br/wh3103fm
 RADIO 104 URUGUAIANA | https://stm15.xcast.com.br:13102/stream
 RADIO 365 | https://str1.castradios.com.br:10998/
 RADIO A VOZ DA SALVAÇÃO DIVINA | https://cast1.midiazdx.com.br:6678/stream
@@ -765,7 +774,6 @@ RADIO ARAGUAINA GOSPEL | https://sonicpanel.oficialserver.com/8316/stream
 RADIO ASPEN BRAZIL | https://br.srvgarcia.com.br/listen/radioaspen/radio.mp3
 RADIO ATLÂNTICA FM 98.5 | https://casthttps.suaradionanet.net/10524/stream
 RADIO AVIVAFE | https://stream.zeno.fm/tfd89q2psbruv
-RADIO BABO | https://cc6.streammaximum.com/proxy/radiobabo/stream
 RADIO BELEM | https://sonicpanel.oficialserver.com/8110/stream
 RADIO BIG LOVE | https://stm9.xcast.com.br:9958/stream
 RADIO BITCOIN | https://stream.radiobitcoin.org/radio
@@ -841,6 +849,7 @@ RADIO GOSPEL MINAS | https://stream2.svrdedicado.org/8546/stream
 RADIO GOSPEL PALMAS | https://sonicpanel.oficialserver.com/8108/stream
 RADIO GOSPEL SOM HD | https://stream.zeno.fm/gzotr3mendduv
 RADIO GUARANI FM 103.3 | https://stream.zeno.fm/4nt686ppvzzuv
+RADIO GUIRICEMA | https://server25.srvsh.com.br:8372/
 RADIO HARAGANO | https://casthttps1.suaradionanet.net/13175/stream
 RADIO HARMONIA MERCOSUL FM 100.7 MHZ | https://stm1.srvif.com:13938/stream
 RADIO HITS RECIFE FM | https://hitsrecife.jmvstream.com/stream
@@ -850,7 +859,6 @@ RADIO ILUSTRADA FM 102.3 | https://ice.fabricahost.com.br/ilustradafm
 RADIO IMPACTO WEB | https://s19.maxcast.com.br:8746/live?id=981443262354
 RADIO INCONFIDENCIA AM | https://ssl.zoeweb.net/proxy/inconfidencia2?mp=/stream
 RADIO INSTRUMENTAL GOSPEL | http://live8.livemus.com.br:27142/stream
-RADIO INTER 99 FM | https://stream1.svrdedicado.org/8278/stream
 RADIO ITATAIA | https://radio.saopaulo01.com.br/8270/stream
 RADIO JAMAICA BRASILEIRA | https://s03.transmissaodigital.com:6772/stream
 RADIO JAUENSE | https://s38.maxcast.com.br:8091/live
@@ -858,7 +866,6 @@ RADIO JAZZ MEDLEY | http://server01.ouvir.radio.br:8006/stream
 RADIO JJB | https://stream.zeno.fm/ybu31tfc8ehvv
 RADIO JOVEM PAN 99.1 FM BELO HORIZONTE | https://8062.brasilstream.com.br//stream?origem=jovem_pan_site
 RADIO JOÃO SÁ SAMBA | https://cast.radiu.live:9966/stream
-RADIO KS | https://radio.webfrequencia.com.br/listen/radioks/radioks
 RADIO LADO B DO LADO B | https://ladobdoladob.stream.laut.fm/lado_b_do_lado_b
 RADIO LASAFÁ | https://servidor29-3.brlogic.com:8100/live
 RADIO LEVE - SANTOS | https://s09.maxcast.com.br:8098/live
@@ -961,7 +968,6 @@ RADIO UAI DO TONY | https://stream2.svrdedicado.org:7186/stream
 RADIO UENF | https://stream-172.zeno.fm/pfsm8zen0lguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZnNtOHplbjBsZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzIuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlM1R0dLaktPVFh5cHdkSzRTd1NtSnciLCJpYXQiOjE3NDAyNDg3NDEsImV4cCI6MTc0MDI0ODgwMX0.zRlAJC0hMSi3Kk3NDNBt-XgwR29XnagIU6WYqFLfJi0&1740248741087
 RADIO UFAL | https://directradios.net/proxy/ufal?mp=/stream
 RADIO UIRAPURU | https://radio.saopaulo01.com.br:7002/stream
-RADIO UNIARA | http://radio.uniara.com.br:88/broadwavehigh.mp3
 RADIO UNIVERSITÁRIA DE RORAIMA | https://radio.ufrr.br/radio.mp3
 RADIO VENCESLAU FM | http://servidor27-3.brlogic.com:8040/live?source=website
 RADIO VERDE VIDA | https://srv.radioverdevida.com.br/listen/rvv/normal
@@ -987,9 +993,11 @@ RADIOYAH | https://cp-1.owh.radio.br/listen/owh_s35277/radio-mp3
 RAEMI RADIO BRASIL (#1) | https://blob.raemi.xyz/radio/stream/72b35fad-fba0-45c1-9b63-b79f647c097b
 RAINHA 89FM | https://usa14.fastcast4u.com/proxy/rainha89fm?mp=/1&nocache=1782134708873
 RC FM 98,1 | https://player.transmissaodigital.com/proxy/7434/
+RCC FM | https://hts03.brascast.com:9000/live
 RDR FM | https://ice.fabricahost.com.br/rdrparanavai
 RDW RÁDIO WEB | https://radiowebzonasulpoa.duckdns.org/listen/webradiozonasulpoa/radio.mp3
 REDE 3.16 | https://servidor21.brlogic.com:7976/live
+REDE ALEGRIA | https://radiosnet.site/stream/redealegria
 REDE ALELUIA 100,3 FM MACEIÓ | https://station.azrmcsoftbroadcast.com.br/listen/radio_alagoas/Alagoas
 REDE ALELUIA FM 10 | https://stream.zeno.fm/yo8kfovttoatv
 REDE ALFA ABC | https://player.voxhd.com.br/proxy/7208
@@ -1004,8 +1012,10 @@ REDE GOSPEL | https://stm5.srvvox.com.br:7236/stream
 REDE GOSPEL BRASIL | https://radiosnet.site/stream/rbg
 REDE GRAUNA FM | https://centova11.ipstm.net:20032/stream
 REDE IMPACTO GOSPEL | https://radiosnet.site/stream/redeimpactogospel
+REDE JOVEM GOSPEL | https://radiosnet.site/stream/redejovemgospel
 REDE MANO SANTANA | https://hts01.brascast.com:8164/live
 REDE NOVA GOSPEL | https://radiosnet.site/stream/redenovagospel
+REDE PENTECOSTAL | https://radiosnet.site/stream/redepentecostal
 REDE RESGATE FM | https://stm9.xcast.com.br:12854/
 REFLEXÃO GOSPEL | https://radiosnet.site/stream/radioreflexaogospel
 REGGAE JAH | https://s09.w3bserver.com/listen/reggaejahcom/radio.mp3
@@ -1045,6 +1055,7 @@ RÁDIO 97.7 FM FOZ | https://audiostreaming1.septecloud.com.br/radio/8030/radio.
 RÁDIO 98 FM | https://radio98.jmvstream.com/stream
 RÁDIO 98 FM DIAMANTINA | https://player.srvsh.com.br/proxy/7116
 RÁDIO 98FM | https://playerservices.streamtheworld.com/api/livestream-redirect/98FM_CWBAAC_SC
+RÁDIO 99.5 FM | https://servidor25.brlogic.com:7024/live
 RÁDIO 100 FM | https://stream-012.zeno.fm/3x2dtz84qzzuv?zs=3I6xOdjNTymq-ntfNuxrdg?dist=mix-web-player-radio-ao-vivo&803368.5984383549
 RÁDIO 102 FM | http://rrdns-rcr.webnow.com.br/radio102.aac?1513441337663=
 RÁDIO 104 FM | https://cast4.audiostream.com.br:2651/mp3
@@ -1057,6 +1068,7 @@ RÁDIO 107 FM BH | https://stm3.srvif.com:8304/;
 RÁDIO A MAIS SERTANEJA | https://srv3.soundstream.com.br/listen/amaissertaneja/live
 RÁDIO A RAZÃO | https://azura.acessaradios.com.br/listen/arazao/live
 RÁDIO ACESA 87.5 FM | https://stream.hospedandosites.com.br/8084/stream
+RÁDIO ACESSO GOSPEL | https://radiosnet.site/stream/radioacessogospel
 RÁDIO AD DEL | https://radiosnet.site/stream/radioaddel
 RÁDIO AD PERUS CAPIVARI | https://stm2.sradios.com.br:7102/stream
 RÁDIO AD PIAUÍ | https://radiosnet.site/stream/radioadpiaui
@@ -1065,6 +1077,7 @@ RÁDIO ADORA TOP | https://radiosnet.site/stream/radioadoratop
 RÁDIO ADORA+ | https://stm2.sradios.com.br:7058/stream
 RÁDIO ADORAI ALTO VALE | https://hts02.brascast.com:8682/stream
 RÁDIO ADVENTO | http://paineldj6.com.br:11430/live
+RÁDIO AFUÁ GOSPEL | https://radiosnet.site/stream/radioafuagospel
 RÁDIO AGIR DE DEUS | https://player.voxhd.com.br/proxy/7266
 RÁDIO AGITO GOSPEL | https://radiosnet.site/stream/radioagitogospel
 RÁDIO AGNUS DEI FM | https://hts03.brascast.com:9144/live
@@ -1072,6 +1085,7 @@ RÁDIO AGRO HOJE | https://stream.meuci.com.br/listen/radio_agro_hoje/radio.mp3
 RÁDIO AGULHA | https://titton.dvr.ovh:6702/stream
 RÁDIO AKIBA | https://stm3.painelcast.com:7770/stream
 RÁDIO ALCEU VALENÇA | https://stream.zeno.fm/u2cpdplmwizvv
+RÁDIO ALDEIA GOSPEL | https://radiosnet.site/stream/aldeiagospel
 RÁDIO ALEGRE VALE HISTÓRICO | https://stm1.streamproarte.com.br:7144/stream
 RÁDIO ALELUIA MUSIC | https://radio02.zas.media/proxy/aleluia/stream
 RÁDIO ALFA FM | https://live.paineldj.com.br/proxy/alfa105mp3?mp=%2Fstream
@@ -1086,6 +1100,7 @@ RÁDIO ALTOS LOUVORES | https://radiosnet.site/stream/radioaltoslouvores
 RÁDIO ALVORADA | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADAAAC.aac
 RÁDIO ALVORADA (MP3) | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA.mp3
 RÁDIO ALVORADA DO SERTÃO | https://stm25.xcast.com.br:9524/stream
+RÁDIO ALVORADA GOSPEL | https://radiosnet.site/stream/radioalvoradagospel
 RÁDIO ALÔ GOSPEL | https://grenal.audiostream.com.br:20000/aac
 RÁDIO AM NEWS | https://stm17.painelcast.com:7442/stream
 RÁDIO AMADO BATISTA | https://stream-282.surfernetwork.com/aeab6tt0yqruv
@@ -1097,6 +1112,8 @@ RÁDIO AMIGOS DO SAMBA | https://stm8.voxhd.com.br:8342/
 RÁDIO AMIGOS DO SERTANEJO | https://stm10.voxhd.com.br:7846/;
 RÁDIO AMORIM 104.1 FM | http://streaming05.maxcast.com.br:8080/live
 RÁDIO AMÉRICA FM | https://everest.radionanet.com:9110/stream
+RÁDIO ANAJÁS GOSPEL | https://radiosnet.site/stream/radioanajasgospel
+RÁDIO ANANINDEUA GOSPEL | https://radiosnet.site/stream/radioananindeuagospel
 RÁDIO ANCHITEA FM | https://stream.zeno.fm/by5e85m794zuv
 RÁDIO ANDRÔMEDA | https://stream.zeno.fm/5uvysp6yyuhvv
 RÁDIO ANOS 80 | http://live2.livemus.com.br:27400/live
@@ -1106,6 +1123,7 @@ RÁDIO ANTENA 1 VITÓRIA | https://antenaone.crossradio.com.br/stream/1;
 RÁDIO ANTENADOS GOSPEL | https://radiosnet.site/stream/radioantenadosgospel
 RÁDIO APARECIDA | https://aparecida.jmvstream.com/stream?1771934151722
 RÁDIO APOCALIPSE FM | http://stm11.tecradio.com.br:15890/
+RÁDIO ARACAJU GOSPEL | https://radiosnet.site/stream/radioaracajugospel
 RÁDIO ARAGUAIA AM | https://radio.saopaulo01.com.br:10881/stream
 RÁDIO ARARANGUÁ FM 95.5 | https://stream.loopert.com/stream/183
 RÁDIO ARAUTO 95.7 FM | https://stm10.virtualcast.com.br:8282/arautoveracruz
@@ -1121,6 +1139,7 @@ RÁDIO ATLÂNTIDA FM FLORIANÓPOLIS | https://playerservices.streamtheworld.com/
 RÁDIO ATUAL | https://ice.fabricahost.com.br/radioatual941
 RÁDIO AUTOESTIMA JD33 | https://stm20.xcast.com.br:8858/stream
 RÁDIO AUTÊNTICA FAVELA FM | https://s30.maxcast.com.br:8114/live
+RÁDIO AVIVAMENTO PENTECOSTAL | https://radiosnet.site/stream/radioavivamentopentecostal
 RÁDIO AXÉ DAS ANTIGAS | https://stream.zeno.fm/3qtbru47j3zvv
 RÁDIO AZUL FM | https://r16.ciclano.io/proxy/rdioazul/stream
 RÁDIO AÇÃO FM | https://stream.zeno.fm/zul695dedzauv
@@ -1135,6 +1154,7 @@ RÁDIO BATUTA CLÁSSICOS | http://classicoims.out.airtime.pro:8000/classicoims_a
 RÁDIO BATUTA MPB - A WEBRADIO DO INSTITUTO MOREIRA SALLES | http://radioims.out.airtime.pro:8000/radioims_a
 RÁDIO BBN 96.1 FM | https://audio-edge-es6pf.mia.g.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
 RÁDIO BEACH PARK FM | http://www.radioideal.net:8026/;stream/1
+RÁDIO BELÉM GOSPEL | https://radiosnet.site/stream/radiobelemgospel
 RÁDIO BEM SERTANEJA | https://stream.laut.fm/tiagosilva
 RÁDIO BERLINDA | https://stream01.ouveai.com.br:1028/stream
 RÁDIO BETESDA | https://radiosnet.site/stream/radiobetesda
@@ -1148,6 +1168,9 @@ RÁDIO BLACK IN LOVE | https://hts02.brascast.com:9890/live
 RÁDIO BOA 94.1 FM ALAGOINHAS | https://cast.radiu.live:9304/stream
 RÁDIO BOA FM | https://webradio.amsolution.com.br/radio/8290/boa
 RÁDIO BOA PB | https://radio01.zas.media/8024/stream
+RÁDIO BOM JESUS 98.1 FM | https://stream19.streamingdevideo.com.br:18050/stream?1785695163267
+RÁDIO BOM JESUS GOSPEL | https://radiosnet.site/stream/radiobomjesusgospel
+RÁDIO BOM SAMARITANO | https://radiosnet.site/stream/radiobomsamaritano
 RÁDIO BOM SUCESSO 95.5 FM | http://euroticast5.euroti.com.br:8110/stream?1771878954178
 RÁDIO BOMBEIROS | https://radio2.cbm.df.gov.br/stream.mp3
 RÁDIO BOSSA NOVA BRAZIL | http://54.38.43.201:8009/stream-128kmp3-BossaNovaBrazil
@@ -1165,20 +1188,24 @@ RÁDIO BÍBLIA NVT | https://radiosnet.site/stream/biblianvt
 RÁDIO BÍBLIA SBB | https://servidor30-4.brlogic.com:7398/live
 RÁDIO C BRASIL | https://stm5.painelcast.com:7578/stream
 RÁDIO CACHOEIRA 94.7 FM | http://s01.transmissaodigital.com:7120/stream
+RÁDIO CACHOEIRA GOSPEL | https://radiosnet.site/stream/radiocachoeiragospel
 RÁDIO CAFÉ MODÃO | https://stm22.xcast.com.br:8866/
 RÁDIO CAFÉ VIOLA | https://stm6.xcast.com.br:9328/
 RÁDIO CAIARI | https://9484.brasilstream.com.br/stream
 RÁDIO CAIÇARA | https://cast4.audiostream.com.br:2654/mp3
 RÁDIO CAMBIRELA - VIRTUAL,MAS REAL. | https://stm1.srvif.com:7244/stream
 RÁDIO CAMBUCA FM | https://sonicpanel.oficialserver.com/8038/stream
+RÁDIO CAMETÁ GOSPEL | https://radiosnet.site/stream/radiocametagospel
 RÁDIO CAMINHO ETERNO | https://radiosnet.site/stream/radiocaminhoeterno
 RÁDIO CAMPEIRA FM | https://servidor34-3.brlogic.com:8164/live?source=website
 RÁDIO CAMPINAS FM | https://sonicpanel.oficialserver.com/8066/stream
 RÁDIO CAMPOS BRANCO | https://radiosnet.site/stream/radiocamposbranco
 RÁDIO CAMPOS SALES GOSPEL | https://radiosnet.site/stream/radiocampossalesgospel
 RÁDIO CANARINHO FM | https://paineldj6.com.br:20082/stream
+RÁDIO CANARINHO GOSPEL | https://radiosnet.site/stream/radiocanarinhogospel
 RÁDIO CANTO GOSPEL | https://radiosnet.site/stream/radiocantogospel
 RÁDIO CAPANEMA FM 90,5 | https://stream.radiocapanema.com.br/stream
+RÁDIO CAPITAL GOSPEL | https://radiosnet.site/stream/radiocapitalgospel
 RÁDIO CAPITAL RIO | https://stream3.svrdedicado.org/8040/stream
 RÁDIO CARIOCA FUTEBOL | https://stm23.srvaudio.com.br:9456/
 RÁDIO CARISMAS TERESINA | https://player.voxtreamhd.com.br/proxy/8728/type=mp3
@@ -1187,7 +1214,7 @@ RÁDIO CASTANHAL 105.9 FM | https://server08.srvsh.com.br:8484/stream
 RÁDIO CATARINENSE FM | https://catarinensefm.streams.com.br/stream
 RÁDIO CATEDRAL FM 106.7 | https://hts10.brascast.com:13728/live
 RÁDIO CATURITÉ | http://radio01.logicahost.com.br:8255/;stream.nsv?1732909310643
-RÁDIO CATÓLICA | https://stream1.svrdedicado.org/8296/stream?1645883152013=
+RÁDIO CATÓLICA | https://stm5.painelcast.com:7574/stream
 RÁDIO CAVERÁ FM 87.9 | https://s05.maxcast.com.br:8012/live?id=692006007223
 RÁDIO CAXIAS | https://stream.radiocaxias.com.br/listen/radiocaxias/radio.mp3
 RÁDIO CBMN | https://servidor40.brlogic.com:8832/live
@@ -1197,6 +1224,7 @@ RÁDIO CDL FM | https://9595.brasilstream.com.br/stream
 RÁDIO CEADEP | https://radiosnet.site/stream/radioceadep
 RÁDIO CELESTE | https://servidor15-4.brlogic.com:7072/live
 RÁDIO CENECISTA | https://stream.hospedandosites.com.br/8028/stream
+RÁDIO CENTRAL GOSPEL | https://radiosnet.site/stream/radiocentralgospel
 RÁDIO CENTRO AMÉRICA - RONDONÓPOLIS | https://centova.svdns.com.br:20111/stream
 RÁDIO CHAPADA 101.9 FM | https://stm6.xcast.com.br:7866/stream
 RÁDIO CHARME | https://stm1.stmsrv.com:8546/;
@@ -1235,7 +1263,7 @@ RÁDIO CLUBE TRANS | https://live.paineldj.com.br/proxy/transclube?mp=%2Fstream
 RÁDIO CLÁSSICA | https://stm11.painelcast.com:7530/stream
 RÁDIO CNS | https://s18.maxcast.com.br:8702/live
 RÁDIO COISAS BACANAS | https://s18.maxcast.com.br:8256/live
-RÁDIO COLMÉIA | https://ice.fabricahost.com.br/radiocolmeia
+RÁDIO COLMÉIA 98.7 FM | https://stm04.virtualcast.com.br:8024/colmeiamaringa?1771884660703
 RÁDIO COLMÉIA AM | https://ice.fabricahost.com.br/colmeiaam
 RÁDIO COMUNITARIA FM | https://servidor22-4.brlogic.com:8716/live
 RÁDIO COMUNITÁRIA ACONCHEGO | https://fm.radioaconchego.org/
@@ -1246,7 +1274,6 @@ RÁDIO CONECTADOS GOSPEL | https://radiosnet.site/stream/radioconectadosgospel
 RÁDIO CONEXÃO 103 FM | https://radio02.zas.media/proxy/conexao/stream
 RÁDIO CONEXÃO ADORAI | https://radiosnet.site/stream/radioconexaoadorai
 RÁDIO CONEXÃO REGGAE | https://s23.maxcast.com.br:8651/live
-RÁDIO CONEXÃO SERTÃOZINHO | https://trocoradios.shop/listen/r%C3%A1dio_conex%C3%A3o/radio.aac
 RÁDIO CONEXÃO TOTAL | https://stm26.xcast.com.br:9840/stream
 RÁDIO CONGONHAS | https://live.paineldj.com.br/proxy/congonhashd?mp=%2Fstream
 RÁDIO CONQUISTA | https://rrdns-megasistema.webnow.com.br/conquista.aac
@@ -1266,6 +1293,7 @@ RÁDIO CULTURA BLACK | https://rculturablack.radioca.st/
 RÁDIO CULTURA DE LAVRAS 96.5 FM (LAVRAS - MG) | https://servidor36.brlogic.com:7048/live
 RÁDIO CULTURA FM 100.9 BRASÍLIA DF | https://ssl1.transmissaodigital.com:20028/live
 RÁDIO CURRAL NOVO GOSPEL | https://radiosnet.site/stream/radiocurralnovogospel
+RÁDIO CURRALINHO GOSPEL | https://radiosnet.site/stream/radiocurralinhogospel
 RÁDIO CURTIDORES DO VINIL | https://stm1.ahtvox.com.br:7002/stream
 RÁDIO CV MAIS 97.5 FM | https://ssl1.transmissaodigital.com:20098/;?1771932556038
 RÁDIO CYBER BATIDÃO WEB | https://player.srvsh.com.br/proxy/8092
@@ -1295,6 +1323,7 @@ RÁDIO DIFUSORA PANTANAL 101.9 FM - CAMPO GRANDE | https://aovivo.difusorapantan
 RÁDIO DIFUSORA SUL DA BAHIA | https://conecta.welltecnologia.com.br/radio/8110/radio.mp3
 RÁDIO DIFUSÃO FM ERECHIM | http://stm10.virtualcast.com.br:8322/difusaoerechimfm
 RÁDIO DIGITAL ROMÂNTICA GOSPEL | https://painelstream.net/player-ssl/rvn01/8160
+RÁDIO DINÂMICA GOSPEL | https://radiosnet.site/stream/radiodinamicagospel
 RÁDIO DISCO FUNK | https://s30.maxcast.com.br:8084/live
 RÁDIO DISCO FUNK BR | http://streaming12.hstbr.net:8084/live
 RÁDIO DISNEY 91.3 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3
@@ -1313,7 +1342,7 @@ RÁDIO ECOLÓGICA FM 98,7 MHZ (SÃO JOÃO DEL REI - MG) | https://server06.srvsh
 RÁDIO ED TUDO UM POUCO | https://stm6.voxhd.com.br:8704/
 RÁDIO EDM | https://stm16.xcast.com.br:7454/
 RÁDIO EDUCACAO RURAL | https://stream.jmhost.com.br/radio/8340/stream/1
-RÁDIO EDUCADORA 91.7 FM | https://9716.brasilstream.com.br/stream
+RÁDIO EDUCADORA 91.7 FM | https://stm22.xcast.com.br:11282/stream
 RÁDIO EIXO | https://hts02.brascast.com:9758/live
 RÁDIO ELBA RAMALHO | https://stream.zeno.fm/qpblmw8jlynvv
 RÁDIO ELDORADO 87.9 FM - PARACATU MG | https://srv2.braudio.com.br/7174
@@ -1333,6 +1362,7 @@ RÁDIO ESTAÇÃO 6972 | https://usa14.fastcast4u.com/proxy/vfa?mp=/1
 RÁDIO ESTAÇÃO GOSPEL | https://radiosnet.site/stream/radioestacaogospeloficial
 RÁDIO ESTAÇÃO REGGAE | http://13.stmip.in:27472/
 RÁDIO ESTEREOSOM FM | https://ice.fabricahost.com.br/estereosom
+RÁDIO ESTILO MIX | https://radiosnet.site/stream/radioestilomix
 RÁDIO ESTOICA | https://servidor20-2.brlogic.com:7052/live
 RÁDIO ESTRADA REAL FM 102.5 MHZ (OURO BRANCO - MG) | https://9981.brasilstream.com.br/stream
 RÁDIO ESTREITO GOSPEL | https://radiosnet.site/stream/radioestreitogospel
@@ -1345,6 +1375,7 @@ RÁDIO EVANGÉLICA ESTRELA DA MANHÃ | https://stm23.xcast.com.br:11258/stream
 RÁDIO EXECUTIVA GOIÂNIA | http://live.ojc.com.br:8000/c2f4/myStream/playlist
 RÁDIO EXPRESSO GOSPEL | https://radiosnet.site/stream/radioexpressogospel
 RÁDIO FAGNER | https://stream.zeno.fm/rpxw1znq1zhvv
+RÁDIO FAMÍLIA CRISTÃ | https://radiosnet.site/stream/radiofamiliacrista
 RÁDIO FANDANGO 102.5 FM | https://s01.transmissaodigital.com:7112/stream
 RÁDIO FEDERAL FM | https://icecast2.ufpel.edu.br/live
 RÁDIO FEDERAL FM 101,3 MHZ UNIFAL | http://cast61.sitehosting.com.br:8443/live
@@ -1355,7 +1386,7 @@ RÁDIO FLASHBACK TERESINA | https://stm26.xcast.com.br:11378/stream
 RÁDIO FLORES GOSPEL | https://radiosnet.site/stream/radiofloresgospel
 RÁDIO FLORESTA GOSPEL | https://radiosnet.site/stream/radioflorestagospel
 RÁDIO FLORICULTURA | https://stream.zeno.fm/srvff6a6aa9uv
-RÁDIO FM 93.1 | https://servidor25.brlogic.com:7024/live
+RÁDIO FM 95 | https://ice.fabricahost.com.br/radio95fm
 RÁDIO FM 97 | https://radio.saopaulo01.com.br/8164/stream
 RÁDIO FM 99 | https://hts02.brascast.com:8862/live
 RÁDIO FM EDUCATIVA UCDB | https://radio.megadj.com.br/listen/educativaucdb/radio.mp3
@@ -1366,6 +1397,7 @@ RÁDIO FORRÓ CEARÁ | https://radio.forroceara.com.br/listen/forroceara/radio.m
 RÁDIO FORRÓ DAS ANTIGAS | https://stream.zeno.fm/fkb31xggntzuv
 RÁDIO FORRÓ GOSPEL | https://radiosnet.site/stream/radioforrogospel
 RÁDIO FORRÓ GOSPEL FORTALEZA | https://radiosnet.site/stream/radioforrogospelfortaleza
+RÁDIO FORRÓ MIX | https://stream-286.surfernetwork.com/5vnerzcuqz1tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1dm5lcnpjdXF6MXR2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0RWR6ei1OR1RPbVNQeWk3eFRhVEl3IiwiaWF0IjoxNzk3Nzg3MjY4LCJleHAiOjE3OTc3ODczMjh9._BHKZJxMyY6mIMt7VI-fhbSzKyJvP_I3iU49iVKTrUQ
 RÁDIO FORTALEZA GOSPEL | https://radiosnet.site/stream/radiofortalezagospel
 RÁDIO FOX ROCK | http://09.stmip.net:8422/stream
 RÁDIO FRANCA GOSPEL | https://radiosnet.site/stream/radiofrancagospel
@@ -1425,6 +1457,7 @@ RÁDIO GV GOSPEL | https://stm.megagv.com.br/listen/gv_gospel/stream
 RÁDIO HAPPINESS - POP MUSIC | https://player.transmissaodigital.com/proxy/7488
 RÁDIO HARPA CRISTÃ | https://radiosnet.site/stream/reliquiasgospel
 RÁDIO HITS 87.9 FM | https://wz7.servidoresbrasil.com:9984/stream?1771864365030
+RÁDIO HITS MARCANTES | https://radiosnet.site/stream/radiohitsmarcantes
 RÁDIO HITS SERTANEJO | https://stm.srvgarcia.com.br/listen/hitssertanejo/stream
 RÁDIO HORA | https://srvradio.indioweb.com.br/listen/radio_hora/radiohora.mp3
 RÁDIO HOSPÍCIO TRICOLOR | https://servidor39.brlogic.com:8624/live#.mp3
@@ -1432,6 +1465,7 @@ RÁDIO HOT 107 FM | https://9772.brasilstream.com.br/stream?1771879083516
 RÁDIO HT | https://servidor39.brlogic.com:8624/live
 RÁDIO I LOVE ANOS 80'S | https://shit-is-merda.stream.laut.fm/shit-is-merda
 RÁDIO IBERABA | https://servidor26-3.brlogic.com:8004/live?source=website
+RÁDIO IMACULADA DE POMPEIA | https://imaculada.wncast.com.br/stream
 RÁDIO IMACULADA FM | https://radio.saopaulo01.com.br:10863/stream
 RÁDIO IMBIARA FM | https://8520.brasilstream.com.br/stream
 RÁDIO IMEDIATA | https://player.srvsh.com.br/proxy/7962
@@ -1450,7 +1484,7 @@ RÁDIO IRECÊ LÍDER FM | https://centova5.transmissaodigital.com:20090/stream
 RÁDIO ITAINÓPOLIS GOSPEL | https://radiosnet.site/stream/radioitainopolisgospel
 RÁDIO ITALIANSONG | https://italiansong.stream.laut.fm/italiansong
 RÁDIO ITAPERUNA | https://8143.brasilstream.com.br/stream
-RÁDIO ITAPOAN 97.5 FM | http://cast.radiu.live:9300/stream
+RÁDIO ITAPOAN FM 97.5 | https://cast.radiu.live:9300/stream
 RÁDIO ITAPOÁ FÁCIL | https://cast5.hoost.com.br:8175/stream
 RÁDIO ITAPUÍ 100.3 FM | https://stm3.srvif.com:6756/stream
 RÁDIO ITATIAIA 95.7 FM | https://8903.brasilstream.com.br/stream
@@ -1502,6 +1536,7 @@ RÁDIO LIDERANÇA GOSPEL | https://radiosnet.site/stream/radioliderancagospel
 RÁDIO LIFE FM | https://stream1.svrdedicado.org/8330/stream
 RÁDIO LIGA SAMBA | http://srv1.braudio.com.br:7308/;stream.nsv
 RÁDIO LIGHT 103.9 FM | https://8231.brasilstream.com.br/stream?1771879486925
+RÁDIO LIMOEIRO GOSPEL | https://radiosnet.site/stream/radiolimoeirogospel
 RÁDIO LIRIO DOS VALES | https://stream1.svrdedicado.org/8076/stream
 RÁDIO LITE | https://superaudio.radio.br/radio/8000/stream
 RÁDIO LITORAL PAULISTA | https://servidor23-3.brlogic.com:7036/live?source=website
@@ -1511,15 +1546,19 @@ RÁDIO LOCAL SIVB | https://s19.maxcast.com.br:8966/live
 RÁDIO LOGOS | https://player.voxhd.com.br/proxy/7964
 RÁDIO LOUVOR BRASIL | https://stm2.radioipbr.com.br:7096/stream
 RÁDIO LOUVOR E ADORAÇÃO | https://stream.zeno.fm/s8e9hmqy3rhvv
+RÁDIO LOUVOR ETERNO | https://radiosnet.site/stream/radiolouvoreterno
 RÁDIO LOUVOR GOSPEL | https://stream.zeno.fm/u4vayqxx9vzuv
 RÁDIO LOUVORES A DEUS | https://painel.onlineradios.com.br/listen/radio_louvores_a_deus/2
 RÁDIO LOVE LINE | https://stream.zeno.fm/v2z95fynb8zuv
 RÁDIO LUCAS | https://stm2.srvif.com:8122/stream
 RÁDIO LUIZ BAHIA 104.9 FM - TV NEWS BA | https://stream.zeno.fm/56t6vh5u298uv
 RÁDIO LUIZ GONZAGA | https://stream.zeno.fm/qqbd8ta7ps8uv
+RÁDIO LUZILÂNDIA GOSPEL | https://radiosnet.site/stream/radioluzilandiagospel
+RÁDIO MA GOSPEL | https://radiosnet.site/stream/radiomagospel
 RÁDIO MACACOS | https://paineldj5.com.br/proxy/macacos?mp=%2Fstream
 RÁDIO MACANUDA | https://servidor34-4.brlogic.com:7032/live
 RÁDIO MACAPÁ FM | https://sonicpanel.oficialserver.com/8070/stream
+RÁDIO MADEIRO GOSPEL | https://radiosnet.site/stream/radiomadeirogospel
 RÁDIO MAGIA 107.3 FM | https://play.wisestream.io/magiafm
 RÁDIO MAIS BLUMENAU | https://player.pluscast.com.br/proxy/7040/stream
 RÁDIO MAIS CUIABÁ | https://hts01.brascast.com:12102/live
@@ -1549,11 +1588,13 @@ RÁDIO MEGA 87.9 FM | https://s1.dvr.ovh:7006/stream
 RÁDIO MEGA 94 | https://play.audiopromax.com/listen/mega94cg/live
 RÁDIO MEGA GOSPEL | https://player.painelmegahost.com.br/proxy/7004
 RÁDIO MEGA RIO | https://servidor36.brlogic.com:8300/live?type=.mp3
+RÁDIO MELGAÇO GOSPEL | https://radiosnet.site/stream/radiomelgacogospel
 RÁDIO METROPOLITANA 98.5 FM LIGHT | https://ice.fabricahost.com.br/metropolitanasplight
 RÁDIO METROPOLITANA 98.5 FM POP | https://ice.fabricahost.com.br/metrosppop
-RÁDIO METROPOLITANA FM | https://cloud.cdnseguro.com:2008/
+RÁDIO METROPOLITANA FM | https://radio.saopaulo01.com.br/9336/stream
 RÁDIO METROPOLITANA GOSPEL | https://radiosnet.site/stream/radiometropolitanagospel
 RÁDIO METRÓPOLE FM 101.3 SALVADOR | https://listen.radioking.com/radio/268642/stream/313975
+RÁDIO MEU ALVO É CRISTO | https://radiosnet.site/stream/radiomeualvoecristo
 RÁDIO MGT SERTANEJO | https://cast.mgtradio.net/radio/8000/aac
 RÁDIO MGT UNIVERSITÁRIO | https://cast.mgtradio.net/radio/8020/aac
 RÁDIO MIMOSO FM | https://player.painelcast.com/proxy/7254
@@ -1583,6 +1624,7 @@ RÁDIO MORADA LITORAL | https://stream2.svrdedicado.org/8334/stream
 RÁDIO MORRINHOS | https://8886.brasilstream.com.br/mp3
 RÁDIO MOTO WEB | https://stream.zeno.fm/facr031wgtzuv
 RÁDIO MS 87.9 FM - MIMOSO DO SUL | http://stm1.voxtreaming.com.br:7254/stream?1740250557606
+RÁDIO MUANÁ GOSPEL | https://radiosnet.site/stream/radiomuanagospel
 RÁDIO MULTI GOSPEL | https://radiosnet.site/stream/radiomultigospel
 RÁDIO MUNDI 99,3 FM | https://ice.fabricahost.com.br/mundifm
 RÁDIO MUNDO DO SABER | https://radio.colegiomundodosaber.com.br/listen/mundo-do-saber/radio.mp3
@@ -1590,6 +1632,7 @@ RÁDIO MUNICIPAL FM 92.5 FM QUEDAS | https://8590.omegastreaming.com.br/stream
 RÁDIO MURICI | https://sv15.hdradios.net:7966/stream
 RÁDIO MUSIC HALL | http://server02.ouvir.radio.br:8050/stream
 RÁDIO MUSIC PLAY ITAQUERA | https://stm2.streaminghd.net.br/7356
+RÁDIO MYAGO | https://radio.myago.com.br/stream
 RÁDIO MÁQUINA INSTRUMENTAL | https://servidor29-2.brlogic.com:8578/live
 RÁDIO MÁXIMA GOIÂNIA | http://sv12.hdradios.net:7696/
 RÁDIO MÁXIMA WEB BH | https://live.paineldj.com.br/proxy/maximaweb?mp=%2Fstream
@@ -1599,8 +1642,9 @@ RÁDIO MÚSICA JAH | https://stream.zeno.fm/qr4macgeg6quv
 RÁDIO NACIONAL DO RAP | https://stream.zeno.fm/n691n634cy8uv
 RÁDIO NACIONAL GOSPEL | https://stream.enetbras.com.br/9988/stream
 RÁDIO NASCENTE 87.5 FM | https://servidor38.brlogic.com:7116/live
-RÁDIO NATIVA | https://stm6.srvvox.com.br:7016/stream
+RÁDIO NATIVA | https://stm11.xcast.com.br:11276/stream?nocache=1796495683023
 RÁDIO NATIVA 93.7 FM IRECÊ - BA | http://stm3.srvif.com:7128/stream?1716397382938=
+RÁDIO NATIVA GOSPEL | https://radiosnet.site/stream/radionativagospel
 RÁDIO NAZARÉ | https://str1.streamhostpg.com.br:8092/stream
 RÁDIO NAÇÃO 95.7 FM | https://stm01.virtualcast.com.br:8014/nacaojoinville?1776797312625
 RÁDIO NAÇÃO SANDY E JUNIOR | https://servidor34-1.brlogic.com:8194/live
@@ -1630,11 +1674,12 @@ RÁDIO NOVA SALVADOR FM | https://stream.ouveai.com.br/proxy/novasalvador?mp=%2F
 RÁDIO NOVE | https://servidor22.brlogic.com:7050/live
 RÁDIO NOVIDADE GOSPEL | https://radiosnet.site/stream/radionovidadegospel
 RÁDIO NOVO ALVORECER | https://radiosnet.site/stream/radionovoalvorecer
-RÁDIO NOVO AMANHECER FM | https://hts07.brascast.com:11434/live
+RÁDIO NOVO AMANHECER FM | https://hts07.brascast.com:11434/stream
 RÁDIO NOVO DIA | https://radiosnet.site/stream/radionovodia
 RÁDIO NOVO MILÊNIO | https://12.stmip.net:9624/
 RÁDIO NOVO TESTAMENTO | https://radiosnet.site/stream/radionovotestamento
 RÁDIO NOVÍSSIMA FM | https://s03.taaqui.org:8918/stream
+RÁDIO NP GOSPEL | https://radiosnet.site/stream/radionpgospel
 RÁDIO O POVO/CBN | https://ice.fabricahost.com.br/cbnfortaleza
 RÁDIO OI FM | https://stream.zeno.fm/a2hnxfndd3quv
 RÁDIO OLHO D'ÁGUA FM | https://sonicpanel.oficialserver.com/8046/stream
@@ -1655,7 +1700,9 @@ RÁDIO PALMA SOLA FM | https://stream.zeno.fm/xm457kwwkm0uv
 RÁDIO PANAMBY EASY | https://stream.zeno.fm/5n84688t3a0uv
 RÁDIO PANORAMA FM | https://s33.maxcast.com.br:8192/live
 RÁDIO PAQUETÁ GOSPEL | https://radiosnet.site/stream/radiopaquetagospel
+RÁDIO PARAGUAÇU GOSPEL | https://radiosnet.site/stream/radioparaguacugospel
 RÁDIO PARAITINGA 105.9 FM | https://radio02.kingcast.com.br:7210/stream
+RÁDIO PARAMBU GOSPEL | https://radiosnet.site/stream/radioparambugospel
 RÁDIO PARANAIBA FM | https://ice.fabricahost.com.br/paranaibafm
 RÁDIO PARANAPANEMA | https://sonicpanel.oficialserver.com/8210/stream
 RÁDIO PARANÁ EDUCATIVA | https://aovivo.paranaeducativa.pr.gov.br/stream/educativafm.mp3
@@ -1663,6 +1710,7 @@ RÁDIO PARAÍSO FM | https://sonicpanel.oficialserver.com/8112/stream
 RÁDIO PARECIS FM | https://player.streamproarte.com.br/proxy/7316/stream
 RÁDIO PARNAÍBA GOSPEL | https://radiosnet.site/stream/radioparnaibagospel
 RÁDIO PARQUE REGINA | https://stm12.voxhd.com.br:9936/
+RÁDIO PARÁ GOSPEL | https://radiosnet.site/stream/radioparagospel
 RÁDIO PASTOR BESALEEL | https://radiosnet.site/stream/pastorbesaleel/stream
 RÁDIO PAULO FM | https://stream.zeno.fm/wmy36wru1uhvv
 RÁDIO PERFEITA ADORAÇÃO | https://radiosnet.site/stream/radioperfeitaadoracao
@@ -1675,8 +1723,9 @@ RÁDIO PICOS GOSPEL | https://radiosnet.site/stream/picosgospel
 RÁDIO PIEMONTE | https://player.srvsh.com.br/proxy/7216
 RÁDIO PIMENTEIRAS GOSPEL | https://radiosnet.site/stream/radiopimenteirasgospel
 RÁDIO PIRA FM | https://usa3.fastcast4u.com/proxy/djandersonpira?mp=/stream
+RÁDIO PIRAMBU GOSPEL | https://radiosnet.site/stream/radiopirambugospel
 RÁDIO PIRAPETINGA AM | https://player.srvsh.com.br/proxy/7396
-RÁDIO PLANALTO 105.9 FM | https://r18.ciclano.io/proxy/rdplanaltofm/stream
+RÁDIO PLANALTO 105.9 FM | https://cast2.youngtech.radio.br/radio/8440/radio
 RÁDIO PLANTA MÍDIA FM | https://srv.soundstream.com.br/listen/plantamidia/live
 RÁDIO PLAY MIX FM | https://tgaurl.com.br/playmixfm
 RÁDIO PLAY REGIONAL | https://player.colossocast.com.br/proxy/7738
@@ -1690,6 +1739,7 @@ RÁDIO PLUS ROCK | https://stm22.painelcast.com:6898/stream
 RÁDIO POEMA | https://ice.fabricahost.com.br/radiopoema
 RÁDIO POP GOSPEL | https://radiosnet.site/stream/radiopopgospel
 RÁDIO POP ROCK FM | https://cast2.youngtech.radio.br:8160/radio
+RÁDIO PORTAL CRISTÃO DO BRASIL | https://radiosnet.site/stream/radioportalcristaodobrasil
 RÁDIO PORTAL FM | https://hts04.brascast.com:9522/live
 RÁDIO PORTEIRA VELHA | https://player.srvsh.com.br/proxy/7850
 RÁDIO PORTEL GOSPEL | https://radiosnet.site/stream/radioportelgospel
@@ -1699,7 +1749,7 @@ RÁDIO POTÊNCIA TOTAL | https://srv.andradedeveloper.net/listen/potenciatotal/r
 RÁDIO POVO | https://player.transmissaodigital.com/proxy/7316
 RÁDIO PRACUÚBA GOSPEL | https://radiosnet.site/stream/radiopracuubagospel
 RÁDIO PREGAÇÃO AVIVADA | https://radiosnet.site/stream/radiopregacaoavivada
-RÁDIO PREGAÇÃO PENTECOSTAL | https://radiosnet.site/stream/radioevangelhopleno
+RÁDIO PREGAÇÃO PENTECOSTAL | https://radiosnet.site/stream/radiobaiaogospel
 RÁDIO PRIMAVERA FM | https://stm16.xcast.com.br:10942/
 RÁDIO PRIME | https://sv1.audiostream.com.br:8000/prime
 RÁDIO PROFECIA EXPRESSO | https://stm14.xcast.com.br:10110/;?1771935594982
@@ -1726,6 +1776,7 @@ RÁDIO REAL FM 93.9 | https://centova2.svdns.com.br:20077/stream
 RÁDIO REALEROCK | https://stream.zeno.fm/ghltozabxo9tv
 RÁDIO RECIFE FM | https://ssl.zoeweb.net/proxy/recifefm?mp=%2Fstream
 RÁDIO RECORD 77,1 FM | https://stm10.voxhd.com.br:9702/stream
+RÁDIO RECORDAÇÕES GOSPEL | https://radiosnet.site/stream/radiorecordacoesgospel
 RÁDIO RECÔNCAVO FM | https://sc4s.cdn.upx.com:8210/stream
 RÁDIO REDE ALELUIA 99.5 FM | https://azrmcsoftbroadcast.com.br/listen/rd99fm/rd99fm.aac
 RÁDIO REDE SUCESSO 98.3 FM | http://cast61.sitehosting.com.br:8446/live
@@ -1740,6 +1791,7 @@ RÁDIO RELÓGIO RJ | https://stm12.xcast.com.br:11416/stream
 RÁDIO REPRISE | https://usa10.fastcast4u.com:1890/;?type=http&nocache=1791042940
 RÁDIO REPÓRTER (IJUÍ) | https://centova4.transmissaodigital.com:20080/;
 RÁDIO RETRÔ ANTENA 3 | https://servidor30-3.brlogic.com:8026/live
+RÁDIO REVIEW GOSPEL | https://radiosnet.site/stream/radioreviewgospel
 RÁDIO RIACHO FM - O AMOR DA CIDADE | https://stm23.srvaudio.com.br:10974/stream
 RÁDIO RIO CLARO | https://8820.brasilstream.com.br/stream
 RÁDIO RIO DE JANEIRO | https://sc4s.cdn.upx.com:8258/stream
@@ -1761,11 +1813,11 @@ RÁDIO RURAL DE NATAL 91.9 FM | https://live9.livemus.com.br:27802/stream?173297
 RÁDIO RV PRA JESUS | https://stream.zeno.fm/8vefy681pbruv
 RÁDIO S.H.O | https://sv11.hdradios.net:8092/steam
 RÁDIO SABIÁ FM 92.1 COITÉ | http://stm18.xcast.com.br:11414/stream
-RÁDIO SAGRADO CORAÇÕES FM | https://player.voxhd.com.br/proxy/8272
 RÁDIO SANT'ANA | https://sc4s.cdn.upx.com:10369/stream
 RÁDIO SANTA CECÍLIA FM - SANTOS (107.7 FM) | https://radio01.kingcast.com.br:7160/stream
 RÁDIO SANTA CRUZ | https://8096.brasilstream.com.br/stream
 RÁDIO SANTA CRUZ 550 AM | https://cast.youngtech.radio.br/listen/santa_cruz/radio
+RÁDIO SANTA CRUZ GOSPEL | https://radiosnet.site/stream/radiosantacruzgospel
 RÁDIO SANTA FÉ DO SUL | http://stm12.painelcast.com:7480/
 RÁDIO SARCÓFAGO WEB | http://stm17.painelcast.com:7442/stream
 RÁDIO SAUDADE ANAPOLIS | https://stream.zeno.fm/qzk6uq0nshruv
@@ -1773,6 +1825,7 @@ RÁDIO SAUDADE FLASHBACK | https://stream.zeno.fm/7vwrrdqw6k0uv
 RÁDIO SAUDADE FM 99.7 | https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac
 RÁDIO SAUDADE GOSPEL | https://radiosnet.site/stream/radiosaudadegospel
 RÁDIO SB 106.3 FM | https://s02.taaqui.org:9004/live
+RÁDIO SC HOJE | https://radio.schoje.news/schoje
 RÁDIO SCALLA INSTRUMENTAL SÃO PAULO / SP - BRASIL | https://s01.svrdedicado.org:6782/stream
 RÁDIO SDS | https://radio.serradosul.com.br/listen/serra_do_sul_/live
 RÁDIO SEABRA FM 104.9 | http://stm17.marqhost.com.br:7148/stream
@@ -1789,6 +1842,7 @@ RÁDIO SERTANEJA TOP | https://radiosertanejatop.stream.laut.fm/radiosertanejato
 RÁDIO SERTANEJO GOSPEL | https://radiosnet.site/stream/sertanejogospel
 RÁDIO SERTANEJO PLAY | https://stm2.streaminghd.net.br:7318/stream
 RÁDIO SERTÃO GOSPEL | https://radiosnet.site/stream/radiosertaogospel
+RÁDIO SETE COLINAS FM | https://streaming.livespanel.com:20107/setecolinas
 RÁDIO SEVEN WEB BRAZIL | https://stream.zeno.fm/wfe6tel6q0fvv
 RÁDIO SHALLOM RC | https://player.voxhd.com.br/proxy/8554
 RÁDIO SHALOM | http://www.radioideal.net:8006/
@@ -1796,14 +1850,17 @@ RÁDIO SHEKINAH | https://radiosnet.site/stream/radioshekinah
 RÁDIO SHEKINAH SÓ LOUVOR | https://player.voxpainel.com.br/proxy/7076
 RÁDIO SHOWTIME | https://stm6.xcast.com.br:6904//?1713679229844=
 RÁDIO SIM SÃO DOMINGOS | https://radio.saopaulo01.com.br/8242/stream
+RÁDIO SIMPLÍCIO MENDES GOSPEL | https://radiosnet.site/stream/radiosimpliciomendesgospel
 RÁDIO SINTA | https://stmplay.com/listen/radiosinta300014/radio.mp3
 RÁDIO SINTONIA FM | https://9669.brasilstream.com.br/stream
+RÁDIO SJ GOSPEL | https://radiosnet.site/stream/radiosjgospel
 RÁDIO SOL FM | https://s.bul.tec.br:7000/radio
 RÁDIO SOM BREGA | https://stm5.painelcast.com:7588/stream
 RÁDIO SOM DA VIOLA | https://sh1.g2play.com.br:27382/stream
 RÁDIO SOM DO AVIVAMENTO | https://radiosnet.site/stream/radiosomdoavivamento
 RÁDIO SOM DO CÉU | https://radiosnet.site/stream/radiosomdoceu
 RÁDIO SOM DO SECRETO | https://radiosnet.site/stream/radiosomdosecreto
+RÁDIO SOM GOSPEL | https://radiosnet.site/stream/radiosomgospel
 RÁDIO SOROCABA MPB | https://stream1.svrdedicado.org/8102/stream
 RÁDIO SOUND POP | https://cloud1.cdnseguro.com:2124/live
 RÁDIO SPIRAL | https://radio-spiral-stream.onrender.com/radio.mp3
@@ -1822,6 +1879,7 @@ RÁDIO SUPER | https://servidor32.brlogic.com:8200/live
 RÁDIO SUPER 90 | https://stm1.pousadavirtual.com.br:7060/;
 RÁDIO SUPER BREGA | https://stm7.xcast.com.br:10142/stream
 RÁDIO SUPER FUNK MELODY | https://ssl.xcast.com.br:8156/stream
+RÁDIO SUSSUAPARA GOSPEL | https://radiosnet.site/stream/radiosussuaparagospel
 RÁDIO SUZANO GOSPEL | https://radiosnet.site/stream/radiosuzanogospel
 RÁDIO SÃO BENTO FM - RSB 90.3 | https://cast2.youngtech.radio.br/listen/saobento903fm/radio
 RÁDIO SÃO FRANCISCO ANÁPOLIS - 97.7FM | https://cast.hoost.com.br:20150/stream
@@ -1834,7 +1892,7 @@ RÁDIO SÓ MPB SOROCABA | http://srv1.braudio.com.br:7008/stream
 RÁDIO T | https://f100.fabricahost.com.br/radiotpontagrossa?f=1796843292N01M9E39HYATGYKY3WW867XA9P3&tid=01M9E39HYAEXER9QS90DWHGKV2
 RÁDIO T (CURITIBA - PR) | https://s1.mediacp.com.br:20120/stream
 RÁDIO T FM (BRASILÂNDIA DO SUL - PR) | https://ice.fabricahost.com.br/radiotbrasilandia
-RÁDIO T FM (CAMPO MOURÃO - PR) | https://f100.fabricahost.com.br/radiotcampomourao?f=1796855432N01M9EEW11G85C7VVJ86Y75RV0X&tid=01M9EEW11G2N7QFBC0Z37S7PH0
+RÁDIO T FM (CAMPO MOURÃO - PR) | https://ice.fabricahost.com.br/radiotcampomourao
 RÁDIO T FM (CASCAVEL - PR) | https://ice.fabricahost.com.br/radiotcascavel
 RÁDIO T FM (FAXINAL - PR) | https://ice.fabricahost.com.br/radiotfaxinal
 RÁDIO T FM (GUARAPUAVA - PR) | https://ice.fabricahost.com.br/radiotguarapuava
@@ -1871,6 +1929,7 @@ RÁDIO TOCANDO SAUDADE | https://stream.zeno.fm/v7v7dy8wz08uv
 RÁDIO TOM BRASIL | https://streaming.radioempresabrasil.com.br/proxy/tombrasil/stream
 RÁDIO TOM GOSPEL | https://radiosnet.site/stream/radiotomgospel
 RÁDIO TOP 104.9 FM | http://audio01.viaflux.com.br:5500/live
+RÁDIO TOP ARARIPINA | https://radiosnet.site/stream/radiotopararipina
 RÁDIO TOP MUSIC FM | https://servidor38-3.brlogic.com:8014/live
 RÁDIO TOP SERTANEJO | https://live3.livemus.com.br:27348/stream
 RÁDIO TOPP FM | https://radiosnet.site/stream/radiotoppfm
@@ -1909,17 +1968,21 @@ RÁDIO USP 93.7 FM | https://flow.emm.usp.br:8008/radiousp-rp-128.mp3
 RÁDIO VALE DA SERRA AM | https://9040.brasilstream.com.br/stream
 RÁDIO VALE DO PIAUÍ FM | https://webradio.amsolution.com.br/radio/8330/vale97
 RÁDIO VALE FELIZ FM | https://stream02.ouveai.com.br/8066/stream
+RÁDIO VALPARAÍSO GOSPEL | https://radiosnet.site/stream/radiovalparaisogospel
 RÁDIO VANGUARDA | https://sonicpanel.oficialserver.com:7001/stream.nsv&type=ac+
+RÁDIO VASO DE BARRO | https://radiosnet.site/stream/radiovasodebarro
 RÁDIO VENTURA | https://live.paineldj.com.br/proxy/venturafm?mp=%2Fstream
 RÁDIO VERBO DIVINO | https://radioverbodivino.com.br/radio.mp3
 RÁDIO VERBO DIVINO (SINAL LEVE) | https://radioverbodivino.com.br/leve.mp3
 RÁDIO VERDADE BRASIL | https://radio.radioverdadebrasil.com/listen/radio_verdade_brasil_/radio.mp3
+RÁDIO VERDADE E VIDA | https://radiosnet.site/stream/radioverdadeevida
 RÁDIO VERDADE GOSPEL | https://radiosnet.site/stream/radioverdadegospel
 RÁDIO VERDE OLIVA - BRASÍLIA | https://ice.fabricahost.com.br/verdeolivabsb
 RÁDIO VERDE OLIVA - MANAUS (98.3 FM) | https://ice.fabricahost.com.br/verdeolivama
 RÁDIO VERDE OLIVA - RESENDE | https://ice.fabricahost.com.br/verdeolivaresende
 RÁDIO VERDE OLIVA - TRÊS CORAÇÕES | https://ice.fabricahost.com.br/verdeoliva3cor
 RÁDIO VERDES CAMPOS FM | https://player.rpmhost.com.br/proxy/8094
+RÁDIO VICENTE PIRES CATÓLICA | https://stm16.srvvox.com.br:7404/stream
 RÁDIO VIDA EM CRISTO – BETIM | https://stream.zeno.fm/jptegzrvzz0tv
 RÁDIO VIDA FM BRASIL | https://8741.brasilstream.com.br/stream
 RÁDIO VIDA MELHOR FM 95,7 | https://servidor32-4.brlogic.com:8480/live?source=site
@@ -1991,7 +2054,6 @@ SERRANA FM 91,3 NIOAQUE | https://rvn01.painelstream.net:9278/stream
 SERTANEJA 106.7 | https://sc4s.cdn.upx.com:8067/stream
 SERTANEJA FM PENAPOLIS | https://stream.zeno.fm/mvu6q1ex2tzuv
 SERTANEJA RAIZ DE VERDADE | https://stream.zeno.fm/521hc4th31zuv
-SETE COLINAS FM 101.7 | https://8300.brasilstream.com.br/stream
 SHIVAS RÁDIO ONLINE | https://cp-1.owh.radio.br/listen/shivasradio/radio-mp3
 SHOCK BOX | https://r6.ciclano.io/proxy/jmarcond/stream
 SIDECHAINFM | https://admin.sidechainfm.com/listen/sidechainfm/radio.mp3
@@ -2011,7 +2073,6 @@ SOL E LUA WEB RÁDIO | http://sh1.g2play.com.br:12833/stream
 SOLARIS PLAY | https://painel.sintonizar.tv.br/stream/solaris101
 SOM DE EMAÚS | https://relay.somdeemaus.com/radio.mp3
 SOM WEB RAP | https://stream.zeno.fm/fc7w1wgg0xquv
-SONORA FM - FARROUPILHA | https://casthttps1.suaradionanet.net/10318/stream
 SONORA WEBRADIO | https://stream.zeno.fm/023qsahrr0hvv
 SOUND RADIO | https://server13.srvsh.com.br:7056/stream
 SOUTO PAGODE | https://centova5.transmissaodigital.com:20027/;
@@ -2053,7 +2114,7 @@ TECHNO VIBE FM | https://stream.zeno.fm/mnptc3djbrzuv
 TEMPO FM 103.9 | https://radio.webfrequencia.com.br:8110/tempofm
 TEODORO SAMPAIO SP | https://streaming.ebamix.com.br/listen/ebamix/radio.mp3?1770041585088
 TERNURA FM | https://ice.fabricahost.com.br/ternurafm
-TERRA FM | https://servidor30.brlogic.com:8622/live
+TERRA FM | http://servidor30.brlogic.com:8622/live?1561450793452
 TERRA FM - 947 | https://ice.fabricahost.com.br/terrafm94
 THE BLUE RADIO | https://servidor29-5.brlogic.com:8270/live?source=app_pwa
 THE BROTHER´S FM | https://stream-177.zeno.fm/0y8rbwb6bzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIweThyYndiNmJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik9rTkpiY0JqVHZla1V5RkdpQ3NZNEEiLCJpYXQiOjE3NzE5MzU4NDgsImV4cCI6MTc3MTkzNTkwOH0.fnZN9H6ZbV1B5E5aN8nE8DgIJx-lgwb4JA9Lh5IWyUY&1771935847246
@@ -2117,6 +2178,7 @@ VENENOS PSICODÉLICOS | https://stream.zeno.fm/c5bc53qc3k0uv
 VERDES MARES FM 87,9 | https://player.streaminghd.net.br/ssl.php?p=7122&s=stm2
 VG RADIO | https://vgradio.sytes.net/listen/vg_radio/radio
 VIBE MUNDIAL FM | https://servidor13.brlogic.com:7262/live
+VIDA NOVA WEB RÁDIO | https://player.srvsh.com.br/proxy/8094
 VINTAGE 70 | https://servidor22.brlogic.com:7062/live
 VINTAGE BRASIL | https://servidor37.brlogic.com:7094/live
 VINTAGE ROCK | https://servidor29.brlogic.com:7004/live
@@ -2130,7 +2192,7 @@ VIOLA VIVA INSTRUMENTAL | https://centova.euroti.com.br:20191//stream
 VIOLA VIVA MIX | https://centova.euroti.com.br:20059/stream
 VIRGEM DOS POBRES FM | https://trocoradios.shop/listen/web_r%C3%A1dio_virgem_dos_pobres/radio.aac
 VITROLA DE ITATIBA | https://stream1.svrdedicado.org/8348/stream
-VIVA FM | https://radio.saopaulo01.com.br/8128/stream
+VIVA FM | http://stm51.conectastm.com:11314/stream
 VIZI FM | https://ice.fabricahost.com.br/vizifmpr
 VORTEX ROCK RADIO | https://radio.vtx.tv.br/listen/vortexrock/radio.mp3
 VOX FM | https://streaming.inweb.com.br/vox-catanduva
@@ -2165,6 +2227,8 @@ WEB RÁDIO JUAC | https://hts01.brascast.com:9048/live
 WEB RÁDIO MASSA FM | https://stream1.svrdedicado.org/8086/stream
 WEB RÁDIO MEGA DIGITAL | https://tgaurl.com.br/megadigital
 WEB RÁDIO NELSONS | https://stm4.srvstm.com:9716/stream
+WEB RÁDIO NOSSA TERRA FM | https://radiosnet.site/stream/webradionossaterrafm
+WEB RÁDIO ONDA X | https://cast5.hoost.com.br:8242/stream
 WEB RÁDIO POVO DE DEUS | https://player.conectastreaming.com/proxy/23148
 WEB RÁDIO SEMENTES DE AMOR | https://radio.vivenciaespirita.org/listen/sementesdeamor/radio.mp3
 WEB RÁDIO SOUL BLACK FM | https://servidor37-1.brlogic.com:8068/live?source=website

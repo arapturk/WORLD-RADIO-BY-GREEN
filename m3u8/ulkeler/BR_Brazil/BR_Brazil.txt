@@ -6,6 +6,7 @@ ATLÂNTIDA - ATL | http://42747t.lp.azioncdn.net/2747t/a/mp4:access_options/rtmp
 BANDNEWS FM 93.3 PORTO ALEGRE | https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_POAAAC.m3u8
 BANDNEWS FM SP | https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
 CARAPEBUS FM | https://5a57bda70564a.streamlock.net/carapebushd/carapebushd.stream/playlist.m3u8
+CBN RECIFE | https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8
 CBN RIO DE JANEIRO 92.5 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u8
 CHAMAMENTO FM | https://5a2b083e9f360.streamlock.net/chamamento/chamamento.stream/playlist.m3u8
 CIDADE FM TUPACIGUARA | https://5a2b083e9f360.streamlock.net/radiorural/radiorural.stream/playlist.m3u8
@@ -26,6 +27,7 @@ RADIO BOA VISTA 96.5 PARACATU, MG | http://wz3.dnip.com.br/sc_boavi/sc_boavi.str
 RADIO CIDADE JF | http://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8
 RADIO FEMA FM | https://0pzsvasns6.zoeweb.tv/z497-live/stream/playlist.m3u8
 RADIO TRANS MUNDIAL | https://video.midiaserverbr.com:3975/live/rtmbrlive.m3u8
+RADIO UNITAU 107.7 FM | http://wz4.dnip.com.br/fmunitau/fmunitau.stream/chunklist_w798344957.m3u8
 RÁDIO 94 FM 94.7 MHZ (LAVRAS - MG) | http://wz5.dnip.com.br:1935/riograndefmhd/riograndefmhd.stream/chunklist_w2010560414.m3u8
 RÁDIO AGRESTE FM 98.7 | https://5a57bda70564a.streamlock.net/agrestefmhd/agrestefmhd.stream/playlist.m3u8
 RÁDIO ALTERNATIVA-1 FM | https://5a57bda70564a.streamlock.net/alternativa1fmhd/alternativa1fmhd.stream/playlist.m3u8

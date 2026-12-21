@@ -27,7 +27,6 @@ EXCLUSIVA RADIO | https://stream.zeno.fm/4k9pk46gyneuv
 FM FAMA 97.9 | https://s9.myradiostream.com/:46498/listen.mp3
 GALAXIA DIGITAL | https://sonicpanelpro.com/8020/stream
 GD DUBAI | https://streaming.exclusive.radio/er/gratefuldead/icecast.audio
-GIRASOL STEREO 102.3 FM | https://stream.playerlive.info:8037/live.aac
 HALLEL RADIO | https://azuracast.dataserv.cc/listen/hallel_radio/radio.mp3
 HCH RADIO | https://radio.hch.tv/stream
 HRN 670 KHZ | https://securestreams7.autopo.st/?uri=http://216.152.154.134/HRN?=hrn670khz
@@ -78,7 +77,6 @@ RADIO LADA 107.9 | https://stream.zeno.fm/5p15ayu22tzuv
 RADIO MASS | https://radio.worldkast.com:2000/stream/8432
 RADIO MODERNA | https://playerservices.streamtheworld.com/api/livestream-redirect/MODERNAAAC.aac
 RADIO OLANCHITO | http://stream.playerlive.info:8207/stream
-RADIO ONDAS DEL ULUA | http://stream.playerlive.info:8287/ondas.aac
 RADIO PAIS | https://rad-net.com/Pais/123/icecast.audio
 RADIO PERLA | https://stream.zenolive.com/vhqu1t3aa0quv
 RADIO SAN PEDRO | https://playerservices.streamtheworld.com/api/livestream-redirect//SANPEDROAAC.aac
@@ -102,7 +100,6 @@ RDS RADIO 88.9 FM | https://stream.playerlive.info:8058/rds.aac
 RNH | https://stream.zeno.fm/mb5f69fk0d0uv
 ROCK N' POP | https://ice42.securenetsystems.net/ROCKNPOP
 ROCK ON ONLINE RADIO | https://stream.zenolive.com/55vpetz081zuv.aac
-SB STEREO | https://stream.playerlive.info:8285/sb.aac
 STEREO AZUL 97.7FM | https://stereoazul.net/stream
 STEREO CEIBA 99.9 - LA CEIBA | http://27323.live.streamtheworld.com/RADIO_CEIBAAAC_SC
 STEREO EXITOS 88.1 FM | https://ice42.securenetsystems.net/EXITOS

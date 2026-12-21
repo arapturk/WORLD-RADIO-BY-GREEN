@@ -49,6 +49,7 @@ RADYO EKSEN | http://eksenwmp.radyotvonline.com/;stream.mp3
 RADYO FENOMEN | https://live.radyofenomen.com/fenomen/128/icecast.audio
 RADYO FENOMEN CLUBBIN | https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio
 RADYO GOL | https://edge1.radyotvonline.net/shoutcast/play/radyogol
+RADYO KOÇ | https://stores.powerapp.com.tr/kocschool/mpeg/icecast.audio
 RADYO POP 90 | http://25443.live.streamtheworld.com/POP90128AAC_SC
 RADYO SEYMEN | https://yayin.radyoseymen.com.tr:1070/stream
 RADYO TRAFİK | http://46.20.4.2:8000/;?type=mp3

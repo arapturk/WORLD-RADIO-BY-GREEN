@@ -43,10 +43,11 @@ RADIO DEI ROVANIEMI | http://isojako.radiodei.fi:8000/rovaniemi
 RADIO DEI TURKU JA EURAJOKI | http://isojako.radiodei.fi:8000/turkueurajoki
 RADIO HEAR | http://hear.fi:8000/hear.mp3
 RADIO HELSINKI | https://stream.radiohelsinki.fi/stream
-RADIO HELSINKI 98,5 MHZ | https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797751171&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
+RADIO HELSINKI 98,5 MHZ | https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797849482&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 RADIO KAAKKO | https://wr2.downtime.fi/kaakko.mp3
 RADIO KEMPELE | https://listen.radioking.com/radio/283663/stream/329548
 RADIO KESKISUOMALAINEN | https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
+RADIO LFF | https://lff.radiotaajuus.fi:9042/lff
 RADIO MEGA | https://streaming.radioplay.fi/fi_radiomega_128.mp3
 RADIO MOREENI | https://moreenistream.tuni.fi/moreeni.mp3
 RADIO MUSA | http://n09.radiojar.com/n6yg5q0z8vzuv.m4a

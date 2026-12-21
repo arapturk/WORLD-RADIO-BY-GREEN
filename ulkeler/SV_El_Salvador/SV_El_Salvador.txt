@@ -1,5 +1,6 @@
 92.5 CLUB | http://158.69.200.1:8030/stream
 100.7 STEREO | https://stream20.usastreams.com/8138/stream
+102.9 RADIO ASTRAL | https://free.rcast.net/74066
 105 SALSA | https://stream.zeno.fm/mdn371ycuwzuv
 106.9 FM | http://media.dominiocreativo.com:8044/stream?type=.mp3
 ABC 100.1 | https://streaming.rcs.com.sv/proxy/abc/stream
@@ -29,7 +30,6 @@ PODER FM | http://195.154.33.87:7530/
 POP 98.9 FM | http://158.69.219.162:8024/start
 PUNTO 105 | https://punto105-stream2muchgroup.radioca.st/stream
 RADIO ADVENTISTA | https://cloudstream2030.conectarhosting.com/9866/stream
-RADIO ASTRAL 102.9 FM | https://streaming.rcs.com.sv/proxy/astral/stream
 RADIO BAUTISTA | https://s2.radio.co/s3a7dc3d82/listen
 RADIO CADENA YSKL LA PODEROSA | http://media.dominiocreativo.com:8000/radioyskl
 RADIO CAMPIRANA | https://sonicpanel.cloudstreaming.eu/7206/stream

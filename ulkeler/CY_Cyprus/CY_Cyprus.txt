@@ -47,7 +47,7 @@ RADIO TURBO21 | https://radioturbo21.com/radio/stream
 RADIO ΔΊΕΣΗ 101.1 FM | https://r1.cloudskep.com/radio/diesi/icecast.audio
 RADIOSAMA | https://radio.radiosama.org/sama_64
 RADYO SIM | https://live.enerjiplay.com/stream/radyosim
-ROCK FM CYPRUS | https://live3.istoikona.net/proxy/rockfm/stream
+ROCK FM CYPRUS | http://live3.istoikona.net:8278/;
 SPORT FM CYPRUS | http://sportfm-cyprus.live24.gr/sportfm-cyprus
 STUDIO64 ΡΑΔΙΌΦΩΝΟ | https://c16.radioboss.fm:8459/stream
 SUPER FM 104.8 | http://eco.onestreaming.com:8175/

@@ -39,7 +39,7 @@ CHARLEKING RADIO | http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
 CHRISTINA FM | https://shoutcast2.wirelessbelgie.be/christina
 CHÉRIE BELGIQUE | https://stream.rcs.revma.com/r3cprzsqtg0uv
 CITYMUSIC | http://play.citymusic.be/citymusic.mp3
-CK BLEU | https://mixmyday.ice.infomaniak.ch/ckbleu.mp3
+CK BLEU | https://mixmyday.ice.infomaniak.ch/bleu128.mp3
 CK DEEJAY | https://radio-pub.be/CKDJ/ckdjmix.mp3
 CK RADIO | https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
 CK RADIO BELGIQUE | https://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
@@ -50,6 +50,7 @@ CLASSIC 21 80’S HITS | https://radio.rtbf.be/c21-80s/mp3-128/me
 CLASSIC 21 BLUES | https://radios.rtbf.be/wr-c21-blues-128.mp3
 CLASSIC 21 METAL | http://radio.rtbf.be/c21-metal/aac-128/fl
 CLUB FM | https://www.clubfmserver.be/radioclubfm.mp3
+CLUB MISTIEK RADIO | https://streamrepeater.com/radio/ws-fnctqh1s/radiostation
 CLUBFM OOST-VLAANDEREN | http://www.clubfmserver.be:8000/radioclubfm.mp3
 CONFESTMAG RADIO | https://listen.radioking.com/radio/641473/stream/704497
 CONTACT MAX | https://contactmax.ice.infomaniak.ch/contactmax-192.mp3
@@ -70,7 +71,7 @@ ENJOY | https://flux.radioflow.fr/enjoyradio/stream?t=1793895586668
 EQUINOXE, LA RADIO DÉCOUVERTE | https://stream.equinoxenamur.be/Equinoxe.mp3
 EVENTBE RADIO | https://eventbe.radioca.st/stream
 EXTRAFM | https://cast5.my-control-panel.com/proxy/marcel/stream
-FAMILIE RADIO ENJOY FM | http://live.radiostudio.be/enjoyfm
+FAMILIE RADIO ENJOY FM | https://live.radiostudio.be/enjoyfm
 FAMILY RADIO (BELGIË/BELGIQUE/BELGIEN) | http://www.clubfmserver.be:8000/family.mp3
 FG-XTRA | https://stream.rcs.revma.com/w33p2cfap98uv
 FG.BE - VLAANDEREN | http://radiofg.impek.com/fga
@@ -124,7 +125,7 @@ JOUW RADIO | http://luister.jouwradio.be/
 JOVANI RADIO | https://ec1.everestcast.host:1555/stream
 K I F | https://broadcast.sksgroup.com/kif_aac
 KERSTRADIO NOORDZEE | http://stream.noordzee105.be:8000/krn
-KETNET HITS | http://icecast.vrtcdn.be/ketnetradio-high.mp3
+KETNET HITS | https://icecast.vrtcdn.be/ketnetradio-high.mp3?dist=belgiefm
 KIDZIK RADIO | https://listen.radioking.com/radio/324793/stream/372748
 KINROOI WEBRADIO | https://cast3.asurahosting.com/proxy/kinrooiw/stream
 KIOSK RADIO | https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b
@@ -142,6 +143,7 @@ LAZER HOT HITS | https://streaming.servicehosting.eu/listen/lazer_hot_hits/radio
 LE CENTRE FM | https://lecentrefm.ice.infomaniak.ch/lecentrefm-acc.aac
 LE MEILLEUR DE NOSTALGIE | http://stream.rcs.revma.com/r9gvhg43ehuvv
 LEHABS RADIO | https://stream.zeno.fm/v4ney0hn5z3uv
+LEM'ON | https://listen.radioking.com/radio/377572/stream/428077
 LFM RADIO | https://stream.lfmradio.be/lfm
 LIBELLE RADIO | https://stream.libelle.be/libelle_livestream.aac?FLID=5
 LN RADIO | http://stream.rcs.revma.com/th89pet3pzzuv
@@ -220,10 +222,11 @@ R.O.L OLDIES JUKEBOX RADIO - LANAKEN, BE | http://listen.openstream.co/4628/audi
 RADIO 1 | https://icecast.vrtcdn.be/radio1-mid.mp3
 RADIO 2 | https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
 RADIO 2 BENE BENE | http://icecast.vrtcdn.be/radio2_benebene-high.mp3
+RADIO 100% | http://live2.radiostudio.be:8000/pros
 RADIO 700 | https://stream.radio700.eu/radio700-live/mp3-192?ref=radiobrowser
 RADIO 4910 | https://radio7.pro-fhi.net:19073/stream.mp3
 RADIO - PARADISIO | https://listen.radioking.com/radio/697661/stream/762602
-RADIO ACCENT | https://www.clubfmserver.be/accent.mp3
+RADIO ACCENT | https://clubfmserver.be/accent.mp3
 RADIO AIR LIBRE | http://streaming.domainepublic.net:8000/radioairlibre.mp3
 RADIO AKTIEF! | http://www.clubfmserver.be:8000/aktief.mp3
 RADIO ALMA BRUX 101.9FM | http://shoutcast2.wirelessbelgie.be:8310/;stream.mp3
@@ -274,7 +277,7 @@ RADIO JUDAICA | https://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
 RADIO JUDAÏCA BRUXELLES | http://radiojudaica.ice.infomaniak.ch/radiojudaica-128.mp3
 RADIO KAMIEL | http://live.radiostudio.be/kamiel
 RADIO KOMPAS | https://mediaserv33.live-streams.nl:8052/live
-RADIO LAND VAN WAAS | https://stream.rlvw.be/
+RADIO LAND VAN WAAS | http://stream.rlvw.be:8480/stream
 RADIO LICHTAART - LICHTAART, BE | http://radiolichtaartaac.beheerstream.nl:8108/stream
 RADIO LIMBEL | https://stream.laut.fm/radiolimbel
 RADIO LRL | https://s2.ssl-stream.com/radio/8070/live.mp3
@@ -292,8 +295,6 @@ RADIO METEOR AALTER.BE | http://streams.movemedia.be/meteor
 RADIO MINERVA | http://streaming.radiominerva.be/minerva
 RADIO MOETOEN | http://shoutcast2.wirelessantwerpen.be:8412/radiomoetoen
 RADIO MOETOEN - VILVOORDE, BE | http://shoutcast2.wirelessantwerpen.be:8412/;
-RADIO MOL | https://radiomol.ice.infomaniak.ch/radiomol-192.mp3
-RADIO MONZA | http://stream1.intronic.nl/radiomonza
 RADIO MONZA - 106.5FM KINROOI, BE | http://streaming.intronic.nl/radiomonza
 RADIO MUSIC SAMBRE | http://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3
 RADIO NINOF | https://radioninof.stream.laut.fm/radioninof
@@ -414,7 +415,6 @@ SMART RADIO CITY | https://live.smartradio.city/listen/city/radio.mp3
 SOUNDTRACKFM | https://ais6.live-streams.nl:18033/soundtrackfm
 SPORT FM HOESELT | https://s11.ssl-stream.com/ssl/sportfm/stream
 STADRADIO TIENEN | http://shoutcast2.wirelessantwerpen.be:8414/;stream.mp3
-STADSRADIO HALLE | https://mscp2.live-streams.nl:8132/live
 STADSRADIO OMMELAND | http://54.36.89.71:8754/ommeland
 STADSRADIO VLAANDEREN | http://randstad.wirelessbelgie.be:8330/stream.mp3
 STAR FM BELGIUM | https://shoutcast2.wirelessbelgie.be/starfm
@@ -442,7 +442,7 @@ TOP 2 | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZI
 TOP (BAM) | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPBAM.mp3
 TOP RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3
 TOP RADIO DANCE | http://str.topradio.be/topradio.mp3
-TOP RETRO | https://str.topradio.be/topradioretroarena.mp3
+TOP RETRO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETRO.mp3
 TOP TECHNO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSPINNING.mp3
 TOPHITRADIO | https://stream.laut.fm/tophitradio
 TOPRADIO TOPRETROARENA | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac

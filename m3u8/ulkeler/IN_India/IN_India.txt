@@ -1,5 +1,6 @@
 AAKASHVANI KANNUR | https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8
 AAKASHVANI KOCHI MAIN | https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8
+AIR ALWAR | https://air.pc.cdn.bitgravity.com/air/live/pbaudio153/playlist.m3u8
 AIR COIMBATORE AM 999 KHZ | https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8
 AIR COIMBATORE FM | https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8
 AIR DELHI FM GOLD | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00532kbps.m3u8
@@ -34,6 +35,7 @@ AKASHVANI BERHAMPUR | https://radio.wavespb.com/live/9ff9e2581893d28d/9ff9e25818
 AKASHVANI CUTTACK | https://radio.wavespb.com/live/fbcc67ea837b6ea7/fbcc67ea837b6ea7.m3u8
 AKASHVANI DEVIKULAM | https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8
 AKASHVANI FM RAINBOW KOLKATA | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8
+AKASHVANI GODHRA | https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8
 AKASHVANI GUJARATI | https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8
 AKASHVANI HYDERABAD | https://radio.wavespb.com/live/1c701f7b70df2568/1c701f7b70df2568.m3u8
 AKASHVANI KODAIKANAL | https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
@@ -41,6 +43,7 @@ AKASHVANI KOTHAGUDEM | https://radio.wavespb.com/live/8416764ec0889597/8416764ec
 AKASHVANI LIVE NEWS 24X7 | https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8
 AKASHVANI MAITREE | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio245/hlspbaudio24564kbps.m3u8
 AKASHVANI NIZAMABAD | https://radio.wavespb.com/live/5d9989b5189a8f4a/5d9989b5189a8f4a.m3u8
+AKASHVANI PUNE | https://d3hrxqn1tritdh.cloudfront.net/39d650ca0476a1fe/39d650ca0476a1fe.m3u8
 AKASHVANI SURAT | https://radio.wavespb.com/live/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8
 AKASHVANI TIRUPATI | https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8
 AKASHVANI VADODARA | https://radio.wavespb.com/live/e1c63b2c2b58921f/e1c63b2c2b58921f.m3u8

@@ -33,7 +33,6 @@ MAŽEIKIŲ AIDAS | http://maidas.kli.lt:8000/admin.mp3
 MEGA FM | https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3
 MONSTERS FM | https://stream.zeno.fm/cwnt2qyr2zhvv
 MRPL | https://mrpl.babrai.com/stream
-MRPL CLASSICS | https://mrpl.babrai.com/classics.mp3
 NERINGA FM | http://185.11.24.72:8000/neringafm
 NERINGA FM – THE SOUNDTRACK OF ENDLESS HOLIDAYS | https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live
 PALANGA STREET RADIO | https://stream.palanga.live:8443/palanga128.mp3
@@ -61,7 +60,6 @@ RADIJO STOTIS RADIO3 | https://stream.rcs.revma.com/8cwskd80zxcwv
 RADIO 3 | https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg
 RADIO FIESTA | https://stream2.radiofiesta.lt/rfs128.mp3
 RADIO LIETUS | https://stream.m-1.fm/lietus/mp3
-RADIO MARIA | http://streamer.marijosradijas.lt:8001/marijosradijas.mp3
 RADIO R | https://stream1.relaxfm.lt/rrb128.mp3
 RADIO STOTIS LALUNA | https://radio.m-1.fm/laluna/mp3
 RADIO VILNIUS | https://stream.vilniusfm.lt/stream
@@ -82,6 +80,7 @@ TAVO BALSAS LT | https://c18.radioboss.fm:8529/stream
 TOP FM LT | https://radio.topfm.lt/listen/topfm/topfm-320
 TRUCKERS RAVE | https://myradio24.org/eugenijus
 UPSO RADIJAS | https://klausyk.upsoradijas.lt/upsas_320
+UTENOS RADIJAS | https://gyvai.ursrv.eu/stream
 VAIKŲ RADIJAS | http://88.119.151.74:8001/vaikuradijas
 X-RADIO | http://185.8.60.5:8000/;
 XFM RADIJAS | http://88.119.151.74:8001/xfm

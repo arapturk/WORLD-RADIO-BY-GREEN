@@ -54,7 +54,6 @@ POETIC JUICE FM | https://stream.zeno.fm/51107ezabzzuv
 POWER FM ZAMBIA | http://41.60.195.11:8000/stream.ogg
 Q FM ZAMBIA | https://s3.myradiostream.com:7620/listen.mp3
 RADIO CHIMWEMWE 91.7 FM | https://s19.myradiostream.com:18688/listen.mp3
-RADIO CHRISTIAN VOICE | https://streaming.shoutcast.com/rcv
 RADIO DELIGHT KWITONTA 89.7 FM | https://s43.myradiostream.com:23820/listen.mp3/
 RADIO MANO 89.3FM | https://stream.zeno.fm/ykxzsne4zkvuv
 RADIO MPONGWE | https://stream.zeno.fm/s1e9xquzk18uv

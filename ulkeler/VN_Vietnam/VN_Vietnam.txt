@@ -4,7 +4,6 @@ CHERRY RADIO - NHẠC TRỮ TÌNH 24/7 | https://a11.asurahosting.com:6750/radio
 CHERRY RADIO MUSIC 247 | https://stream-176.zeno.fm/umt5gqmg3reuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1bXQ1Z3FtZzNyZXV2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkNZUXVUREM3VGNtTjEyblNnR0x4UkEiLCJpYXQiOjE3Mjk3NDI5MzAsImV4cCI6MTcyOTc0Mjk5MH0.nXD9Wgj-wiNAqBZ-Pdh_3sfnI3b-Nsa4DwbcZgO1o5I&adtonosListenerId=01JAYBBMWV0MGTJKRSBW480E4Z
 DIGITAL RADIO HONGKONG | http://ice.digitalradiohk.net:8000/drhk
 FM HANOI 90 MHZ | http://14.162.146.90:8000/HANOI90
-FM HANOI 96 MHZ | http://222.252.21.96:8000/HANOI96
 HÀ NỘI COMMUNITY RADIO | https://ha-noi-community-radio.radiocult.fm/stream
 KALI SAIGON | https://ice5.securenetsystems.net:80/KALI
 KC RADIO 80S & 90S | https://kcradio.asia/stream/80s90s

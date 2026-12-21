@@ -203,7 +203,6 @@ RADYO HAKKIN SESİ | https://radio.mihr.com/radio/8010/hakkinsesi
 RADYO HATİM | https://anadolu.liderhost.com.tr:10998/;
 RADYO HAVALARI | http://37.247.98.8/stream/30/
 RADYO HAYAT | http://live4.radyotvonline.com:9450/
-RADYO HAZAR | https://radyo.yayin.com.tr:8286/
 RADYO HEVİ | https://anadolu.liderhost.com.tr:10939/?1648035949562
 RADYO HİDAYET ÇAĞI | https://radio.mihr.com/radio/8000/radio.mp3
 RADYO İMPARATOR | http://imparator.radyotvyayini.com:3434/;?type=mp3
@@ -252,6 +251,7 @@ RADYO TUTKAL | https://live.radyositesihazir.com/8034/stream
 RADYO VATAN | http://95.0.173.195:9002/vatan
 RADYO YAKAMOZ | http://live4.radyotvonline.com:6570/;?type=mp3
 RADYO YANKI | https://radyoyanki.ozelip.com:9918/
+RADYO YAREN | https://sslyayin.radyoyayini.com:7097/stream
 RADYO ÇAĞDAŞ | https://icecast.netmedya.net/radyocagdas
 RADYO ÇUKUR | https://radyo.yayin.com.tr:4060/
 RADYO ŞAMPİYON | https://radyo.yayin.com.tr:4106/stream
@@ -284,6 +284,7 @@ TURKU RADYO | https://yayin.turkhosted.com/4591/stream
 TÜRK ROCK FM | https://yayin5.radyohizmeti.com/8090/stream;
 TÜRKİYEM FM | https://server7.streamserver24.com/proxy/turkiyemfm?mp=/stream
 TÜRKÜLERLE TÜRKİYE | http://37.247.98.8/stream/22/;
+ULUSAL ARABESK | https://radio.guventechnology.com/9334/stream
 ULUSAL RADYO | https://radyo.ulusalkanal.net.tr/9302/stream
 UMUT FM 98.0 | http://yayin2.yayindakiler.com:4172/;?type=mp3?
 UNUTAMAMFM SOHBET RADYOSU | http://radyo.unutamam.net:8154/;stream.mp3
@@ -291,7 +292,6 @@ VENG RADYO | https://live.radyo.in/8012/stream
 VİZYON NOSTALJİ | https://stream.netradyom.com/radio/7090/radio.mp3/;
 WORLD HITS | http://37.247.98.8/stream/34/
 X RADIO | https://stream.xradio.com.tr:8770/stream
-YAREN FM | https://yarenfmn.80.yayin.com.tr//stream
 YENİKÖY FM | https://anadolu.liderhost.com.tr:10924/stream
 YILDIZ FM | https://radyo.yayin.com.tr:5940/
 YÖRÜK FM | https://tr2.socialsmart.tv/tepemedya/yorukfm/icecast.audio

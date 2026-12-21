@@ -308,7 +308,7 @@ TARJÁN RÁDIÓ | https://stream.tarjanradio.hu:8000/live
 TELSTAR | http://79.139.60.24:8000/telstar
 TEMPOMAX RÁDIÓ | http://94.23.169.250:2060/live.mp3
 TILOS RÁDIÓ 32 KBIT/SEC | http://stream.tilos.hu/tilos_32.mp3
-TILOS RÁDIÓ FM 90.3 | http://stream.tilos.hu:8000/tilos
+TILOS RÁDIÓ FM 90.3 | http://stream.tilos.hu/tilos
 TOP FM MAX | http://live.topfm.hu:8000/max.mp3
 TOP FM RÁDIÓ | http://live.topfm.hu:8000/radio.mp3
 TOPAZ DISCO RADIO | https://cast4.asurahosting.com/proxy/zoltan/stream/
@@ -316,7 +316,7 @@ TRENDFM 94,2 | https://radio.trendfm.hu/trendfm_192k
 TÁSKA RÁDIÓ | http://live.taskaradio.com:7070/;stream.nsv#.mp3
 UNDERGROUND FM | https://stream.zeno.fm/bvq2abapyhhvv
 X MUSIC | https://ip169.ozelip.com/7774/play.mp3
-YOUVENTUS RÁDIÓ | https://s2.audiostream.hu/juventus_192k
+YOUVENTUS RÁDIÓ | http://s2.audiostream.hu/juventus_192k
 YOUVENTUS RÁDIÓ (96 KBPS) | https://youventusradio.hu/stream_96k
 ZALAN RADIO | https://stream.zeno.fm/kvqrsxeeafctv
 ZEBRÁDIÓ | https://hu-stream01.zebradio.hu:8443/zebradio

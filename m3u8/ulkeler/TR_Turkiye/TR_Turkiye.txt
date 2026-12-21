@@ -51,14 +51,18 @@ NUMBER ONE TÜRK DOKSANLAR | https://ssldyg2.radyotvonline.com/live/turkce90lar.
 POP HOME | https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8
 POP LAND | https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
 POWER DEEP | https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
+POWER EARTH | http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
 POWER GOLD TR | https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
 POWER LOVE | https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
 POWER PLUS | https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
+POWER POP | https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
 POWER R&B HİP-HOP | https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
 POWER XL TURKEY | https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
 POWERTURK | https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
 POWERTURK R&B HIP HOP | https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
 POWERTÜRK AKUSTİK | https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
+POWERTÜRK DANS | https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8
+POWERTÜRK RAP | https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8
 POWERTÜRK TAPTAZE | https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
 RADYO 7 ANKARA | https://moondigitaledge2.radyotvonline.net/radyo7ankara/playlist.m3u8
 RADYO 7 ARABESK | https://moondigitaledge2.radyotvonline.net/radyo7arabesk/playlist.m3u8

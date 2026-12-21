@@ -118,7 +118,7 @@ RAUKAWA FM | http://apple.irirangi.net:8000/W_Raukava.aac
 RDU | https://rdu985fm-gecko.radioca.st/stream
 RDU 98.5FM | http://rdu985fm-gecko.radioca.st:8247/stream
 REAL RADIO OAMARU | https://stream4.themediasite.co.uk:8016/stream
-RETRO HIT RADIO | https://riphel02.radioca.st/;
+RETRO HIT RADIO | http://riphel02.radioca.st/stream
 RHEMA - MP3 | https://rhema-radio.streamguys1.com/rhema.mp3
 RNZ CONCERT AAC (128KBPS) | http://radionz-ice.streamguys.com/Concert_aac128
 RNZ CONCERT MP3 | http://radionz-ice.streamguys.com/concert.mp3
@@ -137,7 +137,6 @@ SANZLIVE | https://s3.radio.co/s47a56becc/listen
 SKI FM | https://s2.radio.co/s6436891bc/listen
 SLEEP RADIO | https://cast4.my-control-panel.com/proxy/sleeprad/stream?1721309187745
 SMOOTH 105.6FM | https://servidor26.brlogic.com:7110/live
-STATIC FM | http://commsweb.aut.ac.nz:8000/live
 SUB FM | https://fmsub.radioca.st/stream?type=http&nocache=140
 SWITCH FM GISBORNE | http://s8.myradiostream.com:56886/listen.m4a
 TAHU FM | https://icast1.streamcom.net/TahuFM

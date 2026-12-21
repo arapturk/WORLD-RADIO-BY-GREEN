@@ -68,7 +68,6 @@ RENTAK PELANGI MUZIKFM | http://stream.tujuh.my/proxy/rpmfm/stream
 REPAIR SEGALA | https://stream.zeno.fm/0245ew03ekhvv
 SABAH FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac
 SABAH VFM 92.7 | https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac
-SANDAKAN FM | https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC
 SKYCHATZFM | http://java.skychatz.org:8080/;stream/1
 SLOW ROCK 90' | https://stream.zeno.fm/hiut6cwfoneuv
 STAY.FM | https://stayfm.com:8443/archive

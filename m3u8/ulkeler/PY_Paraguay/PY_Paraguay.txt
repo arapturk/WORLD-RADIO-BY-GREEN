@@ -1,5 +1,5 @@
 ARANDUKA 87.9 FM PARAGUAY | http://tigocloud.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
-EMISORAS PARAGUAY 106.1 | https://rds3.desdeparaguay.net/movemisoras/movemisoras.stream/chunklist_w1882715633.m3u8?k=90ba439d59a58390e5abac95530dd4becd61b4e573b237e6fe0bf9eb4a529caf&exp=1693084452
+EMISORAS PARAGUAY 106.1 | https://rds3.desdeparaguay.net/movemisoras/movemisoras.stream/playlist.m3u8
 EXCLUSIVA FM 103.7 FM | https://rds3.desdeparaguay.net/movexclusiva/movexclusiva.stream/playlist.m3u8
 MONUMENTAL AM | https://mdstrm.com/audio/62d81ca6a459e4082203c95b/live.m3u8
 RADIO AMOR 95.9FM | https://copaco.desdeparaguay.net/movamor/movamor.stream/playlist.m3u8

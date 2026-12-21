@@ -8,7 +8,6 @@
 80S NEW WAVE RADIO | https://puma.streemlion.com:2910/stream
 88.9 SHINE FM | https://shinefm.streamguys1.com/cjsi
 89.3 THE RAVEN | https://windspeaker-media.streamb.live/SB00292
-89.7 SUN FM | https://vistaradio.streamb.live/SB00080?___cb=353070163744424
 89X | https://stream.zeno.fm/tqdk1fqa4k0uv
 90.3 AMP RADIO | https://stingray.leanstream.co/CKMPFM-MP3?args=mobile_02
 91.7 CIXL GIANT FM CLASSIC ROCK | https://mybroadcasting.streamb.live/SB00329
@@ -43,6 +42,7 @@
 98.1 CHARLOTTE FM | https://ais-sa1.streamon.fm/7236_128k.aac
 98.5 CKWR REAL COMMUNITY RADIO | https://stream2.statsradio.com:8150/stream
 99.9 PUNK WORLD RADIO FM | https://stream.radiojar.com/3uvfw6vwe8tvv
+99.9 SUN FM | https://vistaradio.streamb.live/SB00397?args=web_01
 100 CINEMA SOUNDTRACKS | https://listen.openstream.co/4240/audio
 100 GREATEST JAZZ LOUNGE BAR | https://cast1.torontocast.com:4640/stream
 100% ACID JAZZ | https://mpc1.mediacp.eu:8356/stream
@@ -96,7 +96,7 @@ ADDICTIVE-50S | http://quincy.torontocast.com:2920/stream
 ADRENALINE RADIO | https://streamer.radio.co/sa77aa975e/listen
 AFTERHOURS / AH.FM | https://fr.ah.fm/mobile
 AI HUMOUR | https://stream.radio.reorg.dev/listen/humour-en/radio.mp3
-AI METAL RADIO | https://radio.aimetalradio.com/stream.mp3?src=radiobrowser
+AI METAL RADIO | https://radio.aimetalradio.com/stream.mp3?src=radiobrowser&v=2
 AIR | https://goldenwest.leanstream.co/CFITFM-MP3?args=tunein_02
 AIRTIME | https://wdjyfm.out.airtime.pro/wdjyfm_b
 ALAIYOSAI RADIO | https://cast2.asurahosting.com/proxy/ttjcanad/stream
@@ -289,7 +289,6 @@ CFMK 96.3 BIG FM | https://corus.leanstream.co/CFMKFM
 CFMU 93.3 MCMASTER UNIVERSITY RADIO - HAMILTON, ON | http://138.197.136.105:8000/mount.128mp3
 CFMZ 96.3 "THE NEW CLASSICAL FM" | https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2
 CFNA 99.7 "COUNTRY 99 FM" BONNYVILLE, AB | https://vistaradio.streamb.live/SB00089
-CFND | https://ca.publicssl.net/8002/
 CFNE-FM 93.9 "WASWANIPI COMMUNICATIONS SOCIETY" - MISTISSINI, QC | http://jbccs.streamon.fm:8000/JBCCS-24k.aac
 CFNI 1240 "COAST AM" PORT HARDY, BC | https://vistaradio.streamb.live/SB00083
 CFNJ | https://stream.statsradio.com:8104/stream
@@ -574,7 +573,7 @@ CJRP-FM - ALIVE FM SAINT JOHN CANADA | https://us9.streamingpulse.com/ssl/Newson
 CJRR-DB RADIO ECHELON | https://streams.radio.co/s803a15fe7/listen
 CJRU 1280 "THE SCOPE" RYERSON UNIVERSITY - TORONTO, ON | http://ryerson.out.airtime.pro:8000/ryerson_a
 CJRV 94.5 "RADIO GASPÉSIE" - GASPÉ, QUEBEC | https://arcq.streamb.live/SB00214
-CJRW 102.1 "SPUD FM" SUMMERSIDE, PE | https://mbsradio.leanstream.co/CJRWFM-MP3
+CJRW 102.1 "SPUD FM" SUMMERSIDE, PE | http://mbsradio.leanstream.co/CJRWFM-MP3
 CJRY 105.9 SHINEFM | https://shinefm.streamguys1.com/cjry
 CJSB 104.5 "CJ104" SWAN RIVER, MB | http://dns4.83north.ca:8000/cjsb.mp3
 CJSD 94.3 "ROCK 94" THUNDER BAY, ON | http://cjsd.streamon.fm/stream/CJSD-32k.aac
@@ -757,7 +756,7 @@ CLASSIC HITS 109 - CLASSIC ROCK 109 | http://listen.classicrock109.com:10042/;
 CLASSIC HITS 109 - COUNTRY HITS | https://broadcast.classichits109.com/country
 CLASSIC HITS 109 - YACHT ROCK / MELLOW GOLD | https://broadcast.classichits109.com/softrock
 CLASSIC HOUSE MUSIC | https://classichousemusic.ca/listen/classic_house_music/radio.mp3
-CLASSICAL HORIZON RADIO | https://c23.radioboss.fm:8170/stream
+CLASSICAL HORIZON RADIO | http://c23.radioboss.fm:8170/stream
 CLASSICHITSONLINE.COM | https://cast1.torontocast.com:1385/stream
 CLAYHOUSE RADIO | https://streaming.live365.com/a07294
 CLEXLEE 103 | https://puma.streemlion.com:2735/stream
@@ -775,7 +774,7 @@ COYOTE NEW COUNTRY 103.3 HD2 | https://arcq.streamb.live/SB00264
 CP24 AUDIO CHANNEL - TORONTO, ON | http://26103.live.streamtheworld.com/TV_CP24AAC_SC
 CP24 TORONTO | https://playerservices.streamtheworld.com/api/livestream-redirect/TV_CP24AAC_SC_SC
 CRIK FM - THE LYNX RETRO 80S | https://80s-lynxradio.radioca.st/
-CRUCIAL VELOCITY RADIO | https://ais-sa2.cdnstream1.com/1369_128
+CRUCIAL VELOCITY RADIO | http://ais-sa2.cdnstream1.com/1369_128
 CRUCIAL VELOCITY RADIO BLOWN | https://ais-sa2.cdnstream1.com/1370_128
 CTUDANCE | https://ams-pioneer02.dedicateware.com:1100/stream
 CTV NEWS AUDIO CHANNEL | http://29324.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
@@ -814,6 +813,7 @@ EXLUSIVELY EURYTHMICS | https://streaming.exclusive.radio/er/eurythmics/icecast.
 FAIRCHILDREN RADIO | http://icecast01.eseenet.com:8000/am1430
 FAITH 99.9 CHJX | https://ice7.securenetsystems.net/CHJXFM
 FALLOUT '26 RADIO | https://radio.greenwoodlabs.ca/listen/fallout26/radio.mp3
+FANVANCOUVER RADIO | https://radio.fanvancouver.com/listen/fanvancouver/radio.mp3
 FLOW 98 7 CKFG-FM - TORONTO | https://ice64.securenetsystems.net:80/CKFG
 FM90 ROUTE 17 | https://stream2.statsradio.com:8040/stream
 FM93 QUÉBEC | https://playerservices.streamtheworld.com/api/livestream-redirect/CJMFFM_SC.aac
@@ -896,7 +896,7 @@ JAZZ CLUB BANDSTAND | https://cast1.torontocast.com:2060/;.mp3
 JAZZ DES IA | https://stream.radio.reorg.dev/listen/jazz/radio.mp3
 JAZZ FM CJRT | https://jazzfm91.streamb.live/SB00009?args=web_02&player_type=popup&uid=503beb0b-556c-4002-9ed8-cb847eb6402c&user_hash=9dctTbLqKqhACbI8GuosOLT2EbVMS0Oi&gdpr=true&aw_0_req.gdpr=true&listenerid=3f1526922470a8b11f0ebcf5ed4a4b03&awparams=companionAds%3Atrue
 JAZZ.FM91 | https://jazzfm91.streamb.live/SB00009?args=web_01
-JCO MUSIC RADIO | https://140-238-139-54.sslip.io/jcomusic.mp3
+JCO MUSIC RADIO | http://140-238-139-54.sslip.io:8000/jcomusic.mp3
 JEEPNEY PINOY RADIO | https://usa5.fastcast4u.com/proxy/mcbnjpr?mp=%2F1
 JOURNEYSCAPES RADIO | http://eagle.streemlion.com:4580/stream
 JUMP RADIO | https://corus.leanstream.co/CKQBFM?args=web_01&startTime=1718541471
@@ -975,7 +975,6 @@ METAL ROCK RADIO | http://kathy.torontocast.com:2820/;?type=http&nocache=1594751
 MFYS - DOWNTEMPO.RADIO | https://mfys.coolmusicradio.com/
 MIX 96 HD4 | https://stream.zeno.fm/n74rcrx82k0uv
 MIX ROCK METAL RADIO | https://s3.myradiostream.com:4202/listen.mp3
-MONTANA QC | https://server10.reliastream.com/proxy/radiomon/stream
 MONUMENTAL RADIO | https://stream.shoutcastservices.com/proxy/monumentalradio/stream
 MOODHONEY RADIO | https://moodhoney.com/listen/moodhoney_radio/radio.mp3
 MOOZ FM RADIO | https://www.moozfm.com/live
@@ -1020,7 +1019,7 @@ PEOPLE'S RADIO | https://77-216-152-19.sslip.io/peoplesradio.mp3
 PINOP | http://193.70.34.27:20330/xenon
 PLANET REWIND RADIO | https://c30.radioboss.fm:18500/stream
 PLATEAU COMMUNITY RADIO | https://kathy.torontocast.com:2045/stream
-PLAY 92.1 | https://cfvr.streamon.fm/CFVR-64k.aac
+PLAY 92.1 | https://ais-sa1.streamon.fm/7257_64k.aac
 PLAY 101 | https://ais-sa1.streamon.fm/7260_64k.aac
 PLAY 102.5 HD3 | https://stream.zeno.fm/xgky197eeg8uv
 POPCANFUNNY.CA | https://carina.streamerr.co/stream/8222
@@ -1164,7 +1163,7 @@ SDA RADIO | https://usa18.fastcast4u.com/proxy/loudcrymedia6?mp=/1
 SEASIDE FM 105.9 - CFEP-FM - EASTERN PASSAGE | https://seasidefm1059.radioca.st/;
 SENSUAL LOUNGE RADIO | https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
 SERREBIRADIO | https://radio.serrebiradio.com/listen/serrebiradio/SerrebiRadio
-SFM | http://eagle.streemlion.com:4313/1
+SFM | http://eagle.streemlion.com:4313/stream
 SHEMROON | https://stream.zeno.fm/1nr41vqw9wquv
 SHER E PUNJAB AM 600 | https://ais-sa1.streamon.fm/7676_48k.aac
 SLOWLY RADIO | http://stream.slowlyradio.com/
@@ -1267,6 +1266,7 @@ VALLEY HERITAGE RADIO 98.7 CJHR | http://178.obj.netromedia.com:8000/6
 VIBE 105 | https://ice7.securenetsystems.net/CHRY
 VINYL VOYAGE RADIO | https://jenny.torontocast.com:8018/stream2
 VIRGIN MOST POWERFUL RADIO | https://edge.mixlr.com/channel/uhbay
+VIRGINAMUSIC | https://cast1.torontocast.com:1985/stream
 VIVA | https://playerservices.streamtheworld.com/api/livestream-redirect/CJOIFMAAC_SC
 VIVA 96,5 ABITIBI-TÉMISCAMINGUE | https://14223.live.streamtheworld.com/CHOA_FM.mp3
 VIVA 105,3 DRUMMONDVILLE | https://playerservices.streamtheworld.com/api/livestream-redirect/CHRDFM.mp3

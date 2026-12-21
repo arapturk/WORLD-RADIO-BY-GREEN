@@ -60,7 +60,7 @@ RADIO VANDALICA NICARAGUA | https://stream.zeno.fm/caq3fwn1fnruv
 RADIO VIVA FM | https://stream.zeno.fm/78a5h5mfgg8uv
 RADIO VOZ CRISTIANA | https://cp12.serverse.com/proxy/vozcristiana?mp=%2Fstream
 ROCK FM 105.5 | https://securestream.us/radio/8050/radio.mp3
-STEREO BESO 94.5 FM | https://a9.asurahosting.com:7140/
+STEREO BESO 94.5 FM | https://a9.asurahosting.com:7140/radio.mp3
 STEREO PANTASMA | https://stream.zeno.fm/rc47u1upn8quv
 SUPER HITS NICARAGUA | https://stream.zeno.fm/v6836yt2ahruv
 THE SOUND OF THE CARIBBEAN | https://a10.asurahosting.com:8570/radio.mp3

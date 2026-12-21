@@ -83,7 +83,7 @@ TOP VIEWPOINT RADIO 93.75 FM. | https://radio9.plathong.net/7146/stream.mp3
 TRAFFIC PRO | http://122.155.16.48:8955/stream.mp3
 VOICE OF NAVY | https://radio12.plathong.net/7346/stream.mp3
 VOICE OF NAVY FM 88.5 MHZ. | http://rcp.plathong.net:7346/
-VYBE 103.5 | https://radio14.plathong.net/7154/;stream.mp3
+VYBE 103.5 | https://radio9.plathong.net/7076
 YESTERDAY 106.5 | http://radio2.comgig.com:4122/stream.mp4
 ลูกทุ่งแม็กซาโก้HTTPS://THAINETRADIO.COM:8014 | https://thainetradio.com:8014/
 วพท. AM 792KHZ กรุงเทพฯ | https://radio9.plathong.net/7162/;

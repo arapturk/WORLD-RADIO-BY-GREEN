@@ -7,3 +7,4 @@ RADIO O'ZBEGIM TARONASI | https://fm101.uz:9943/fm101_low.aac
 RADIO TABASSUM | http://tabassum.uz:9000/alo_low
 SEZAM FM | https://stream.zeno.fm/70r1uhccrchvv
 TEMP FM | https://tempradio-live.uz/streamaac
+YOSHLAR OVOZI | http://ns10.jethost.uz:8000/yoshlarovoziaac

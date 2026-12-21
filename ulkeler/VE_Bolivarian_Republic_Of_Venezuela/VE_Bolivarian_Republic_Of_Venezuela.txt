@@ -28,6 +28,7 @@ BASS BOOSTER | https://stream.zeno.fm/jnfzul8wkcwuv
 BELLA FM 96.9 | https://server6.globalhostla.com:9380/stream
 BIT LATIN RADIO | https://stream.zeno.fm/cfggebjmtu6vv
 BLUE RADIO WEB | https://stream.zeno.fm/m8s8m3oflj8uv
+BOCONESA 107.3 FM | https://boconesa-zikoxweb.radioca.st/stream
 BRAVAS 99.7 FM | https://stream.zeno.fm/nnzbefxo8cjvv
 BRUMAS-FM | https://stream.zeno.fm/bna93khnn2zuv
 BUENA COMPAÑIA | https://stream.zeno.fm/ekzk93vtmchvv
@@ -277,7 +278,7 @@ PASTOREÑA FM | https://stream.zeno.fm/7ikd65htmwptv
 PEGAÍSIMA FM | https://streamingned.com/7058/stream
 PENTAGRAMA 107.3FM | https://acp2.lorini.net:28012/stream
 PINCHANDO DISCOS RADIO ONLINE | https://audio1stream.com/8050/stream
-PLANETA 105.1 FM | https://stream.zeno.fm/duwqvzpo8dnuv
+PLANETA 105.1 FM | https://stream.zeno.fm/8y6m9g81c48uv
 PLANETA 105.3 CARACAS FM | https://cast10.plugstreaming.com:2020/stream/planetafm/;
 PLATINUM 98.7 FM | https://server6.globalhostla.com:9224/stream
 PLAY VENEZUELA | https://laradiossl.online:10269/live
@@ -367,7 +368,7 @@ RITMICA 95 FM | https://stream.zeno.fm/py7qb9j6cykvv
 RITMO TU FM | https://a4.asurahosting.com:7800/
 ROCAFM CLASICOS CARACAS | http://protostar.shoutca.st:8370/
 ROSARIO 95.9 FM | https://servers58.com/proxy/radio3comve?mp=%2Fstream
-RUMBA 97.7 FM | https://stream.zeno.fm/omxryu6eennvv
+RUMBA 89.3 FM | https://stream.zeno.fm/udmcrs5joa4tv
 RUMBA 100.1 BARQUISIMETO FM | https://cast10.plugstreaming.com:2020/stream/r1001/;
 RUMBA 104.9 ANZOATEGUI FM | https://cast10.plugstreaming.com:2020/stream/r1049/;
 RUMBERA 98.7 FM | https://stream.zeno.fm/85y72q4wzdfuv
@@ -383,7 +384,7 @@ SAN SEBASTIAN 92.7 SAN CRISTOBAL | https://acp4.lorini.net:15042/stream
 SENSACIONAL STEREO 88.5 FM | https://stream.zeno.fm/vhow837jsvauv
 SENSACIÓN RADIO | https://stream.zeno.fm/uy6h1g43qzzuv
 SENTIR ZULIANO FM | https://stream.zeno.fm/95t8e20t1p8uv
-SIERRA | https://stream.zeno.fm/9m95mfutymruv
+SIERRA | https://stream.zeno.fm/c01wrfutymruv
 SIN FRONTERA STEREO | https://sp1.radiosonline.xyz/8236/stream
 SIRIO RADIO DIGITAL | https://stream.zeno.fm/khmxxbjtlzhuv
 SOBRENATURAL FM | https://stream.zeno.fm/n1fdypxam5zuv
@@ -412,6 +413,7 @@ TOP STEREO 90.3 FM | https://streaming.topstereo903fm.com//stream
 TOTALMENTE | https://stream.zeno.fm/uvavmnlfiqvvv
 TRADING RADIO | https://a5.asurahosting.com:8020/radio.mp3
 TROPICAL 90.1 FM | https://stream.zeno.fm/1zezgb45708uv
+TRUJILLANA 104.5 FM | https://app0102.sonicpanelradio.com/8744/stream
 TRUJILLO 102.5 FM | https://sslstream.online/8028/stream
 TU PREFERIDA | https://stream.zeno.fm/vutnpdcs1v8uv
 TU RADIO PUNTA DE LEIVA FM ONLINE | https://stream.zeno.fm/pmujmzfezvrtv

@@ -1,5 +1,5 @@
 ANTENNA WEB GABORONE | https://tinyurl.com/AntennaWebGaborone
-DUMA FM | http://s3.voscast.com:10076/stream
+DUMA FM | http://s3.voscast.com:10076/;
 GABZ FM 96.2 GABERONE | http://fmt01.egihosting.com:17721/;
 JAZZYSOUL RADIO NATA | https://az13.yesstreaming.net:8360/radio.mp3
 MOAGI SHARP FM | https://play.radioking.io/moagi-sharp-fm/917321

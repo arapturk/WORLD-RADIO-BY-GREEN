@@ -26,11 +26,11 @@ HOT FIELDS AI RADIO | https://radio.citrina.ee/listen/hot_fields_ai_radio/radio.
 HPS BASSLINE | https://azura.hpsbassline.club/listen/haapsaly_bassline/radio.mp3
 IDA RADIO | https://broadcast.idaidaida.net:8000/stream
 JUMOR FM ESTONIA | https://a10.asurahosting.com:7640/radio.mp3
-KISS FM | https://edge02.cdn.bitflip.ee:8888/KISS
+KISS FM | https://stream.skymedia.ee/live/KISS
 KLARA JAZZ | https://icecast.err.ee/klarajazz.mp3
 KLARA KLASSIKA | https://icecast.err.ee/klaraklassika.mp3
 KLARA NOSTALGIA | https://icecast.err.ee/klaranostalgia.mp3
-LEGENDAARNE RAADIO | https://edge01.cdn.bitflip.ee:8888/Legendaarne?_i=52831a92
+LEGENDAARNE RAADIO | https://stream.skymedia.ee/live/Legendaarne
 MYHITS | http://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.aac
 MYHITS DANCE | https://router.euddn.net/8103046e16b71d15d692b57c187875c7/md_mhdance.aac
 MYHITS ROCK | https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHR_myhitsrock.aac
@@ -42,14 +42,13 @@ NRJ ESTONIA | https://stream.skymedia.ee/live/NRJ
 NRJ TALLINN | https://edge03.cdn.bitflip.ee:8888/NRJ
 PCR.FM (PARNU CLUB RADIO) | https://pcrfm.radiocult.fm/stream
 PERERAADIO KURESSAARE | http://icecast.pereraadio.ee:8000/Kuressaare
-PERERAADIO TALLINN | http://icecast.pereraadio.ee:8000/Tallinn
 PERERAADIO TARTU | http://icecast.pereraadio.ee:8000/Tartu
 POWER HIT RADIO | https://ice.leviracloud.eu/phr96-aac?
 PUNK FM | https://sapircast.caster.fm:11309/OsZpV
 R2 EESTI | https://icecast.err.ee/r2eestikorge.mp3
 R2 ROCK | http://icecast.err.ee/r2rock.mp3
 R2EXTRA - RAP | http://icecast.err.ee/r2pkorge.mp3
-RAADIO 2 (HQ) | http://icecast.err.ee/raadio2korge.mp3
+RAADIO 2 HQ | http://icecast.err.ee/raadio2korge.mp3
 RAADIO 4 | http://icecast.err.ee/r4retro.mp3
 RAADIO 4 - ER4 | https://icecast.err.ee/raadio4madal.mp3
 RAADIO 7 | https://edge05.cdn.bitflip.ee:8888/R7
@@ -83,7 +82,7 @@ SKY PLUS | https://skymedia-live.bitflip.ee/SKYPLUS
 SKY-RADIO | https://stream.skymedia.ee/live/SKY
 SOOVIRAADIO | https://play.sooviraadio.net/stream.mp3
 SSS-RADIO | https://uvn-67-97.tll01.zonevs.eu/sss-radio
-STAR FM | https://ice.leviracloud.eu/star96-aac
+STAR FM | https://ice.leviracloud.eu/star320-mp3
 STAR FM EESTI | https://ice.leviracloud.eu/starFMEesti96-aac
 SUPER РОК | https://stream.skymedia.ee/live/rrock
 TAGATUBA FM | https://mcr.streams.gr:10416/stream

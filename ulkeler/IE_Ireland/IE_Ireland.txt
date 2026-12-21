@@ -53,7 +53,7 @@ EAST COAST FM | https://playerservices.streamtheworld.com/api/livestream-redirec
 EIST | https://eist-radio.radiocult.fm/stream
 ENERGY 106 BELFAST NORTHERN IRELAND | https://stream1.hippynet.co.uk:8189/Studio
 FINN VALLEY FM | http://visual.shoutca.st:8000/;
-FLIRT FM 101.3 | https://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
+FLIRT FM 101.3 | https://audio-edge-3mayu.fra.h.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900
 FM104 | https://wg.cdn.tibus.net/fm104MP3128?aw_0_1st.playerId=wireless-website&listenerid=79ac2cc9cb7616aca4d7286d94dd9291&awparams=companionAds%3Atrue&aw_0_req.gdpr=false&aw_0_req.userConsentV2=undefined&aw_0_1st.octave_permutive=%5B%2282977%22%5D&_=472417
 FREE FM IRELAND | https://rocafmadrid.radioca.st/stream
 FREEDOM FM | https://edge3.audioxi.com/FREEDOMFM
@@ -97,7 +97,7 @@ MIXLIVE - PROGRESSIVE & TECH-HOUSE | https://strw3.openstream.co/939
 MIXLIVE - TRANCE ILLUSION | https://listen.openstream.co/6522/audio
 MIXLIVE - TRANSIT UNDERGROUND | https://listen.openstream.co/6523/audio
 MIXLIVE.IE - INSOMNIAFM | http://635.cloudrad.io:8092/;stream
-MIXLIVE.NET - PSYBIENT SUNSET | https://listen.openstream.co/6517/audio
+MIXLIVE.NET - PSYBIENT SUNSET | https://strw3.openstream.co/932?aw_0_1st.collectionid%3D6517%26stationId%3D6517%26publisherId%3D956%26k%3D1789010429
 MPB RADIO 2 | https://sc.mpbnl.nl/radio2.mp3
 MPB RADIO 2 90S & 00S | https://sc.mpbnl.nl/radio2-90s00s.mp3
 NEAR FM | http://stream11.shoutcastsolutions.com:8114/stream
@@ -162,7 +162,7 @@ SOUTH EAST RADIO | https://playerservices.streamtheworld.com/api/livestream-redi
 SPIN1038 | https://live-bauerie.sharp-stream.com/SP
 SPIN 103.8 | https://live-bauerie.sharp-stream.com/SP?aw_0_1st.playerId=BMIE_GoLoudWeb&aw_0_1st.premium=false&aw_0_1st.bauerie_covatic=9999
 SPIN SOUTH WEST | https://edge.audioxi.com/SW
-ST. ITAS HOSPITAL RADIO | http://uk2.streamingpulse.com:8042/stream
+ST. ITAS HOSPITAL RADIO | https://de2.streamingpulse.com/ssl/8042
 STUDIO 15 - STRADBALLY | https://stream.zeno.fm/ny52cgqpdg8uv
 SUGUD RADIO – THE FREQUENCY OF LIFE | https://a4.asurahosting.com:8650/radio.mp3
 SUNSHINE 106.8 | https://live-bauerie.sharp-stream.com/SUN?_=808250

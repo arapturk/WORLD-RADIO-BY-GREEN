@@ -34,7 +34,7 @@ RADIO PULS LUXEMBOURG | https://uk1.listen2myradio.com:2199/listen.php?port=8312
 RADIO RADIJACIJA | https://a12.asurahosting.com/listen/radio_radijacija/radio.mp3
 RADIOPULS | https://cmr-hosting.com/8312/stream
 REDDROCKRADIO | https://stream.laut.fm/reddrock
-RTL DIE BESTEN HITS ALLER ZEITEN | http://stream.rtlradio.de/rtl-de-beste-hits/aac-64
+RTL DIE BESTEN HITS ALLER ZEITEN | http://stream.rtlradio.de/rtl-de-beste-hits/mp3-192
 RTL GOLD | https://shoutcast.rtl.lu/rtlgold
 RTL RADIO LETZEBUERG | http://sc-rtllive.newmedia.lu/
 RTL SCHLAGERLIEBE | http://stream.rtlradio.de/schlagerliebe/mp3-192/

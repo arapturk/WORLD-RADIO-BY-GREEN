@@ -163,7 +163,6 @@ RADIO METAL ON: THE THRASHER | https://radiometalon.com/listen/radio_metal_on_th
 RADIO METAL ON: TOXIC | https://radiometalon.com/listen/radio_metal_on_toxic/radio.mp3
 RADIO MUNDIAL FM | https://sp0.redeaudio.com/8164/stream
 RADIO MUSICA DO CORAÇAO | https://server.vendaslotus.pt/8014/stream
-RADIO NOVA | http://centova.radio.com.pt:9528/
 RADIO NOVA ANTENA | https://radios2.justweb.pt:8068/stream?type=http&nocache=82
 RADIO NOVA PORTO 98.9FM | http://centova.radios.pt:9528/stream
 RADIO ONBOUGE | https://onbouge.eu/flux/onbouge.mp3
@@ -188,7 +187,6 @@ RADIO SÉNIOR DA MISERICÓRDIA DE PAMPILHOSA DA SERRA | https://sp0.redeaudio.co
 RADIO TRANSFORMA | https://cast1.redeaudio.com/proxy/radiotransforma/stream
 RADIO TUGANET | https://ssl.stmxp.net:8006/;
 RADIO UNIVERSIDADE DE COIMBRA | https://stream.ruc.pt/high
-RADIO UNIVERSITARIA DO MINHO | https://centova.radio.com.pt/proxy/558?mp=/stream
 RADIO VIBE | https://radio-vibe-101-stream-render-4tnt.onrender.com/live
 RADIO VIDIGUEIRA | http://centova.radios.pt:8567/stream/
 RADIO VISEU | https://s2.radio.co/sf5c3ab01d/listen
@@ -241,6 +239,7 @@ RVS - RÁDIO VOZ DO SORRAIA 94.7 | https://centova.radio.com.pt/proxy/511?mp=/st
 RÁDIO AGITA | https://listen.radioking.com/radio/505570/stream/563098
 RÁDIO ALGORITMO | https://jagsilva.com/stream
 RÁDIO ALPENDORADA | https://audio.serv.pt/9316/stream
+RÁDIO ALTA TENSAO | https://hts06.brascast.com:9600/live
 RÁDIO ALTITUDE FM | http://centova.radios.pt:9034/;
 RÁDIO ALTO MINHO | https://ec2.yesstreaming.net:3705/stream
 RÁDIO AMOR PORTUGAL | https://stream.radioamorportugal.com:8443/rap.mp3
@@ -296,7 +295,6 @@ RÁDIO CÁVADO 102.4 | https://stream.azfm.com/radiocavado
 RÁDIO DE SÃO MIGUEL 93.4 | https://nl.digitalrm.pt:8140/stream
 RÁDIO DO CONCELHO DE MAFRA | http://centova.radio.com.pt:8551/;
 RÁDIO DO FOLCLORE PORTUGUÊS | https://sonic.servsonic.com:8012/stream/;?triton-uid=cookie%3Adb9ae7fc-4ab6-4c5f-a649-648dff09bc5a&aw_0_req_lsid=716bfac02645cd424c44b607064f87be
-RÁDIO DOM BOSCO FM | https://stream.streamaudio.de:8000/radio-dom-bosco-fm
 RÁDIO DOM FUAS 100.1 | https://radiodomfuas.net/stream
 RÁDIO DOURO NACIONAL | https://sp0.redeaudio.com/9796/stream
 RÁDIO ELMO | http://centova.radio.com.pt:8463/;
@@ -345,6 +343,7 @@ RÁDIO MÉRTOLA | https://is.ntradio.pt/radiomer
 RÁDIO NEPTUNO | http://85.25.185.202:8801/autodj
 RÁDIO NOAR | https://radios.justweb.pt/8034/stream
 RÁDIO NOSTALGIA ELVAS | http://stm1.brstream.com.br:6699/stream
+RÁDIO NOVA | http://centova.radio.com.pt:9528/
 RÁDIO NOVA ERA | http://centova.radio.com.pt:9478/
 RÁDIO NOVE3CINCO | http://centova.radio.com.pt:9522/;
 RÁDIO OBSERVADOR | http://195.23.85.126:8455/stream
@@ -393,6 +392,7 @@ RÁDIO TOCA A DANÇAR | https://sp0.redeaudio.com:7086/stream
 RÁDIO TORRE DE MONCORVO 95.9 | https://centova.radio.com.pt/proxy/534?mp=/stream
 RÁDIO TRANQUILIDADE | http://www.iasdcoimbra.tv:8000/stream/1/
 RÁDIO TÁGIDE | https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3
+RÁDIO UNIVERSITÁRIA DO MINHO | http://centova.radio.com.pt:9558/;
 RÁDIO UNIVERSITÁRIA UMINHO | http://centova.radio.com.pt:9558/stream
 RÁDIO UNIÃO - A NOSSA VOZ | https://sp0.redeaudio.com/8204/stream
 RÁDIO US NELAS | https://sp0.redeaudio.com/8054/stream

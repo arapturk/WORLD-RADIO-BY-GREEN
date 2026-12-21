@@ -64,7 +64,7 @@ ARABELLA TIAMO | https://frontend.streams.arabella.at/arabella-tiamo/stream/mp3?
 ARBÖ VERKEHRSRADIO | http://live.datamatix.at:8022/
 ATNNENE SSTEREWICH | https://frontend.streamonkey.net/antoesterreich-live
 AUSTRIA FIRST – ÖSTERREICHS PATRIOTENRADIO | https://n01a-eu.rcs.revma.com/3zudpqfxh0cwv?rj-ttl=5&rj-tok=AAABm8uuzlsAWVPrc0mLiKWX-Q
-AUSTRIAKULTRADIO | http://austria-kultradio.stream.laut.fm/austria-kultradio
+AUSTRIAKULTRADIO | http://stream.laut.fm/austria-kultradio
 AUSTRIAN ROCK RADIO | http://live.antenne.at/arr
 BILLHALEYANDFRIENDS | https://billhaleyandfriends.stream.laut.fm/billhaleyandfriends
 BLEAKRADIO | https://stream.laut.fm/bleakradio
@@ -174,7 +174,7 @@ LOUNGEFM DIGITA | https://s35.derstream.net/digital.mp3
 MEDEX EXYU BALKAN | https://a5.asurahosting.com:7350/radio.mp3
 MEIN KINDERRADIO | https://stream01.zogl.net:8907/stream
 MELODIE EXKLUSIV | https://melodie-exklusiv.stream.laut.fm/melodie-exklusiv
-METAL RADIO | http://radio886.at/streams/88.6_Metal/mp3
+METAL RADIO | https://stream.radiotechnikum.at/METALRadio
 MINE FM | https://minefm.stream.laut.fm/minefm
 MODULAR STATION | https://broadcast.modular-station.com/listen/modular_station/radio.aac
 MOJ RADIO | https://eu4.fastcast4u.com/proxy/svidakov?mp=%2F1
@@ -287,6 +287,7 @@ RADIO PASSION PLASTIQUE | https://stream.laut.fm/passion-plastique
 RADIO RADIESCHEN | https://radioradieschen.stream.kapper.net/radioradieschen
 RADIO RF1 | http://rs2.stream24.org:8120/stream
 RADIO ROT WEISS ROT | https://secureonair.krone.at/rwr.aac
+RADIO RUDINA | https://azuracast.datea.services:8000/radio.mp3
 RADIO SOL INTERNATIONAL | https://stream.radiosol.at/webstream
 RADIO STEIERMARK | https://orf-live.ors-shoutcast.at/stm-q2a
 RADIO STEIERMARK 80ER POP | https://live.antenne.at/80s
@@ -389,4 +390,4 @@ YU RADIO | https://stream.radiotechnikum.at:80/YURADIO
 Ö1 | https://orf-live.ors-shoutcast.at/oe1-q1a
 Ö1 / ORF | http://orf-live.ors-shoutcast.at/oe1-q1a
 Ö1 / ORF / HQ | http://orf-live.ors-shoutcast.at/oe1-q2a
-ÖSTERREICH RADIO | https://oesterreichradio.stream.laut.fm/oesterreichradio
+ÖSTERREICH RADIO | https://laut.fm/oesterreichradio

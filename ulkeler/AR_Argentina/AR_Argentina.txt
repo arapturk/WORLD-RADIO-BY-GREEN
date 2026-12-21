@@ -12,7 +12,7 @@ A+ RADIO | https://www.amasradio.com.ar:8443/stream
 ABC MUNDIAL RADIO | http://01.solumedia.com.ar:7054/;
 ACHALA | https://streaming2.mundoradio.com.ar/9134/stream
 ACONCAGUA RADIO | https://server.streamcasthd.com/8756/stream
-ACQUA 102.7 FM | https://strcdn.klm99.com:10990/acquamdp
+ACQUA FM 100.1 | https://strcdn.klm99.com:10985/acquavillagesell
 ADN24DIGITAL | http://server.laradio.online:9199/stream
 AIRE | http://stm14.xcast.com.br:8248/
 ALEGRÍA FM 99.7 | http://radio.solumedia.com.ar:8004/;
@@ -33,7 +33,7 @@ AM CON VOS 1420. AM 1420 | https://us9.maindigitalstream.com/ssl/7192
 AMERICANA FM | https://stream.zeno.fm/c8g4d755xuhvv
 ANDES LATINA | https://streamserver-2.xyz:8010/radio.aac
 ANDINA FM 92.9 | https://streaming01.shockmedia.com.ar:10801/stream?icy=http
-ANTENA 1 RADIO | https://s3.netradiofm.com/p/9008/stream
+ANTENA 1 RADIO | https://streaming.escuchanosonline.com/8268/stream
 ANTENA NUEVE 94.3 FM | https://radios.solumedia.com:10918/;
 ANTENA UNO 92.3FM POSADAS | https://radios.solumedia.com:10818/;
 AQUI COSQUÍN RADIO | https://frontend.radiohdvivo.com/aquicosquin/live
@@ -97,7 +97,7 @@ COCTEL ONLINE | https://streaming01.shockmedia.com.ar:8452/stream
 COMUNIDAD FAN FM 105.1 ROSARIO | https://radio02.ferozo.com/proxy/ra02001326?mp=/stream
 CON ALMA DE BLUES | https://stream.zenolive.com/4k6pk89nmueuv
 CONCEPTO FM 95.5 MHZ | http://radios.solumedia.com:6002/stream
-CONCIERTO FM 90.5 | http://radio01.ferozo.com:8928/stream
+CONCIERTO FM 94.7 | https://01.solumedia.com.ar:8112/stream
 CONDOR FM 107.5 | https://emisora.zonasinergia.com:7087/stream
 CONTACTO 95.3 FM | https://streaming.tucumanradio.com.ar:7208/
 CONTINENTAL 590 AM. BS. AS. VERSION 3 | https://frontend.radiohdvivo.com/continental/live
@@ -111,7 +111,7 @@ CUMBIAS A PLENO | https://stream.zeno.fm/1n6w364parzuv
 D SPORTS RADIO | http://27383.live.streamtheworld.com/DSPORTSRADIO_SC
 DALE FM 93.1 | https://streaming01.shockmedia.com.ar:10891/;
 DE LA NUEVA BAHÍA 106.1 FM | https://radios.solumedia.com/6136/stream
-DEL SIGLO 99.5 | https://stream.lt8.com.ar/delsiglo995.mp3
+DEL SIGLO 99.5 | https://stream.lt8.com.ar:8443/delsiglo995.mp3
 DELOREAN FM 91.9 | https://sc.host-live.com/8026/stream
 DESIRE FM | https://centova.servidoraweb.net:9031/stream
 DIAL RADIO TV | https://server4.hostradios.com/8196/stream
@@ -122,7 +122,6 @@ DISCOVERY KIDS LATINOAMÉRICA | https://stream.zeno.fm/e173guk9lwbvv
 DISNEY JUNIOR LATINOAMÉRICA | https://stream.zeno.fm/blfeb95ewkjvv
 DNA RADIO FM | https://usa13.fastcast4u.com/proxy/dnaradiofm?mp=/;
 DOBLE A | https://sonic.host-live.com/8268/stream
-DS RADIO HORIZONTE 94.5 FM | http://streaming.radiosenlinea.com.ar:9058/stream/;
 DUBSTEP | https://stream.zeno.fm/24ghgp640uquv
 ECLIPSE FM 101.5 MHZ | https://01.solumedia.com.ar:8746/stream
 ECO MEDIOS 1220 AM | https://stream.zeno.fm/uyd6h9w162quv
@@ -132,7 +131,6 @@ ECOS DE MIS CERROS | https://masservidor.net:7163/;
 EDI RADIO | https://radio.forensedigital.gt:8090/stream
 EL BAR FM | https://stream.zeno.fm/h25qnzbv8k0uv
 EL BAÚL DE LOS RECUERDOS | https://streaming01.shockmedia.com.ar/8472/stream
-EL CAMINO | https://miestacion.turadioonline.com.ar/8018/stream
 EL CHUBUT 90.1 FM | https://radios.streamingdha.com.ar:9382/
 EL CLUB DE LA PLUMA | https://streaming01.shockmedia.com.ar:10728/stream
 EL DESTAPE | https://ipanel.instream.audio/8004/stream
@@ -204,7 +202,7 @@ FM CENTRO BASAVILBASO 105.1 | https://streamconex.com:8030/stream
 FM CERES 98.7 | https://streaming.escuchanosonline.com/8410/stream
 FM CHAÑAR 97.3 - LRK 727 | https://radio.netyco.com:18294/
 FM CHE JUNÍN DE LOS ANDES | https://server.streamcasthd.com/8102/stream
-FM CIELO | https://server6.hostradios.com:7108/stream
+FM CIELO | http://66.128.32.105:8006/;
 FM CIUDAD 88.3 | https://genexservicios.com:2000/stream/ciudadtotoras
 FM CLASSIC | https://radiohd.net/7028/stream
 FM CLUB PATAGONIA 88.9 | https://radio01.ferozo.com/proxy/ra01000872?mp=/stream
@@ -223,6 +221,7 @@ FM DEL ESTE 100.5 | https://radio01.ferozo.com/proxy/ra01000956?mp=/stream
 FM DEL LAGO 92.1 | https://playerservices.streamtheworld.com/api/livestream-redirect/FM921_56.mp3
 FM DEL MAR 100.1 | https://icecast.gesatel.com.ar:8443/vivo
 FM DEL SOL 91.1 | https://streaming.gostreaming.com.ar:10877/stream
+FM DEL VALLE 99.9 | https://01.solumedia.com.ar:8764/stream
 FM DIMENSION 100.3 | https://streaming2.locucionar.com/proxy/fmdimension1003?mp=/stream
 FM ECLIPSE 90.5 | https://streaming2.locucionar.com/proxy/fmeclipse905?mp=/stream
 FM EL PORTAL 89.1 | https://streaming2.locucionar.com/proxy/fmelportal965?mp=/stream
@@ -285,7 +284,6 @@ FM ROCK 103.3 - ZARATE | https://sonic.host-live.com:10821/stream
 FM SAPUCAI | https://ssl.radiosnethosting.com/index.php?port=9122
 FM SENSACIONES 95.1 | https://chino.republicahosting.com:2318/live
 FM SHOW | https://radiosar.com:8074/stream
-FM SIERRAS 107.9 | http://giss.tv:8000/fmsierras.mp3
 FM SOLDADOS 87.5 | https://radio02.ferozo.com/proxy/ra01000409?mp=/stream
 FM STREET 101.5 | https://ipanel.instream.audio:7006/stream
 FM SUR 88.9 QUILMES | http://sonic.host-live.com:8258/stream
@@ -298,7 +296,6 @@ FM UNIVERSIDAD 107.5 UNLP | http://163.10.186.71:8001/broadwavehigh.mp3
 FM UNIVERSO 95.7 | https://vps-2333016-x.dattaweb.com/listen/fm_universo_957/radio.mp3
 FM UNO 102.9 RUFINO | https://streaming01.radiosenlinea.com.ar:9442/stream
 FM UNO CORRIENTES | https://srv10.streamingradio.ar/8062/stream
-FM URBANA | http://streaming6.locucionar.com:24420/stream
 FM UTN MENDOZA | http://streaming.fmutn.com.ar:8000/FMUTN
 FM VICTORIA 97.9 | https://stream.zeno.fm/xhf9oxasjobtv/type=mp3
 FM VIDA FORTIN OLMOS 92.5 | http://centova1.veemesoft.com.ar:8170/live
@@ -313,6 +310,7 @@ FRECUENCIA 97 | https://frecuencia97.com.ar/stream
 FRECUENCIA ARENA 98.3 | https://stream.serviciowebdigital.com/8854/stream
 FRECUENCIA DIGITAL 99.1 FM | https://radios.streamingdha.com.ar/8022/;
 FRECUENCIA ESPERANZA 89.5 FM | http://centova2.veemesoft.com.ar:8507/live
+FRECUENCIA PATAGONIA FM 99.3 | http://server.laradio.online:9188/live
 FRECUENCIA SUNDANCE 98.7 | https://streaming01.shockmedia.com.ar:10948/stream?icy=http
 FRECUENCIA Z | https://radios.streamingdha.com.ar:8102/
 FRESH RADIO FM 102.9FM | https://streaming.escuchanosonline.com:7011/stream
@@ -324,7 +322,7 @@ GOLANDPOP | https://media.nexxisgroup.com.ar:8441/stream
 GOLDEN WINGS | https://centova.servidoraweb.net:9079/stream
 GOOD RADIO | https://streaming2.locucionar.com/proxy/goodradio?mp=/stream
 GOSPEL FM | https://ohradio.cc/8092/stream%22%20type=%22audio/mpeg
-GRAVITY RADIO | https://stream.xweb.ar/8024/stream
+GRAVITY RADIO | https://01.solumedia.com.ar:8094/stream
 GUAJIRA RADIO | http://01.solumedia.com.ar:8252/stream
 HECHOS DE TANGO RADIO ONLINE | https://argentina.republicahosting.com:1376/live
 HIT RADIO FFH. 128K AAC. ARGENTINA | http://mp3.ffh.de/radioffh/hqlivestream.aac
@@ -384,6 +382,7 @@ LA COOPE 102.7 | https://unlimited2-ar.dps.live/lacoope/aac/icecast.audio
 LA ESTACIÓN FM 107.9 | https://01.solumedia.com.ar:8462/stream
 LA ESTACIÓN FM 107.9 SALTA | http://radio.solumedia.com.ar:8462/stream
 LA FM LATINA | https://argentina.republicahosting.com:1143/live
+LA MAJA FM 91.7 | https://frontend.radiohdvivo.com/lamaja917/live
 LA MEGA RADIO 94.1 | https://01.solumedia.com.ar:8110/stream
 LA MUSICA DEL ARCON | https://radios.solumedia.com/6584/stream
 LA NACION MAS MUSICA 104.9 | https://stream.radio.co/s2ed3bec0a/listen
@@ -401,6 +400,7 @@ LA RANCHADA 103.9 FM | https://server.laradio.online/proxy/javier_diaz01?mp=/str
 LA RED SAN LUIS 88.3 FM | https://streamconex.com:8056/
 LA RED VILLA MERCEDES 99.1 FM | https://sonic.host-live.com:8032/stream
 LA RETRO | https://stream-164.zeno.fm/0m2cjioahwjuv?
+LA ROCA FM | https://streaming2.locucionar.com/proxy/fmlaroca?mp=%2Fstream
 LA ROCKA 80 ARGENTINA | https://audiopanel.com.ar:8000/radio.aac
 LA ROCKA 90 | https://audiopanel.com.ar:8020/radio.aac
 LA SIMPLE - FM 97.3 CAMPANA | https://sonic.host-live.com:8140/stream?icy=http
@@ -432,7 +432,6 @@ LRA 3 RADIO NACIONAL SANTA ROSA | https://sa.mp3.icecast.magma.edge-access.net/s
 LRA 5 RADIO NACIONAL ROSARIO | https://sa.mp3.icecast.magma.edge-access.net/sc_rad5
 LRA 6 RADIO NACIONAL MENDOZA | https://sa.mp3.icecast.magma.edge-access.net/sc_rad6
 LRA 7 RADIO NACIONAL CÓRDOBA | https://sa.mp3.icecast.magma.edge-access.net/sc_rad7
-LRA 8 RADIO NACIONAL FORMOSA | https://sa.mp3.icecast.magma.edge-access.net/sc_rad8
 LRA 9 RADIO NACIONAL ESQUEL | https://sa.mp3.icecast.magma.edge-access.net/sc_rad9
 LRA 10 NACIONAL USHUAIA E ISLAS MALVINAS | https://sa.mp3.icecast.magma.edge-access.net/sc_rad10
 LRA 11 RADIO NACIONAL COMODORO RIVADAVIA | https://sa.mp3.icecast.magma.edge-access.net/sc_rad11
@@ -473,6 +472,7 @@ LT41 LA VOZ | https://server.radiostreaming.com.ar/8278/stream
 LT 4 MULTIMEDIOS 670 AM | https://turadioenvivo.com/proxy/lt4digital//stream
 LT 12 RADIO NACIONAL PASO DE LOS LIBRES | https://sa.mp3.icecast.magma.edge-access.net/sc_rad43
 LT 14 RADIO NACIONAL GRAL URQUIZA PARANÁ | https://sa.mp3.icecast.magma.edge-access.net/sc_rad44
+LT 29 RADIO VENADO TUERTO | https://01.solumedia.com.ar:7201/stream?icy=http
 LT+A RADIO | https://lta-radio.ideasdevops.com/listen/lta/radio.mp3
 LU2 RADIO BAHÍA BLANCA | https://streaming6.locucionar.com:24228/stream?ver=492502
 LU5 AM600 | https://live.lu5am.com:8443/LU5?type=.mp3&_=1
@@ -529,7 +529,7 @@ MUY BUENA | https://stream.zeno.fm/7wfhugwxrg0uv
 MÍA TUCUMÁN FM | https://streaming1.locucionar.com/proxy/miatucuman?mp=%2Fstream
 MÚSICA PARA MIMOS | https://stream.zeno.fm/gayvacugrm1uv
 NACIONAL PERITO MORENO - LRA56 AM860 | http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad34
-NACIONAL ROCK FM 93.7 | https://sa.mp3.icecast.magma.edge-access.net/sc_rad39
+NACIONAL ROCK FM 93.7 | http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad39
 NARANJOFM | https://radio02.ferozo.com/proxy/ra02001228?mp=/stream
 NDR RADIO | https://streamconex.com:8096/;?listening-from-radio-garden=1640125124
 NEUQUEN ROCK | https://server.laradio.online/proxy/marco_aravena02?mp=/stream
@@ -647,6 +647,7 @@ RADIO CHASCOMÚS LA VOZ REGIONAL AM 1520 KHZ | https://streaming1.locucionar.com
 RADIO CIELO - FM 106.9 MHZ (ZARATE) | http://streamall.alsolnet.com:443/radiocielo
 RADIO CITY CAMPANA - FM 91.7 | https://proxy.turadioinfo.com/5842/stream
 RADIO CITY CORDOBA | https://stream.zeno.fm/bic7uvmhagruv
+RADIO CIUDAD 88.1 - JUJUY | http://181.177.20.20:8000/radiociudad
 RADIO CIUDAD AM 1110 | https://media.radios.ar:1110/
 RADIO CIUDAD DE ZARATE - FM 93.9 | https://streaming3.locucionar.com/proxy/radiozarate?mp=/stream
 RADIO CIUDAD ORAN | https://radios.solumedia.com/6430/stream
@@ -672,9 +673,8 @@ RADIO DEL PARANA RAMALLO 99.3 | https://streaming.radiosenlinea.com.ar:10934/
 RADIO DEL PLATA | https://streaming01.shockmedia.com.ar:10217/stream
 RADIO DEL PLATA TUCUMÁN 93.9 FM | https://streaming.tucumanradio.com.ar:7066/
 RADIO DEL PUERTO 92.1. BARRANQUERAS CHACO. VERSION 2 | https://streaming.escuchanosonline.com:7106/stream
-RADIO DIARIO EL LITORAL CORRIENTES | https://radios.solumedia.com/6446/stream
 RADIO DISNEY (ARGENTINA) - 94.3 FM - LRL301 - CIUDAD DE BUENOS AIRES, ARGENTINA | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac
-RADIO DISNEY ARGENTINA 94.3 | http://24223.live.streamtheworld.com/DISNEY_ARG_BA_ADP_SC
+RADIO DISNEY ARGENTINA 94.3 | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac
 RADIO DISNEY ARGENTINA 94.3. CIUDAD DE BUENOS AIRES | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA.mp3
 RADIO DISNEY REPÚBLICA DOMINICANA | https://stream.zeno.fm/zky9fvlfkootv
 RADIO DON | https://01.solumedia.com.ar:8936/stream
@@ -687,7 +687,6 @@ RADIO EL MUNDO | https://streaming.escuchanosonline.com:7118//stream
 RADIO EL MUNDO AM 1070 | https://streaming.escuchanosonline.com:7118//stream?type=http&amp;nocache=1
 RADIO EL SIGNO 106.5 FM | https://streaming01.shockmedia.com.ar:10605/stream
 RADIO EMANUEL FM 88.9 | https://rr5100.globalhost1.com/8546/;
-RADIO ENJOY FM 100.9 ARRECIFES | https://streaming6.locucionar.com:24090/stream
 RADIO ESCOBAR - FM 105.1 | https://ssl3.veemesoft.com.ar/578627b0704baf48c4e9
 RADIO ESPÍRITU SANTO | https://01.solumedia.com.ar:7802/stream
 RADIO ESTACION FM | https://stream.zeno.fm/0y34bwce508uv
@@ -759,12 +758,14 @@ RADIO LA QUEBRADA FOLCLORE | https://radio.enlaotrapuerta.com.ar/listen/radiolaq
 RADIO LA RED | https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC_SC
 RADIO LA RED AM 910. CIUDAD DE BUENOS AIRES | https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC.aac
 RADIO LA RED LA RIOJA 88.3 FM | https://streaming01.shockmedia.com.ar:10623/stream
+RADIO LA RED MAR DEL PLATA 91.3 FM | https://streaming01.shockmedia.com.ar:10921/stream
 RADIO LA RED MENDOZA 94.1 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_MDZ_FM941.mp3
 RADIO LA RED ROSARIO 98.3 FM | https://stream.lt8.com.ar:8443/laredrosario.mp3
 RADIO LA RÉCORD 87.9 FM TANDIL | https://tolkien.republicahosting.net:2432/live
 RADIO LA VOZ | https://host.serviceinfinito.com.ar:7003/stream
 RADIO LAMIL35 CAMPANA - FM 88.1 | https://az03.streaminghd.net.ar/8078/stream
 RADIO LAS PALMAS | https://sonic.host-live.com:10853/stream?_=1
+RADIO LATIDOS ARGENTINA | https://streaming01.shockmedia.com.ar:10822/stream?icy=http
 RADIO LIBERTAD 95.5 FM | https://streaming01.shockmedia.com.ar:10909/stream?icy=http
 RADIO LIBRE 93.5 GENERAL PICO | https://streaming1.locucionar.com/proxy/libre935?mp=/stream
 RADIO LIDER ALLEN | https://server.laradio.online/proxy/martin_chavarria?mp=/stream
@@ -785,7 +786,6 @@ RADIO MARÍA | https://dreamsiteradiocp2.com/proxy/rmargentina2?mp=%2Fstream
 RADIO MASTERS - FM 101.3 - ZARATE | https://streamingradiolinks.xyz/8130/
 RADIO MAXI FM | http://cloudstream2036.conectarhosting.com:8140/stream
 RADIO MEDITERRA | https://streamingraddios.online/proxy/mediterra?mp=%2Fstream
-RADIO MEGA STAR | https://server.laradio.online/proxy/alejandro_vivero?mp=%2Fstream
 RADIO METROPOLIS 105.3 | https://sonicpanel.hostradios.com/8282/stream
 RADIO METROPOLITANA 103.7 FM ROSARIO | https://https.nvradios.com/listen/metropolitana/radio.mp3
 RADIO MIRLO - CANCIÓN URGENTE | https://stream.zeno.fm/h3471b5vn7zuv
@@ -910,7 +910,7 @@ RADIO VIDA YRIGOYEN | https://stream.zeno.fm/0ub92c8af2zuv
 RADIO VIP 98.7 FM - RÍO CEBALLOS, CÓRDOBA | https://radios.solumedia.com:6660/stream
 RADIO VITALISTA | http://01.solumedia.com.ar:7169/;
 RADIO VIVO | https://frontend.radiohdvivo.com/radiovivo1023/live
-RADIO VOX | https://streaming01.shockmedia.com.ar:10636/stream?icy=http
+RADIO VOX | https://streaming01.shockmedia.com.ar:10636/stream
 RADIO Y TV PUBLICA PILAR | https://emisora.zonasinergia.com:7039/stream
 RADIO ZAPPING 104.3 HENDERSON 2 | https://streaming6.locucionar.com:24116/stream
 RADIO ZERO 91.1 MHZ | https://radiozero.fm/reproductor/proxy/
@@ -1009,3 +1009,4 @@ XRADIO 99.1 | https://radios.streamingdha.com.ar/9826/;
 XRADIO BARILOCHE | https://radios.streamingdha.com.ar/8004/;
 Z80 RADIO | https://01.solumedia.com.ar:7978/stream
 ZERO FM | https://stream.radiozero.com.ar/default
+ÉMORA WEB RADIO | https://streaming01.radiosenlinea.com.ar/9350/stream

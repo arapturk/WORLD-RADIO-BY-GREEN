@@ -53,6 +53,8 @@ NAIM HALAWE | https://streamer.radio.co/sf2fa6ce9d/listen
 NEXT RADIO | https://stream.zeno.fm/uwe0t9g52s8uv
 NEXT RADIO LEBANON | http://usa17.fastcast4u.com:5695/;
 NIDAA FM | http://nidaa.fm:8811/stream.mp3
+NOSTALGIE LEBANON 88.1 | https://streaming.nrjaudio.fm/ouuc8n5n3nje
+NOSTALGIE LIBAN 88.1 | https://streaming.nrjaudio.fm/ou76urf3s5gi
 NURAY RADIO | https://stream.zeno.fm/qh2t5gnehfhvv
 OXYGEN RADIO LEBANON | https://stream.zeno.fm/bxb675sx5hhvv
 PLAYFM LEBANON | https://stream.zeno.fm/ycpk1j2dhqbuv

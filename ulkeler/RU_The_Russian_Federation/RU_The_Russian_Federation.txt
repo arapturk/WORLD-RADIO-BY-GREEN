@@ -1,7 +1,6 @@
 1 | https://stream.0nlineradio.com/schlager?ref=crystalmissions
 1Z1 RADIO | https://myradio24.org/1z1radio
 2PAC | https://stream.pcradio.app/pac2-med
-3 MUSIC | http://misato.ru-hoster.com:8057/stream
 4DUK RADIO | http://radio.4duk.ru/4duk128.aac
 32 RADIO | http://online.guberniya.tv:8000/32radio
 50 | https://radio-holding.ru:9433/50
@@ -79,6 +78,7 @@ ALT+ RADIO | http://109.196.164.84:8090/live.mp3
 ALTERNATIVE / INSURGENT COUNTRY MUSIC - CAPRICE RADIO | http://79.111.119.111:8000/altcountry
 ALYAXEN RADIOSTATION | https://myradio24.org/alyaxen
 AMBER-FM | https://listen2.myradio24.com/8770
+AMBIENT | http://amoris.sknt.ru/ambient
 AMBIENT DUB | http://79.111.14.76:8000/ambientdub
 AMBIENT HOUSE | http://79.120.12.130:8000/ambienthouse
 AMG RADIO | http://ru1.amgradio.ru/RuWave48
@@ -342,7 +342,7 @@ GARAGE HOUSE | http://79.120.12.130:8000/garagehouse
 GEORGE MICHAEL | https://stream.pcradio.ru/George_Michael-hi
 GERMAN / DEUTSCHE HIP-HOP / RAP - CAPRICE RADIO | http://213.141.131.10:8000/germanrap
 GET.RADIO — 60-Е | https://get-radio.sipout.ai/stream/sixties.mp3
-GET.RADIO — 80-Е | https://get-radio.sipout.ai/stream/eighties-ru.mp3
+GET.RADIO — 80-Е | https://get-radio.sipout.ai/stream/eighties.mp3
 GET.RADIO — ЛОУ-ФАЙ | https://get-radio.sipout.ai/stream/newyear.mp3
 GLAM ROCK / METAL - CAPRICE RADIO | http://79.120.39.202:8000/glam
 GLOBAL-ФМ ТАМБОВ 99.5 FM | https://globalfm.radio-tochka.com/gfm128
@@ -407,6 +407,7 @@ LEOPARD RADIO - A SPOTTY SOUND | http://radio-server.imfurry.ru:8000/iceleo192
 LFM | https://s05.volnorez.com/live-app/900927
 LIKE ФМ ВОРОНЕЖ 88.8 FM | http://s0.radioheart.ru:8000/like36tuner
 LIQUID DNB STATION | http://95.47.244.172:8000/live
+LIVE UNDERFROUND RADIO | http://198.7.62.157:8043/live
 LOFI РАДИО | http://live.lofiradio.ru:8000/lofi_mp3_320
 LOFI-1 | https://live.lofiradio.ru/lofi_mp3_128
 LOVE CITY 3D | http://radio.lovecity3d.com:4100/stream
@@ -529,6 +530,7 @@ PROG RELATED | http://79.111.14.76:8000/progrelated
 PROGRAMIQA | https://a8.radioheart.io:9023/RH78131
 PROGRESSIVE ELECTRONIC | http://79.120.12.130:8000/progelectronic
 PROVODACH | https://station.waveradio.org/provodach
+PSY RADIO | http://cast.ru.eu.org/psy
 PUB ROCK - CAPRICE RADIO | http://79.120.12.130:8000/pubrock
 PUMP | https://radiorecord.hostingradio.ru/pump96.aacp
 PUNK | http://79.120.77.11:8000/punk
@@ -1005,6 +1007,7 @@ RADIO PATRIOT | http://radio.mixto.ru:8001/patriot
 RADIO PIRAMIDA | http://www.nazarovo-online.ru:8080/piramida/nazarovo
 RADIO PLED | http://radiopled.org:9000/radio_pled
 RADIO PORTAL NOVOVORONEZH | http://icecast-ext.dimfm.ru:8000/portal
+RADIO PRIBOY | http://radio05.ru:8000/priboyfm
 RADIO PRO ITALO DISCO | http://pub0102.101.ru:8000/stream/personal/aacp/64/866529
 RADIO RECORD 00'S | https://radiorecord.hostingradio.ru/200096.aacp
 RADIO RECORD 2-STEP | https://radiorecord.hostingradio.ru/2step96.aacp
@@ -1076,6 +1079,7 @@ RADIOSPINNER - BUDDHA BAR CHILL -OM | https://statics-v3.streema.com/static/audi
 RADONEZH | http://icecast.radonezh.cdnvideo.ru:8000/rad128
 RAPCAP - HEALING | http://213.141.131.10:8002/healing
 RCOK ARSENAL | https://online.rockarsenal.ru/rockwotalk
+REBYACHYA RESPUBLIKA | http://live.radio7.su:9000/deti256
 RECORD 80-Х | https://radiorecord.hostingradio.ru/198096.aacp
 RECORD CHILL HOUSE | https://radiorecord.hostingradio.ru/chillhouse96.aacp
 RECORD CHILL-OUT | https://radiorecord.hostingradio.ru/chil96.aacp
@@ -1132,7 +1136,7 @@ ROYAL RADIO САНКТ-ПЕТЕРБУРГ 98.6 FM | http://c22.radioboss.fm/stre
 RPI | http://79.111.14.76:8000/rpi
 RSOUND.CYOU - DJ RADIO! | https://radio.rsound.cyou/stream.mp3
 RTF | http://flashliveradio.stream.laut.fm/flashliveradio
-RTFM.FM | http://stream.rtfm.fm/aac256
+RTFM.FM | https://stream.rtfm.fm/aac256
 RUSO LIFE | https://stream.mixadance.fm/ruso
 RUSSIAN GOLD | http://radiorecord.hostingradio.ru/russiangold96.aacp
 RUSSIAN LOUNGE | https://muzdolet.com/radio.mp3
@@ -1143,7 +1147,7 @@ RUSSIAN SONGS | http://s2.cdnradio.ru/ru-hd
 RUSSKOE RADIO | https://stream.skymedia.ee/live/RR_AAC?no-cache=1710341223893
 RUSSKOE RADIO - MOSKVA 105.7 FM | http://rusradio.hostingradio.ru/rusradio96.aacp
 RUWORSHIP 256 | https://s.ruworship.ru:8125/radio
-RUWORSHIP ПСАЛОМ | https://s.ruworship.ru:8145/radio
+RUWORSHIP ПСАЛОМ | https://s.ruworship.ru:8155/stream
 SADE | https://stream.pcradio.ru/Sade-hi
 SAKHA FM | https://icecast-saha.cdnvideo.ru/saha
 SANDRA | https://stream.pcradio.ru/Sandra-hi
@@ -1156,12 +1160,11 @@ SHOOT`EM UP RADIO STATION | https://stream.shmupradio.com/320
 SIDELINE FM | https://air.volna.top/SideLine48
 SILVERRAIN | http://silverrain.hostingradio.ru/silver128.mp3
 SINTEZI | https://listen7.myradio24.com/sintezi
-SK-RADIO | https://a8.radioheart.ru:9003/sk-radio?ab4c
+SK-RADIO | https://a8.radioheart.ru:9003/sk-radio
 SKA PUNK / CORE / TWO TONE - CAPRICE RADIO | http://79.111.119.111:8000/skapunk
 SKURATOV RADIO | https://s47.radiolize.com/radio/8120/radio.mp3
 SLIDE GUITAR / CAPRICE RADIO | http://213.141.131.10:8000/slideguitar
 SMOOTH JAZZ (РАДИО JAZZ) | https://jfm1.hostingradio.ru:14536/sjstream.mp3
-SOHO FM | https://listen4.myradio24.com/sohofm
 SOLOVIEV FM | https://solovievfm.hostingradio.ru/solovievfm32.aacp
 SOUL BLUES | http://79.111.14.76:8000/soulblues
 SOUL BLUES - RADIO CAPRICE | http://79.111.14.76:8004/soulblues
@@ -1211,7 +1214,6 @@ VFM | https://s.fmplay.ru/1620e629
 VIOLIN - RADIO CAPRICE | http://213.141.131.10:8004/violin
 VIPRA | https://vipra.matradio.ru/stream/live
 VISUAL / NAGOYA / OSHARE / ANGURA KEI - CAPRICE RADIO | http://79.120.12.130:8000/visualkei
-VLADIVOSTOK FM | http://vladfm.ru:8000/vfm
 VLADIVOSTOKFM_4 | https://audio.gtaradio.net/4/vladivostok
 VOICES OF THE UNIVERCE | https://stream.cassiopeia-station.ru:1175/stream
 VOLNA FM | https://listen5.myradio24.com/nvolna
@@ -1267,7 +1269,6 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 ПОБЕДА ФM | http://node0.craftradio.ru:8000/169_2FC31C8F
 РАДИО333 | https://listen1.myradio24.com/63361
 РАДИО 10 | https://ic.radio10.live/stream.mp3
-РАДИО 19-22 | http://onair.radio1922.ru:8000/192.mp3
 РАДИО 40 | http://195.112.119.187:8000/Radio40
 РАДИО 53 ВЕЛИКИЙ НОВГОРОД | http://84.242.241.66:8000/;
 РАДИО 54 | http://91.202.68.50:8000/;stream.mp3
@@ -1287,6 +1288,7 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 РАДИО ULTRA | http://nashe1.hostingradio.ru/ultra-192.mp3
 РАДИО «LUXURY LOUNGE» | http://188.40.109.122:8000/ices1
 РАДИО БЛАГОВЕСТИЕ ВОРОНЕЖ 73.55 УКВ | http://82.146.46.30:8000/blagovestie
+РАДИО ВОСКРЕСЕНИЕ / RADIO VOSKRESENIE - 72.8 | http://217.24.181.164:8000/stream.mp3
 РАДИО ДЖАЗ 89,1FM | http://jazz.streamr.ru/jazz-128.mp3
 РАДИО КАФЕ - RADIO CAFE | http://cafe.volna.top/Cafe
 РАДИО КУЛЬТУРА / RADIO KULTURA | http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps
@@ -1351,6 +1353,7 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 РАДИО СИРТАКИ / RADIO SIRTAKI | https://listen3.myradio24.com/sirtaki
 РАДИО СИТИ ТЮМЕНЬ (RADIO CITY TYUMEN) | http://online.100i6fm.ru:8000/city_mp3
 РАДИО ФРЕШ - RADIO FRESH | http://s0.radioheart.ru:8000/COMEDY_KING_96.5
+РАДИО ЦУМИНОТ (RADIO TSUMINOT) | https://myradio24.org/tsuminot
 РАДИО ШАНСОН 24 | https://stream.vyshka24.ru/radio24
 РАДИО ШАНСОН - RADIO SHANSON | http://chanson.hostingradio.ru:8041/chanson256.mp3
 РЕТРО FM 70E | http://retro70.hostingradio.ru:8025/retro70-128.mp3
@@ -1361,7 +1364,7 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 РЕТРО ХИТ - RETRO HIT | http://retro.volna.top/Retro
 РЕТРОКЛУБ РАДИО 60-Х | https://retroclub.hostingradio.ru/retroclubdbl128.aacp
 РОК АРСЕНАЛ - ROCK ARSENAL | https://online.rockarsenal.ru/rockarsenal_aacplus
-РОМАН ТРАХТЕНБЕРГ 18+ | https://stream.pcradio.ru/Roman_Trakhtenberg-hi
+РОМАН ТРАХТЕНБЕРГ 18+ | https://stream.pcradio.ru/Shura_Karetniy-hi
 РУССКАЯ ВОЛНА - RUSSIAN WAVE | https://ru1.amgradio.ru/RuWave48
 РУССКИЕ ПЕСНИ RUSONGS.RU | https://listen.rusongs.ru/ru-mp3-128
 РУССКИЙ РОК - RUSSIAN ROCK | http://rock.volna.top/RusRock

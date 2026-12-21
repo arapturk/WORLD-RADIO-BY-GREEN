@@ -33,6 +33,8 @@ RADYO ESENLER | https://yayin2.canliyayin.org:10978/;
 RADYO FITRAT | http://radyofitrat.radyotvonline.net/
 RADYO GÖNÜL MISRALARI | https://radyo.gonulmisralari.com/listen/canli/radio.mp3
 RADYO İLAHİ | https://anadolu.liderhost.com.tr:10994/;
+RADYO MARS | https://yayin.radyomadyo.com:9400/stream
+RADYO SİNERJİ | https://radio.guventechnology.com/9994/stream
 RADYO SPUTNİK | https://icecast-rian.cdnvideo.ru/voicestm
 RADYO YAKAZA | https://a10.asurahosting.com:8180/radio.mp3
 REPLAY NEWS - TÜRKÇE HER 5 DAKİKADA HABER RADYOSU | https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3

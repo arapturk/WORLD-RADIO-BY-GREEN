@@ -12,7 +12,7 @@ HECTOR | http://193.70.34.27:20330/groovy
 HOUB RADIO (حُب) | http://nap.casthost.net:8028/stream
 ISLAMIC TAGALOG RADIO | https://islamicbulletin.site:8030/stream
 JEDDAH | https://base44.app/api/apps/6a1fdf6444e437e5f3a701be/files/mp/public/6a1fdf6444e437e5f3a701be/cee738f00_WithoutLoveWhatsLife_.mp3
-KSA DANCE FM 89.1 | http://stream-157.zeno.fm/cygwwun7a5zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjeWd3d3VuN2E1enV2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkFJRUs2VVNfUkxlR3ZaYjk5NkVLRUEiLCJpYXQiOjE3Mjg4ODgyOTMsImV4cCI6MTcyODg4ODM1M30.oh-Xzqq3fJHIneB1FgUnZWXJmtGvxnU6lYeiikww4lI
+KSA DANCE FM 89.1 | http://stream.zeno.fm/cygwwun7a5zuv
 MAURA ✨ ( AR ) | https://stream.zeno.fm/fpasc3up26ptv
 MOHAMED TABLAOUI | http://live.mp3quran.net:9834/
 OFW TAMBAYAN FM 100.7 | https://stream-170.zeno.fm/82bb4d2uz68uv?zs=CnZDUKriSmSeaRAwyMpGoQ&zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4MmJiNGQydXo2OHV2IiwiaG9zdCI6InN0cmVhbS0xNzAuemVuby5mbSIsImp0aSI6IkNuWkRVS3JpU21TZWFSQXd5TXBHb1EiLCJpYXQiOjE3MTI4MzUxMDgsImV4cCI6MTcxMjgzNTE2OH0.eNzYZ6jQPY5RL2uohAGhp8G7cFwGXB9BjFUeX7mysXo&zttl=5

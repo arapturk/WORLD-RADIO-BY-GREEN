@@ -1,6 +1,5 @@
 AQUARELLE FM | http://93.115.137.75:8000/aquarellefm.mp3
 CITY FM | https://live.cityfm.md:8001/cityfm
-CRUCIAL VELOCITY RADIO | http://ais-sa2.cdnstream1.com/1369_128
 DANCE FM | https://stream.mmgmoldova.md:8443/dancefm
 DANCE FM MOLDOVA | http://37.233.41.76:8000/dancefm
 DEEPNOVA RADIO | https://a8.asurahosting.com:8820/radio.mp3
@@ -49,6 +48,7 @@ RADIO NOROC MOLDOVA | https://stream.noroc.tv/radionoroc_aac
 RADIO ONE | https://radio1.md/r1
 RADIO PLAI | https://stream.radioplai.md/live
 RADIO RECORD MOLDOVA | http://212.56.220.74:8000/RecordMD
+RADIO RELAX - CHRISTMAS | https://radio2.dixi.md/listen/relax_christmas/relaxchristmas128.aac
 RADIO RELAX - FUNK & SOUL | https://radio1.dixi.md/listen/relax_funk_soul/relaxfunkandsoul128.aac
 RADIO RELAX - JAZZ & BLUES | https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
 RADIO RELAX - LO-FI | https://radio8.dixi.md/listen/relax_lofi/relax_lofi128.aac

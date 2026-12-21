@@ -31,6 +31,7 @@ INFOVOJNA | http://159.69.219.5:8010/aac
 INFOVOJNA 2 | https://stream2.infovojna.com:8000/live
 JEMNÉ MELÓDIE | http://stream.bauermedia.sk/melody-hi.mp3
 JUBILANTI | http://109.71.67.102:8000/beta_jubilanti.mp3
+MAX MUSIC RADIO KOLÁROVO | https://max-music-radio.djmacikak.workers.dev/stream
 MELODY - BEST OF 80S | https://stream.bauermedia.sk/best-of-80s-hi.aac
 MELODY - FILMOVÉ HITY | https://stream.bauermedia.sk/filmove-hity-hi.aac
 MELODY - NAJKRAJŠIE SLAĎÁKY | https://stream.bauermedia.sk/najkrajsie-sladaky-hi.aac
@@ -49,6 +50,7 @@ RADIO BELA | http://65.109.81.84:8855/live
 RADIO EKSPRES | https://stream.nextmedia.si/proxy/ekspres1?mp=/stream
 RADIO EXPRES | https://stream.bauermedia.sk/128.mp3
 RADIO EXTRA | http://live.topradio.cz:8000/extra192
+RADIO KIKS ČESKOSLOVENSKO | https://online.radiokiks.sk:8000/kiks_czsk.mp3
 RADIO METROPOLITAN | https://mpc2.mediacp.eu:8214/stream
 RADIO SLOVENSKO | https://icecast.stv.livebox.sk/slovensko_128.mp3
 RADIO SUITA | https://radioserver.online/proxy/radiosuita/radiosuita.mp3
@@ -65,9 +67,10 @@ RTVS R JUNIOR | https://icecast.stv.livebox.sk/junior_128.mp3
 RUSYN FM | http://stream.rusyn.fm/rusyny.mp3
 RÁDIO 7 | https://play.radio7.sk/128
 RÁDIO AETTER | http://stream.aetter.sk:8000/aetter
-RÁDIO BESTFM | https://stream3.bestfm.sk:8000/160.aac
+RÁDIO BESTFM | https://stream3.bestfm.sk:8000/aac
 RÁDIO BETA | http://109.71.67.102:8000/beta_live_high.mp3
 RÁDIO BETA 80-90 | http://109.71.67.102:8000/beta_80a90.mp3
+RÁDIO BETA - ČESKÉ A SLOVENSKÉ HITY | http://109.71.67.102:8000/beta_cspop.mp3
 RÁDIO DEVÍN | https://icecast.stv.livebox.sk/devin_128.mp3
 RÁDIO DYCHOVKA | https://stream.zeno.fm/0rfe16umv98uv
 RÁDIO EXPRES - BEST OF 90S | https://stream.bauermedia.sk/best-of-90s-hi.aac
@@ -83,7 +86,6 @@ RÁDIO KIKS - BIG 80S | https://online.radiokiks.sk:8000/kiks_big80s.mp3
 RÁDIO KIKS - BIG 90S | https://online.radiokiks.sk:8000/kiks_big90s.mp3
 RÁDIO KIKS - ROCK MUSIC | https://online.radiokiks.sk:8000/kiks_rock.mp3
 RÁDIO KOŠICE | http://stream.ecce.sk:8000/radiokosice-128.mp3
-RÁDIO KOŠICE BA | http://176.102.98.74:8000/radiokosice-ba-128.mp3
 RÁDIO LASKARO | https://servidor38-1.brlogic.com:7204/live
 RÁDIO LITERA | https://icecast.stv.livebox.sk/litera_128.mp3
 RÁDIO LOGOS | http://radioserver.online:8824/;
@@ -116,6 +118,7 @@ SRO1 RÁDIO SLOVENSKO (256K) | http://live.slovakradio.sk:8000/Slovensko_256.mp3
 SRO2 RÁDIO REGINA STRED | http://icecast.stv.livebox.sk/regina-bb_128.mp3
 SRO2 RÁDIO REGINA VÝCHOD | http://icecast.stv.livebox.sk/regina-ke_128.mp3
 SRO2 RÁDIO REGINA ZÁPAD | http://icecast.stv.livebox.sk/regina-ba_128.mp3
+SRO3: RÁDIO DEVÍN | http://icecast.stv.livebox.sk/devin_128.mp3
 SRO5 RÁDIO PÁTRIA /RSI | http://live.slovakradio.sk:8000/Patria_128.mp3
 SRO6 RADIO SLOVAKIA INTERNATIONAL | http://icecast.stv.livebox.sk/rsi_128.mp3
 SRO8 RÁDIO LITERA | http://icecast.stv.livebox.sk/litera_128.mp3

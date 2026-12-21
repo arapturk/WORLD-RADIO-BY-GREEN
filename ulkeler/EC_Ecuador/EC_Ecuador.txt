@@ -1,6 +1,8 @@
 100 BOLEROS CON AROMA DE AMOR | https://stream.zeno.fm/rti1qe37rltvv
 100% FOLCLORE ENTRE MONTANAS Y VALLES HE NACIDO | https://stream.zeno.fm/6ct8a7wub0hvv
 ACTIVATE RADIO EC | https://radio.kapchosting.com/8020/stream
+AMAZONAS FM 92.1 | https://dattavolt.com/8346/stream
+ANTENA UNO 90.5 | https://dattavolt.com/8202/stream
 ARMONICA FM | https://armonicafm.makrodigital.com:9570/stream
 ASHX | https://s1.jcbroadcast.org/listen/ashx/radio.mp3
 AUSTRAL RADIO 91.3 FM | https://radiohdstreaming.com/radio/8060/austral
@@ -19,7 +21,7 @@ COLAMBO RADIO | https://sonic.streamseguro.com/8002/stream
 COLOSAL | https://streamingecuador.net:9062/stream
 CONSTELACION 91.7 FM | https://sonicpanel.zonaradio.net/8016/stream
 CONSTRUYE RADIO | https://altair.streamerr.co/stream/8160
-CONTIGO FM 104.9 | https://panel.innovatestream.pe:10852/;
+CONTIGO FM 104.9 | https://panel.innovatestream.pe:10852/stream
 CORP. STEREO 94.1 | http://stream.zeno.fm/rgbmruwhtuhvv
 CUANDO LOS ACORDEONES LLORAN CON EL VALLENATO | https://stream.zeno.fm/19ttfrgaalbuv
 CUCO | https://pluralgo.radioca.st/bakan4
@@ -35,7 +37,6 @@ ECUAMIX HD RADIO | https://aacplus.rstreaminghd.com/8172/stream
 ECUATORIAL FM | https://listen.usuarios.space/ecuatorialfm/
 ERIZA TU PIEL CON BACHATA SENSUAL | https://stream.zeno.fm/nd6bctalciovv
 EXA FM | https://27423.live.streamtheworld.com/ECUADORAAC.aac
-EXPRESIUN FM 102.9 | https://usa3.lhdserver.es:8031/stream
 FB RADIO 105.7 FM | https://streamingecuador.com:7032/stream
 FLAMA PLUS 104.5 FM | https://streaming.viphosting.cl/8286/stream?ver=541539
 FM MUNDO 98.1 FM | https://streamingecuador.com:9810/stream
@@ -54,6 +55,7 @@ KAIROSRC | https://sonic.streamseguro.com/8032/stream
 KIPA RADIO 91.3 FM SARAGURO | https://radio.lalibre.net/kiparadio
 KIZOMBA ZOUK NÚMEROS DEL BRASIL | https://stream.zeno.fm/bwg8jwuwvoitv
 KOKA HIT RADIO | https://radiohdstreaming.com/listen/koka/radio
+LA 961 - SUPREMA ESTACION | https://dattavolt.com/8150/stream
 LA BUENOTA RADIO | https://audiohdstreaming.ovh/listen/buenota/radio
 LA CHISMOSA | https://sp.dattavolt.com/8052/stream
 LA CHOLITA RADIO | https://sp.dattavolt.com/8122/stream
@@ -102,9 +104,11 @@ OBSESIÓN RADIO | https://radiohdstreaming.com/radio/8130/obsesion
 OLD ROBOT RADIO | https://stream.zeno.fm/9rjpk0brsu9uv
 ONDA AZUL ZAMORA | https://radio15.servidorderadio.net/8114/stream
 ONDA DIGITAL FM NACIONAL | https://radio.serviciosderadio.com/listen/onda_digital_fm/radio.mp3
+ONDAS DEL VOLANTE | https://dattavolt.com/8168/stream
 ORO ESTEREO | https://pluralgo.radioca.st/orofm
 ORO VERDE | https://radiooroverde.com/listen/oroverde/radio.mp3
 PA TI PATI CUMBIA | https://stream.zeno.fm/7cm28ptuhxhvv
+PANAMERICANA FM | https://dattavolt.com/8226/stream
 PITAZO INICIAL - RADIO ANTENA UNO | https://radio.pitazoinicial.com/stream
 PLAY FM 95.3 | https://streamingecuador.net:8008/radioplayfm
 PM RADIO QUEVEDO | https://as100.globalhost1.com/8010/stream
@@ -115,6 +119,7 @@ RADICAL FM | https://stream.zeno.fm/t6h9wq58xzzuv
 RADIO11Q 104.9 FM | https://streamingecuador.net:8012/stream
 RADIO 27 ELECTRO | https://cast1.prosandoval.com/listen/radio_27_network/radio.mp3
 RADIO 593NYC | https://us10a.serverse.com/proxy/593nyc/stream
+RADIO ACTIVA | https://dattavolt.com/8394/stream
 RADIO ALEGRIA | https://rr5100.globalhost1.com:8156/stream
 RADIO AMIGA | http://190.57.161.179:8000/stream
 RADIO AMÉRICA 104.5 FM | https://streamingecuador.com:7030/stream?1657848016283
@@ -144,7 +149,9 @@ RADIO CATEDRAL | https://c19.radioboss.fm:8035/live
 RADIO CENTRO AMBATO 91.7 FM | https://dattavolt.com/8080/stream
 RADIO CENTRO QUITO 97.7 FM | https://sp.dattavolt.com:7037/stream
 RADIO CENTRO STEREO DIGITAL | https://stream.zeno.fm/z3h4kaa6n98uv
+RADIO CIUDAD 101.7 | https://dattavolt.com/8326/RC
 RADIO COLORADO 91.7 | https://streaming.viphosting.cl:7083/stream
+RADIO COMPLICE FM. | https://dattavolt.com/8422/stream
 RADIO COSTA MAR 96.7 FM | https://accplus.tecnohost.ec/8056/stream
 RADIO CRISTIANA ECUADOR | https://stream.zeno.fm/9b9ebgsxcfhvv
 RADIO CRISTO DEL CONSUELO | https://stream.zeno.fm/qxhr822pq7zuv
@@ -153,12 +160,13 @@ RADIO DIGITAL ECUADOR | https://stream.zeno.fm/ed7k8qs1a5zuv
 RADIO DISNEY ECUADOR 93.7 FM GUAYAQUIL - SALINAS | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ECU_GYAAC.aac
 RADIO DJ ECUADOR | https://stream.zeno.fm/948ac9bmzrhvv
 RADIO DJ'S RETRO | https://www.streamingrv.com:8000/stream
+RADIO EL ROCIO | https://dattavolt.com/8326/Rocio
 RADIO ELITE 99.7 FM | https://streamingecuador.net:8135/radioelite
 RADIO ESPE | https://radio.espe.edu.ec/radio/8000/radioespe
+RADIO ESTELAR 106.5 | https://dattavolt.com/8152/stream
 RADIO FAVORITA 98.3 FM | https://streamingecuador.com/stream/radiofavorita/stream
 RADIO FIESTA ESTÉREO | https://stream.zeno.fm/tpm76cv0f3quv
 RADIO FIESTA LATINAMIX | https://stream.zeno.fm/x1qed068m5zuv
-RADIO GARISIMA | https://dattavolt.com/8198/stream
 RADIO GAVIOTA 105.1 FM | https://streamingecuador.net:9000/radiogaviota
 RADIO GULLAN ONLINE | https://radio.kapchosting.com/8022/stream
 RADIO GÉNESIS | https://sv2.globalhostlive.com/proxy/genesis/live
@@ -204,6 +212,7 @@ RADIO PALTAS STEREO 106.9 FM | https://radio.kapchosting.com/9324/stream
 RADIO PASION | http://streamingecuador.net:7500/stream
 RADIO PAZ Y BIEN | https://s7.myradiostream.com/59906/listen.mp3
 RADIO PICHINCHA | https://icecast.radiopichincha.com/radiopichincha
+RADIO PIRATA | https://dattavolt.com/8088/stream
 RADIO PLATINUM FM | https://streamingecuador.com:8160/radioplatinum
 RADIO PLAYAS EC | https://stream.zeno.fm/02yguqe8pzzuv
 RADIO POPULAR 1230 AM | http://stream-50.zeno.fm/py6f6znfntzuv?zs=noiOyzMaTqWxs_wNcfkWgg&1679303614411
@@ -233,6 +242,7 @@ RADIO URBANA 96.1FM | https://pluralgo.radioca.st/urbana961
 RADIO VICIO DEL ECUADOR | https://stream.zeno.fm/0nkfsus0dnzuv
 RADIO VOCES LATINAS | https://aacplus.rstreaminghd.com/8022/stream
 RADIO ZARACAY 100.5 FM | http://stream-36.zeno.fm/as3xhhc0ts8uv?_=1
+RCN CATOLICA NACIONAL | https://dattavolt.com/8358/stream
 RCS. CHIMBORAZO STEREO | http://stream.zeno.fm/epr9867v438uv
 RCS. EL ORO STEREO | http://stream.zeno.fm/v4bvybbw438uv
 RCS. GUAYAS STEREO | http://stream.zeno.fm/75b5ah2v438uv
@@ -263,9 +273,11 @@ SONORAMA | https://radio.kapchosting.com/8080/stream
 SR RADIO | https://stream.hospedandosites.com.br/8098/stream
 STACIONFM | https://stream.zeno.fm/in6jhrugkm6vv
 SU COMADRITA RADIO | https://aacplus.rstreaminghd.com:7072/stream
+SUPER 949 | https://dattavolt.com/8028/stream
 SWING RADIOTV | https://stream.zeno.fm/o20zy28jwrltv
 TAMBO STEREO FM | http://stream.zeno.fm/uqwrvvpvhm0uv
 TECNO ELECTRO BEATS TRANCE FUSION 3D | https://stream.zeno.fm/b1kjrmryypkuv
+TOMEBAMBA FM | https://dattavolt.com/8022/stream
 TROPICENTRO RADIO | https://stream.zeno.fm/hn12pnspzwzuv
 TU CONSENTIDA RADIO RIOBAMBA - ECUADOR | https://stream.zeno.fm/schpxuubvv8uv
 TU VOZ STEREO | http://stream.zeno.fm/zy7aqxp4q98uv
@@ -278,3 +290,4 @@ VOCES CIUDADANAS 100PRE A TU ESCUCHA | https://stream.zeno.fm/7yypupue41zuv
 VOLCANO RADIO | https://stream.zeno.fm/ptumr2qh0ziuv
 VOZ DEL UPANO | https://radio.kapchosting.com/8114/stream
 WENZA RADIO | https://sonicpanel.zonaradio.net/8068/stream
+ZONA CÁLIDA | https://dattavolt.com/8170/stream

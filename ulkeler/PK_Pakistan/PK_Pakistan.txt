@@ -53,6 +53,7 @@ PAKISTAN FM 100 | http://167.114.131.90:4238/
 PAPA JOHN'S PIZZA PAKISTAN | http://162.252.85.85:7086/
 RADIO BAKWAS | https://stream.zeno.fm/9htu0k0vsuquv
 RADIO MIRPUR | https://whmsonic.radio.gov.pk:8074/?type=http&nocache=9
+RADIO PAKISTAN D.I. KHAN MW 711 | https://whmsonic.radio.gov.pk:7000/Dikhan
 RADIO PAKISTAN HYDERABAD MW 1008 KHZ | https://whmsonic.radio.gov.pk:8042/stream
 RADIO PAKISTAN ISLAMABAD | https://whmsonic.radio.gov.pk:7003/stream
 RADIO PAKISTAN LAHORE | https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9

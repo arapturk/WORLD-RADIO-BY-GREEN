@@ -78,6 +78,7 @@ RADIO FIDES TARIJA | https://usa14.fastcast4u.com/proxy/fidestarija?mp=/1
 RADIO FIESTA | https://stream.zeno.fm/yekznpzvuk8uv
 RADIO FIESTA BOLIVIA | https://stream.zeno.fm/3xkag5aeh5zuv
 RADIO FOLKLORICA UYUNI | https://emiteradio.com/proxy/uyuni?mp=/stream
+RADIO FRONTERA FM 100.3 MHZ | https://stream.inliveserver.com:2020/8140/stream
 RADIO GALACTICA | https://stream.zeno.fm/x9r1y9fa9s8uv
 RADIO GIGANTE BOLIVIA | https://cloudstream2032.conectarhosting.com:7311/;
 RADIO GRIGOTA 90.1 FM | https://stream.zeno.fm/3yt3cyb49qruv

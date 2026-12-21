@@ -18,7 +18,7 @@ DUEN RADIO | https://streams.radio.co/s07e510a23/listen
 ELVERUMSRADIOEN | https://lyd.radioene.no/elverum.mp3
 FM101 | http://ipradio.no:8000/FM101
 FM 8000 | https://radio8000.radioca.st/radio8000
-FNF.FM | https://eu6.fastcast4u.com/proxy/arrahm00?mp=%2F1
+FNF.FM | https://eu2.fastcast4u.com/proxy/fnffm00?mp=/1
 GUDBRANDSDALS RADIOEN | https://lyd.radioene.no/gdal.mp3
 GUOVDAGEAINNU LAGASRADIO | https://streaming.radio.co/s5b773f8d3/listen
 GYLNE HITS | http://comet.shoutca.st:8692/
@@ -121,7 +121,7 @@ RADIO ASKØY | https://radioaskoy.radioca.st/sender
 RADIO ATLANTIC | https://audio.jaerradiogruppen.no/atlantic_hq
 RADIO BARDUFOSS | https://stream.bardufoss.no/radiobardufoss192
 RADIO DSF - FINNMARK | https://lyd.radiodsf.no/dsf_hq
-RADIO GRENLAND | https://audio.jaerradiogruppen.no/grenland_hq
+RADIO GRENLAND | https://audio.radiogrenland.no/grenland_hq
 RADIO HALLINGDAL | http://audio.visto.no/radiohallingdal
 RADIO HAUGALAND 96 | https://stream.theradiohub.com/?server=radioip.no&port=443&type=mp3&mount=rh.mp3
 RADIO JUL I INNLANDET | https://lyd.radioene.no/jul.mp3
@@ -136,6 +136,7 @@ RADIO MODUM | http://media.radiomodum.no/radio_modum_mp3
 RADIO NORDSJO | https://audio.jaerradiogruppen.no/nordsjo_hq
 RADIO NOREA PLUSS MEDIEMISJON | http://149.202.22.75:8168/
 RADIO NORGE | https://live-bauerno.sharp-stream.com/radionorge_no_mp3
+RADIO NOVA | http://stream.radionova.no/mp3
 RADIO P24-7 FUN | https://live-bauerno.sharp-stream.com/station10_no_aac
 RADIO RANA | https://lyttradio.no/live.mp3
 RADIO RANDSFJORD | http://stream.radiorandsfjord.no/randsfjord128.mp3
@@ -165,7 +166,6 @@ RADIOSIGNAL | https://streamer.radio.co/sd0ae56707/listen
 RADIOSTAVANGER | https://driver.radiostavanger.no/listen/radiostavanger/lav
 RADIØ BØ | https://nettradio.radiobo.com/radiobo-high
 SABBATH RADIO | https://listen.radioking.com/radio/460760/stream/516014
-SCANSAT | https://stream.scansat.no/scansat_hq
 SCANSAT RADIO (SCANDINAVIAN SATELLITE RADIO) | https://stream.rcast.net/67165
 SOLØR RADIOEN | https://lyd.radioene.no/solor.mp3
 STUDENTRADIOEN | https://radio.srib.no/listen/studentradioen_i_bergen/srib.mp3

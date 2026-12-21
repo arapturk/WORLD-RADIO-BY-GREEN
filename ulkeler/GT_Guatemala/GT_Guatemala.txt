@@ -4,7 +4,7 @@ AGNUS DEI RADIO | https://stream.zeno.fm/9w9ruku604zuv
 AIRES RADIO MUSICA XELA | http://uk3freenew.listen2myradio.com:24629/;
 ASTRO RADIO | https://sonicpanel.streamsolutions.us:10945/stream
 ATMÓSFERA 96.5 | https://stream.zenolive.com/wbqp37gm8ueuv
-AZÚCAR 96.7 FM | https://radiostreamingaac.com:8568/azucarzacapa
+AZÚCAR FM 99.9 | https://radiostreamingaac.com:8570/azucarjutiapa
 BUZZER RADIO | https://stream.zeno.fm/adktyczn7aguv
 CARACOL RADIO 105.1 FM | https://stream.zeno.fm/u844q3w08mwtv
 CARIBEAN FM 105.1 | https://sh4.radioonlinehd.com:8547/stream
@@ -24,6 +24,7 @@ EXA FM GUATEMALA | https://stream.zeno.fm/czdkk32qduhvv
 FELICIDAD STEREO | http://radio.produccionescasaverde.com:8720/stream
 FELOVE BIBLIA EN QUICHÉ | http://radio.produccionescasaverde.com:8788/autodj
 FELOVE CLÁSICA | https://feloveclasica-radiofelove.radioca.st/stream?1741424230037
+FM PERLA PATZUN 107.9 | https://stream.zeno.fm/y7fk1ond2citv
 GAITEROS DE GUATEMALA | https://radio.forensedigital.gt:8030/stream
 GLOBO 98.9 GUATEMALA | https://playerservices.streamtheworld.com/api/livestream-redirect/GLOBO_989AAC.aac
 HACKER POR CRISTO NETWORK | https://radio.forensedigital.gt:8010/stream
@@ -46,7 +47,6 @@ MÍA 93.7 GUATEMALA | https://playerservices.streamtheworld.com/api/livestream-r
 NUEVA FABUESTÉREO 88.1FM Y QUETZALTENANGO 89.5FM | https://stream.zeno.fm/vs325dhm8ueuv
 OBSERVATORIO OGDI GUATEMALA | https://radio.forensedigital.gt:8000/stream
 ORIÒN STEREO | https://ss.redradios.net:8046/stream
-PALABRA MIEL | http://juventudpalabramiel.org:8000/radio
 RADIO 107 EXITO - 107.1 FM | http://play10.tikast.com:8159/stream
 RADIO ACTIVA 95.1 FM. EN LINEA CATÓLICA | https://sh4.radioonlinehd.com:8557/stream
 RADIO AMIGA 93.3 FM | http://radiolatina.live:8072/;

@@ -40,7 +40,7 @@ AMARILLA | https://stream.zeno.fm/vssw0upau7zuv
 AMBIENTARTE RADIO | https://radio35.virtualtronics.com:20116/stream
 AMBIENTE STEREO 88.5 FM | https://play8.tikast.com/proxy/ambiente?mp=/stream
 AMOR | https://stream.zeno.fm/h8ak90bnbc9uv
-AMOR STEREO | https://stream.zeno.fm/0va78s07h0hvv
+AMOR STEREO | https://stream.zeno.fm/aycnet07h0hvv
 AMOR Y FÉ - RADIO | https://stream.zeno.fm/64m7sw7167zuv
 ANDINA STEREO 95.1 FM | https://impactodigitalcol.com/8018/stream
 ANDROID CHOCÓ | https://virtual5.emisorasvirtuales.com:8170/live
@@ -56,7 +56,6 @@ APARTADÓ STEREO 103.3 FM | https://radiohd.streaminghd.co:7226/live
 AQUELLAS MELODÍAS | https://stream.zeno.fm/qsd8zxe3wwzuv
 ARAUQUITA STEREO 88.3FM | https://cp.sonicpanel.stream/8266/stream
 ARBOLEDAS STÉREO | https://stream.zeno.fm/859sjhbpmaevv
-AREITO STÉREO | https://virtual3.emisorasvirtuales.com:8220/live
 ARIASMUSICAL | https://stream.zeno.fm/ykkedwd6mj5vv
 ARMENIA STEREO 89.4 FM | https://stream.zeno.fm/wz4hzqtkh5zuv
 ARMERO FM STEREO 92.7 | https://server1.intermediacolombia.com/8114/stream
@@ -81,6 +80,7 @@ BAHIA LINDA RADIO | https://stream.zeno.fm/rqqdp1dhmsetv
 BALADA FM BOGOTÁ | https://stream.zeno.fm/reqkn4w314zuv
 BALADAS INGLÉS... RDC RADIO | https://stream.zeno.fm/a0zv4rck04gvv
 BALADAS RS | https://stream.zeno.fm/7ans8mgv2ehvv
+BALBOA STEREO 88.4 FM | http://stream.integracionvirtual.com:8010/live
 BAMM | http://163.172.77.142:8129/
 BANANA STEREO 88.5 FM | https://stream.zeno.fm/3r0rnyasc72vv
 BANDIDA | https://latina.streeemer.com/listen/latina/radio.aac
@@ -99,7 +99,7 @@ BENDICION RADIO | https://sonicpanel1.vpsempresa.com:8006/stream
 BENDICIÓN ESTÉREO | https://stream.zeno.fm/4m0v3pg4hg8uv
 BESAME RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC_SC
 BETULIA RADIO | https://stream.zeno.fm/900gp9b92mruv
-BETULIANA STEREO 107.2 FM | https://stream.zeno.fm/u1rp10yuis1vv
+BETULIANA STEREO 107.2 FM | https://stream.zeno.fm/gh9xcb73mfhvv
 BEVERLY HILLS RADIO | https://stream.zeno.fm/2x459c9upuhvv
 BIG HITS | https://stream.zeno.fm/zp360ufmzhhvv
 BLONDY RADIO CHOCÓ | https://stream.zenolive.com/g245nkpp12quv
@@ -186,7 +186,7 @@ CELESTE ESTÉREO 105.4 FM | https://play8.tikast.com/proxy/celeste?mp=/stream
 CELESTIAL STEREO CURILLO | https://cloudstream2030.conectarhosting.com/8040/stream
 CELESTIAL STEREO LINK ALTERNO | https://stream2.305stream.com:8114/live
 CELESTIAL STEREO PEREIRA | https://stream2.305stream.com/proxy/client059?mp=/stream
-CERINZA FM | https://radio25.virtualtronics.com/proxy/cerinzafm?mp=/;
+CERINZA FM | https://radio25.virtualtronics.com/proxy/cerinzafm?mp=%2Fstream
 CERRO AZUL | https://radiolatina.info:10895/stream
 CERRO AZUL STEREO 107.4 FM | http://radiolatina.info:9025/;
 CERRO MURILLO STEREO | https://sonic.paulatina.co/8048/stream
@@ -216,12 +216,12 @@ COLMUNDO RADIO 1040 AM | https://streaming.shoutcast.com/colmundo-radio-bogota
 COLMUNDO RADIO BOGOTA | http://master.shoutcast.com:8000/colmundo-radio-bogota
 COLOMBIA CROSSOVER | https://radio35.virtualtronics.com/proxy/colombiacrossover?mp=/;
 COLOMBIA LA NUESTRA | https://stream.zeno.fm/1e2fnf08gg8uv
+COLOMBIA LOUNGE | https://play10.tikast.com/proxy/collounge?mp=/stream
 COLOMBIA MUNDO ESTÉREO | https://streampanel.online/8032/stream
 COLOMBIA POP ROCK | https://play10.tikast.com/proxy/colpoprock?mp=/stream
 COLOMBIA RADIO.CO | https://stream.zeno.fm/wxrm12u87zhvv
 COLOMBIA SALSA DURA | https://play10.tikast.com/proxy/colsalsadura?mp=/stream
 COLOMBIA STEREO 93.4 BOGOTÁ | https://radiolatina.info/8154/stream
-COLOMBIA URBANA | https://play10.tikast.com/proxy/colurbana?mp=/stream
 COLOMBIANITA | https://stream.zeno.fm/yhtu8ua3sk8uv
 COLVALENCIA RADIO 97.7 | https://radiohd.streaminghd.co:7763/stream
 COMUNIDAD CRISTIANA "EL OLAM" | https://radio35.virtualtronics.com/proxy/elolam?mp=%2F1
@@ -288,6 +288,7 @@ ECOLOGIA STEREO ONLINE | https://stream.zeno.fm/85any317qchvv
 ECOS 1360 RADIO | https://conectadosmultimedia.com.co/proxy/ecos/stream
 ECOS BELLEZANOS | https://cloud.livescast.com:2020/stream/ecosbellezanos
 ECOS DEL CAGUÁN | https://stream.zeno.fm/t6h0sv6c7lytv
+ECOS DEL PALMAR | https://ecosdelpalmar.net/stream
 ECOS DEL ROSARIO | https://radios.apkorange.com.co/8106/stream
 ECOS PRENSA RADIO LA CALERA CUNDINAMARCA | https://stream.zeno.fm/a8fgubmrv98uv
 ECOSDELVALLE TULUA | https://stream.zeno.fm/yp4z4s7fkg0uv
@@ -461,11 +462,9 @@ LA 99.5 FM EL PODER QUE NOS UNE CALI | https://stream.zeno.fm/w64tomzkthyuv?t=17
 LA 1070 DE RADIO SANTA FE (Q'HUBO RADIO, HJCG, 1070 KHZ, BOGOTÁ) | http://26583.live.streamtheworld.com/QHUBO_BOGOTAAAC_SC
 LA AGROPECUARIA STÈREO ‐ BELTAMAR ONLINE | https://stream.zeno.fm/q99k1k6evp8uv
 LA BEBETA | https://play10.tikast.com/proxy/zlabebeta?mp=%2Fstream
-LA BOYAQUITA | https://radio17.servidorderadio.net/8056/stream
 LA CABRILLA | https://server2.ejeserver.com:8646/stream
 LA CALEÑA STEREO | https://stream.integracionvirtual.com/proxy/lacalenastereo?mp=%2Fstream
 LA CAPITAL DEL REGGAETON MEDELLIN | https://stream.zeno.fm/hf24gpx2p0quv
-LA CARRANGOZA 90.6 FM | https://lacarrangozafm.com/escuchar
 LA CARRANGUERA RADIO ONLINE | https://stream.zeno.fm/fgszgldtjntvv
 LA CARTAGENERA STEREO | https://stream.zeno.fm/48eabrwh4p8uv
 LA CAUCANITA | https://stream.zeno.fm/s51aaf63mqzuv
@@ -512,10 +511,10 @@ LA INCLUSORA | https://mediacp15.rootservers.co/stream/8012/stream
 LA ISLA 89.5 FM | https://radiohd.streaminghd.co:7238/stream?1708935217
 LA JEFA 90.8 | https://radiohd.streaminghd.co:7661/stream
 LA JEFA 90.8 FM LA CELIA | https://stream.zeno.fm/wx7guyut8druv
+LA JEFA 1300 AM | https://sonic.paulatina.co/7046/stream
 LA JEFA LLANOS ORIENTALES | https://stream.zeno.fm/laig88avevmuv
 LA KALLE | http://27343.live.streamtheworld.com/LA_KALLE_SC
 LA KONSENTIDA MONIQUIRA | https://radiohd3.streaminghd.co:8088/stream
-LA KY PITALITO | https://server1.intermediacolombia.com/8116/stream
 LA KZ RADIO | https://stream.zeno.fm/m0akrrs4qzzuv
 LA MAMONUA DE TENERIFE | https://stream.zeno.fm/bn799cp7yy8uv
 LA MAS | https://emisoras.colombiacrossover.com/proxy/zlamas?mp=%2Fstream
@@ -528,7 +527,7 @@ LA MIA LA TUYA LA NUESTRA | https://stream.zeno.fm/n9whwqboxz6uv
 LA MÁS BUENA 100.1 AGUADAS CALDAS | https://streaming.asilivehd.com/8118/stream
 LA MÁS ZONADA | https://radiohd.streaminghd.co:9316/stream
 LA MÁXIMA 89.1 FM | https://streamming.dobitsoluciones.com:7032/live
-LA MÍA | https://cp.sonicpanel.stream/8248/stream
+LA MÍA | https://stream.zeno.fm/xku3eezv1a0uv
 LA MÍA 104.4 DABEIBA ANTIOQUIA | https://cp.sonicpanel.stream:7124/stream
 LA MÍA STEREO 103.4 GUAMAL MAGDALENA | https://streaming.radiosenlinea.com.ar/9208//stream
 LA MÍA USME LINK ALTERNO | https://tunercloud.online/stream/la-mia
@@ -608,7 +607,6 @@ LA VOZ DE LA LIBERACION IBAGUÉ | https://stream.zeno.fm/2wyefrmuruhvv
 LA VOZ DE LA MISERICORDIA | https://radio35.virtualtronics.com:20065/stream
 LA VOZ DE LA NOSTALGIA | https://play8.tikast.com/proxy/lavozdelanostalgia?mp=/stream
 LA VOZ DE LA PATRIA CELESTIAL (BARRANQUILLA) | http://cast5.my-control-panel.com:8478/stream/1/
-LA VOZ DE LOS LLANEROS 106.3FM | https://1063.meta.gov.co/
 LA VOZ DE MARQUEZOTE 103.9 LA JAGUA DEL PILAR | https://streaming.radiosenlinea.com.ar/8016/stream
 LA VOZ DE MI TIERRITA 94.1 FM | https://radiohd4.streaminghd.co:8040/stream
 LA VOZ DE SAN PEDRO | https://play10.tikast.com/proxy/lavozdesanpedro?mp=%2Fstream
@@ -858,7 +856,6 @@ RADIO BUENAVENTURA 1240 AM | https://panel2.intermediahost.co:8050/stream
 RADIO CALI MUNDO | https://stream.zeno.fm/gynu7uk8qm0uv
 RADIO CAPIRO | https://play8.tikast.com/proxy/rcapiro?mp=%2Fstream
 RADIO CAPITAL 1250 AM | https://radiolatina.info/9322/;
-RADIO CARACOL FM (BOGOTÁ) | https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO_SC
 RADIO CATATUMBO 1150 AM OCAÑA | https://server1.intermediacolombia.com/8086/stream
 RADIO CATÓLICA CALI | https://stream.zeno.fm/6yuc562anzzuv
 RADIO CELESTIAL | https://stream.zeno.fm/nd7sa0fh74zuv
@@ -1085,7 +1082,7 @@ SANTA BARBARA STEREO | https://sonic.paulatina.co/7376/stream
 SANTA BRÍGIDA ST | https://stream.zeno.fm/kbh6frfnyibuv
 SANTA JUANA DE ARCO STEREO | https://virtual1.emisorasvirtuales.com:8210/live
 SANTA MARTA STEREO | https://play10.tikast.com/proxy/santamartaestereo?mp=%2Fstream
-SANTANDER STEREO | https://stream.zeno.fm/4ayx43z1uc9uv
+SANTANDER STEREO | https://stream.zeno.fm/hvvqbtdibbmtv
 SASAGORDARADIO | http://stream.zeno.fm/s4s85axxaseuv
 SENSACIÓN ESTÉREO - SUAN ATLÁNTICO | https://stream.zeno.fm/pccn5qtxd5zuv
 SERRANA STEREO 104.7 PUEBLO BELLO CESAR | https://radio.milivingradio.com/listen/serrana_stereo/stream
@@ -1104,6 +1101,7 @@ SOL STEREO | https://radiohd.streaminghd.co:7120/stream
 SOLAR DE LA SALSA | https://stream.zeno.fm/qymkreyzqm9vv
 SOLAZ RADIO | https://stream.zeno.fm/8nemh7tz4mzuv
 SOLO BALADAS RADIO | https://stream.zeno.fm/fnsco8ngeszvv
+SON LATINO MEDELLÍN | https://sonlatinomedellin.com/envivo
 SONIBOR STEREO | https://stream.zeno.fm/vhmdz50tuzzuv
 SONIDO VIRTUAL | https://sonidovirtual-webctgena.radioca.st/stream
 SONORA STEREO 96.7 CIMITARRA | https://radios.miservidor.cloud:8108/stream?nocache=1791681245059
@@ -1210,7 +1208,6 @@ VIDA ABUNDANTE MOMPOX 90.5 | https://sonicpremium.us:8132/stream
 VIDA CON PROPÓSITO INTERNACIONAL | https://stream.integracionvirtual.com/proxy/miradiovip?mp=%2Fstream
 VIDA ETERNA | https://hts03.brascast.com:8184/live
 VIDÈS SALVACIÓN A UNA VOZ | https://emisoras.colombiacrossover.com/proxy/zcmbibague?mp=%2Fstream
-VIEJA GUARDIA | https://radio30.virtualtronics.com/proxy/viejaguardia?mp=/stream
 VIEJITAS PERO BONITAS RADIO | https://stream.zeno.fm/t4pj1qaktrwtv
 VIEJOTECA Y ALGO MÁS | https://stream.zeno.fm/mtfnuz2day8uv
 VIKZU STEREO | https://stream.zeno.fm/ycumnucfs2zuv
@@ -1255,6 +1252,7 @@ XPRESION RADIO | https://emisoras.colombiacrossover.com/proxy/zxpresion?mp=%2Fst
 Y.M RADIO | https://streampanel.online/8329/stream
 YA RADIO BARRANQUILLA ONLINE | https://streaming.radiosenlinea.com.ar/9526/stream
 YEIKON.DEMONIO | https://stream.zeno.fm/60nboncgcmavv
+YESHUA RADIO CATOLICA | https://securestreams4.autopo.st:1705/yeshua
 YO SOY CALI RUMBERA | https://stream.integracionvirtual.com/proxy/yosoycalirumbera?mp=%2Fstream
 YOLOMBO ESTEREO | https://a12.asurahosting.com/listen/yolomb%C3%B3_est%C3%A9rep/radio.mp3
 YOTUVE.ORG | https://play14.tikast.com:22030/stream

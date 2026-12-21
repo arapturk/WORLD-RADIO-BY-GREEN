@@ -1,5 +1,4 @@
 HERETI FM | http://iis.ge:8000/hereti.mp3
-JUKEBOX 94.3 | https://stream.radiojukebox.ge/stream.ogg
 KSPX SPARKX RADIO NETWORK | https://stream.zeno.fm/ydlthtqj9fkvv
 LF RADIO | https://rtn.cdnstream1.com/2582_96.aac
 MUTANT RADIO | https://listen.radioking.com/radio/282820/stream/328621

@@ -106,7 +106,7 @@ BOLLYWOODANDBEYOND | https://s6.yesstreaming.net/proxy/john1237?mp=/live
 BOLLYWOODDANCE | https://drive.uber.radio/uber/bollywooddance/icecast.audio
 BOLPUNJABI | https://bolpunjabi-ekamsoftware.radioca.st/stream
 BOMBAYBEATS | https://strmreg.1.fm/bombaybeats_mobile_mp3
-BRISVAANI RADIO | https://centova71.instainternet.com/proxy/brisvaaniradio?mp=/stream
+BRISVAANI RADIO | http://centova71.instainternet.com/proxy/brisvaaniradio?mp=/stream
 BRITISHINDIANTAMILRADIO | https://hello.citrus3.com:2020/stream/britishindiantamilradio
 CALM | https://drive.uber.radio/uber/calm/icecast.audio
 CHANN PARDESI RADIO | http://mehramedia.com:8021/
@@ -521,7 +521,7 @@ TAMILARUVIFM | https://servidor18-4.brlogic.com:7740/live
 TAMILKATERUMBUFM | https://tamilkaterumbufm-prabak78.radioca.st/stream
 TAMILROCKYFM | https://centova71.instainternet.com/proxy/tamilrockyfm?mp=/stream
 TELANGANA FM | https://skystream.skonlinedeals.in:8030/radio.mp3
-THAMBIFM | https://stream.zeno.fm/r1m0u429e2zuv
+THAMBIFM | https://stream.zeno.fm/zsmqq429e2zuv
 THANDORA FM | https://stream-152.zeno.fm/7us8bucomafvv?zs=yRwr3HQaTluoJBVRZ_grUA
 THAYAGAMRADIO | https://s3.yesstreaming.net:17045/stream
 THE COREHEAD | http://icy.aweradio.app/thecorehead/music

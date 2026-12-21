@@ -17,6 +17,7 @@ DALGA FM 92.5 | https://live.dinle.az/dalgafm
 DAY.AZ RADIO | https://radio.day.az:9443/aac128
 DAY.AZ RADIO (48 KBPS) | https://radio.day.az:9443/aac48
 DAY.AZ RADIO (192 KBPS) | https://radio.day.az:9443/aac192
+KEPEZ FM | http://85.132.78.122:3344/now
 MEDİA FM CLASSIC | https://icecast.livetv.az/mediafm
 MEDİA FM JAZZ | http://icecast.livetv.az/mediajazz
 MEDİA FM MUGAM | http://icecast.livetv.az/mediamugam
@@ -29,7 +30,6 @@ RADIO SPACE 104FM | https://stream.surfernetwork.com/rxzd8t0l1ivvv
 RADIO YSF | https://icecast.livetv.az/yusif
 RAHAT SUPERMARKET RADIO | http://5.191.241.101:8000/rahatmarket
 RAKEVET | https://s0.radioheart.ru:8000/RH20728
-REAL FM 107 | http://94.20.137.130:8995/realfm?n=1ae9db9ce6bdfe42937a
 SAĞLAM RADIO | https://s24.myradiostream.com/:17446/listen.mp3?nocache=1717082000
 SƏN GÜNƏŞSƏN | https://a5.asurahosting.com:6560/radio.mp3
 TMB 100.5 | http://s39.myradiostream.com:5458/

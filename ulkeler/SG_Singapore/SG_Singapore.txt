@@ -33,7 +33,7 @@ SYMPHONY 924 | https://playerservices.streamtheworld.com/api/livestream-redirect
 UFM 100.3 RADIO | http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
 UFM 1003 | https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
 UFM 1003 (MP3) | https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC
-WARNA | http://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac
+WARNA | https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac
 WARNA 942 | https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac
 XRADIO | https://azura.xradio.zone/listen/xradio/radio.mp3
 XRADIO: THE WORLDWIDE SUPERSTATION | http://xradio.zone:9420/stream.mp3

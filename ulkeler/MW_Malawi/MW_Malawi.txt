@@ -40,7 +40,6 @@ POLICE FM | https://c20.radioboss.fm:8493/stream
 POWER 101 DIGITAL | https://stream.zeno.fm/rix7wcslvc0tv
 POWER GLOBAL GOSPEL RADIO | https://a10.asurahosting.com:9020/radio.mp3
 POWER GLOBAL MEDIA | https://a10.asurahosting.com:7270/radio.mp3
-RADIO ALINAFE | https://radioalinafe.live/stream
 RADIO BEMBEKE FM | https://play.streamafrica.net/bembeke
 RADIO ISLAM MALAWI | https://s5.radio.co/s7b138c0fa/listen
 RADIO MARIA MALAWI | http://dreamsiteradiocp.com:8040/stream

@@ -3,6 +3,8 @@ ANTENNA WEB SOFIA | https://tinyurl.com/Antenna-Web-Sofia
 ARHEA ORG | http://stream.zeno.fm/na6nbx6qqwzuv
 AVTO RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac
 BAD ROCK RADIO 1 | https://play-radio0.jump.bg:7028/live
+BADROCK 90S ROCK | https://streams.badrockradio.net/90s-rock
+BADROCK 681 ROCK | https://streams.badrockradio.net/681-rock
 BADROCK CLASSIC ROCK | https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock
 BADROCK GOLDEN ERA | https://streams.badrockradio.net/golden-era
 BADROCK HARD & HEAVY | https://streams.badrockradio.net/hard-heavy
@@ -59,7 +61,7 @@ ENERGY NRJ BULGARIA 90S ONLY (AAC 128) | https://play.global.audio/energy-90shi.
 ENERGY NRJ BULGARIA 90S ONLY (AAC) | http://play.global.audio/energy-90s.aac
 EQUESTRIA RADIO | https://stream.zeno.fm/u49px795kuhvv
 ETERNAL RADIO | http://79.98.108.170:8217/stream
-EXTREME DEEP HOUSE RADIO | https://whsh4u-panel.com/proxy/yfryujzw/stream
+EXTREME DEEP HOUSE RADIO | http://whsh4u-panel.com:14113/stream
 EYE SEE CHAOS RADIO STATION | https://radio.eyeseechaos.net/listen/eye_see_chaos_radio/radio.mp3
 FEELINGS RADIO | https://cast2.radiohost.ovh:2200/proxy/feelingsradio?mp=%2Fstream
 FOLK MIX | https://listen.radiofolkmix.com/folkmixios

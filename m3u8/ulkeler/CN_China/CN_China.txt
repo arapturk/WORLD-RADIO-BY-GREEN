@@ -59,13 +59,12 @@ FENGHUANG | http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 FM93（HLS） | https://ls-hw.qtfm.cn/live/4522.m3u8
 FM97 舟山交通音乐广播（HLS） | https://ls-hw.qtfm.cn/live/1161.m3u8
 FM103.3 AM882 大连新闻综合广播 | https://live.xmcdn.com/live/2732/64.m3u8
-FM891线上音乐台（HLS） | https://ls-hw.qtfm.cn/live/20500215/64k.m3u8
+FM891线上音乐台（HLS） | https://ls-hw.qtfm.cn/live/20500215/64k.m3u8?format=aac
 FM998 舟山新闻综合广播（HLS） | https://ls-hw.qtfm.cn/live/1160.m3u8
 FUJIAN NEWS（HLS） | https://ls-hw.qtfm.cn/live/1731.m3u8
 HARBIN ECONOMICS RADIO | http://ls.qingting.fm/live/837.m3u8
 HARBIN MUSIC RADIO | http://ls.qingting.fm/live/839.m3u8
 HARBIN TRAFFIC RADIO | http://ls.qingting.fm/live/838.m3u8
-HEART FM冰城102.6·哈尔滨古典音乐广播 | https://stream.hrbtv.net/gdpl/playlist.m3u8
 HEBEI ECONOMICS（HLS） | https://ls-hw.qtfm.cn/live/1645.m3u8
 HEBEI MUSIC（HLS） | https://ls-hw.qtfm.cn/live/1649.m3u8
 HEBEI NEWS（HLS） | https://ls-hw.qtfm.cn/live/1644.m3u8
@@ -183,7 +182,7 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 江门新会电台 MP3（HLS） | https://ls-hw.qtfm.cn/live/5061.m3u8
 河北旅游广播HOPEI TRAVEL RADIO | http://ls.qingting.fm/live/1651.m3u8
 河南网络格莱美音乐台 GRAMMY RADIO | http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
-测试3 | https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
+测试3 | https://l.cztvcloud.com/channels/lantian/SXshangyuaud/128k.m3u8
 测试7 | http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 海口生活广播 FM104.4 | https://live2.hkbtv.cn/live/fm1044.m3u8
 海口综合广播 FM101.8 | https://live2.hkbtv.cn/live/fm1018.m3u8
@@ -193,8 +192,8 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 淄博综合广播（FM89）（HLS） | https://ls-hw.qtfm.cn/live/1678.m3u8
 湖北之声（调频版）（2）（HLS） | https://ls-hw.qtfm.cn/live/1303.m3u8
 湖南金鹰955/HUNAN | https://rscdn.ajmide.com/r_1700/nglive_1700.m3u8
-湖南音乐之声广播 芒果音乐台（HLS） | https://ls-hw.qtfm.cn/live/20500172/64k.m3u8?format=aac
-潍坊市潍城区 FM100.8城市之声（HLS） | https://ls-hw.qtfm.cn/live/20211696/64k.m3u8
+湖南音乐之声广播 芒果音乐台（HLS） | https://ls-hw.qtfm.cn/live/1259/64k.m3u8?format=aac
+潍坊市潍城区 FM100.8城市之声（HLS） | https://ls-hw.qtfm.cn/live/20211696/64k.m3u8?format=aac
 澎湃907 江阴人民广播电台（HLS） | https://ls-hw.qtfm.cn/live/2789.m3u8
 百色综合广播 FM105.2 | https://vod.bsyjrb.cn/live/9cb859019bb6.m3u8
 百色音乐广播 FM87.6 | https://vod.bsyjrb.cn/live/82c95bdd98f2.m3u8

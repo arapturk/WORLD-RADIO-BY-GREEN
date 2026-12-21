@@ -17,9 +17,10 @@ RADIO NACIONAL DE ANGOLA - CANAL A | https://paineldj5.com.br:20087/stream
 RADIO VIANA AOVIVO | https://stream1.svrdedicado.org/8358/stream
 RNA - RÁDIO NGOLA YETU | https://live.paineldj.com.br/proxy/yetu?mp=/stream
 RNA CANAL INTERNACIONAL | https://live.paineldj.com.br/proxy/rnangola?mp=/stream
-RÁDIO 8000 | https://stream1.svrdedicado.org:7020/stream
+RÁDIO 8000 | https://stream1.svrdedicado.org/8042/stream
 RÁDIO ADVENTUS | https://stream.zeno.fm/kxu1vjyliqguv
 RÁDIO BENGUELA | https://paineldj5.com.br:20096/stream
+RÁDIO CAZENGA | https://paineldj5.com.br:20092/stream
 RÁDIO CUANDO CUBANGO 91.4 FM | https://stream.zeno.fm/n5r034egx4zuv
 RÁDIO CUANZA NORTE | https://paineldj.com.br:20145/stream
 RÁDIO CULTURA ANGOLA | https://paineldj5.com.br:20091/stream

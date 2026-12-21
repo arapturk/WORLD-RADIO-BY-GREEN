@@ -1,6 +1,7 @@
 3CATINFO (RÀDIO) EN DIRECTE | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-informacio-hls/master.m3u8
 7TV CADIZ | https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
 [REE] RADIO EXTERIOR DE ESPAÑA | https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8
+A3S-INT | http://45.5.117.57:8999/play/a0gk/index.m3u8
 ARAGON PLAY | https://eu.mdstrm.com/audio/69934495897db8e420c636a4/live.m3u8
 BETEVÉ EN DIRECTE | https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 CADENA 100 BARCELONA | https://cadena100bcn-cope.flumotion.com/playlist.m3u8
@@ -12,6 +13,7 @@ CATALUNYA MÚSICA | https://directes-radio-int.3catdirectes.cat/live-content/cat
 CATALUNYA RÀDIO | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/bitrate_1.m3u8
 CATALUNYA RÀDIO EXCLUSIU | https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8
 DABCLASSIC RADIO | https://studio.dabclassic.com/hls/dabclassic/live.m3u8
+DAZN LALIGA | https://13.hls.gd/ch2106/mono.m3u8?token=andreas80.v2_RuEn7ATvRxhYt-YUh3FkjxQWhQe2ccIFNY8Dwnrjp6czS7cRQngoN_OVp1jhwampYUx_1faz4PiELuU
 EITB EUSKAL KANTAK | http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
 EITB MUSIKA | https://multimedia.eitb.eus/live-content/eitbmusika-hls/master.m3u8
 EL TORO TV | https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8
@@ -100,7 +102,7 @@ ONDA REGIONAL DE MURCIA | https://crmlive.redctnet.es/liveedge/orm/orm/chunklist
 ONDA REGIONAL MUSICA (MURCIA) | https://crmlive.redctnet.es/liveedge/orm/ormmusical/playlist.m3u8
 ONDA REGIONAL MÚSICA | https://crmlive.redctnet.es/liveedge/orm/ormmusical/chunklist_w835504041.m3u8
 ONDACERO BADAJO | https://atres-live.ondacero.es/live/delegaciones/oc/badajoz/bitrate_1.m3u8
-ONDACERO CARTAGENA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CARTAGENAAAC.m3u8
+ONDACERO CARTAGENA | https://atres-live.ondacero.es/live/delegaciones/oc/cartagena/bitrate_1.m3u8
 ONDACERO CASTELLÓN | https://19993.live.streamtheworld.com/OC_CASTELLONAAC/HLS/playlist.m3u8
 ONDACERO GRANADA | https://atres-live.ondacero.es/live/delegaciones/oc/granada/bitrate_1.m3u8
 ONDACERO MALLORCA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8

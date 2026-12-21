@@ -70,12 +70,12 @@ MUZICKI RADIO 101 | https://as1.radioserveri.com:8090/radio.mp3
 MUZIČKI RADIO FAN | http://stream.fanradio.info:9000/;
 MÁRIA RÁDIÓ SZERBIA | http://dreamsiteradiocp.com:8014/;
 NAS RADIO 97.8 | https://radio.dukahosting.com:7045/;
-NAS RADIO 107,80 ZABALJ | https://radio.dukahosting.com:7043/
+NAS RADIO 107,80 ZABALJ | https://radio.dukahosting.com:7043/;
 NAXI 70-E 3 | https://naxidigital-70s128ssl.streaming.rs:8382/;
 NAXI 70E | https://naxidigital-70s128ssl.streaming.rs:8042/;
 NAXI 80E | https://naxidigital-80s128ssl.streaming.rs:8042/;
 NAXI 90S | https://naxidigital-90s128ssl.streaming.rs:8282/;stream.nsv
-NAXI - HYPE | https://naxidigital-hype128ssl.streaming.rs:8272/;stream.nsv
+NAXI - HYPE | https://naxidigital-hype128ssl.streaming.rs:8272/;
 NAXI ACTIVE RADIO | https://active96-naxinacional.streaming.rs:8557/
 NAXI ADORE | https://naxidigital-adore128ssl.streaming.rs:8332/;stream.nsv
 NAXI BLUES | https://naxidigital-blues128ssl.streaming.rs:8312/;stream.nsv
@@ -97,7 +97,7 @@ NAXI JAZZ RADIO | https://naxidigital-jazz128ssl.streaming.rs:8172/;stream.nsv
 NAXI KIDS | https://naxidigital-kids128ssl.streaming.rs:8052/;
 NAXI KIDS SERBIA | http://naxidigital-kids128.streaming.rs:8050/
 NAXI LATINO | https://naxidigital-latino128ssl.streaming.rs:8232/;stream.nsv
-NAXI LOUNGE RADIO | https://naxidigital-lounge128ssl.streaming.rs:8252/;stream.nsv
+NAXI LOUNGE RADIO | http://naxidigital-lounge128.streaming.rs:8250/
 NAXI LOVE RADIO | https://naxidigital-love128ssl.streaming.rs:8102/;
 NAXI M RADIO | http://mradio96-naxinacional.streaming.rs:8550/
 NAXI MAX | http://max96-naxinacional.streaming.rs:8530/;stream.nsv
@@ -175,7 +175,7 @@ RADIO FUTOG KRAJINA | https://centova.dukahosting.com/proxy/futog/stream
 RADIO GAGA VLASOTINCE | http://stream1.srvnetplus.com:8074/stream
 RADIO GONG | https://mojaudio.stream/proxy/gongradio/stream
 RADIO GRAND | https://s9.yesstreaming.net:7080/
-RADIO IN | https://radioinnis-naxinacional.streaming.rs:8622/;stream.nsv
+RADIO IN | https://radioinnis-naxinacional.streaming.rs:8622/;
 RADIO IN BEOGRAD | https://radio3-64ssl.streaming.rs:9212/;*.mp3
 RADIO JAT | https://streaming.tdiradio.com/radiojat.mp3
 RADIO JUGOVIĆ | https://radio.dukahosting.com:7042/;
@@ -188,7 +188,7 @@ RADIO KOLO | https://mars.streamerr.co/8280/stream
 RADIO KRUPANJ | https://s17.ssl-stream.com/proxy/radiokrupanj?mp=%2Fstream
 RADIO KRUŠEVAC 93.2 | https://krusevac.ipradio.rs:9014/;stream.mp3
 RADIO KULSKA KOMUNA | http://as.q-media.rs:8000/mp3
-RADIO LEVAČ | http://213.239.205.210:8046/
+RADIO LEVAČ | http://213.239.205.210:8046/index.html/
 RADIO LIPOVAC | https://stream.rcast.net/66802
 RADIO LOLA | http://streaming.tdiradio.com/radiolola.mp3
 RADIO LUNA UŽICE | http://radiomedia1.yunethosting.net:8000/stream
@@ -197,7 +197,7 @@ RADIO MACKICA - ZABAVNA MUZIKA | http://cast2.name.ba:8157/;stream.nsv
 RADIO MAESTRO | https://radio-maestro.com:8443/stream.mp3
 RADIO MAGNUM | http://magnum.web-srbija.net:8121/;stream.nsv
 RADIO MARIA SERBIA | http://dreamsiteradiocp.com:8012/stream
-RADIO MARIA SERBIA HUNG | http://dreamsiteradiocp2.com:8062/stream
+RADIO MARIA SERBIA HUNG | http://dreamsiteradiocp.com:8014/stream
 RADIO MAČKICA | http://cast2.name.ba:8153/;*.mp3
 RADIO MENDA | https://listen.radioking.com/radio/378886/stream/429751
 RADIO MORAVA | https://e3.radiomorava.rs/radio/8000/radiomorava128.mp3
@@ -296,7 +296,6 @@ ROCK RADIO BEOGRAD | https://edge9.pink.rs/rockstream/
 RSG PARTY TIME | https://stream.rsg.rs/partytime/
 RSG RELAX | https://stream.rsg.rs/relax/
 SPA 105 | https://stream.it4radio.com/listen/spa105/radio.mp3
-STARICA RADIO | https://stream.radiojar.com/z31unp2afepwv.m4a
 SU-DATA RADIO | https://radio.su-data.com/listen/su-data/radio.mp3
 SUN RADIO NOVI SAD | http://stream.radiojar.com/4qawu2xta2zuv.mp3
 SUPER FM | http://onair.superfm.rs/superfm.mp3
@@ -304,7 +303,6 @@ SUPER FM BEOGRAD | https://onair.superfm.rs/superfm.mp3
 SZABADKAI MAGYAR RÁDIÓ | http://stream.nmih.hu:4110/live.mp3
 TDI BEZ REKLAMA | https://streaming.tdiradio.com/tdiradiobezreklama.mp3
 TDI RADIO | http://streaming.tdiradio.com:8000/tdiradio
-TDI RADIO - LOVE | http://streaming.tdiradio.com:8000/love
 TDI RADIO CRNA GORA | https://streaming.tdiradio.com/crnagora.mp3
 TEMPO NAXI RADIO | https://tempo.ipradio.rs:9034/
 TOP FM BELGRADE - 106,8 MHZ | https://topfm64ssl.streaming.rs:9287/;stream.mp3

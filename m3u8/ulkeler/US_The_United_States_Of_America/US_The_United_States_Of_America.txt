@@ -73,7 +73,7 @@ CORTADITO.FM | https://media.cortadito.fm/live.m3u8
 COUNTRY 90S RADIO | https://stream.revma.ihrhls.com/zc6870/hls.m3u8
 COUNTRY LEGENDS 1540 & 107.5 WBCO | https://live.amperwave.net/manifest/saga-wbcoamaac-hlsc.m3u8
 CRB CLASSICAL 99.5 HLS | https://wgbh-hls.streamguys1.com/wcrb_hls/playlist.m3u8
-CUMULATIVE RADIO 365 | https://radio.cumulativeweb.com/live.m3u8
+CUMULATIVE RADIO 365 | https://cumulativeweb.com/radio/hls/program.m3u8
 DAKOTA COUNTRY Z96.1 | https://live.amperwave.net/manifest/townsquare-kyyzfmaac-hlsc3.m3u8/
 DANCE NATION 90S | http://stream.revma.ihrhls.com/zc6946/hls.m3u8
 DAZ.RADIO DECENTRALIZED AUTONOMOUS ZONE | https://stream.daz.radio/live/playlist.m3u8
@@ -198,7 +198,6 @@ KVCH 88.7 FM VCY AMERICA | https://playerservices.streamtheworld.com/api/livestr
 KVGC 1340 AM | https://ais-sa1.streamon.fm/7004_24k.aac/playlist.m3u8
 KVNA SPORTS | https://tunein.cdnstream1.com/3520_96.aac/playlist.m3u8
 KVOO FM | https://live.amperwave.net/manifest/griffin-kvoofmaac-hlsc2.m3u8
-KVXL-LP 101.1 "EXPERIENCE LIBERTY RADIO" LAS VEGAS, NEVADA | https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/6cec67d5a28a26240a1ce87aba2875a7/source/index.m3u8
 KWCD 92.3FM | https://live.amperwave.net/manifest/townsquare-kwcdfmaac-hlsc3.m3u8
 KXPB-LP 89.9 PACIFIC BEACH, WASHINGTON | https://stream.kxpbradio.com/ffmpeg/stream.m3u8
 KYSR 98.7 FM LOS ANGELES, CA | http://stream.revma.ihrhls.com/zc201/hls.m3u8
@@ -206,6 +205,7 @@ KZFM-FM 95.5 "HOT Z95" CORPUS CHRISTI, TX | https://live.amperwave.net/manifest/
 LA CLIPPERS IHEART | https://stream.revma.ihrhls.com/zc7559/hls.m3u8
 LA MITOTERA RADIO | https://live.amperwave.net/manifest/100xmedia-lamitoteraaac-hlsc1.m3u8
 LA MÁS GRANDE | https://live.amperwave.net/manifest/magnumbroadcasting-waunfmaac-hlsc1.m3u8
+LAPDDISPACH | https://hls-o2.broadcastify.com/t/v1.eyJjIjoid2ViIiwidSI6MjY4NTk3NywiZiI6NDE4OTQsInQiOjE3OTY5NjQzMzgsIm4iOiI0YWVkMWIyMjY4N2Q3NDcxIn0.vJXNBhuxCZXK6PyG4pb1zQ/feed/41894/playlist.m3u8
 LITE ROCK 96.9 WFPG | https://live.amperwave.net/manifest/townsquare-wfpgfmaac-hlsc3.m3u8
 LOVE AND FAITH RADIO | https://live.amperwave.net/manifest/loveandfaith-wljffmaac-hlsc2.m3u8
 LUCKY 98 | https://live.amperwave.net/manifest/cameron-klukfmaac-hlsc3.m3u8/
@@ -370,7 +370,6 @@ WUSW 1270 THE PATRIOT | https://live.amperwave.net/manifest/radioonebuffalo-wusw
 WVMT NEWSTALK 620 | https://live.amperwave.net/manifest/vox-wvmtamaac-hlsc.m3u8
 WVNA ROCK 105.5 | https://live.amperwave.net/manifest/singingriver-wvnafmaac-hlsc1.m3u8
 WVOR SUNNY102.3 | https://stream.revma.ihrhls.com/zc4579/hls.m3u8
-WVOW 1290 AM / 101.9 FM - LOGAN, WEST VIRGINIA | https://wvow-fm.streamitplayer.com/22543190/controller/link/action/playhls/type/live/id/100500/.m3u8
 WVWP-LP 101.1 WAYNE, WEST VIRGINIA | https://ais-sa1.streamon.fm/7127_24k.aac/playlist.m3u8
 WVYN 90.9/105.5 THE VINE MT. VERNOIN IL | https://ais-sa1.streamon.fm/7804_96k.aac/playlist.m3u8
 WWZY 107.1 THE BOSS | https://live.amperwave.net/manifest/press-wwzyfmaac-hlsc1.m3u8

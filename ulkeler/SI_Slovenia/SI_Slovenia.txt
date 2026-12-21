@@ -19,6 +19,7 @@ HITRADIO CENTER MEGAMIX | http://stream3.radiocenter.si:8066/;stream/1
 HITRADIO CENTER ROCK | http://stream.rockradio.si:9034/;stream/1
 HITRADIO CENTER TOP 100 | http://stream3.radiocenter.si:9020/;stream/1
 HITRADIO CENTER YU | http://stream3.radiocenter.si:8100/;stream/1
+INFIRE | https://vmi1571066.contaboserver.net:8000/radio.mp3
 KAEF FM | https://stream.kaef.fun/stream
 KOROŠKI RADIO | https://live.radio.si/Koroski
 MARŠ 95,9 MHZ | http://frekvenca.eu:8000/radiomars.mp3
@@ -41,6 +42,7 @@ RADIO CAPRIS | https://stream.exit.si/live
 RADIO CAPRIS 80 | http://stream02.exit.si:8000/80?
 RADIO CAPRIS 90 DANCE | http://stream02.exit.si:8000/MEGAMIX?
 RADIO CAPRIS 90 POP | http://stream02.exit.si:8000/90?
+RADIO CAPRIS CLUB | https://stream.exit.si/CLUB
 RADIO CAPRIS DALMACIJA | http://stream02.exit.si:8000/DALMACIJA?
 RADIO CAPRIS EX - YU | http://stream02.exit.si:8000/EXYU?
 RADIO CAPRIS HITS | http://stream02.exit.si:8000/HITS?

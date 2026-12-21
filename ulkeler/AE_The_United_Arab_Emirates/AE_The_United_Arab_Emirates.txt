@@ -292,7 +292,7 @@ EXCLUSIVELY DONNA SUMMER | https://nl4.mystreaming.net/er/donnasummer/icecast.au
 EXCLUSIVELY DRIFTERS | https://nl4.mystreaming.net/er/drifters/icecast.audio
 EXCLUSIVELY DUKE ELLINGTON | https://2.mystreaming.net/er/dukeellington/icecast.audio
 EXCLUSIVELY EARTH, WIND & FIRE | https://nl4.mystreaming.net/er/earthwindandfire/icecast.audio
-EXCLUSIVELY ELLA FITZGERALD | https://nl4.mystreaming.net/er/ellafitzgerald/icecast.audio
+EXCLUSIVELY ELLA FITZGERALD | https://2.mystreaming.net/er/ellafitzgerald/icecast.audio
 EXCLUSIVELY ELO | https://streaming.exclusive.radio/er/elo/icecast.audio
 EXCLUSIVELY ELO-HITS | https://streaming.exclusive.radio/er/elohits/icecast.audio
 EXCLUSIVELY ELTON JOHN | https://2.mystreaming.net/er/eltonjohn/icecast.audio

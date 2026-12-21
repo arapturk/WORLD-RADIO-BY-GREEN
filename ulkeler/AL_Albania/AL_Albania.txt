@@ -5,7 +5,6 @@ ALBTIMES RADIO | https://playerservices.streamtheworld.com/api/livestream-redire
 ALFA & OMEGA RADIO | https://broadcast.shoutcheap.com/proxy/alban/stream
 ALPO RADIO | https://cp1.sednastream.com/proxy/alporadio/stream
 ANTENNA WEB TIRANA | https://albania.radioantennaweb.com/Tirana
-ARGUSRADIO | https://stream.argusradio.net/radio.mp3
 ARNISA RADIO HD | https://stream.zeno.fm/7vdpuvp57zhvv
 AW ELBASAN | https://albania.radioantennaweb.com/Elbasan
 BEST LOUNGE RADIO | https://stream.zeno.fm/y6uk7h9uhkhvv
@@ -54,7 +53,6 @@ RADIO EMIGRANTI | http://www.radioemigranti.com:8000/radioauto128
 RADIO EUROSTAR | https://cp1.sednastream.com/proxy/shqipfolk/live
 RADIO ILIRIA | https://onlineradio.cfd/listen/radio_iliria/radio.mp3
 RADIO JEHONA | https://stream.iradio.pro/proxy/radiojehona?mp=/1
-RADIO KLEA | http://uk21freenew.listen2myradio.com:23300/;
 RADIO KLINA | https://live.radiostreaming.al:8002/stream;
 RADIO KOHA | https://radiokoha.radioca.st/stream
 RADIO LIRIA | https://live.radiostreaming.al/9998/stream
@@ -81,7 +79,6 @@ RADIO SHQIP FOLKLOR | https://live.radio-zemra.eu/folklor
 RADIO SOL | https://cp1.sednastream.com/proxy/radiosol/stream
 RADIO THESARET | https://stream.zeno.fm/ubzj8twgccstv
 RADIO TIRANA 1 | http://79.106.48.2:8000/radiotirana1
-RADIO TIRANA 2 | http://79.106.48.2:8000/radiotirana2
 RADIO TIRANA 3 | http://79.106.48.2:8000/radiotirana3
 RADIO TIRANA FËMIJË | http://79.106.48.2:8000/radiotiranafemije
 RADIO TIRANA KLASIK | http://79.106.48.2:8000/radiotiranaklasik1

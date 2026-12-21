@@ -108,6 +108,7 @@ RADIO GÄLLIVARE | https://stream.radiogellivare.se/listen/977mhz/radio.mp3
 RADIO GÄVLE | http://kepler.shoutca.st:8271/stream
 RADIO HANINGE DIREKT | http://213.115.49.175:1157/;
 RADIO HOPE | https://s2.radio.co/sfbf5f5b85/listen
+RADIO HOPE CLASSIC | https://s5.radio.co/sf8ef6db2b/listen
 RADIO IBEROAMERICANA | http://radiostreamtwo.mine.nu:9100/
 RADIO KROKOM | http://radiokrokom.ddns.net/
 RADIO LAHOLM | http://stream.zeno.fm/tf8vczzxrg0uv
@@ -176,11 +177,11 @@ STUDENTRADION - STOCKHOLM UNIVERSITY | http://radiostreamone.mine.nu:8010/
 SVEIGES RADIO - P4 KRISTIANSTAD | https://live1.sr.se/p4krist-mp3-96
 SVEIGES RADIO - P4 MALMÖHUS | https://sverigesradio.se/topsy/direkt/207-hi.mp3
 SVENSK FOLKMUSIK - AKKA RADIO | http://mediaserv38.live-streams.nl:8107/stream
+SVERIGES RADIO - P1 | https://live1.sr.se/p1-aac-320
 SVERIGES RADIO - P2 SPRÅK OCH MUSIK | https://live1.sr.se/p2sm-aac-320
 SVERIGES RADIO - P3 DIN GATA | https://live1.sr.se/dingata-aac-320
 SVERIGES RADIO - P4 BLEKINGE | https://live1.sr.se/p4blek-mp3-96
 SVERIGES RADIO - P4 VÄST | https://live1.sr.se/p4vast-mp3-96
-SVERIGES RADIO P1 | https://live1.sr.se/p1-aac-320
 SVERIGES RADIO P2 | https://live1.sr.se/p2-aac-128
 SVERIGES RADIO P2 (320K AAC) | https://live1.sr.se/p2-aac-320
 SVERIGES RADIO P3 | https://edge1.sr.se/p3-aac-320

@@ -21,7 +21,7 @@ FREE | https://eliot.vestreams.com/8008/stream
 HIT RADIO BRČKO | http://51.254.61.148:8152/;autostart=1
 ISLAMSKI RADIO | http://eu3.fastcast4u.com:5762/stream
 KAKANJ, RADIO KAKANJ | http://cast2.name.ba:8067/
-KALESIJSKI BA | http://5.9.95.57:8102/stream
+KALESIJSKI BA | https://stream1.srvnetplus.com:18102/
 KALMAN RADIO | http://188.40.62.20:8004/stream
 KONTAKT RADIO | http://mojstream.eu:8114/kontaktradio
 KOPRIVLJANSKI RADIO | http://cast2.name.ba:8101/
@@ -114,7 +114,6 @@ RADIO VITEZ | http://solid41.streamupsolutions.com:8073/stream
 RADIO ZENIT | http://5.189.168.133:8020/1
 RADIO ZENIT - CAFFE | http://5.189.168.133:8020/stream/2/;
 RADIO ČAPLJINA | http://s8.iqstreaming.com:8016/stream
-RADIO ČARŠIJA | http://cast2.name.ba:8081/
 RADIO ŽEPA | https://stream.zeno.fm/f39fzp6gc18uv
 RADIOAKTIVAN | https://stream-152.zeno.fm/4qe0awx37wquv?zs=LaZXevHRRP2c8j2V0O-NOA
 RADIOMAJEVICA.COM | https://live.radiomajevica.com:7520/live

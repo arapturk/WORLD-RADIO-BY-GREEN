@@ -110,7 +110,7 @@ UP2DANCE RADIO | https://icecast.live/up2dance
 YABOOS FM | https://stream.yaboos.fm/live
 YSTREAM | https://ystream.live/ystream-mp3
 ZE ROCK RADIO | https://rocky.kupernet.com/stream
-ДУША КАВКАЗА | https://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz
+ЛУЧШЕЕ РАДИО | https://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz
 גלגלצ - GLGLZ | https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE
 הקצה - HAKATZE | http://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
 כאן 88 | https://29073.live.streamtheworld.com/KAN_88.mp3

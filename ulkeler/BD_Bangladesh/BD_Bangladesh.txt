@@ -23,4 +23,4 @@ RAJSHAHI FM | https://stream.zeno.fm/nxfshdayjrdvv
 S-RADIO | https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream
 UNIVERSAL HEALTH RADIO (বাংলা) | https://radio.universalhealthradio.org/uhr-bn.mp3
 UTTORBANGO BETAR | http://stream.zeno.fm/spqbxkqxdf9uv
-বাংলাদেশ বেতার ঢাকা ক | http://as1.digitalsynapsebd.com:8741/;
+বাংলাদেশ বেতার ঢাকা ক | http://as1.digitalsynapsebd.com:8582/;
