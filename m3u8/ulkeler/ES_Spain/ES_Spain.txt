@@ -2,7 +2,7 @@
 7TV CADIZ | https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
 [REE] RADIO EXTERIOR DE ESPAÑA | https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8
 A3S-INT | http://45.5.117.57:8999/play/a0gk/index.m3u8
-ARAGON PLAY | https://eu.mdstrm.com/audio/69934495897db8e420c636a4/live.m3u8
+ARAGON PLAY | https://eu.mdstrm.com/audio/699349cc460ec30e4113f42c/live.m3u8
 BETEVÉ EN DIRECTE | https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 CADENA 100 BARCELONA | https://cadena100bcn-cope.flumotion.com/playlist.m3u8
 CANAL MÁLAGA RTV | https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8
@@ -12,6 +12,7 @@ CAPITAL RADIO VALENCIA | https://mdstrm.com/audio/67e287c809f9212593c3a7c5/live.
 CATALUNYA MÚSICA | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8
 CATALUNYA RÀDIO | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/bitrate_1.m3u8
 CATALUNYA RÀDIO EXCLUSIU | https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8
+COPE CÓRDOBA | https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a6/jit/2/hls-ts-5s/gcs/a-68f8c7362b8a568613046da5/v-68f8c7362b8a568613046da3.68f8c7362b8a568613046da4.68f8c7362b8a568613046da5/s-661a4d540b0bd57b8304/index-f3-v1.m3u8
 DABCLASSIC RADIO | https://studio.dabclassic.com/hls/dabclassic/live.m3u8
 DAZN LALIGA | https://13.hls.gd/ch2106/mono.m3u8?token=andreas80.v2_RuEn7ATvRxhYt-YUh3FkjxQWhQe2ccIFNY8Dwnrjp6czS7cRQngoN_OVp1jhwampYUx_1faz4PiELuU
 EITB EUSKAL KANTAK | http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
@@ -19,6 +20,7 @@ EITB MUSIKA | https://multimedia.eitb.eus/live-content/eitbmusika-hls/master.m3u
 EL TORO TV | https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8
 LANCELOT MEDIOS | https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8
 MIXIA FM ESPAÑA | https://mixiafm.floot.app/_cdn/senal/mixia-fm-es.m3u8
+MOVISTAR PLUS | https://operator2.barfik.org/live/1kjkt63535/h95736w8fc/840094.m3u8
 NEGOCIOS.COM | https://streaming013.gestec-video.com/hls/negociostv.m3u8
 ONCA CERO ALZIRA | https://atres-live.ondacero.es/live/delegaciones/oc/alzira/master.m3u8
 ONDA CERO (EVENTOS 1) | https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8
@@ -110,7 +112,6 @@ ONDACERO MURCIA | https://radio-atres-live.ondacero.es/api/livestream-redirect/O
 PP | https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/media_0.m3u8
 RADIO5 MELILLA | https://rnelivestream.rtve.es/rne5/mel/master.m3u8
 RADIO 5 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8
-RADIO EDUNEU 1: ELECRRICCIRCUS | https://radio.eduneu.eu/hls/radio1/live.m3u8
 RADIO GALEGA | https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
 RADIO GALEGA MÚSICA | https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8
 RADIO MARBELLA | https://streaming.rtvmarbella.tv/hls/streamingradio.m3u8

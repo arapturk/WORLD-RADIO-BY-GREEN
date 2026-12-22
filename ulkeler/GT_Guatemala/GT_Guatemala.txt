@@ -18,7 +18,7 @@ EMISORAS UNIDAS 91.1 FM | https://stream.zenolive.com/z96sq8tndseuv
 ESTÉREO ALEGRE 101.5 FM | https://stream.zeno.fm/597dgr66e2zuv
 ESTÉREO IMPACTO | https://stream.zeno.fm/5km20ad7e2zuv
 ESTÉREO SANTA SION | https://radio015.gt.gt/radio/8000/live.mp3
-ESTÉREO SOLAR 98.3 FM | https://radiostreamingaac.com:8562/solarjutiapa
+ESTÉREO SOLAR 89.5 FM | https://radiostreamingaac.com:8560/solarchiquimula
 EVENTOS CATOLICOS RADIO 940 AM | https://stream.zeno.fm/1g9cduy10bruv
 EXA FM GUATEMALA | https://stream.zeno.fm/czdkk32qduhvv
 FELICIDAD STEREO | http://radio.produccionescasaverde.com:8720/stream
@@ -47,6 +47,7 @@ MÍA 93.7 GUATEMALA | https://playerservices.streamtheworld.com/api/livestream-r
 NUEVA FABUESTÉREO 88.1FM Y QUETZALTENANGO 89.5FM | https://stream.zeno.fm/vs325dhm8ueuv
 OBSERVATORIO OGDI GUATEMALA | https://radio.forensedigital.gt:8000/stream
 ORIÒN STEREO | https://ss.redradios.net:8046/stream
+PALABRA MIEL | http://juventudpalabramiel.org:8000/radio
 RADIO 107 EXITO - 107.1 FM | http://play10.tikast.com:8159/stream
 RADIO ACTIVA 95.1 FM. EN LINEA CATÓLICA | https://sh4.radioonlinehd.com:8557/stream
 RADIO AMIGA 93.3 FM | http://radiolatina.live:8072/;

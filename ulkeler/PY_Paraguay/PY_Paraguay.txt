@@ -67,7 +67,7 @@ RADIO MANGORE | https://streampy.radiosparaguay.com/8006/stream
 RADIO MARIA | https://dreamsiteradiocp2.com/proxy/rmparaguay2?mp=%2Fstream
 RADIO MARIA PARAGUAY | http://dreamsiteradiocp.com:8090/stream
 RADIO METRO | https://radio.host.com.py/8110/stream
-RADIO MONTECARLO | http://cast1.asurahosting.com:7127/stream
+RADIO MONTECARLO | https://cast1.asurahosting.com/proxy/montecarlonew/stream
 RADIO NACIONAL DEL PARAGUAY 920 AM | http://audio.radionacional.gov.py:8085/920
 RADIO NARANJATY | https://naranjaty.com/listen/radio_naranjaty/player.mp3
 RADIO NEULAND | https://radio.host.com.py/8058/stream

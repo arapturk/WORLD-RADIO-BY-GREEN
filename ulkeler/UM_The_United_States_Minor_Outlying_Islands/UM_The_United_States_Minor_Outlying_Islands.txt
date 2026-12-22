@@ -12,5 +12,6 @@ RADIO FARDA | https://stream.radiojar.com/cp13r2cpn3quv
 ROCKIN' THE SUBURBS RADIO | https://streaming.radio.co/sca22d43b1/listen
 THE BREEZE | http://65.108.105.26:7617/stream
 WORKOUT TIME | https://stream-175.surfernetwork.com/60pg6mi67hytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MHBnNm1pNjdoeXR2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJrX0dzOEU3Q1JKU0piU2NoZFYwY0NBIiwiaWF0IjoxNzg2OTIwNTgzLCJleHAiOjE3ODY5MjA2NDN9.EVpOGXMTOtGNydRMlQzIUO8rfhG5KYRyBSNaF6kU46s
+WQNA | http://ingest.live365.com:8000/a38152_live
 WSNR.US | https://www.stepnorthdigitalradio.com:6008/stream
 X TRANSMISSION FM | http://custom-azura1.my-control-panel.com/listen/x_transmission_fm/radio.mp3

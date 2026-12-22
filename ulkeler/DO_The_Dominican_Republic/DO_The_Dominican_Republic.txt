@@ -11,6 +11,7 @@ BACHATA FM | http://perseus.shoutca.st:8312/;stream/1
 BANI FM 97.5 | https://stream.zeno.fm/3fdfdb8g0hhvv
 BE 99.7 | https://stream1.rcast.net/61186
 BENDICION 95.1 FM | https://stream.zenolive.com/2qt5drrgbuwtv
+BRAVISIMA FM | http://radio.hostlagarto.com/9924/stream
 BUEN PASTOR RADIO | https://c22.radioboss.fm:8394/stream
 CACHICHA RADIO | https://qolradio.com/live
 CANAL 105.1 FM | https://stream.zeno.fm/b94afcu8na0uv
@@ -62,6 +63,7 @@ LA CHERCHA RADIO | https://radio.broadcastpilot.com/listen/chercha-radio/radio.m
 LA DURA 102 | http://streamfgh.com:8910/stream/
 LA DURA MUSICAL | https://isrd.internetsolutionsrd.com:8006/stream
 LA EXPLOSIVA | https://stream.zenolive.com/5rb035sprreuv
+LA MAXIMA FM | https://streaming.lamaximafm.com:2020/stream/transmisionremota
 LA NUEVA 106.9 FM | https://lanueva106.radioca.st/stream/1/
 LA PRESIÓN LIVE RADIO | https://radio.mystreamrd.com/lapresionlive
 LA ROCKA 91.7 | http://5.135.183.124:8243/
@@ -138,7 +140,7 @@ TURBO 98 FM | https://stream.zeno.fm/vf867714pa0uv
 TURBO 98.3 FM | https://cdn-embed.tunein.com/resources/media/blank.mp3
 URBANA RADIO DOMINICANA | http://radio.domiplay.net:9458/
 URBANAS | https://stream.zenolive.com/7uwmdpnqz8quv
-VIDA FM | https://servidor38.brlogic.com:7104/live
+VIDA FM | http://paginas.moisespaulino.com:8036/stream?type=.mp3
 WAO89.1 | https://stream.zeno.fm/pkxlvgeiocstv
 WXM ONE RADIO | https://jm8n.net/8024/stream
 ZOL 106.5 FM | https://stream.zeno.fm/w6x7q7dtpy5tv

@@ -245,6 +245,14 @@ OPEN BROADCAST | https://www.digris.ch/stream/092210ed-4eb4-483b-814f-21df6ecb13
 OPEN CLASSICS | https://openclassics.stream.laut.fm/openclassics
 OPENBROADCAST.CH / MP3 | http://stream.openbroadcast.ch/256.mp3
 OPTION MUSIQUE | http://stream.srg-ssr.ch/m/option-musique/mp3_128
+PHOTEO BISTRO, FOOD & WINE FM | https://photeo.fm/api/stream/photeo-bistro.mp3
+PHOTEO DEEP WORK & CODING FM | https://photeo.fm/api/stream/photeo-focus.mp3
+PHOTEO SKI, POWDER & APRES FM | https://photeo.fm/api/stream/photeo-ski.mp3
+PHOTEO THERMAL SPA & SLEEP FM | https://photeo.fm/api/stream/photeo-spa.mp3
+PHOTEO TOP 100 GLOBAL CHARTS FM | https://photeo.fm/api/stream/photeo-top100.mp3
+PHOTEO TRAILS, HIKES & MTB FM | https://photeo.fm/api/stream/photeo-trails.mp3
+PHOTEO US CHART HITS POP, RAP & R&B FM | https://photeo.fm/api/stream/photeo-charts.mp3
+PHOTEO YACHT, BEACH & SURF FM | https://photeo.fm/api/stream/photeo-coastal.mp3
 PINEAPPLE JUICE | http://stream.laut.fm/pineapplejuice
 PIRATENRADIO | http://piratenradioch.ice.infomaniak.ch/piratenradioch-128.mp3
 PIRATENRADIO.CH | https://piratenradioch.ice.infomaniak.ch/piratenradioch-128.mp3
@@ -269,7 +277,7 @@ RABE RADIO BERN SWITZERLAND | http://stream.rabe.ch:8000/livestream/rabe-mid.mp3
 RADIO4TNG | https://radio4tng.ice.infomaniak.ch/radio4tng-live-web.mp3
 RADIO 1 - FM 93.6 | https://stream.radio1.ch/128k
 RADIO 1 ZÜRICH | https://stream.radio1.ch/128k?utm_source=chatgpt.com
-RADIO 2GO | https://uksoutha.streaming.broadcast.radio/radio2go
+RADIO 2GO | https://uksoutha.streaming.broadcast.radio:15830/radio2go
 RADIO 3D | https://stream.laut.fm/radio3d
 RADIO 3FACH | https://stream01.3fach.ch/live
 RADIO 24 | https://stream.streambase.ch/radio24/mp3-192/direct/
@@ -406,7 +414,7 @@ RADIO SRF 1 REGIONALJOURNAL OSTSCHWEIZ | http://stream.srg-ssr.ch/m/regi_ost/mp3
 RADIO SRF 1 ZENTRALSCHWEIZ | http://stream.srg-ssr.ch/m/regi_zentr/mp3_128
 RADIO SRF 1 ZENTRALSCHWEIZ / 32K AAC+ | https://stream.srg-ssr.ch/m/regi_zentr/aacp_32
 RADIO SRF 1 ZÜRICH SCHAFFHAUSEN | http://stream.srg-ssr.ch/srgssr/regi_zh_sh/aac/96
-RADIO SRF 2 KULTUR | https://stream.srg-ssr.ch/m/drs2/aacp_96
+RADIO SRF 2 KULTUR | https://stream.srg-ssr.ch/m/drs2/aacp_32
 RADIO SRF 2 KULTUR (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf2/aac/192
 RADIO SRF 3 | http://stream.srg-ssr.ch/m/drs3/mp3_128
 RADIO SRF 3 (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf3/aac/192
@@ -424,6 +432,7 @@ RADIO SVIZZERA CLASSICA | http://stream.srg-ssr.ch/m/rsc_it/mp3_128
 RADIO SWISS CLASSIC | http://stream.srg-ssr.ch/srgssr/rsc_de/aac/192
 RADIO SWISS CLASSIC DE (AAC 192) | https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192
 RADIO SWISS CLASSIC FR | https://stream.srg-ssr.ch/srgssr/rsc_fr/aac/192
+RADIO SWISS CLASSIC FRENCH | http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
 RADIO SWISS CLASSIC IT (AAC 192) | https://stream.srg-ssr.ch/srgssr/rsc_it/aac/192
 RADIO SWISS CLASSIC ITALIAN | http://stream.srg-ssr.ch/srgssr/rsc_it/aac/96
 RADIO SWISS JAZZ | http://stream.srg-ssr.ch/m/rsj/mp3_128
@@ -449,7 +458,6 @@ RADIOFR. FREIBURG | http://radiofreiburg.ice.infomaniak.ch/radiofreiburg-high.mp
 RADIOFR. FRESH | https://radiofresh.ice.infomaniak.ch/radiofresh.aac
 RADIOFR. FRIBOURG | http://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
 RADIONET+ | https://radionetplus.ice.infomaniak.ch/radionetplus-high.mp3
-RADIOSOUVENIR.COM | http://radio12.pro-fhi.net/radio/9136/stream
 RADIOSWISS | https://swiss-radio.stream.laut.fm/swiss-radio
 RBG GOSPEL MUSIC | https://listen.radioking.com/radio/291364/stream/337651
 RBSW 4 SURPRISE RADIO | https://stream.laut.fm/rbsw4-surpriseradio
@@ -462,7 +470,7 @@ RETE UNO / 32K AAC+ | https://stream.srg-ssr.ch/m/reteuno/aacp_32
 RFB RADIO FRÉQUENCE BLEUE | https://listen.radioking.com/radio/413467/stream/467686
 RFJ | https://rfj.ice.infomaniak.ch/rfj-high.mp3
 RFT POP | https://www.digris.ch/stream/ea902c14-7d6a-49a2-b660-0d2d4c39f703
-RHÔNE FM | http://rhonefm.ice.infomaniak.ch/rhonefm-high.aac
+RHÔNE FM | http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3
 RJB | https://rjb.ice.infomaniak.ch/rjb-high.mp3
 ROCK AND ROLL | https://stream.laut.fm/rockandrollradio
 ROCK MUSIC | https://stream.laut.fm/rock-music
@@ -552,6 +560,7 @@ TRAXX FM - ROCK | http://traxx019.ice.infomaniak.ch/traxx019-low.mp3
 TRAXX FM - SOUL | http://traxx006.ice.infomaniak.ch/traxx006-low.mp3
 TRAXX FM - TECH MINIMAL | http://traxx020.ice.infomaniak.ch/traxx020-low.mp3
 TRUE HOUSE CHILL | https://stream.truehouse.net:8443/chill
+TRUE HOUSE RADIO | https://stream.truehouse.net:8443/house
 URBN RADIO | https://dr2101.ice.infomaniak.ch/dr2103.mp3
 UZIC.CH :: TECHNO - MINIMAL :: BEST OF ELECTRONIC WITH TECHNO MINIMAL ELECTRO HOUSE AND PROGRESSIVE | https://uzic.ice.infomaniak.ch/uzic-128.aac
 VERTICAL RADIO | https://verticalradio.ice.infomaniak.ch/verticalradio-128.mp3
@@ -563,10 +572,10 @@ VIRGINRADIO | https://stream.streambase.ch/vrock/mp3-192/direct/
 WALTS WELT | https://waltswelt.out.airtime.pro/waltswelt_a?_ga=2.33964516.474222732.1669644968-446937151.1669306237
 WEBRADIO58 | https://sp0.redeaudio.com/8070/stream
 WEBRADIO 4313 | https://stream.laut.fm/4313
-WILDMOUNTAIN RADIO | https://wildmountain.ice.infomaniak.ch/wmr.mp3
 WORLD RADIO SWITZERLAND | https://uksouth.streaming.broadcast.radio:10290/wrs
 WRS | https://uksouth.streaming.broadcast.radio:10290/wrs?_=540910
 WRS "SWISS RADIO IN ENGLISH" | https://uksouth.streaming.broadcast.radio:10290/wrs?_=443217
+ZAMROCK RADIO - MU RELAY | https://zamrock-relay.mega-utilities.com/stream/radio.mp3
 ZION RADIO | https://play.radioking.io/zion-radio4/891366
 ZONE | https://stream.laut.fm/zone
 ஊரி தமிழ் வானொலி URI TAMIL RADIO | http://stream.zenolive.com/u8nt64f6sfeuv

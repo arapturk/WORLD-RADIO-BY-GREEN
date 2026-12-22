@@ -53,7 +53,6 @@
 100.9 THE WAVE - CKTO-FM, TRURO | https://mbsradio-ais.leanstream.co/CKTOFM-MP3
 101.1 MORE FM | https://ais-sa1.streamon.fm/7133_48k.aac
 101.5 - THE HAWK - CIGO-FM | https://ais-sa1.streamon.fm/7932_96k.aac
-101.5 THE GOAT | https://vistaradio.streamb.live/SB00405
 101.6 THE MIX | https://stream.zeno.fm/vtrvh31wef9uv
 101.7 THE ONE | https://live.leanstream.co/CKNXFM-MP3?tunein=
 101.9 ROCK | https://rogers-hls.leanstream.co/rogers/nor1019.stream/icy?environment=tunein&args=tunein_01
@@ -64,6 +63,7 @@
 103.7 LITE FM CTFG-HD3 | https://stream.zeno.fm/4t635xkk3f8uv
 103.9 CISN COUNTRY | https://corus.leanstream.co/CISNFM?args=web_01&startTime=1692203406
 103.9 MAX FM - MONCTON'S GREATEST HITS | http://mbsradio-ais.leanstream.co/CFQMFM-MP3?args=mobile_01&aw_0_req.gdpr=false&gdpr=false
+104.5 THE GOAT | https://vistaradio.streamb.live/SB00386
 104FM ONLY ROCK | https://sr1.publicssl.net/srv/8004/live
 107.1 CJCS | https://vistaradio.streamb.live/SB00107
 107.3 THE EDGE - CALGARY'S ALTERNATIVE | https://corus.leanstream.co/CFGQFM
@@ -194,45 +194,45 @@ CAÑASANTA RADIO | https://stream.canasanta.ca/radio.mp3
 CBC CALGARY | https://27033.live.streamtheworld.com/CBR1FM_CBC.mp3
 CBC MUSIC (CENTRAL) - WINNIPEG, MB | https://22983.live.streamtheworld.com/CBWFM_CBC_SC
 CBC MUSIC ATLANTIC (HALIFAX) MP3 STREAM | https://26733.live.streamtheworld.com/CBH_CBC_SC
-CBC MUSIC EASTERN (TORONTO) MP3 STREAM | https://27033.live.streamtheworld.com/CBLFM_CBC_SC
-CBC MUSIC PACIFIC (VANCOUVER) MP3 STREAM | https://26733.live.streamtheworld.com/CBUFM_CBC_SC
-CBC NORTH - IQALUIT, NU | https://26373.live.streamtheworld.com/CFFBAM_CBC_SC
-CBC RADIO ONE - BARRIE, ON | https://26733.live.streamtheworld.com/CBCOFM_CBC_SC
-CBC RADIO ONE - CALGARY, AB (MP3 STREAM) | https://22983.live.streamtheworld.com/CBR1FM_CBC_SC
-CBC RADIO ONE - CHARLOTTETOWN, PE | https://26733.live.streamtheworld.com/CBCTFM_CBC_SC
-CBC RADIO ONE - CORNER BROOK, NL (MP3 STREAM) | https://26183.live.streamtheworld.com/CBYAM_CBC_SC
-CBC RADIO ONE - FREDERICTON, NB (MP3 STREAM) | https://17813.live.streamtheworld.com/CBZFFM_CBC_SC
-CBC RADIO ONE - GRAND FALLS-WINDSOR, NL (MP3 STREAM) | https://26733.live.streamtheworld.com/CBGAM_CBC_SC
-CBC RADIO ONE - HALIFAX, NS (MP3 STREAM) | https://17813.live.streamtheworld.com/CBHA_CBC_SC
-CBC RADIO ONE - HAPPY VALLEY-GOOSE BAY, NL (MP3 STREAM) | https://26733.live.streamtheworld.com/CFGB_CBC_SC
-CBC RADIO ONE - INUVIK, NT (MP3 STREAM) | https://27033.live.streamtheworld.com/CHAK_CBC_SC
+CBC MUSIC EASTERN (TORONTO) MP3 STREAM | https://22983.live.streamtheworld.com/CBLFM_CBC_SC
+CBC MUSIC PACIFIC (VANCOUVER) MP3 STREAM | https://26183.live.streamtheworld.com/CBUFM_CBC_SC
+CBC NORTH - IQALUIT, NU | https://27033.live.streamtheworld.com/CFFBAM_CBC_SC
+CBC RADIO ONE - BARRIE, ON | https://26183.live.streamtheworld.com/CBCOFM_CBC_SC
+CBC RADIO ONE - CALGARY, AB (MP3 STREAM) | https://27033.live.streamtheworld.com/CBR1FM_CBC_SC
+CBC RADIO ONE - CHARLOTTETOWN, PE | https://26183.live.streamtheworld.com/CBCTFM_CBC_SC
+CBC RADIO ONE - CORNER BROOK, NL (MP3 STREAM) | https://17813.live.streamtheworld.com/CBYAM_CBC_SC
+CBC RADIO ONE - FREDERICTON, NB (MP3 STREAM) | https://26183.live.streamtheworld.com/CBZFFM_CBC_SC
+CBC RADIO ONE - GRAND FALLS-WINDSOR, NL (MP3 STREAM) | https://17813.live.streamtheworld.com/CBGAM_CBC_SC
+CBC RADIO ONE - HALIFAX, NS (MP3 STREAM) | https://26183.live.streamtheworld.com/CBHA_CBC_SC
+CBC RADIO ONE - HAPPY VALLEY-GOOSE BAY, NL (MP3 STREAM) | https://17813.live.streamtheworld.com/CFGB_CBC_SC
+CBC RADIO ONE - INUVIK, NT (MP3 STREAM) | https://22983.live.streamtheworld.com/CHAK_CBC_SC
 CBC RADIO ONE - KAMLOOPS, BC (MP3 STREAM) | https://26373.live.streamtheworld.com/CBYKFM_CBC_SC
-CBC RADIO ONE - KELOWNA, BC (MP3 STREAM) | https://26373.live.streamtheworld.com/CBTKFM_CBC_SC
+CBC RADIO ONE - KELOWNA, BC (MP3 STREAM) | https://22983.live.streamtheworld.com/CBTKFM_CBC_SC
 CBC RADIO ONE - KINGSTON, ON (MP3 STREAM) | https://17813.live.streamtheworld.com/CBCKFM_CBC_SC
-CBC RADIO ONE - KITCHENER-WATERLOO, ON (MP3 STREAM) | https://17813.live.streamtheworld.com/CBLAFM2_CBC_SC
-CBC RADIO ONE - LONDON, ON (MP3 STREAM) | https://18493.live.streamtheworld.com/CBCLFM_CBC_SC
-CBC RADIO ONE - MONCTON, NB (MP3 STREAM) | https://18493.live.streamtheworld.com/CBAMFM_CBC_SC
-CBC RADIO ONE - MONTREAL, QC (MP3 STREAM) | https://22983.live.streamtheworld.com/CBMEFM_CBC_SC
+CBC RADIO ONE - KITCHENER-WATERLOO, ON (MP3 STREAM) | https://26733.live.streamtheworld.com/CBLAFM2_CBC_SC
+CBC RADIO ONE - LONDON, ON (MP3 STREAM) | https://26183.live.streamtheworld.com/CBCLFM_CBC_SC
+CBC RADIO ONE - MONCTON, NB (MP3 STREAM) | https://18853.live.streamtheworld.com/CBAMFM_CBC_SC
+CBC RADIO ONE - MONTREAL, QC (MP3 STREAM) | https://27033.live.streamtheworld.com/CBMEFM_CBC_SC
 CBC RADIO ONE - NORD QUEBEC (MP3 STREAM) | https://22983.live.streamtheworld.com/CBMPFM_CBC_SC
 CBC RADIO ONE - OTTAWA, ON (MP3 STREAM) | https://26183.live.streamtheworld.com/CBOFM_CBC_SC
-CBC RADIO ONE - PETERBOROUGH, ON (MP3 STREAM) | https://27033.live.streamtheworld.com/CBCPFM_CBC_SC
-CBC RADIO ONE - PRINCE GEORGE, BC (MP3 STREAM) | https://27033.live.streamtheworld.com/CBYGFM_CBC_SC
+CBC RADIO ONE - PETERBOROUGH, ON (MP3 STREAM) | https://22983.live.streamtheworld.com/CBCPFM_CBC_SC
+CBC RADIO ONE - PRINCE GEORGE, BC (MP3 STREAM) | https://22983.live.streamtheworld.com/CBYGFM_CBC_SC
 CBC RADIO ONE - QUEBEC CITY, QC (MP3) | https://26373.live.streamtheworld.com/CBVEFM_CBC_SC
-CBC RADIO ONE - REGINA, SK (MP3 STREAM) | https://26373.live.streamtheworld.com/CBKRFM_CBC_SC
-CBC RADIO ONE - SAINT JOHN, NB (MP3 STREAM) | https://26733.live.streamtheworld.com/CBDFM_CBC_SC
-CBC RADIO ONE - SASKATOON, SK (MP3 STREAM) | https://27033.live.streamtheworld.com/CBK1FM_CBC_SC
+CBC RADIO ONE - REGINA, SK (MP3 STREAM) | https://27033.live.streamtheworld.com/CBKRFM_CBC_SC
+CBC RADIO ONE - SAINT JOHN, NB (MP3 STREAM) | https://26183.live.streamtheworld.com/CBDFM_CBC_SC
+CBC RADIO ONE - SASKATOON, SK (MP3 STREAM) | https://22983.live.streamtheworld.com/CBK1FM_CBC_SC
 CBC RADIO ONE - ST. JOHN'S, NL (MP3 STREAM) | https://17813.live.streamtheworld.com/CBN1_CBC_SC
 CBC RADIO ONE - SUDBURY, ON (MP3 STREAM) | https://26183.live.streamtheworld.com/CBCSFM_CBC_SC
-CBC RADIO ONE - SYDNEY, NS (MP3 STREAM) | https://26183.live.streamtheworld.com/CBIS_CBC_SC
-CBC RADIO ONE - THUNDER BAY, ON (MP3 STREAM) | https://26733.live.streamtheworld.com/CBQTFM_CBC_SC
+CBC RADIO ONE - SYDNEY, NS (MP3 STREAM) | https://26733.live.streamtheworld.com/CBIS_CBC_SC
+CBC RADIO ONE - THUNDER BAY, ON (MP3 STREAM) | https://26183.live.streamtheworld.com/CBQTFM_CBC_SC
 CBC RADIO ONE - TORONTO, ON (MP3 STREAM) | https://26733.live.streamtheworld.com/CBLAFM_CBC_SC
-CBC RADIO ONE - VANCOUVER, BC (MP3 STREAM) | https://26373.live.streamtheworld.com/CBU2FM_CBC_SC
-CBC RADIO ONE - VICTORIA, BC (MP3 STREAM) | https://27033.live.streamtheworld.com/CBCVFM_CBC_SC
-CBC RADIO ONE - WHITEHORSE (MP3 STREAM) | https://26373.live.streamtheworld.com/CFWH_CBC_SC
+CBC RADIO ONE - VANCOUVER, BC (MP3 STREAM) | https://27033.live.streamtheworld.com/CBU2FM_CBC_SC
+CBC RADIO ONE - VICTORIA, BC (MP3 STREAM) | https://26373.live.streamtheworld.com/CBCVFM_CBC_SC
+CBC RADIO ONE - WHITEHORSE (MP3 STREAM) | https://22983.live.streamtheworld.com/CFWH_CBC_SC
 CBC RADIO ONE - WINDSOR, ON (MP3 STREAM) | https://26733.live.streamtheworld.com/CBEWFM_CBC_SC
-CBC RADIO ONE - WINNIPEG, MB (MP3 STREAM) | https://27033.live.streamtheworld.com/CBWAM_CBC_SC
-CBC RADIO ONE - YELLOWKNIFE, NT (MP3) | https://26373.live.streamtheworld.com/CFYKFM_CBC_SC
-CBC RADIO ONE EDMONTON | https://27033.live.streamtheworld.com/CBXAM_CBC_SC
+CBC RADIO ONE - WINNIPEG, MB (MP3 STREAM) | https://22983.live.streamtheworld.com/CBWAM_CBC_SC
+CBC RADIO ONE - YELLOWKNIFE, NT (MP3) | https://27033.live.streamtheworld.com/CFYKFM_CBC_SC
+CBC RADIO ONE EDMONTON | https://26373.live.streamtheworld.com/CBXAM_CBC_SC
 CBC RADIO ONE KELOWNA | https://playerservices.streamtheworld.com/api/livestream-redirect/CBTKFM_CBC_SC
 CBC.CA WINDSOR | https://playerservices.streamtheworld.com/api/livestream-redirect/CBEWFM_CBC.mp3
 CBFM.CA GAELIC COLLEGE - ST. ANN'S, NS | https://s4.radio.co/s6f58ddb4f/listen
@@ -240,7 +240,7 @@ CBN NEWS | https://streams.cbnradio.com/news-128K
 CBN RADIO CHRISTMAS | https://streams.cbnradio.com/christmas-128K
 CFAI-FM 101.1 EDMUNDSTON &105.1 GRAND SAULT, NB | https://stream2.statsradio.com:8028/stream
 CFAN "99.3 THE RIVER" MIRAMICHI, NB | http://mbsradio.leanstream.co/CFANFM-MP3
-CFAX 1070 (VICTORIA, BC) | http://18243.live.streamtheworld.com/CFAXAMAAC_SC
+CFAX 1070 (VICTORIA, BC) | http://18433.live.streamtheworld.com/CFAXAMAAC_SC
 CFBC 930 SAINT JOHN, NB | https://mbsradio-ais.leanstream.co/CFBCAM-MP3
 CFBG 99.5 "MOOSE FM" BRACEBRIDGE, ON | https://vistaradio.streamb.live/SB00115
 CFBK 105.5 "MOOSE FM" HUNTSVILLE, ON | https://vistaradio.streamb.live/SB00116
@@ -257,13 +257,13 @@ CFCW 840 | https://newcap.leanstream.co/CFCWAM
 CFCW "840 CFCW" EDMONTON / CAMROSE AB | http://newcap.leanstream.co/CFCWAM
 CFCW "NEW COUNTRY 98.1" CAMROSE, AB | http://newcap.leanstream.co/CFCWFM
 CFCY 95.1 CHARLOTTETOWN, PE | http://mbsradio.leanstream.co/CFCYFM-MP3
-CFDA "PLAISIR101.9" VICTORIAVILLE, QC | https://26313.live.streamtheworld.com/CFDA_FM_SC
+CFDA "PLAISIR101.9" VICTORIAVILLE, QC | https://14223.live.streamtheworld.com/CFDA_FM_SC
 CFDC 104.9 "COUNTRY 105" SHELBURNE, ON (MP3 STREAM) | http://bayshore-ais.leanstream.co/CFDCFM-MP3
 CFDC-FM 104.9 "COUNTRY 105" SHELBURNE, ON (AAC STREAM) | https://bayshore-ais.leanstream.co/CFDCFM
 CFEX "X 92.9" CALGARY, AB | http://cfex.streamon.fm/stream/CFEX-64k.aac
 CFFF 92.7 TRENT RADIO PETERBOROUGH, ON | http://trentradio.ca:8800/hi-fi
 CFFM "THE GOAT" 97.5 WILLIAMS LAKE, 99.7 100 MILE HOUSE, 94.9 QUESNEL, BC | https://vistaradio.streamb.live/SB00074
-CFGO "TSN 1200" OTTAWA, ON | http://27033.live.streamtheworld.com/CFGOAMAAC_SC
+CFGO "TSN 1200" OTTAWA, ON | http://22983.live.streamtheworld.com/CFGOAMAAC_SC
 CFGO OTTAWA SPORTS RADIO | http://playerservices.streamtheworld.com/api/livestream-redirect/CFGOAM.mp3
 CFGT PLANÈTE 104.5 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/CFGTFMAAC_SC
 CFGW 94.1 "FOX FM" YORKTON, SK | http://cfgw.streamon.fm/stream/CFGW-64k.aac
@@ -273,7 +273,7 @@ CFIM | https://arcq.streamb.live/SB00208
 CFIQ 640 "GLOBAL NEWS RADIO" TORONTO, ON | https://corus.leanstream.co/CFIQAM-MP3
 CFIS | https://stream.statsradio.com:8142/stream
 CFIT-FM "AIR 106.1" AIRDRIE, AB | https://goldenwest.leanstream.co/CFITFM
-CFIX-FM "ROUGE FM 96.9" SAGUENAY, QC | https://20593.live.streamtheworld.com/CFIXFMAAC_SC
+CFIX-FM "ROUGE FM 96.9" SAGUENAY, QC | https://26373.live.streamtheworld.com/CFIXFMAAC_SC
 CFJB-FM 95.7 "ROCK 95" BARRIE, ON | https://cob-ais.leanstream.co/CFJBFM
 CFJU 90.1 "ROUTE 17" KEDGEWICK, NB | http://stream2.statsradio.com:8040/stream
 CFLN 97.9 "BIG LAND - LABRADOR'S FM" HAPPY VALLEY-GOOSE BAY, NL | http://newcap.leanstream.co/CFLNFM
@@ -305,7 +305,7 @@ CFPW 95.7 "COAST FM" POWELL RIVER, BC | https://vistaradio.streamb.live/SB00082
 CFQK 104.5 "ENERGY 103 & 104" KAMINISTIQUIA, ON | http://cfqk.streamon.fm/stream/CFQK-32k.aac
 CFQM 103.9 "MAX FM" MONCTON, NB | http://mbsradio.leanstream.co/CFQMFM-MP3
 CFRA "NEWS TALK RADIO 580" OTTAWA, ON | http://15693.live.streamtheworld.com/CFRAAMAAC_SC
-CFRB NEWSTALK 1010 (TORONTO, ON) | http://29324.live.streamtheworld.com/CFRBAMAAC_SC
+CFRB NEWSTALK 1010 (TORONTO, ON) | http://26103.live.streamtheworld.com/CFRBAMAAC_SC
 CFRC 101.9FM - QUEEN'S UNIVERSITY, KINGSTON, ON | https://audio.cfrc.ca/stream
 CFRK "NEW COUNTRY 92.3" FREDERICTON, NB | http://newcap.leanstream.co/CFRKFM
 CFRM-FM 100.7 "HITS 100" LITTLE CURRENT, ON | https://sboucher.radioca.st/stream
@@ -364,7 +364,7 @@ CHIR.COM "GREEK RADIO STATION" (ALTERNATE STREAM) TORONTO, ON | http://nap.casth
 CHIR.COM "GREEK RADIO STATION" TORONTO, ON | http://s6.yesstreaming.net:7032/stream
 CHJM "MIX 99.7" SAINT-GEORGES, QC | https://stream.statsradio.com:8054/stream
 CHKS "K-106.3" SARNIA, ON | http://live.leanstream.co/CHKSFM
-CHKX "KX-94.7" HAMILTON, ON | http://14093.live.streamtheworld.com/CHKXFMAAC_SC
+CHKX "KX-94.7" HAMILTON, ON | http://15053.live.streamtheworld.com/CHKXFMAAC_SC
 CHLC-FM "FM 97.1 LA RADIO DES HITS" BAIE-COMEAU, QC | https://stream2.statsradio.com:8120/stream
 CHLG 104.3 "LG104" VANCOUVER, BC | http://newcap.leanstream.co/CHLGFM
 CHLQ Q93 - MAX 93.1 FM | https://mbsradio-ais.leanstream.co/CHLQFM-MP3
@@ -388,7 +388,7 @@ CHNL 610 "RADIO NL" KAMLOOPS, BC | http://newcap.leanstream.co/CHNLAM
 CHNO "REWIND 103.9" SUDBURY, ON | http://newcap.leanstream.co/CHNOFM
 CHNS 89.9 "THE WAVE" HALIFAX, NS | http://mbsradio.leanstream.co/CHNSFM-MP3
 CHNV-FM 103.5 "THE BRIDGE" NELSON, BC | https://vistaradio.streamb.live/SB00086
-CHOA-FM "WOW-FM" 96.5 ROUYN-NORANDA, 103.5 VAL D'OR, 103.9 LA SARRE, QC | https://18213.live.streamtheworld.com/CHOA_FM_SC
+CHOA-FM "WOW-FM" 96.5 ROUYN-NORANDA, 103.5 VAL D'OR, 103.9 LA SARRE, QC | https://18303.live.streamtheworld.com/CHOA_FM_SC
 CHOC 88.7 | https://stream2.statsradio.com:8110/stream
 CHOD 92.1 & 91.9 "GO FM" CORNWALL, ON | https://stream2.statsradio.com:8032/live
 CHOD "FM 92.1 CORNWALL, ON | http://stream2.statsradio.com:8032/live
@@ -414,7 +414,7 @@ CHRI-FM OTTAWA | https://s8.yesstreaming.net:17186/stream
 CHRISTMAS SONGS RADIO | https://cheetah.streemlion.com:1050/stream#.mp3
 CHRISTMAS SONGS RADIO (MP3) | http://cheetah.streemlion.com:1050/stream
 CHRK "GIANT 101.9" SYDNEY, NS | http://newcap.leanstream.co/CHRKFM
-CHRM-FM "PLAISIR105.3" MATANE, QC | https://18213.live.streamtheworld.com/CHRM_FM_SC
+CHRM-FM "PLAISIR105.3" MATANE, QC | https://26313.live.streamtheworld.com/CHRM_FM_SC
 CHRN 1610 "RADIO HUMSAFAR" MONTREAL. QC | http://ice2.securenetsystems.net/HUMSAFAR
 CHRONIX AGGRESSION | http://usa19.fastcast4u.com:5720/
 CHRONIX RADIO METALCORE | http://usa17.fastcast4u.com:5508/stream
@@ -424,7 +424,7 @@ CHSP "REAL COUNTRY 97.7" ST. PAUL, AB | http://newcap.leanstream.co/CHSPFM
 CHSR-FM 97.9 | http://usa6.fastcast4u.com/proxy/chsrbroa?mp=/stream
 CHTG-FM 92.9 "THE GRAND" CALEDONIA, ON | http://26733.live.streamtheworld.com/CHTGFMAAC_SC
 CHTN 100.3 "OCEAN 100" CHARLOTTETOWN, PE | http://newcap.leanstream.co/CHTNFM
-CHUM TSN 1050 TORONTO | http://22983.live.streamtheworld.com/CHUMAMAAC_SC
+CHUM TSN 1050 TORONTO | http://26153.live.streamtheworld.com/CHUMAMAAC_SC
 CHUP "SOFT ROCK 97.7" CALGARY, AB | http://rawlco.leanstream.co/CHUPFM-MP3
 CHVN | https://goldenwest.leanstream.co/CHVNFM
 CHVO 103.9 "KIXX COUNTRY" CARBONEAR, NL | http://newcap.leanstream.co/CHVOFM
@@ -511,7 +511,7 @@ CIZL 98.9 "Z99" REGINA, SK | http://rawlco.leanstream.co/CIZLFM
 CIZZ "Z 98.9" RED DEER, AB | http://newcap.leanstream.co/CIZZFM
 CIZZ-FM - Z98.9 RED DEER CLASSIC ROCK | https://stingray.leanstream.co/CIZZFM-MP3
 CJAB-FM "ENERGIE SAGUENAY-LAC-SAINT-JEAN 94.5" SAGUENAY, QC | http://20593.live.streamtheworld.com/CJABFMAAC_SC
-CJAD 800 | https://26733.live.streamtheworld.com/CJADAM_SC
+CJAD 800 | https://26183.live.streamtheworld.com/CJADAM_SC
 CJAI 101.3 "ISLAND RADIO" - STELLA, ONTARIO | https://audio-edge-es6pf.mia.g.radiomast.io/949b775a-ba1f-4344-9d6f-b4c614892263
 CJAM | https://cast5.my-control-panel.com/proxy/lorne/stream.aac
 CJAR 102.9 FM & 1240 AM "ARCTIC RADIO" THE PAS, MB | https://us2.maindigitalstream.com/ssl/CJAR
@@ -538,10 +538,10 @@ CJJM 99.3 "MOOSE FM" ESPANOLA, ON | https://vistaradio.streamb.live/SB00099
 CJJR 93.7 JR COUNTRY | https://redirect.jpbgdigital.com/CJJR?player_type=mytuner
 CJKC 103.1 "COUNTRY 103" KAMLOOPS, BC | http://newcap.leanstream.co/CJKCFM-MP3?args=mobile_03
 CJKL-FM 101.5 KIRKLAND LAKE, ON | https://connelly.radioca.st/cjkl
-CJKX 95.9 "KX96 NEW COUNTRY FM" - AJAX, ON | http://18103.live.streamtheworld.com/CJKXFMAAC_SC
+CJKX 95.9 "KX96 NEW COUNTRY FM" - AJAX, ON | http://29306.live.streamtheworld.com/CJKXFMAAC_SC
 CJLI AM700 THE LIGHT | https://shinefm.streamguys1.com/cjli
 CJLL 97.9 "CHIN RADIO OTTAWA", ON | http://ice7.securenetsystems.net/CJLLFM
-CJLM-FM "O 103.5" JOLIETTE, QC | https://18303.live.streamtheworld.com/CJLM_FM_SC
+CJLM-FM "O 103.5" JOLIETTE, QC | https://14223.live.streamtheworld.com/CJLM_FM_SC
 CJLO 1690 CONCORDIA UNIVERSITY, MONTREAL, QC | http://rosetta.shoutca.st:8883/stream
 CJLO 1690AM | http://rosetta.shoutca.st:8883/;
 CJLR 89.9 "MISSINIPI BROADCASTING CORPORATION" LARONGE, SK | http://cjlr.streamon.fm/stream/CJLR-32k.aac
@@ -550,12 +550,12 @@ CJLV 1570 LASALLE, QC | http://centova.radioservers.biz:8264/stream
 CJLY KOOTENAY CO-OP RADIO | https://relay1.cjly.net/64
 CJMD 96.9 LEVIS, QC | https://arcq.streamb.live/SB00213
 CJME NEWS/TALK 980 (REGINA, SK) | http://rawlco.leanstream.co/CJMEAM-MP3
-CJMK 98.3 "98 COOL FM" SASKATOON, SK | http://17563.live.streamtheworld.com/CJMKFMAAC_SC
+CJMK 98.3 "98 COOL FM" SASKATOON, SK | http://29319.live.streamtheworld.com/CJMKFMAAC_SC
 CJML-FM 101.3 "FM 101" MILTON, ON | https://localradio.streamb.live/SB00095
 CJMO-FM 103.1 "Q103" - MONCTON, NB | http://newcap.leanstream.co/CJMOFM
 CJMP 90.1 POWELL RIVER, BC | http://usa2.fastcast4u.com:3264/stream
 CJMQ | https://centova.radioservers.biz/proxy/cjmqdavi/stream
-CJMR 1320 MISSISSAUGA, ON | http://18493.live.streamtheworld.com/CJMRAMAAC_SC
+CJMR 1320 MISSISSAUGA, ON | http://18863.live.streamtheworld.com/CJMRAMAAC_SC
 CJNY-FM 106.3 "THE JOURNEY" VANCOUVER, BC | https://torres-media.streamb.live/SB00168
 CJOB 680 WINNIPEG, MB | http://live.leanstream.co/CJOBAM-MP3
 CJOC 94.1 | https://vistaradio.streamb.live/SB00093
@@ -599,12 +599,12 @@ CJVM-FM 103.3 "CJ103" VIRDEN, MB | http://dns4.83north.ca:8000/cjvm.mp3
 CJWA 107.1 "JJAM FM" WAWA, ON | http://nap.casthost.net:8428/stream?type=.mp3
 CJWV OLDIES 96.7 FM | https://mybroadcasting.streamb.live/SB00335
 CJWW 600 AM | https://playerservices.streamtheworld.com/api/livestream-redirect/CJWWAM_SC
-CJWW "COUNTRY 600" SASKATOON, SK | http://14133.live.streamtheworld.com/CJWWAMAAC_SC
+CJWW "COUNTRY 600" SASKATOON, SK | http://18073.live.streamtheworld.com/CJWWAMAAC_SC
 CJXK 95.3 "K-ROCK" COLD LAKE, AB | http://newcap.leanstream.co/CJXKFM
 CJXL 96.1 "XL 96" MONCTON, NB | http://newcap.leanstream.co/CJXLFM
 CJYC 98.9 "KOOL 98" SAINT JOHN, NB | https://mbsradio.leanstream.co/CJYCFM-MP3
 CJYQ "930 KIXX COUNTRY" ST. JOHN'S, NL | http://newcap.leanstream.co/CJYQAM
-CKAC 730 "RADIO CIRCULATION" MONTREAL | https://17563.live.streamtheworld.com/CKACAMAAC_SC
+CKAC 730 "RADIO CIRCULATION" MONTREAL | https://26353.live.streamtheworld.com/CKACAMAAC_SC
 CKAC MONTRÉAL | https://playerservices.streamtheworld.com/api/livestream-redirect/CKACAMAAC_SC.aac
 CKAJ 92.5 & 99.7 SAGUENAY, QC | http://stream.statsradio.com:8060/stream
 CKAP 100.9 "MOOSE FM" KAPUSKASING, ON | https://vistaradio.streamb.live/SB00104
@@ -629,7 +629,7 @@ CKDH 101.7 AMHERST, NS | http://mbsradio.leanstream.co/CKDHFM-MP3
 CKDJ "AIR-AM 1700" ALGONQUIN COLLEGE-OTTAWA, ON | https://live.leanstream.co/AIR1700
 CKDJ-FM 107.9 ALGONQUIN COLLEGE, OTTAWA, ON (MP3 STREAM) | https://live.leanstream.co/CKDJFM-MP3
 CKDM 730 DAUPHIN, MANITOBA | https://ckdm.smartstreamingsolutions.ca/ssl/CKDM
-CKDO 1580 & 107.7 OSHAWA, ON | http://17813.live.streamtheworld.com/CKDOFMAAC_SC
+CKDO 1580 & 107.7 OSHAWA, ON | http://26733.live.streamtheworld.com/CKDOFMAAC_SC
 CKDQ "910 CFCW" DRUMHELLER, AB | http://newcap.leanstream.co/CKDQAM
 CKDU 88.1 FM | http://129.173.68.178:8000/ckdu_1_on_air_high.mp3
 CKEA "95.7 CRUZ FM" EDMONTON, AB | http://ckea.streamon.fm/stream/CKEA-64k.aac
@@ -641,12 +641,12 @@ CKFF 104.1 "DRUMBEAT RADIO" KIPAWA, QC | https://stream.radiojar.com/yc0zykcd898
 CKFI-FM "MAGIC 97.1" SWIFT CURRENT, SK | https://goldenwest.leanstream.co/CKFIFM
 CKFT "MIX 107.9" FORT SASKATCHEWAN, AB | https://goldenwest.leanstream.co/CKFTFM
 CKGB-FM 99.3 "KISS 99.3 TIMMINS" | http://rogers.leanstream.co/rogers/tim993.stream/icy
-CKGE 94.9 "THE ROCK" OSHAWA, ON | http://26363.live.streamtheworld.com/CKGEFMAAC_SC
+CKGE 94.9 "THE ROCK" OSHAWA, ON | http://20593.live.streamtheworld.com/CKGEFMAAC_SC
 CKGF 102.3 "JUICE FM" GRAND FORKS, BC | https://vistaradio.streamb.live/SB00084
 CKGN 89.7 KAPUSKASING & 94.7 SMOOTH ROCK FALLS, ON | https://stream2.statsradio.com:8070/stream
-CKGS "HIT COUNTRY 105.5 BEAUCE" SAGUENAY, QC | https://14223.live.streamtheworld.com/CHCT_FM_SC
+CKGS "HIT COUNTRY 105.5 BEAUCE" SAGUENAY, QC | https://18213.live.streamtheworld.com/CHCT_FM_SC
 CKGY-FM 95.5 REAL COUNTRY 95.5 | http://newcap.leanstream.co/CKGYFM-MP3
-CKHA 100.9 "CANOE FM" HALIBURTON, ON | http://26303.live.streamtheworld.com/CKHAFMAAC_SC
+CKHA 100.9 "CANOE FM" HALIBURTON, ON | http://26353.live.streamtheworld.com/CKHAFMAAC_SC
 CKIA 88.3 "RADIO URBAINE" QUEBEC CITY, QC | https://stream2.statsradio.com/8148/stream
 CKIX 99.1 "HITS FM" ST. JOHN'S, NL | http://newcap.leanstream.co/CKIXFM
 CKJM-FM 106.1 | https://stream2.statsradio.com:8036/stream
@@ -657,7 +657,7 @@ CKJR "W1440" WETASKIWIN, AB | https://newcap.leanstream.co/CKJRAM
 CKJS | https://evanov.streamb.live/SB00231?args=web_01&starttime=1707827603
 CKKI 89.9 "KIC COUNTRY" MONTREAL, QC | http://andromeda.shoutca.st:8221/stream
 CKKO 96.3 "K 96.3" KELOWNA, BC | http://newcap.leanstream.co/CKKOFM
-CKKX 106.1 "KIX 106" PEACE RIVER, AB | http://29327.live.streamtheworld.com/CKKXFMAAC_SC
+CKKX 106.1 "KIX 106" PEACE RIVER, AB | http://18093.live.streamtheworld.com/CKKXFMAAC_SC
 CKKY "BOOM 101.9" WAINWRIGHT, AB | http://newcap.leanstream.co/CKKYFM
 CKLB 101.9 YELLOWKNIFE, NT | http://cklb.streamon.fm:8000/CKLB-24k.aac
 CKLD "PLAISIR 105.5" THETFORD MINES, QC | https://14223.live.streamtheworld.com/CKLD_FM_SC
@@ -667,7 +667,7 @@ CKLN 97.1 "KIXX COUNTRY" CLARENVILLE, NL | http://newcap.leanstream.co/CKLNFM
 CKLO "FREE 98.1" LONDON, ON | http://live.leanstream.co/CKLOFM
 CKLP 103.3 "MOOSE FM" PARRY SOUND, ON | https://vistaradio.streamb.live/SB00114
 CKLU 96.7 LAURENTIAN UNIVERSITY - SUDBURY, ON | http://ckluradio.laurentian.ca:88/broadwave.mp3
-CKLW "AM 800" WINDSOR, ON | http://26363.live.streamtheworld.com/CKLWAMAAC_SC
+CKLW "AM 800" WINDSOR, ON | http://27033.live.streamtheworld.com/CKLWAMAAC_SC
 CKMB 107.5 "KOOL FM" BARRIE, ON | https://cob-ais.leanstream.co/CKMBFM
 CKMN 96.5 FM | https://arcq.streamb.live/SB00217
 CKMO 101.5 "FM101" ORANGEVILLE, ON | https://localradio.streamb.live/SB00096
@@ -684,10 +684,10 @@ CKNX-AM 920 WINGHAM, ON | http://live.leanstream.co/CKNXAM
 CKNX-FM 101.7 "THE ONE" WINGHAM, ON | http://live.leanstream.co/CKNXFM
 CKOA 89.7 "THE COAST" GLACE BAY, NS | http://198.100.145.187:15204/;
 CKOE-FM RADIO 107.3 FM MONCTON | http://us2.streamingpulse.com:8110/stream
-CKOF "FM 104.7 OUTAOUAIS" GATINEAU, QC | https://26383.live.streamtheworld.com/CKOFFMAAC_SC
+CKOF "FM 104.7 OUTAOUAIS" GATINEAU, QC | https://17793.live.streamtheworld.com/CKOFFMAAC_SC
 CKOI MONTRÉAL | https://playerservices.streamtheworld.com/api/livestream-redirect/CKOIFMAAC_SC.aac
 CKOM NEWS/TALK 650 (SASKATOON, SK) | http://rawlco.leanstream.co/CKOMAM
-CKON 97.3 "AKWESASNE MOHAWK RADIO" AKWESASNE/CORNWALL, ONTARIO | http://18853.live.streamtheworld.com/CKONFM_SC
+CKON 97.3 "AKWESASNE MOHAWK RADIO" AKWESASNE/CORNWALL, ONTARIO | http://29308.live.streamtheworld.com/CKONFM_SC
 CKOT-FM 101.3 GIANT FM CLASSIC ROCK | https://mybroadcasting.streamb.live/SB00444
 CKOU "K COUNTRY 93.7" GEORGINA, ON | https://torres-media.streamb.live/SB00191
 CKOY "107.7 FM ESTRIE" SHERBROOKE, QC | https://17563.live.streamtheworld.com/CKOYFMAAC_SC
@@ -705,7 +705,6 @@ CKRD 90.5 SHINE FM | https://shinefm.streamguys1.com/ckrd
 CKRK "K103.7" KAHNAWAKE, QC | http://stream.statsradio.com:8092/stream
 CKRM 620 REGINA, SK | http://ckrm.streamon.fm/stream/CKRM-64k.aac
 CKRO-FM RADIO PÉNINSULE | https://stream2.statsradio.com/8014/stream
-CKRP-FM 95.7 "NORD OUEST FM" FALHER, AB | http://stream2.statsradio.com:8078/stream
 CKRV "97.5 THE RIVER" KAMLOOPS, BC | http://newcap.leanstream.co/CKRVFM
 CKRV-FM "K 97.5 CLASSIC ROCK" KAMLOOPS, BC | http://newcap.leanstream.co/CKRVFM-MP3
 CKRW 96.1 "THE RUSH" WHITEHORSE, YT | http://ckrw.streamon.fm:8000/CKRW-32k.aac
@@ -744,8 +743,8 @@ CKXS 99.1 FM | https://5amigos.streamb.live/SB00354
 CKXU-FM 88.3 UNIVERSITY OF LETHBRIDGE | https://stream.ckxu.com/listen/ckxu_radio_station/radio.mp3
 CKXX 103.9 "K ROCK" CORNER BROOK, NL | http://newcap.leanstream.co/CKXXFM
 CKYC 93.7 "COUNTRY 93" OWEN SOUND, ON | http://bayshore.leanstream.co/CKYCFM
-CKYL 610 "YL COUNTRY" PEACE RIVER, AB | http://18093.live.streamtheworld.com/CKYLFMAAC_SC
-CKYQ "HIT COUNTRY 95.7 CENTRE-DU-QUEBEC" PLESSISVILLE, QC | https://26313.live.streamtheworld.com/CKYQ_FM_SC
+CKYL 610 "YL COUNTRY" PEACE RIVER, AB | http://29327.live.streamtheworld.com/CKYLFMAAC_SC
+CKYQ "HIT COUNTRY 95.7 CENTRE-DU-QUEBEC" PLESSISVILLE, QC | https://18303.live.streamtheworld.com/CKYQ_FM_SC
 CKYR-FM 106.7 "RED FM" CALGARY, AB | https://ice10.securenetsystems.net/CKYR
 CKZZ "Z95.3" VANCOUVER, BC | http://newcap.leanstream.co/CKZZFM
 CLADRITE RADIO AT LIVE365 | http://streaming.live365.com/a43564
@@ -774,10 +773,10 @@ COYOTE NEW COUNTRY 103.3 HD2 | https://arcq.streamb.live/SB00264
 CP24 AUDIO CHANNEL - TORONTO, ON | http://26103.live.streamtheworld.com/TV_CP24AAC_SC
 CP24 TORONTO | https://playerservices.streamtheworld.com/api/livestream-redirect/TV_CP24AAC_SC_SC
 CRIK FM - THE LYNX RETRO 80S | https://80s-lynxradio.radioca.st/
-CRUCIAL VELOCITY RADIO | http://ais-sa2.cdnstream1.com/1369_128
+CRUCIAL VELOCITY RADIO | https://ais-sa2.cdnstream1.com/1369_128
 CRUCIAL VELOCITY RADIO BLOWN | https://ais-sa2.cdnstream1.com/1370_128
 CTUDANCE | https://ams-pioneer02.dedicateware.com:1100/stream
-CTV NEWS AUDIO CHANNEL | http://29324.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
+CTV NEWS AUDIO CHANNEL | http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
 D1 ALTERNATIVE | https://cast1.torontocast.com:2545/stream
 D-MOOS | http://uk1.streamingpulse.com:7097/stream
 DANCERADIO.CA RADIO ONE | https://danceradio.ca/danceradio.mp3
@@ -825,6 +824,7 @@ FRANCOPHONIE EXPRESS | https://www.radioking.com/play/francophonie-express/63439
 FREECODECAMP CODE RADIO | https://coderadio-admin-v2.freecodecamp.org/listen/coderadio/radio.mp3
 FSR:: FULLSPECTRUMRADIO.COM :: DNB.DUBSTEP.BASS | https://fullspectrumradio.com/listen
 FULLSTACC RADIO | https://fullstacc.fun/stream
+FUNK AND CO RADIO | https://cast1.torontocast.com:1440/stream
 FUNKY MOOSE RADIO | https://listen.funkymooseradio.ca/radio/8000/radio.aac
 FUSION 101 | https://quincy.torontocast.com:2045/stream
 GEETHAVANI FM | http://149.56.234.138:8037/stream
@@ -932,7 +932,7 @@ KRACRADIO ROCK | https://stream.kracradio.com/listen/rock/radio.mp3
 KROSSWAVE RADIO | https://usa5.fastcast4u.com/proxy/mcbnkwave?mp=%2F1
 KSKQ COMMUNITY RADIO | https://streams.radiomast.io/517bd02e-89a3-46aa-83ec-a49122a08c4a
 KWOL.CA | https://streams.radio.co/s5af909f53/listen
-KX96 | http://27063.live.streamtheworld.com/CJKXFMAAC_SC
+KX96 | http://26383.live.streamtheworld.com/CJKXFMAAC_SC
 KX 94.7 | http://14613.live.streamtheworld.com/CHKXFMAAC_SC
 KYK 95.7 SAGUENAY | https://playerservices.streamtheworld.com/api/livestream-redirect/CKYKFMAAC.aac
 LA BONITA X101 | https://listen.labonita.torontocast.stream/
@@ -968,13 +968,13 @@ MAXIMUMFM.CA DANCE | https://live.maxnow.tv/radio
 MAXIMUMFM.CA HIP HOP | https://live.maxnow.tv/hiphop
 MBC RADIO | https://cjlr.streamon.fm/CJLR-32k.aac?type=
 MCBN RADIO | https://usa5.fastcast4u.com/proxy/mcbnradio?mp=/1
-MELVILLE'S ROCK STATION THE BUZZ | https://playerservices.streamtheworld.com/api/livestream-redirect/SAM01AAC275_SC
 MENTAL HEALTH RADIO | https://stream.casthost.net/listen/mentalhealthradio_/radio.mp3
 MERRY CHRISTMAS RADIO (AAC) | http://radio1.streamserver.link/radio/8090/mcr-aac
 METAL ROCK RADIO | http://kathy.torontocast.com:2820/;?type=http&nocache=1594751889
 MFYS - DOWNTEMPO.RADIO | https://mfys.coolmusicradio.com/
 MIX 96 HD4 | https://stream.zeno.fm/n74rcrx82k0uv
 MIX ROCK METAL RADIO | https://s3.myradiostream.com:4202/listen.mp3
+MONTANA QC | https://server10.reliastream.com/proxy/radiomon/stream
 MONUMENTAL RADIO | https://stream.shoutcastservices.com/proxy/monumentalradio/stream
 MOODHONEY RADIO | https://moodhoney.com/listen/moodhoney_radio/radio.mp3
 MOOZ FM RADIO | https://www.moozfm.com/live
@@ -1012,7 +1012,7 @@ OZ - CJOZ - FM | https://ozfm.streamb.live/SB00174?ver=185597
 PAGANRADIO.ORG | https://radio.streemlion.com/paganradio?x=1655754928410
 PARRY SOUND EASTERN SHORES RADIO | https://radio.vousstream.com/8042/stream
 PARTY DOG RADIO | https://us9.streamingpulse.com/ssl/partydogradio
-PASKONG PINOY RADIO | https://live.tambayan.app/paskong.mp3
+PASKONG PINOY RADIO | https://77-216-152-19.sslip.io/listen/paskong_pinoy/radio.mp3
 PASSION | https://streaming.cloudmjs.com:8002/cfin.mp3
 PEACEFUL CURRENTS RADIO | http://cast1.torontocast.com:2660/stream
 PEOPLE'S RADIO | https://77-216-152-19.sslip.io/peoplesradio.mp3
@@ -1171,7 +1171,6 @@ SMOOTH JAZZ & GROOVE - DOWNTEMPO.RADIO | https://smooth.coolmusicradio.com/
 SMOOTH JAZZ - DOWNTEMPO.RADIO | https://smoothjazz.coolmusicradio.com/
 SMOOTH JAZZ DELUXE | https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
 SMOOTH MOTION FM | https://vm.motionfm.com/motiontwo_free
-SMOOTH RADIO CANADA | https://stream.smoothradio.net/live
 SOFT SIDE OF SOUL | https://radio.streemlion.com:2805/stream
 SOMEHOWJAZZ | https://443-1.autopo.st/36/320K/;&type=mp3
 SONIC 102.9 | https://rogers.leanstream.co/rogers/edm1029.stream/icy?environment=tunein&args=tunein_01
@@ -1205,7 +1204,6 @@ THE BEAT | https://playerservices.streamtheworld.com/api/livestream-redirect/CKB
 THE BIG NICK! | https://ec4.yesstreaming.net:2040/
 THE BORDER | https://ais-sa1.streamon.fm/7235_128k.aac
 THE BORDERLINE RADIO | https://satcom.rfchosting.ca:9015/stream
-THE BUZZ | https://playerservices.streamtheworld.com/api/livestream-redirect/SAM04AAC135_SC_SC
 THE COAST 89.7 CKOA-FM | https://s45.myradiostream.com/:15204/listen.mp3/;
 THE FOX | https://live.leanstream.co/CFGXFM-MP3?tunein=
 THE GIANT 101.9 | https://newcap.leanstream.co/CHRKFM
@@ -1284,7 +1282,7 @@ VYBZ SYNDICATE RADIO - UP & UP | https://azura-3892.az-streamingserver.com/liste
 WAVE 80 | http://listen.wave80hits.com/
 WAVE.FM | http://18533.live.streamtheworld.com/CIWVFM_SC
 WBRS 107.9 | https://radio.torchwoodhosting.com/8008/stream
-WEFUNK | https://s-09.wefunkradio.com:8443/wefunk64.mp3
+WEFUNK | https://s-17.wefunkradio.com:8443/wefunk64.mp3
 WEIRD SISTERS RADIO | https://eagle.streemlion.com/proxy/weirdsis?mp=%2Fstream
 WINDSOR ACCN CHOIR STATION | http://radio.accwindsor.org/listen/choirs/radio.mp3
 WINDSOR ACCN HUNGARIAN STATION | http://radio.accwindsor.org/listen/magyarul/radio.mp3

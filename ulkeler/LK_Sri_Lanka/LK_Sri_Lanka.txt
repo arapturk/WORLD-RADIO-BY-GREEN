@@ -48,7 +48,7 @@ SLBC -CITY FM | http://220.247.227.20:8000/citystream
 SLBC -RADIO SRI LANKA | http://220.247.227.20:8000/RSLstream
 SLBC -SWADESHIYA SEWAYA | http://220.247.227.6:8000/Snsstream
 SLBC -WELANDA SEWAYA | http://220.247.227.6:8000/Scomstream
-SLBC ASIA SERVICE | http://220.247.227.6:8000/Asiastream
+SLBC PIRAI FM | http://220.247.234.207:8000/piraistream
 SLBC TAMIL NATIONAL SERVICE | https://stream-32.zeno.fm/xekhrn4zetzuv?zs=KXT1gTNYSemcxyslV6-vdA
 SLBC THENDRAL FM | http://220.247.227.20:8000/Threndralstream
 SOORIYAN FM SRI LANKA | https://radio.lotustechnologieslk.net:8006/

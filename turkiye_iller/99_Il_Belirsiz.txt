@@ -22,13 +22,10 @@ BEST SLOW | https://hepsibest.radyotvonline.net/bestslow
 BİBER FM | https://radyo1.radyo-dinle.tc/8142/stream
 BİL WEB RADYO | https://radyohost.ugnhosting.com/8014/stream
 BİRLİK FM RADYO | http://yayin2.canliyayin.org:7082/stream.nsv
-BİZİM RADYO | https://ip132.ozelip.com:7017/
+BİZİM RADYO | https://yayin.bizimradyo.com/listen/bizim_radyo/radio.mp3
 BİZİM RADYO KİLİM | http://yayin.netyayin.net:2727/1
 BOĞAZ FM | https://radyo.yayin.com.tr:5938/
 BRT BAYRAK FM | http://sc.brtk.net:8000/;?type=mp3
-BRT BAYRAK INT | http://sc.brtk.net:8004/;?type=mp3
-BRT BAYRAK KLASİK | http://sc.brtk.net:8006/;?type=mp3
-BRT BAYRAK TÜRK MÜZİĞİ | http://sc.brtk.net:8010/;?type=mp3
 BRTK | http://sc.brtk.net:8000/
 CGTN TÜRK RADYO | https://criturk.radyotvonline.net/
 COASTİVA RADIO | https://radio.coastiva.travel/listen/coastiva_radio/radio.mp3
@@ -44,7 +41,7 @@ DEMOKRAT FM | https://sonic.dcnet.com.tr/8078/stream
 DENGE GUNDEME | http://kesintisizyayin.com:1656/
 DERYA FM | https://yayin.turkhosted.com:6032/
 DEVA FM OYUN HAVASI | https://radyo.radyoimza.com/8034/stream
-DİJİBOX BALKABAĞI | http://37.247.100.112:80/;?type=mp3
+DİJİBOX BALKABAĞI | http://37.247.100.112:80/;?type=mp3?
 DİJİBOX JAZZBAR | http://46.20.7.109:80/;?type=mp3
 DİJİBOX ROCK ZONE | http://46.20.7.108:80/;?type=mp3
 DİJİTAL RADYO | https://anadolu.liderhost.com.tr:10961/;
@@ -203,6 +200,7 @@ RADYO HAKKIN SESİ | https://radio.mihr.com/radio/8010/hakkinsesi
 RADYO HATİM | https://anadolu.liderhost.com.tr:10998/;
 RADYO HAVALARI | http://37.247.98.8/stream/30/
 RADYO HAYAT | http://live4.radyotvonline.com:9450/
+RADYO HAZAR | https://radyo.yayin.com.tr:8286/
 RADYO HEVİ | https://anadolu.liderhost.com.tr:10939/?1648035949562
 RADYO HİDAYET ÇAĞI | https://radio.mihr.com/radio/8000/radio.mp3
 RADYO İMPARATOR | http://imparator.radyotvyayini.com:3434/;?type=mp3
@@ -246,7 +244,7 @@ RADYO TALYA | https://yayin.radyotalya.com:9424/stream
 RADYO TATLISES | https://sslyayin.radyoyayini.com:7009/default
 RADYO TEZENE | https://radio.ithouse24.de/listen/radyo-tezene/radio.mp3
 RADYO TIME TÜRK | https://radyo.yayindakiler.com:4195/
-RADYO TRİO | http://radyotrio.radyotvonline.net/radyotrio
+RADYO TRİO | https://radyotrio.radyotvonline.net/radyotrio
 RADYO TUTKAL | https://live.radyositesihazir.com/8034/stream
 RADYO VATAN | http://95.0.173.195:9002/vatan
 RADYO YAKAMOZ | http://live4.radyotvonline.com:6570/;?type=mp3

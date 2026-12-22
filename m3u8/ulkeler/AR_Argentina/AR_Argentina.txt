@@ -33,4 +33,3 @@ SOL PLAY 91.5 FM | https://stream.arcast.tv:8443/fmsol/fmsol.stream/playlist.m3u
 STUDIO 92 | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/live.m3u8
 URBANA PLAY 104.3 (10-2026) | https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8
 VALE 97.1 | http://vale.stweb.tv:1935/vale/live/playlist.m3u8
-WOX RADIO ROSARIO 88.3 FM | https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8

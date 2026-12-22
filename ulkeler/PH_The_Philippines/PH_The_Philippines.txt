@@ -21,6 +21,7 @@
 96.1 INFINITE RADIO PANABO CITY | http://us1.amfmph.com:8644/live
 96.3 EASY ROCK - DWRK | https://azura.easyrock.com.ph/listen/easy_rock_manila/radio.mp3
 96.3 RADYO NATIN FM HD | https://azura.yesfm.com.ph/listen/yes_fm_manila/radio.mp3
+96.7 IFM NEWS PAGADIAN | http://livestream.rmn.ph:8000/ifmpagadian
 96.9 POWER FM NAGA CITY | https://stream.zeno.fm/n4q1s7r4qzzuv
 97.9 HOME RADIO MANILA - DWQZ | http://142.44.212.114:9071/stream
 98.5 RADIO JOHN BINALBAGAN | https://us1.amfmph.com/ssl/radiojohn?mp=/hd&1639728501890
@@ -30,6 +31,7 @@
 99.5 ONE FM HD - DZYW | http://148.72.153.65:9201/stream
 99.5 PLAY FM | http://142.4.219.8:8226/stream
 100.7 MY FM BATAAN | https://stream.zeno.fm/vvsqe5qk7yzuv
+100.7 XFM TAGUM | http://209.126.124.126:8681/stream
 101.1 2DAY FM | https://stream3.hornhost.com/8040/stream
 101.7 YOUR LOVE FM | https://radio.1017yourlovefm.com/listen/sanibpwersa/radio.mp3
 102.4 BHESTFRIEND FM | https://eu8.fastcast4u.com/proxy/bhestfriendfm?mp=%2F1
@@ -64,8 +66,7 @@ AKSYON RADYO LA UNION | http://176.9.76.61:8004/stream
 AKSYON RADYO LAOAG | http://5.9.13.39:8136/stream
 AKSYON RADYO TACLOBAN | http://142.4.216.144:8279/stream
 ALJEM MAGDULA | https://stream.zeno.fm/81sjev0tizduv
-ALL RADIO 97.1 CEBU | http://209.126.124.126:8855/stream
-ALLHITZ24 | http://stream.allhitz24.com/64
+ALLHITZ24 | https://stream.allhitz24.com/64
 AMFMPH STREAMS DEMO (24K AAC) | https://us1.amfmph.com/proxy/iceshout?mp=/ac24&1689430915322
 AMFMPH STREAMS DEMO (24K MP3) | https://us1.amfmph.com/proxy/iceshout?mp=/mp24&1689430243457
 AMFMPH STREAMS DEMO (32K AAC) | https://us1.amfmph.com/proxy/iceshout?mp=/ac32&1689431062684
@@ -84,10 +85,11 @@ ATLANTIS RADIO PHILIPPINES | http://us2.amfmph.com:8080/live
 AWR 89.1 FM | http://stream11.awr.live/listen/awrmanila/broadcast
 AWR HOPE RADIO 106.3 FM TOLEDO | http://stream.zeno.fm/etwbrrdrf6cuv?1721286162242
 AWR ZAMBOANGA PENINSULA | https://awrzpm.radio.fm:8000/radio.mp3
-AXR MANILA | http://22243.live.streamtheworld.com/AXR_MANILA_SC
+AXR MANILA | http://22253.live.streamtheworld.com/AXR_SC
 B 107.9 FM TACLOBAN | http://streamnavs.net:8147/stream
 BABE RADIO | http://usa14.fastcast4u.com:5252/;?1774629590828
 BARANGAY LS 89.3 TUGUEGARAO | http://uk26freenew.listen2myradio.com:34779/
+BARANGAY LS 92.7 BAGUIO | http://uk5freenew.listen2myradio.com:5030/
 BARANGAY LS 97.5 PALAWAN | http://uk22freenew.listen2myradio.com:11550/
 BARANGAY LS 99.5 | http://uk14freenew.listen2myradio.com:7811/
 BARANGAY LS 100.7 CAGAYAN DE ORO | http://uk6freenew.listen2myradio.com:25718/
@@ -117,7 +119,6 @@ BOMBO RADYO LAOAG | https://stream.zenolive.com/gzvmgtp78heuv
 BOMBO RADYO LEGAZPI | http://stream.zenolive.com/u0uugg5mz9duv
 BOMBO RADYO MALAYBALAY | https://stream.zeno.fm/1etogiwypoztv
 BOMBO RADYO NAGA | http://stream.zenolive.com/a0zn713mz9duv
-BOMBO RADYO TUGUEGARAO | https://stream.zeno.fm/w8pcsam29heuv?_t=1797571693166
 BOMBO RADYO VIGAN | http://stream.zenolive.com/wg8yn4cnz9duv
 BORACAY BEACH RADIO | http://s2.viastreaming.net:8390/;stream/
 BOUND FM | https://ca.azura.linkodev.ch/listen/bound_fm/radio.mp3
@@ -169,6 +170,7 @@ DREAM RADIO TACLOBAN | http://streamnavs.net:8133/live
 DWDM EAGLE FM 95.5 | https://stream.radiojar.com/yus0r2bghd3vv
 DWDM FM 95.5 | http://n09.radiojar.com/yus0r2bghd3vv?rj-ttl=5&rj-tok=AAABlNUkOegAd71tiQORW5Lo8A
 DWHQ 98.1 FM | https://stream.zeno.fm/bcxtfmdce19uv
+DWIZ 882 | http://dwizmanila.radioca.st:9079/stream
 DWIZ NEWS 882 | http://142.44.212.114:9079/stream
 DWIZ NEWS FM CENTRAL VISAYAS (CEBU) | http://142.44.212.114:9353/stream
 DWIZ NEWS FM NORTHERN LUZON (DAGUPAN) | http://142.44.212.114:9377/stream
@@ -176,6 +178,7 @@ DWIZ NEWS FM NORTHERN MINDANAO (CAGAYAN DE ORO) | http://142.44.212.114:9337/str
 DWIZ NEWS FM WESTERN VISAYAS (ILOILO) | http://142.44.212.114:9345/stream
 DWJW 96.7 FM POWER FM | https://stream.zenolive.com/n4q1s7r4qzzuv.aac
 DWLA 105.9 HOT FM | https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
+DWNX 91.1 RMN NAGA | https://livestream.rmn.ph/dwnxnaga
 DWYG LIPS 106 FM | https://stream.zeno.fm/28dkf5qum7zuv
 DXGT RADYO ABANTE | https://stream.zeno.fm/z80zubtvrf9uv
 DXKI STRONG RADIO CAGAYAN DE ORO | https://stream.zeno.fm/femnnphrtcltv
@@ -213,7 +216,7 @@ ENERGY FM NAGA | https://stream.zeno.fm/klewk28qlqquv
 EWTN RADIO PHILIPPINES | https://ewtn-ice.streamguys1.com/philippines-aac
 EXOTICA RADIO | https://www.exotica.radio/stream/radio-browser
 EXTREME ONLINE RADIO 2 | https://ca.azura.linkodev.ch/listen/extreme_online_radio_2/radio.mp3
-EXTREME RADIO | https://razzrdfx.com/listen/extreme_radio/radio.mp3?1724304820301
+EXTREME RADIO | https://stream.zeno.fm/s7vpxyv9gv8uv?t=1779627154371
 FACTBUSTERS RADIO | https://stream.zeno.fm/h8xpcgffowluv
 FAVORITE ALL HIT RADIO TAGUM | https://cd.radyoph.com:8010/fahr_tagum
 FEELS RADIO | https://stream.zeno.fm/8yak4n5qf48uv
@@ -222,6 +225,8 @@ FILIPINO MUSIC CENTRAL | https://stream.zeno.fm/yqkru9yv3yzuv
 FILSWISSFM | https://usa2.bntworxtv.com/listen/filswissfm/radio.mp3
 FM RADIO BUTUAN | https://stream.zeno.fm/rdnfm6z4ks7uv
 FM RADIO CAMIGUIN | http://148.72.153.65:9204/stream
+FM RADIO CEBU | http://209.126.124.126:8855/stream
+FM RADIO MANILA | http://209.126.124.126:8872/stream
 FM RADIO TACLOBAN | http://148.72.153.65:9192/stream
 FMR 98.3 CAMIGUIN | https://de3.amfmph.com/ssl/fmrcamiguin?mp=/live
 FMR BAGUIO | https://us2.amfmph.com/ssl/fmrbagiuo?mp=/stream
@@ -250,21 +255,19 @@ IDMZ SAYAW PINOY! | https://cast3.asurahosting.com/proxy/idmzsayawpinoy/stream
 IDOL FM 105.5 NAGA | https://edge.mixlr.com/channel/gtqpn?listening-from-radio-garden=1654604184
 IFM 94.3 BACOLOD | http://livestream.rmn.ph:8000/ifmbacolod
 IFM DAGUPAN | http://livestream.rmn.ph:8000/ifmdagupan
-IFM DAVAO | http://livestream.rmn.ph:8000/ifmdavao
 IFM ILOILO | http://62.138.18.102:8288/stream
 IFM LUCENA | https://livestream.rmn.ph/ifmlucena
-IFM ROXAS | https://livestream.rmn.ph/ifmroxas
 IFM TACLOBAN | http://livestream.rmn.ph:8000/rmntacloban
 IFM ZAMBOANGA | http://livestream.rmn.ph:8000/IFM_ZAMBOANGA
 IGNITE RADIO | https://edge.mixlr.com/channel/jkbwc
 IMIX RADIO | https://stream.zeno.fm/sbmi7cx5z8buv
 INFINITE RADIO SURIGAO | https://stream.zeno.fm/yy0d3w86zxhvv
 ISLAMIC RADIO FILIPINO | http://104.7.66.64:8009/;?icy=http
+JAG MUSIC JAZZ RADIO | https://radio.jagmusic.com/listen/jag_music_jazz/radio.mp3
 JAG MUSIC RADIO | https://radio.jagmusic.com/listen/romyaj_rom_radio/radio.mp3
 JAM 88.3 | http://sg-icecast.eradioportal.com:8000/jam883
 JEEPNEY PINOY RADIO | https://usa5.fastcast4u.com/proxy/mcbnjpr?mp=/1
 JESUS IS LORD | https://stream.zeno.fm/ygy55015e4duv
-JOY FM DAVAO ORIENTAL | http://122.53.61.251:8000/webilecaraga.ogg
 JOY FM TANGUB | http://122.53.61.251:8000/tangub.ogg
 JUNGLE RADIO | https://dj.radyoph.com:8020/jungleradio
 K5 NEWS FM ANTIQUE | http://209.126.124.126:8021/stream
@@ -292,11 +295,11 @@ LOVE RADIO GENSAN | http://148.251.43.231:8101/stream
 LOVE RADIO KORONADAL | http://138.201.198.218:8241/stream
 LOVE RADIO LA UNION | http://46.4.40.213:10196/stream
 LOVE RADIO LAOAG | http://loveradiolaoag.radioca.st:8027/stream
-LOVE RADIO LEGAZPI | http://176.9.104.253:8035/stream
+LOVE RADIO LEGAZPI | http://loveradiolegaspi.radioca.st:8035/stream
 LOVE RADIO LUCENA | http://loveradiolucena.radioca.st:8158/stream
 LOVE RADIO MALAYBALAY | http://46.4.40.213:8828/stream
 LOVE RADIO MANILA | http://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
-LOVE RADIO NAGA | http://loveradionaga.radioca.st:8070/stream
+LOVE RADIO NAGA | http://philae.shoutca.st:14188/stream
 LOVE RADIO PALAWAN | http://138.201.198.218:8256/stream
 LOVE RADIO ROXAS | http://loveradioroxas.radioca.st:8216/stream
 LOVE RADIO SANTIAGO | http://46.4.40.213:8832/stream
@@ -321,8 +324,8 @@ MBS RADIO | https://stream-171.zeno.fm/67srwcmawgqtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJ
 MELLOW 94.7 BFM MANILA | https://streamer.radio.co/sec36cd5f1/listen
 MOR 93.9 LEGAZPI | http://streamnavs.net:8089/live
 MOR 97.1 CEBU | http://198.27.74.142:6004/stream
-MOR ENTERTAINMENT | http://22243.live.streamtheworld.com/MORFM_S01AAC_SC
-MOR ENTERTAINMENT (PLS FORMAT) | http://28103.live.streamtheworld.com/MORFM_S01_SC
+MOR ENTERTAINMENT | http://27223.live.streamtheworld.com/MORFM_S01AAC_SC
+MOR ENTERTAINMENT (PLS FORMAT) | http://27253.live.streamtheworld.com/MORFM_S01_SC
 MOR PHILIPPINES | https://playerservices.streamtheworld.com/api/livestream-redirect/MORFM_S01.mp3
 MORE - MINDANAO | http://148.72.153.65:9226/stream
 MORE - VISAYAS | https://stream-152.zeno.fm/dphe9050afhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkcGhlOTA1MGFmaHZ2IiwiaG9zdCI6InN0cmVhbS0xNTIuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlJUWWpCbjdaUllXNFU4NUd0bUQ1dmciLCJpYXQiOjE3NzQ1OTc2MzksImV4cCI6MTc3NDU5NzY5OX0.KD6hwzK2nrHDXy4Z0gRjPrO7MBUih5O7vgSla7WdQgE
@@ -330,7 +333,7 @@ MRGV FM | https://stream.zeno.fm/rm90k478s18uv
 MUX SPORTSNET | https://eu8.fastcast4u.com/proxy/jefyoduspo?mp=%2Fstream&type=.aac
 MY965FM | http://stream.zeno.fm/4udquzh4t8quv
 MYX P-POP RADIO | http://ais-edge50-live365-dal02.cdnstream.com/a63316
-MYX PHILIPPINES | http://22283.live.streamtheworld.com/MYXFM_SC
+MYX PHILIPPINES | http://27223.live.streamtheworld.com/MYXFM_SC
 NEWSLINE CENTRAL LUZON 105.5 FM | https://makatistream.brigadanews.ph/
 NEWSRADIO BULETIN SOUTHERN LUZON | https://eu8.fastcast4u.com/proxy/nixifof473?mp=/citrasluzon&amp;type=.aac
 NHERS TELERADYO | https://usa2.server2028.com/listen/nhers_teleradyo_/radio.mp3
@@ -340,7 +343,7 @@ O-RAYT! RADIO 97.5 FM | https://stream.zeno.fm/s20ub6e1zf9uv
 OFW TAMBAYAN LEGENDS FM | https://azura.ofwtambayan-legendsradiofm.com/listen/ofwtambayan/radio.mp3?1796018429533
 OK FM 97.5 OLONGAPO | https://servidor22-5.brlogic.com:7014/live?source=website
 OK-FM LEGAZPI | https://s2.netradiostation.com/proxy/dwgb?mp=/stream
-OK-FM SORSOGON | https://radio.garden/api/ara/content/listen/i5Au89ck/channel.mp3?1768232045244
+OK-FM SORSOGON | https://s20.reliastream.com:8178/stream
 OPM CHRISTMAS | https://listen.streamaudio.co/proxy/kaibiganradio/opmxmas
 OPM KAIBIGAN (KAIBIGAN RADIO) | https://listen.streamaudio.co/proxy/kaibiganradio/kaibigan
 OPM RADIO 105.5 FM | https://listen.streamaudio.co/proxy/kaibiganradio/opm
@@ -458,6 +461,7 @@ RADYO NATIN VISAYAS | https://visayas.radyonatinfm.com:8000/stream
 RADYO NI SANO | https://cd.radyoph.com:8000/rns128
 RADYO PILIPINAS 1 (RP1 NEWS) | http://58.97.187.52:5001/rp1
 RADYO PILIPINAS DAVAO | http://148.72.153.65:9210/stream
+RADYO PILIPINO TARLAC | http://uk19freenew.listen2myradio.com:3965/
 RADYO PRIMERA | https://us1.amfmph.com:8838/live
 RADYO SINCERO VALENCIA | http://stream.zeno.fm/vzrt2visttbvv
 RADYO TODO 88.5 FM | http://rmstream.todostreamcast.com/radyotodoaklan
@@ -470,10 +474,10 @@ REBORN KADA 91.3 FM | https://usa2.server2028.com/listen/rebornkada_91.3_fm/radi
 REPUBLIKA NI JUAN 87.5 | http://58.97.187.52:5001/fm1
 RETRO 95.5 DAVAO | http://148.72.153.65:9235/stream
 RETRO HOUSE RADIO | https://listen.streamaudio.co/proxy/retrohouseradio/house
+RGMA ASIAN POP 101.9 - DWAP | http://22283.live.streamtheworld.com/MYXFM_SC
 RJ FM 100.3 | http://111.125.87.226:8000/rjfm
 RMN DXDC DAVAO | https://stream.zeno.fm/qrrgyy1hyuatv
-RMN DXDR 981 DIPOLOG | https://livestream.rmn.ph/dxdrdipolog
-RMN DYHB BACOLOD | http://us2.amfmph.com:8848/live
+RMN DYHB BACOLOD | http://148.72.153.65:8848/stream
 RMN DYRI 774 ILOILO | https://livestream.rmn.ph/rmniloilo
 RMN DYRI ILOILO | https://us1.amfmph.com/ssl/rmniloilo?mp=/stream
 RMN ILOILO | http://209.126.124.126:8011/stream
@@ -481,13 +485,12 @@ RMN TACLOBAN | https://livestream.rmn.ph/rmntacloban
 RPN DXKS SURIGAO | https://dxks-rpnradio.radioca.st/stream?1729944678085
 RPN DYKC CEBU | http://88.198.70.25:8236/stream
 RPN DZBS BAGUIO | http://88.198.70.25:8169/stream
-RPN DZKB RADYO RONDA 990 AM MANILA | http://dwizmanila.radioca.st:9079/stream
 RPN DZRL BATAC | http://88.198.70.25:8956/stream
 RTG FM ㋡ | https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=67sn43rs%231%23ahyy%23ubzrcntr_jnpxra&mode=preroll&aw_0_1st.skey=1744454636&cb=424203436&listenerid=null&aw_0_1st.playerid=homepage_wacken&amsparams=playerid:homepage_wacken;skey:1744454639?.mp3;audio.mp3
 SAN JOSE CITY HOTTEST ONLINE RADIO | https://usa13.fastcast4u.com/proxy/itunerworldwide?mp=/1
 SANIB PWERSA 101.7 YLFM & 90.5 HFM | https://chloreign.com/listen/sanibpwersa/radio.mp3
 SAUDI TV ENGLISH | http://104.7.66.64:8010/;?icy=http
-SCREAM RADIO | https://stream.zeno.fm/us9zu5w8zxhvv
+SCREAM RADIO | https://stream.zeno.fm/c3z135w8zxhvv.mp3
 SHAKEY'S RADIO | https://play.radioking.io/shakeys-radio1
 SPC'S COOL 106.7 | https://cast.spcscool1067fm.com/listen/cool_106.7_-_fm/radio.mp3
 SPIRIT FM GUMACA | https://stream.zeno.fm/ybdnwr4ws4zuv
@@ -501,17 +504,16 @@ STAR FM BAGUIO | https://stream.zeno.fm/sa27v4d29heuv
 STAR FM CEBU | https://stream.zeno.fm/60cb36c29heuv
 STAR FM COTABATO | https://stream.zeno.fm/hf1yubc29heuv
 STAR FM DAGUPAN | https://stream.zeno.fm/kw40qqc29heuv
-STAR FM DAVAO | https://stream.zeno.fm/sdtv271nz9duv
-STAR FM MANILA | https://stream.zeno.fm/536cwdq78heuv
+STAR FM MANILA | https://stream.zeno.fm/g1pmt17nz9duv
 STAR FM ROXAS | https://stream.zeno.fm/6qehcpd29heuv
 STARR RADIO TAYASAN | http://cast5.asurahosting.com/proxy/mosfet/stream
 SUPER RADYO DYSS CEBU | http://uk6freenew.listen2myradio.com:29654/
-SWEET 97.7 FM SANTIAGO | https://radio.garden/api/ara/content/listen/Cf0PBMJg/channel.mp3?1783643725859
+SWEET 97.7 FM SANTIAGO | https://stream.zeno.fm/ja3azzofj40tv?_t=mx904xjd
 SWEET CALI DYLAN | https://stream3.hornhost.com/8094/stream
 SWEET FM 90.1 GOVERNOR GENEROSO, DAVAO ORIENTAL | https://sweetfm901.tail6f5939.ts.net/stream
 SWITCH FM | http://stream.zeno.fm/st932y9xs98uv
-TAPS RADIO ALICIA | http://209.126.124.126:8593/stream
-TAPS RADIO ILAGAN | http://209.126.124.126:8608/stream
+TAPS RADIO ALICIA | https://us1.amfmph.com/ssl/tapsradi?mp=/stream&1642337283814
+TAPS RADIO ILAGAN | https://us1.amfmph.com/ssl/tapsradioilagan?mp=/stream
 TEE RADIO | https://stream.zeno.fm/7neg6f1hbm0uv
 TGON KOOLFM 106.7 | https://stream-31.zeno.fm/2ss1hgnu6hhvv
 TINIG PINOY RADIO | http://s6.voscast.com:8044/;stream.mp3
@@ -540,7 +542,6 @@ XFM 100.7 DAVAO REGION | https://us1.amfmph.com/ssl/xfmdavao?mp=/live
 XFM BACOLOD | https://us1.amfmph.com/ssl/xfmbacolod?mp=/live
 XFM CEBU | http://209.126.124.126:8748/stream
 XFM DAVAO CITY | http://us1.amfmph.com:8724/live
-XFM TAGUM | http://209.126.124.126:8681/stream
 Y101 CEBU | http://us1.amfmph.com:8849/live
 YES FM CEBU | http://5.9.13.49:8040/stream
 YES FM DUMAGUETE | http://148.251.43.231:8406/stream
@@ -552,6 +553,7 @@ YES THE BEST CAGAYAN DE ORO | http://yesfmcdo.radioca.st:8040/stream
 YES THE BEST CAUAYAN | http://yesfmcauayan.radioca.st:9933/stream
 YES THE BEST DAGUPAN | http://yesfmdagupan.radioca.st:10300/stream
 YES THE BEST DUMAGUETE | http://yesfmdumaguete.radioca.st:8406/stream
+YES THE BEST ILIGAN | http://yesfmiligan.radioca.st:8181/stream
 YES THE BEST ZAMBOANGA | http://yesfmzamboanga.radioca.st:8313/stream
 YEY FM | https://stream-174.zeno.fm/pnjlccj6jd2uv
 ZEXFM | http://listen.smilemediaph.com/listen/zexfm/radio.mp3

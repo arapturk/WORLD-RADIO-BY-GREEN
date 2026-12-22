@@ -47,17 +47,14 @@ BİLECİK FM TURKEY | http://bilecikfm.kesintisizyayin.com:9980/
 BİRLİK FM RADYO | http://yayin2.canliyayin.org:7082/stream.nsv
 BİTLİS FM 98.8 | https://ssl22.radyotelekom.com:8172/;
 BİZİM FM ŞİLE | https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066
-BİZİM RADYO | https://ip132.ozelip.com:7017/
+BİZİM RADYO | https://yayin.bizimradyo.com/listen/bizim_radyo/radio.mp3
 BİZİM RADYO KİLİM | http://yayin.netyayin.net:2727/1
 BLOOMBERG HT RADYO | https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
 BODRUM FM | https://live.bodrumfm.org/stream.mp3
 BOGAZLİYAN FM | https://radyo.radyoimza.com/8008/stream
-BORUSAN KLASİK | http://20103.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
+BORUSAN KLASİK | http://29053.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
 BOĞAZ FM | https://radyo.yayin.com.tr:5938/
 BRT BAYRAK FM | http://sc.brtk.net:8000/;?type=mp3
-BRT BAYRAK INT | http://sc.brtk.net:8004/;?type=mp3
-BRT BAYRAK KLASİK | http://sc.brtk.net:8006/;?type=mp3
-BRT BAYRAK TÜRK MÜZİĞİ | http://sc.brtk.net:8010/;?type=mp3
 BRTK | http://sc.brtk.net:8000/
 BURSA FM | https://radyo.yayin.com.tr:1055/
 CAN RADYO | http://yayin2.yayindakiler.com:4174/;stream.mp3
@@ -79,7 +76,7 @@ DENGE GUNDEME | http://kesintisizyayin.com:1656/
 DERYA FM | https://yayin.turkhosted.com:6032/
 DEVA FM OYUN HAVASI | https://radyo.radyoimza.com/8034/stream
 DEVREK FM | https://live.sinirsizhost.com.tr/8008/stream
-DİJİBOX BALKABAĞI | http://37.247.100.112:80/;?type=mp3
+DİJİBOX BALKABAĞI | http://37.247.100.112:80/;?type=mp3?
 DİJİBOX JAZZBAR | http://46.20.7.109:80/;?type=mp3
 DİJİBOX ROCK ZONE | http://46.20.7.108:80/;?type=mp3
 DİJİTAL RADYO | https://anadolu.liderhost.com.tr:10961/;
@@ -125,7 +122,6 @@ ERZİNCAN FM | https://sslyayin.netyayin.net:10943/
 ERZİNCAN NOSTALJİ RADYO | https://erzincannostalji.ozelip.com/8238/stream
 ERZİNCAN RADYO TEK | http://yayin2.yayindakiler.com:4202/;?type=mp3
 ESAS RADYO | https://yayin.turkhosted.com:6034/stream/;stream.mp3
-ESKİŞEHİR MAVİ RADYO | http://yayin1.yayindakiler.com:3140/;?type=mp3
 ESPİYE FM | https://anadolu.liderhost.com.tr/9028/stream
 EVRENSEL FM | https://evrenselfm.ozelip.com.tr/9996/stream
 EZGİ FM | https://sslyayin.netyayin.net/elazigezgiradyo/stream/;
@@ -176,7 +172,7 @@ IĞDIR FM | https://yayin.yayindakiler.com:4158/;
 İMBAT FM | https://radyo.medyahost.com.tr/8034/stream
 İNCİTEK FM | https://radyo.yayindakiler.com:4204/
 İSTANBUL'UN SESİ RADYOSU | http://shoutcast.gostream.nl:8110/;?type=mp3
-JOY FM | http://27823.live.streamtheworld.com/JOY_FMAAC_SC
+JOY FM | http://27863.live.streamtheworld.com/JOY_FMAAC_SC
 JOY FM ISTANBUL | http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
 JOYTÜRK AKUSTİK | https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3
 JOYTÜRK FM | https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3
@@ -240,7 +236,7 @@ MED RADYO | http://medradyo.kesintisizyayin.com:8062/stream
 MEKKE FM | https://radyodinle.cansuyufm.com/17175/stream;
 MELODİ RADYO | https://radyomelodi.80.yayin.com.tr/
 MERKEZ FM SAMSUN TURKEY | http://uydu.radyotvyayini.com:8016/
-METRO FM | http://25643.live.streamtheworld.com/METRO_FMAAC_SC
+METRO FM | http://22193.live.streamtheworld.com/METRO_FMAAC_SC
 MIX A MIX FM | https://radyo.yayin.com.tr:5998/stream/1/?icy=http
 MİHR RADIO ANKARA | https://radio.mihr.com/radio/8020/radyoankara
 MİO RADIO | https://s2.myradiostream.com/13662/;?type=http&nocache=1769756485?0.283950275860107
@@ -305,6 +301,7 @@ RADYO 9 | https://radyo.yayin.com.tr:4010/
 RADYO 13 | https://radyo.yayindakiler.com:3050/stream?/;stream.mp3
 RADYO 13 FM 96 | https://radyo.yayindakiler.com:3050/stream
 RADYO 16 | https://radyo.yayin.com.tr:6038/
+RADYO 23 | https://radyo.yayin.com.tr:8280/
 RADYO 35 | https://yayin.turkhosted.com/6012/stream
 RADYO 37 | https://radyo.yayindakiler.com:3192/stream
 RADYO 38 KENT FM | http://yayin2.yayindakiler.com:4056/;?type=mp3
@@ -389,6 +386,7 @@ RADYO HAKKIN SESİ | https://radio.mihr.com/radio/8010/hakkinsesi
 RADYO HATİM | https://anadolu.liderhost.com.tr:10998/;
 RADYO HAVALARI | http://37.247.98.8/stream/30/
 RADYO HAYAT | http://live4.radyotvonline.com:9450/
+RADYO HAZAR | https://radyo.yayin.com.tr:8286/
 RADYO HEVİ | https://anadolu.liderhost.com.tr:10939/?1648035949562
 RADYO HİDAYET ÇAĞI | https://radio.mihr.com/radio/8000/radio.mp3
 RADYO İLAHİ | https://anadolu.liderhost.com.tr:10994/;
@@ -464,7 +462,7 @@ RADYO TIME TÜRK | https://radyo.yayindakiler.com:4195/
 RADYO TRAFİK | http://46.20.4.2:8000/;?type=mp3
 RADYO TRAFİK 104.2 ANKARA | http://live2.radyotvonline.com:8000/
 RADYO TRAFİK İSTANBUL | http://37.247.100.118/stream/157/
-RADYO TRİO | http://radyotrio.radyotvonline.net/radyotrio
+RADYO TRİO | https://radyotrio.radyotvonline.net/radyotrio
 RADYO TULU | http://yayin2.canliyayin.org:8248/;*.mp3
 RADYO TUTKAL | https://live.radyositesihazir.com/8034/stream
 RADYO VATAN | http://95.0.173.195:9002/vatan
@@ -548,11 +546,12 @@ ULUSAL RADYO | https://radyo.ulusalkanal.net.tr/9302/stream
 UMUT FM 98.0 | http://yayin2.yayindakiler.com:4172/;?type=mp3?
 UNUTAMAMFM SOHBET RADYOSU | http://radyo.unutamam.net:8154/;stream.mp3
 VENG RADYO | https://live.radyo.in/8012/stream
-VIRGIN RADIO TÜRKİYE | http://25503.live.streamtheworld.com/VIRGIN_RADIO_SC
+VIRGIN RADIO TÜRKİYE | http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC
 VİTAMİN FM 88.4 | https://ip.vitaminfm.com:8190/stream
 VİZYON NOSTALJİ | https://stream.netradyom.com/radio/7090/radio.mp3/;
 VİZYON PULSE | https://stream.netradyom.com/radio/7050/radio.mp3
 VOİCE OF THE WORLD RADIO – DÜNYANIN SESİ | https://stream.radyolarburada.com:8370/stream
+WERROZAN FM | https://werrad.io/stream
 WORLD HITS | http://37.247.98.8/stream/34/
 X RADIO | https://stream.xradio.com.tr:8770/stream
 YENİ POP | https://playerservices.streamtheworld.com/api/livestream-redirect/SC006_SO1AAC.aac

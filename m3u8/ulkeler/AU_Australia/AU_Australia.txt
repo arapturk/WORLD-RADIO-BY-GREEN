@@ -18,7 +18,7 @@ ABC 801KHZ AM CAIRNS QLD FAR NORTH QUEENSLAND LOCAL RADIO 20220701 | https://med
 ABC 837KHZ AM ROCKHAMPTON QLD CENTRAL QUEENSLAND LOCAL RADIO 20231009 | https://mediaserviceslive.akamaized.net/hls/live/2038251/localcapricornia/masterhq.m3u8
 ABC AFL | https://mediaserviceslive.akamaized.net/hls/live/2038314/itinerantone/masterhq.m3u8
 ABC BALLARAT LOCAL RADIO | https://mediaserviceslive.akamaized.net/hls/live/2038263/localballarat/index.m3u8
-ABC CENTRAL COAST | https://streaming.abc-cdn.net.au/audio/hls/localcentralcoast.m3u8?source=web
+ABC CENTRAL COAST | https://mediaserviceslive.akamaized.net/hls/live/2038258/localcentralcoast/masterhq.m3u8
 ABC CLASSIC 2 | https://streaming.abc-cdn.net.au/audio/hls/classic2.m3u8?source=web
 ABC CLASSIC 2 HLS | https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8
 ABC CLASSIC (NSW) | https://streaming.abc-cdn.net.au/audio/hls/classicfmnsw.m3u8?source=web
@@ -33,7 +33,7 @@ ABC CLASSIC NT HLS | https://mediaserviceslive.akamaized.net/hls/live/2038323/cl
 ABC CLASSIC QLD HLS | https://mediaserviceslive.akamaized.net/hls/live/2038352/classicfmqld/index.m3u8
 ABC CLASSIC SA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/index.m3u8
 ABC CLASSIC WA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038349/classicfmwa/index.m3u8
-ABC COFFS COAST | https://streaming.abc-cdn.net.au/audio/hls/localcoffscoast.m3u8?source=web
+ABC COFFS COAST | https://mediaserviceslive.akamaized.net/hls/live/2038246/localcoffscoast/index.m3u8
 ABC COUNTRY | https://streaming.abc-cdn.net.au/audio/hls/abccountry.m3u8?source=web
 ABC COUNTRY 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/masterhq.m3u8
 ABC COUNTRY HLS | https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/index.m3u8
@@ -102,7 +102,7 @@ ABC RADIO TROPICAL NORTH | https://streaming.abc-cdn.net.au/audio/hls/localtropi
 ABC RADIO UPPER HUNTER | https://streaming.abc-cdn.net.au/audio/hls/localupperhunter.m3u8?source=web
 ABC RADIO WESTERN PLAINS | https://streaming.abc-cdn.net.au/audio/hls/localwesternplains.m3u8?source=web
 ABC RADIO WESTERN QUEENSLAND | https://streaming.abc-cdn.net.au/audio/hls/localwestqld.m3u8?source=web
-ABC RADIO WIDE BAY | https://streaming.abc-cdn.net.au/audio/hls/localwidebay.m3u8?source=web
+ABC RADIO WIDE BAY | https://mediaserviceslive.akamaized.net/hls/live/2038240/localwidebay/masterhq.m3u8
 ABC RADIO WIMMERA | https://streaming.abc-cdn.net.au/audio/hls/localwimmera.m3u8?source=web
 ABC TRIPLE J (NSW) | https://streaming.abc-cdn.net.au/audio/hls/triplejnsw.m3u8?source=web
 ABC TRIPLE J (NT) | https://streaming.abc-cdn.net.au/audio/hls/triplejnt.m3u8?source=web

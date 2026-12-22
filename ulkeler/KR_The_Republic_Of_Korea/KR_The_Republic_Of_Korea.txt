@@ -5,6 +5,7 @@ AFN DAEGU | https://playerservices.streamtheworld.com/api/livestream-redirect/AF
 AFN GO HUMPHREYS THE EAGLE | http://14623.live.streamtheworld.com/AFNP_OSNAAC_SC
 AFN HUMPHREYS | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
 AFN KUNSAN | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC
+AKAL SOUND SANCTUARY RADIO (432HZ) | https://listen.nobexradio.com/station_akalsoundsanctuary?ref=radiobrowser
 ARA FM | http://141.164.38.238/listen/ara_fm/radio.mp3
 BIG B RADIO - KPOP | https://antares.dribbcast.com/proxy/kpop?mp=/s
 CBS 파워라디오 [MUSIC FM] | https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3

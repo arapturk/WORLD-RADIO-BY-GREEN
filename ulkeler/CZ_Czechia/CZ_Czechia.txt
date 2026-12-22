@@ -4,7 +4,7 @@ AI REVIVAL RADIO | https://stream.airevival.eu/radio.mp3
 ALTERNATIVE TIMES RADIO | https://ice3.abradio.cz/alternative128.mp3
 ASPIRA RADIO | https://www.aspiraradio.cz/radio/8000/radio.mp3?aspira
 ASTRA RADIO | https://icecast.astraradio.cz/192
-BIKERS RADIO DOUPE | https://icecast7.play.cz/bikersradiodoupe128.mp3
+BIKERS RADIO DOUPĚ | https://icecast7.play.cz/bikersradiodoupe128.mp3
 BLACK HORNET RADIO | http://icecast2.play.cz/bhradio-192.mp3
 BOJLERROOM | https://ice4.abradio.cz/bojler_room_128.aac
 CALIMEROCLUB RADIO | http://live.topradio.cz:8000/calimero192
@@ -45,8 +45,8 @@ FED'S TRAP RADIO | https://backend.fedstrapradio.com:8000/radio.mp3
 FLASH RADIO | http://185.47.222.75:8750/
 FRED FILM RADIO | https://s10.webradio-hosting.com/proxy/fredradiocz/stream/
 FREE | https://icecast6.play.cz/freeradio64.mp3
+FREE RAVE CZ | http://164.68.122.137:8061/
 FREE RÁDIO 107,0 FM BRNO | http://icecast8.play.cz/freeradio128.mp3
-FREERAVE.CZ | http://164.68.122.137:8061/
 FREKVENCE 1 | https://playerservices.streamtheworld.com/api/livestream-redirect/FREKVENCE1.mp3
 FREKVENCE 1 - YOURADIO LEGENDY | http://ice.actve.net/web-f1-legendy
 FREKVENCE 1 - YOURADIO OSMDESÁTKY | http://ice.actve.net/web-80
@@ -67,7 +67,7 @@ HIT RÁDIO ORION | http://ice.abradio.cz/orion128.mp3
 HITRADIO CITY ZONA LASKY | http://ice.abradio.cz/cityzl128.mp3
 HITRADIO OLDIES | https://stream.laut.fm/hitradiooldies
 HITRADIO ZLÍN | https://ice.radia.cz/radiozlin128.mp3
-HITRÁDIO CITY 93.7 FM | http://28033.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
+HITRÁDIO CITY 93.7 FM | http://25553.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
 HITRÁDIO CITY BRNO | http://ice.abradio.cz/magicbrno128.mp3
 HITRÁDIO CONTACT | https://ice3.abradio.cz/hitradiocontact128.mp3
 HITRÁDIO DEVADESÁTKA | http://ice.abradio.cz/hit90128.mp3
@@ -94,7 +94,7 @@ LA RADIO PLUS ANNECY | https://laradioplus.ice.infomaniak.ch/laradioplus-high.aa
 LOVE IMPULS | https://stream.sepia.sk:8000/love128.mp3
 LUC RADIO | https://cast1.torontocast.com:3800/stream
 MAX RÁDIO | https://live.topradio.cz:8443/max128
-METAL HEART RADIO | https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
+METAL HEART | https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 METALOMÁNIE | http://ice.abradio.cz/metalomanie128.mp3
 MUSIC DREAMER | https://icecast9.play.cz/music-dreamer.mp3
 NETRO LIFE RADIO 100,8 FM | https://icecast9.play.cz/netro-life-radio.mp3
@@ -159,6 +159,7 @@ RADIO ZEITUNG | https://stream.radiojar.com/2h1bhm7zhxquv
 RADIO.IPIP.CZ: CHERRY80 | https://icecast.beatzone.cz/radio/8630/cherry.mp3
 RADIOB | https://stream.radiojar.com/9nayamd31tzuv
 RADIOPARTY.PL | https://s2.radioparty.pl:8015/stream
+RADUO PROGLAS | http://icecast1.play.cz/proglas32aac
 RELAXACE - JEDOUCÍ VLAK | https://ice6.abradio.cz/relax-train128.mp3
 REXFM | https://stream.zeno.fm/xbr0686z8p8uv
 RFE/RL RADIO FARDA | http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21

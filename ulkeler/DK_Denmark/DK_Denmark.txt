@@ -31,7 +31,7 @@ DET RIGTIGE FAABORG | http://stream2.wlmm.dk/detrigtigefaaborg
 DIN RADIO | http://stream.wlmm.dk/DinRadiomp3
 DLF AKTUELLE PRESSESCHAU | https://ondemand-mp3.dradio.de/file/dradio/presseschau/presseschau.mp3
 DR NYHEDER | http://live-icy.dr.dk/A/A02L.mp3
-DR P1 | http://live-icy.dr.dk/A/A03H.mp3
+DR P1 | http://live-icy.gss.dr.dk/A/A03H.mp3
 DR P2 | http://live-icy.gss.dr.dk/A/A04H.mp3
 DR P3 | http://live-icy.dr.dk/A/A05H.mp3
 DR P4 BORNHOLM | http://live-icy.dr.dk/A/A06H.mp3
@@ -109,7 +109,6 @@ MUSIC FOR DREAMS RADIO | http://s2.radio.co/s0f2948883/listen
 MYROCK | https://live-bauerdk.sharp-stream.com/myrock_dk_mp3
 NAESTVED LOKALRADIO | https://solid67.streamupsolutions.com/proxy/wcwmpntf?mp=%2Fstream
 NM SERVER | https://nm-server.stream.laut.fm/nm-server
-NMRADIO | http://5.56.158.246:8000/stream
 NORDIC LODGE COPENHAGEN | http://radio.streemlion.com:1160/stream
 NOREA RADIO | http://radio.norea.dk:8080/;
 NORTHERNSOUNDS | https://northernsounds.stream.laut.fm/northernsounds
@@ -151,7 +150,6 @@ RADIO FAABORG CLASSIC 24/7 | https://solid41.streamupsolutions.com/proxy/wrchdup
 RADIO FASANEN FREDERIKSBERG | https://c14.radioboss.fm:18228/stream
 RADIO FLØDE | https://radio2.digidi.net/listen/radio_flode/radio.mp3
 RADIO FOLK | http://stream.radiojar.com/fqt2y0ds97zuv
-RADIO FREJA | http://solid67.streamupsolutions.com:15507/stream
 RADIO GLOBUS | https://stream.probroadcast.dk/radioglobus
 RADIO HADERSLEV | http://media.wlmm.dk/radiohaderslevmp3
 RADIO HELSINGØR FM | https://stream.radiohelsingor.dk/rh
@@ -172,7 +170,7 @@ RADIO NORD | http://netradio.radionord.dk:8000/RadioNord
 RADIO ODSHERRED | http://87.104.40.139:88/broadwave.mp3
 RADIO OST FM | http://stream.wlmm.dk/oestfmmp3
 RADIO PANINI | https://radi-panini.radiocult.fm/stream
-RADIO PLAYBACK | http://stream02.radioplayback.dk/stream
+RADIO PLAYBACK | https://stream02.radioplayback.dk/stream
 RADIO RINGKØBING | http://netradio.radioringkobing.dk:8000/;
 RADIO SABUR | https://dzemat.sabur.dk/radio/radio.mp3
 RADIO SILKEBORG | https://radioserver.dk/silkeborg

@@ -96,14 +96,14 @@
 1A 80ER HITS | http://stream.1a-webradio.de/saw-80er/mp3-128/radio-browser-1A/stream.mp3
 1A 90ER HITS | http://stream.1a-webradio.de/saw-90er/mp3-128/radio-browser-1A/stream.mp3
 1A 2000ER HITS | http://stream.1a-webradio.de/saw-2000er/aac-48/radiosure-1a/stream.mp3
-1A DEUTSCHE HITS | http://stream.1a-webradio.de/saw-deutsch/aac-48/radiosure-1a/stream.mp3
+1A DEUTSCHE HITS | http://stream.1a-webradio.de/saw-deutsch/mp3-128/radio-browser-1A/stream.mp3
 1A FITNESS HITS | http://stream.1a-webradio.de/saw-fitness/mp3-128/radio-browser-1a/stream.mp3
 1A GOOD LIFE | http://stream.1a-webradio.de/saw-goodlife/aac-48/radiosure-1a/stream.mp3
 1A HITS FÜR KIDS | http://stream.1a-webradio.de/saw-kids/aac-48/radiosure-1a/stream.mp3
 1A NEUHEITEN | http://stream.1a-webradio.de/saw-neuheiten/aac-48/radiosure-1a/stream.mp3
-1A PARTY HITS | http://stream.1a-webradio.de/saw-party/aac-48/radiosure-1a/stream.mp3
+1A PARTY HITS | http://stream.1a-webradio.de/saw-party/mp3-128
 1A PARTYSCHLAGER | http://stream.1a-webradio.de/saw-partyschlager/mp3-128
-1A ROCK SONGS | http://stream.1a-webradio.de/saw-rock/aac-48/radiosure-1a/stream.mp3
+1A ROCK SONGS | http://stream.1a-webradio.de/saw-rock/mp3-128/radio-browser-1A/stream.mp3
 1A URBAN MUSIC | http://stream.1a-webradio.de/saw-urban/aac-48/radiosure-1a/stream.mp3
 1LIVE | https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3
 1LIVE CHILLOUT | https://wdr-1live-chillout.icecast.wdr.de/wdr/1live/chillout/mp3/128/stream.mp3
@@ -135,7 +135,7 @@
 12 POINTS | https://stream.laut.fm/12points
 12XU | http://stream.laut.fm/12xu
 30 RADIO | https://30-radio.stream.laut.fm/30-radio
-50S60S RADIO | https://50s60s-radio.stream.laut.fm/50s60s-radio?
+50S60S RADIO | http://stream.laut.fm/50s60s-radio
 54 FUNK SOUL DANCE (LAUT.FM) | http://54-funk-soul-dance.stream.laut.fm/54-funk-soul-dance
 54HOUSE.FM CLUBSTREAM | http://62.138.2.128:8003/stream
 54HOUSE.FM DISCO | http://62.138.2.128:8009/stream
@@ -155,8 +155,8 @@
 80ER-REVIVAL | https://stream.laut.fm/80er-revival
 80IGERMETALUNDMEHR | https://stream.laut.fm/80igermetalundmehr
 80S80 SUMMERHITS | https://streams.80s80s.de/summerhits/mp3-192/streams.80s80s.de/
-80S80S ALTERNATIVE | https://streams.80s80s.de/alternative/mp3-192
-80S80S BAYERN | https://regiocast.streamabc.net/regc-80s80sby-mp3-192-9748144?sABC=6o276270%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797743216
+80S80S ALTERNATIVE | https://streams.80s80s.de/alternative/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1738141122&cb=331220736&listenerid=05c43fd92c104ae397bc0079e47a7ea7
+80S80S BAYERN | https://regiocast.streamabc.net/regc-80s80sby-mp3-192-9748144?sABC=6o2n05s5%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797916149
 80S80S BOWIE | http://streams.80s80s.de/bowie/mp3-192/streams.80s80s.de/
 80S80S BREAKDANCE | https://streams.80s80s.de/breakdance/mp3-192/homepage
 80S80S CHRISTMAS | http://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/
@@ -164,17 +164,17 @@
 80S80S DARK WAVE | https://regiocast.streamabc.net/regc-80s80sdarkwave3426539-mp3-192-3262123?sABC=650srs31%231%232645n7p950564790903q59976ors7676%23ubzrcntr&context=fHA6LTE=&aw_0_1st.skey=1695543069&cb=579463699&listenerid=2645a7c950564790903d59976bef7676&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1695543089
 80S80S DEPECHE MODE | http://streams.80s80s.de/dm/mp3-192/streams.80s80s.de/
 80S80S DEUTSCH | http://streams.80s80s.de/deutsch/mp3-192/streams.80s80s.de/
-80S80S DINNERPARTY | https://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667
+80S80S DINNERPARTY | https://regiocast.streamabc.net/regc-80s80sdinnerparty6359900-mp3-192-9622069?
 80S80S DIRK | https://streams.80s80s.de/personald/mp3-192/
-80S80S EBM | https://regiocast.streamabc.net/regc-80s80sebm-mp3-192-8711896?sABC=6o274923%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797736739
+80S80S EBM | https://regiocast.streamabc.net/regc-80s80sebm-mp3-192-8711896?sABC=6o29rspn%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797910474
 80S80S FUNK & SOUL | http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
 80S80S GAMES | https://streams.80s80s.de/games/mp3-192/
-80S80S IN THE MIX | http://regiocast.streamabc.net/regc-80s80smix8012507-mp3-192-3015055?sABC=6o276r9q%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797746333
-80S80S IN THE MIX LOW QUALITY | http://regiocast.streamabc.net/regc-80s80smix8012507-aacplus-64-3407713?sABC=6o26snon%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797716666
+80S80S IN THE MIX | http://regiocast.streamabc.net/regc-80s80smix8012507-mp3-192-3015055?sABC=6o2n18sr%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797921022
+80S80S IN THE MIX LOW QUALITY | http://regiocast.streamabc.net/regc-80s80smix8012507-aacplus-64-3407713?sABC=6o29n7p2%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797892034
 80S80S ITALO DISCO | http://regiocast.streamabc.net/regc-80s80sitalohits4327678-mp3-192-4934150?sABC=654902n3%230%232qqpnss01895rqr0s8oq129o03s183o0%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1699283619
 80S80S ITALO DISCO IN THE MIX | https://streams.80s80s.de/italodiscomix/mp3-192/
 80S80S ITALO HITS | http://streams.80s80s.de/italohits/mp3-192/streams.80s80s.de/
-80S80S LIVE | http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o27219q%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797726621
+80S80S LIVE | http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o29qn40%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797904960
 80S80S LOVE | http://streams.80s80s.de/love/mp3-192/streams.80s80s.de/
 80S80S MAXIS | http://regiocast.streamabc.net/regc-80s80smaxis2114493-mp3-192-5359027?sABC=65491rrn%230%232qqpnss01895rqr0s8oq129o03s183o0%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1699290858
 80S80S MICHAEL JACKSON | http://streams.80s80s.de/mj/mp3-192/streams.80s80s.de/
@@ -193,10 +193,10 @@
 80S80S SOUL BALLADS | https://streams.80s80s.de/soulballads/mp3-192/streams.80s80s.de/
 80S80S SUMMERHITS | http://streams.80s80s.de/summerhits/mp3-192/streams.80s80s.de/
 80S80S SYNTHIEPOP | https://streams.80s80s.de/synthiepop/mp3-192/streams.80s80s.de/
-80S80S TECHNO | https://regiocast.streamabc.net/regc-80s80stechno-mp3-192-6907852?sABC=6o2734os%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797731519
+80S80S TECHNO | https://regiocast.streamabc.net/regc-80s80stechno-mp3-192-6907852?sABC=6o29qos6%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797905398
 80S80S WAVE | https://regiocast.streamabc.net/regc-80s80swave1065742-mp3-192-3582815?sABC=650ss5q2%231%236q8n52711s704so491o30387q873oo7q%23ubzrcntr&context=fHA6LTE=&aw_0_1st.skey=1695544786&cb=805383115&listenerid=6d8a52711f704fb491b30387d873bb7d&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1695544786
 80S80S WGT | https://regiocast.streamabc.net/regc-80s80swgt-mp3-192-2629808
-80S80S XMAS | http://streams.80s80s.de/christmas/mp3-192/volumio
+80S80S XMAS | http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-192-8841017?sABC=6o27n8rp%230%2309sq1n814r5159r6r332178sr7p7p028%23ibyhzvb&aw_0_1st.playerid=volumio&amsparams=playerid:volumio;skey:1797761260
 80S80S YACHT ROCK | http://streams.80s80s.de/yachtrock/mp3-192/streams.80s80s.de/
 80S CHRISTMAS | https://streams.radiobob.de/bob-christmas/mp3-128
 80S MIX RADIO | https://80s-mix-radio.stream.laut.fm/80s-mix-radio
@@ -209,12 +209,12 @@
 89.0 RTL 90ER | https://stream.89.0rtl.de/90er/mp3-256
 89.0 RTL 2000ER | https://stream.89.0rtl.de/2000er/mp3-256
 89.0 RTL 2010ER | https://stream.89.0rtl.de/2010er/mp3-256
-89.0 RTL #LOVE | https://stream.89.0rtl.de/love/mp3-256
-89.0 RTL - IN THE MIX | http://fhhalle.streamabc.net/fhhal-rtlinthemix-mp3-256-1489633?sABC=6o275s9n%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1797742490
+89.0 RTL #LOVE | https://fhhalle.streamabc.net/fhhal_890rtllov_qcgd-mp3-128-8914823?sABC=5nn63319%231%23s0115pq7r125o1o27s344rnqnqrnrors%23enqvbcynlreUC&listenerid=a953ab66ebd3a12b38f20e85fb7a7306&awparams=companionAds:true&amsparams=playerid:radioplayerHP;skey:1520841497
+89.0 RTL - IN THE MIX | http://fhhalle.streamabc.net/fhhal-rtlinthemix-mp3-256-1489633?sABC=6o2n0344%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1797915460
 89.0 RTL - TRENDING NOW | https://fhhalle.streamabc.net/fhhal_890rtltre_3wru-mp3-128-3489339?sABC=5nn63465%231%23s0115pq7r125o1o27s344rnqnqrnrors%23enqvbcynlreUC&listenerid=a953ab66ebd3a12b38f20e85fb7a7306&awparams=companionAds:true&amsparams=playerid:radioplayerHP;skey:1520841829
 89.0 RTL ABRISS | https://stream.89.0rtl.de/abriss/mp3-256
 89.0 RTL CHILL-ZONE | https://stream.89.0rtl.de/chill-zone/mp3-256
-89.0 RTL DANCE HITS | https://stream.89.0rtl.de/club-edm/mp3-256
+89.0 RTL DANCE HITS | http://rtlberlin.streamabc.net/rtlb-rtlbmjzryazozzq0w9-mp3-192-9147668?sABC=645n5pp9%230%2345osr300nq90oopr68qq43360r72sp16%23yvirbayvarenqvb&aw_0_1st.playerid=liveonlineradio&amsparams=playerid:liveonlineradio;skey:1683643593
 89.0 RTL DEUTSCH RAP | https://stream.89.0rtl.de/deutsch-rap/mp3-256
 89.0 RTL FLASHBACK | https://stream.89.0rtl.de/flashback/mp3-256
 89.0 RTL FREAKY FRIDAY | https://stream.89.0rtl.de/freaky-friday/mp3-320
@@ -244,18 +244,18 @@
 90S90S DANCE | http://streams.90s90s.de/eurodance/mp3-128/radiode/
 90S90S DANCE HQ | https://regiocast.streamabc.net/regc-90s90sdanceradio-mp3-192-7820726
 90S90S DINNERPARTY / AAC 64K | https://streams.90s90s.de/dinnerparty/aac-64/streams.90s90s.de/
-90S90S EURODANCE | https://regiocast.streamabc.net/regc-90s90seurodance7558633-mp3-192-3419489?sABC=6o2730o8%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797730488
+90S90S EURODANCE | https://regiocast.streamabc.net/regc-90s90seurodance7558633-mp3-192-3419489?sABC=6o29q9rs%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797904879
 90S90S GRUNGE | http://streams.90s90s.de/grunge/mp3-192/
 90S90S HIP HOP | https://streams.90s90s.de/hiphop/aac-64/surfmusik/?1707015744
 90S90S HIPHOP & RAP | http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/
-90S90S HIPHOP DEUTSCH | http://regiocast.streamabc.net/regc-90s90shiphopger1075276-mp3-192-7006589?sABC=6o272sr2%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797730274
+90S90S HIPHOP DEUTSCH | http://regiocast.streamabc.net/regc-90s90shiphopger1075276-mp3-192-7006589?sABC=6o29rs63%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797910371
 90S90S HITS | http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/
 90S90S HITS LOVE SONGS | https://streams.90s90s.de/love/mp3-192/homepage/
 90S90S HITS MID QUALITY | http://streams.90s90s.de/pop/mp3-128/radiode/
 90S90S HITS / AAC 64K | http://streams.90s90s.de/pop/aac-64/streams.90s90s.de/
 90S90S HOUSE HQ | https://streams.90s90s.de/house/mp3-192/radiode/
 90S90S IBIZA | https://regiocast.streamabc.net/regc-90s90sibiza-mp3-192-2312518?sABC=6nro6n24%231%23ps3nn457rro54s4no1q3n528p045qr70%23ubzrcntr&mode=preroll&aw_0_1st.skey=1793812894&cb=822686761&listenerid=cf3aa457eeb54f4ab1d3a528c045de70&metaid=cf3aa457eeb54f4ab1d3a528c045de70_a0fb74bb-a87b-4d57-871b-d7018bb67d10&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1793813028
-90S90S IN THE MIX | http://regiocast.streamabc.net/regc-90s90sinthemix9775729-mp3-192-4658440?sABC=6o26s9s9%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797716473
+90S90S IN THE MIX | http://regiocast.streamabc.net/regc-90s90sinthemix9775729-mp3-192-4658440?sABC=6o29n295%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797890709
 90S90S IN THE MIX / AAC 64K | http://streams.90s90s.de/inthemix/aac-64/streams.90s90s.de/
 90S90S LOVESONGS | https://streams.90s90s.de/love/mp3-192/utm_
 90S90S NRW | https://streams.90s90s.de/nrw/mp3-192/streams.90s90s.de/
@@ -269,7 +269,7 @@
 90S90S THE BEAT | http://streams.90s90s.de/main/mp3-192/streams.90s90s.de/
 90S90S TRANCE | https://regiocast.streamabc.net/regc-90s90strance-mp3-192-2383645
 90S 90S | http://streams.90s90s.de/pop/mp3-192
-90S 90S MILLENNIUM | https://regiocast.streamabc.net/regc-90s90s90s00s-mp3-192-4732500?sABC=6o26p772%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797703538
+90S 90S MILLENNIUM | https://regiocast.streamabc.net/regc-90s90s90s00s-mp3-192-4732500?sABC=6o296o40%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797876544
 90S MIX RADIO | https://schlagermusik.stream.laut.fm/schlagermusik
 90/00 - GENAU DEINE MUSIK. | https://stream.neunzignullnull.de/stream.mp3
 91.7 ODERWELLE | http://oderwelle.radionetz.de/oderwelle.mp3
@@ -277,12 +277,12 @@
 94,3 RS2 80'S | http://stream.rs2.de/rs2-80er/mp3-128/internetradio/
 94,3 RS2 90'S | http://stream.rs2.de/rs2-90er/mp3-128/internetradio/
 94,3 RS2 RELAX | http://stream.rs2.de/rs2-relax/mp3-128/internetradio/
+95.5 CHARIVARI | https://live.stream.charivari.de/955charivari-italohits?aggregator=Webseite_eigener-Player
 95.5 CHARIVARI ITALO HITS | https://live.stream.charivari.de/955charivari-italohits
 95.5 CHARIVARI LOUNGE | http://edge15.stream.charivari.de/955charivari-lounge/stream/aacp?aggregator=icecastdirectory
 95.5 CHARIVARI TOM NOVY CHILLOUT MIX | https://live.stream.charivari.de/955charivari-tomnovychilloutmix/stream/mp3
 95.5 CHARIVARI TOM NOVY CLUB MIX | http://live.stream.charivari.de/955charivari-tomnovymix/stream/mp3
 98.2 RADIO PARADISO | https://streams.paradiso.de/Berlin/mp3-128/Web/?pkey=web-radioparadiso-de&tcstring=CPXGs4APXGs4AAFADBDECKCgAAAAAAAAAAYgAAAAAAAA.YAAAAAAAAAAA
-98.6 CHARIVARI | https://webstream.986charivari.de/aac
 98.6 CHARIVARI CHILLOUT | https://frontend.streamonkey.net/fhn-986charivarichillout/stream/mp3
 98.6 CHARIVARI DISCOMANIA | https://frontend.streamonkey.net/fhn-986charivaridiscomania/stream/mp3
 98.8 KISS FM GERMAN BEATS | http://stream.kissfm.de/kissfm-germanbeats/mp3-128/internetradio/
@@ -336,7 +336,7 @@
 1000 2000ER - LAUT.FM | https://10002000er.stream.laut.fm/10002000er
 1000 CHRISTMASHITS | http://1000christmashits.stream.laut.fm/1000christmashits
 1000 COUNTRY HITS | http://stream.laut.fm/1000countryhits
-1000 DANCE | https://1000dance.stream.laut.fm/1000dance
+1000 DANCE | http://stream.laut.fm/1000dance
 1000 DISCOFOX | https://stream.laut.fm/1000discofox
 1000 DISCOHITS | http://stream.laut.fm/1000discohits
 1000 GOLDIES | https://stream.laut.fm/1000goldies
@@ -464,7 +464,7 @@
 - 1 A - CLASSIC ROCK VON 1A RADIO | https://1a-classicrock.radionetz.de/1a-classicrock.mp3
 - 1 A - DEUTSCH POP VON 1A RADIO | https://1a-deutschpop.radionetz.de/1a-deutschpop.mp3
 - 1 A - DEUTSCH RAP VON 1A RADIO | https://1a-deutschrap.radionetz.de/1a-deutschrap.mp3
-- 1 A - ENTSPANNT VON 1A RADIO | https://1a-entspannt.radionetz.de/1a-entspannt.aac
+- 1 A - ENTSPANNT VON 1A RADIO | https://1a-entspannt.radionetz.de/1a-entspannt.mp3
 - 1 A - HITS VON 1A RADIO | https://1a-hits.radionetz.de/1a-hits.mp3
 - 1 A - JAZZ VON 1A RADIO | https://1a-jazz.radionetz.de/1a-jazz.mp3
 - 1 A - NDW (NEUE DEUTSCHE WELLE) VON 1A RADIO | https://1a-ndw.radionetz.de/1a-ndw.mp3
@@ -486,7 +486,7 @@
 -- # TOP 100 CHARTS --- DJ MIXES -- POP, ROCK, DANCE, HOUSE, TECHNO, TRANCE, ELECTRO, HIP-HOP, RAP, RNB, REGGAETON, LATIN, JAZZ, BLUES, SOUL, FUNK, METAL, INDIE, ALTERNATIVE, CHILLOUT, LOUNGE, AMBIENT, CLASSICAL, ACOUSTIC, PARTY, HITS, CHARTS, OLDIES, 80S, 90S, EDM, CLUB, DEEP HOUSE, TROPICAL, MOOD, LOVE SONGS, WORKOUT, RELAX | https://breakz-high.rautemusik.fm/?ref=rb-djclubcharts0326
 -- NICHT EINSCHALTEN -- !!! NICHTS AUSSER HOUSE - EDM - HIPHOP - RNB - TECHNO - TECHHOUSE - TOP 40 CHARTS - LATIN - AFRO - SUNSET - BEACH UND AKTUELLE HITS - DJ MIXTAPE RADIO | https://breakz-2012-high.rautemusik.fm/?ref=rbnichteinschalten
 >> *TOP 100 CHARTS* << // POP, ROCK, DANCE, HOUSE, TECHNO, TRANCE, ELECTRO, HIP-HOP, RAP, RNB, REGGAETON, LATIN, JAZZ, BLUES, SOUL, FUNK, METAL, PUNK, INDIE, ALTERNATIVE, CHILLOUT, LOUNGE, AMBIENT, CLASSICAL, ACOUSTIC, SINGER-SONGWRITER, PARTY, TOP 40, HITS, CHARTS, OLDIES, 80S, 90S, 2000S, 2010S, EDM, CLUB, DEEP HOUSE, TROPICAL, MOOD, LOVE SONGS, WORKOUT, RELAX, STUDY, DRIVING, FESTIVAL, SUMMER | https://breakz-2012-high.rautemusik.fm/?ref=rb010326
-[LAUT.FM] FREAKQUENCY | http://freakquency.stream.laut.fm/freakquency
+[LAUT.FM] FREAKQUENCY | https://freakquency.stream.laut.fm/freakquency
 [LAUT.FM] LOFI | https://stream.laut.fm/lofi
 [LAUT.FM] MARDIGRAS | https://stream.laut.fm/mardigras
 [LAUT.FM] PROG ROCK STATION | http://stream.laut.fm/prog-rock-station
@@ -584,11 +584,11 @@ AENA | https://laut.fm/radio-aena?autoplay=1
 AFK M94.5 (AAC LQ) | http://stream.m945.de/m945-lq.aac
 AFK M94.5 (MP3 HQ ) | http://stream.m945.de/m945-hq
 AFK MAX NÜRNBERG | http://stream.afkmax.de/afkmax-hq.mp3
-AFN 360 BAVARIA | http://27863.live.streamtheworld.com/AFNE_BAV_SC
-AFN 360 KAISERSLAUTERN | http://27863.live.streamtheworld.com/AFNE_KTN_SC
-AFN 360 SPANGDAHLEM | http://27753.live.streamtheworld.com/AFNE_SPG_SC
-AFN 360 STUTTGART | http://22653.live.streamtheworld.com/AFNE_STU_SC
-AFN 360 WIESBADEN | http://27753.live.streamtheworld.com/AFNE_WBN_SC
+AFN 360 BAVARIA | http://25603.live.streamtheworld.com/AFNE_BAV_SC
+AFN 360 KAISERSLAUTERN | http://27913.live.streamtheworld.com/AFNE_KTN_SC
+AFN 360 SPANGDAHLEM | http://27913.live.streamtheworld.com/AFNE_SPG_SC
+AFN 360 STUTTGART | http://22733.live.streamtheworld.com/AFNE_STU_SC
+AFN 360 WIESBADEN | http://25553.live.streamtheworld.com/AFNE_WBN_SC
 AFN STUTTGART-THE EAGLE | http://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_STU.mp3
 AFRICA GOES ANGELN | https://africagoesangeln.stream.laut.fm/africa_goes_angeln
 AFTER HOUR | https://laut.fm/after-hours
@@ -662,8 +662,8 @@ ANTENNE 1 SOFT & LAZY | http://stream.antenne1.de/soft/livestream2.mp3?usid=H-M-
 ANTENNE 1 SOMMERHITS | http://stream.antenne1.de/sommerhits/livestream2.mp3?usid=H-M-09-0-0
 ANTENNE 21 | https://antenne21.stream.laut.fm/antenne21
 ANTENNE 80ER | http://stream.antenne.de/80er-kulthits
-ANTENNE 80ER PARTY | https://antnds.streamabc.net/ands-antnds80erparty-aacplus-64-9853972?sABC=6o275p2q%230%23soo71r37401s1n60986p08s65oo2s915%23fgernz.nagraar.pbz&aw_0_1st.playerid=stream.antenne.com&amsparams=playerid:stream.antenne.com;skey:1797741613
-ANTENNE 90ER | https://antnds.streamabc.net/ands-antnds90er-aacplus-64-3454913?sABC=6o270so7%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernz.nagraar.pbz&aw_0_1st.playerid=stream.antenne.com&amsparams=playerid:stream.antenne.com;skey:1797722039
+ANTENNE 80ER PARTY | https://antnds.streamabc.net/ands-antnds80erparty-aacplus-64-9853972?sABC=6o2n1n0r%230%23soo71r37401s1n60986p08s65oo2s915%23fgernz.nagraar.pbz&aw_0_1st.playerid=stream.antenne.com&amsparams=playerid:stream.antenne.com;skey:1797921294
+ANTENNE 90ER | https://antnds.streamabc.net/ands-antnds90er-aacplus-64-3454913?sABC=6o29o337%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernz.nagraar.pbz&aw_0_1st.playerid=stream.antenne.com&amsparams=playerid:stream.antenne.com;skey:1797894967
 ANTENNE AC | https://stream.lokalradio.nrw/444z5bb?t=1781102007667&listenerid=196b4b4bc1d1ac4f52fcf98eeff4e532&aw_0_req.userConsentV2=CQllpoAQllpoAAFADBDECiFsAP_gAEPgAAYgG4QEQAGAAZAA8ACQAFgAMgAhABfAE4ANUAdwBEwD9gIqAXmAvYBuAF5wDwAGAAZAA8ACQAFgAMgAhABfAE4ANUAdwBEwD9gIqAXmAAAA.IG4QEQAGAAZAA8ACQAFgAMgAhABfAE4ANUAdwBEwD9gIqAXmAvYBuAAA.f_wACHwAAAAA
 ANTENNE ALDERAAN | http://stream.laut.fm/antennealderaan
 ANTENNE BAD KREUZNACH | https://stream.radiogroup.de/antenne-badkreuznach/mp3-192/?ref=website
@@ -763,12 +763,12 @@ ANTENNE NIEDERSACHSEN OLDIES | http://stream.antenne.com/oldies/mp3-192/linux/
 ANTENNE NIEDERSACHSEN RELAX | http://stream.antenne.com/relax/mp3-192/linux/
 ANTENNE NIEDERSACHSEN XMAS | http://stream.antenne.com/antenne-nds-event01/mp3-192/linux/
 ANTENNE NORDERNEY | https://stream.laut.fm/antenne-norderney
-ANTENNE NRW | http://stream.antenne.de/antenne-nrw/stream/aacp
+ANTENNE NRW | https://stream.antenne.de/antenne-nrw/stream/aacp
 ANTENNE NRW 70ER HITS | http://stream.antenne.nrw/antenne-nrw-70er-hits
 ANTENNE NRW KARNEVAL | http://stream.antenne.de/antenne-nrw-karneval/stream/mp3
 ANTENNE NRW WEIHNACHTSHITS | http://stream.antenne.de/antenne-nrw-weihnachts-hits/stream/mp3
 ANTENNE OLDIES | https://antenne-oldies.stream.laut.fm/antenne-oldies
-ANTENNE OSTALGIE | https://stream.antenneostalgie.de/ostalgie/mp3-192/stream.antenneostalgie.de/
+ANTENNE OSTALGIE | https://stream.antenneostalgie.de/ostalgie/mp3-192/stream.antenneostalgie.de
 ANTENNE PEINE | https://antenne-peine.com/listen/antenne-peine/radio.mp3
 ANTENNE PFALZ | https://stream.radiogroup.de/antenne-pfalz/mp3-192/
 ANTENNE PIRMASENS | https://radiogroup-stream09.radiohost.de/antenne-pirmasens_mp3-192?ref=website&_art=dD0xNzQyNjI5MDk1JmQ9NDUxYzIyYjMzMmExNTkxYzk5ZTU
@@ -823,6 +823,7 @@ ANTENNEBAYERN WORKOUT (64 KBPS AAC) | http://mp3channels.webradio.antenne.de/wor
 APOLLO RADIO | https://ecmanager5.pro-fhi.net:1985/stream
 APOLLO RADIO))) [AAC] | https://streams.bcs-systems.de/apollo/live/dresden/aac/web
 APOSTROPHE | http://stream.laut.fm/apostrophe
+ARABELLA 70ER | http://live.stream.radioarabella.de/radioarabella-70er/stream/mp3?aggregator=aramuc
 ARABELLA BAYERN | https://live.stream.radioarabella.de/radioarabella-bayern/stream/mp3?aggregator=araby
 ARABELLA KUSCHELPOP | https://live.stream.radioarabella.de/radioarabella-kuschelpop/stream/mp3?aggregator=aramuc
 ARBERLANDRADIO | https://s13.streamingcloud.online/stream/arberlandradio
@@ -894,7 +895,7 @@ BAYERNWELLE | https://bayernwelle--di--nacs-ais-lgc--01--cdn.cast.addradio.de/ba
 BAYERNWELLE SUEDOST | http://bayernwelle-live.cast.addradio.de/bayernwelle/live/mp3/high
 BAYERNWELLE SÜDOST | https://bayernwelle-live.cast.addradio.de/bayernwelle/live/mp3/high?ar-distributor=f0b7
 BAYERWALDRADIO | http://bayerwaldradio.deg.net:8000/bayerwaldradio
-BB RADIO DEUTSCHE HITS | https://irmedia.streamabc.net/irm-bbrdeutsch-mp3-192-4502242?sABC=6o2786ps%230%23nq59s62359o2nr38nsp8150610pq18p9%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1797752527
+BB RADIO DEUTSCHE HITS | https://irmedia.streamabc.net/irm-bbrdeutsch-mp3-192-4502242?sABC=6o2n2pn3%230%23nq59s62359o2nr38nsp8150610pq18p9%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1797926051
 BB RADIO LIVE | https://streambbr.ir-media-tec.com/live/mp3-128/dmhubweb/play.mp3
 BDJ ELECTRONIC LOUNGE | https://stream-elr.bdjradio.com/
 BDJ EURODANCE 90S | https://stream-90s.bdjradio.com/
@@ -905,7 +906,7 @@ BEASTYBASTI | https://stream.laut.fm/beastybasti
 BEAT DOWN | https://beatdown.stream.laut.fm/beatdown
 BEATDOWNX | http://stream.laut.fm/beatdownx
 BEATGO | http://stream.laut.fm/beatgo
-BEATS RADIO | http://live.streams.klassikradio.de/beats-radio/stream/mp3
+BEATS RADIO | https://live.streams.klassikradio.de/beats-radio
 BEATS RADIO - NU DISCO | https://klassikr.streamabc.net/klr_qohdzgv3jpl_mzy9-mp3-192-1126592
 BEATS RADIO KLASSIK | https://klassikr.streamabc.net/klr-beatsnational-aac-128-2492555?sABC=6819330q%230%23os964qr66nr9oq4s9q8q4o393245q4or%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1746481933
 BEAUTIFUL SOUNDS | http://stream.laut.fm/beautifulsounds
@@ -935,6 +936,7 @@ BEST OF ROCK FM - 80S ROCK | https://bestofrockfm.stream.vip/80rock/mp3-256
 BEST OF ROCK FM - KONZERTKRACHER | https://bestofrockfm.stream.vip/konzerte/mp3-256
 BEST OF ROCK FM - METAL | https://bestofrockfm.stream.vip/metal/mp3-256
 BEST OF ROCK FM - METALLICA | https://radio21.streamabc.net/radio21-singersongwriter-mp3-192-5376445
+BEST OF ROCK FM - RAMMSTEIN | https://bestofrockfm.stream.vip/rammstein/mp3-256/
 BEST OF ROCK FM ACDC | https://bestofrockfm.stream.vip/acdc/mp3-25
 BEST OF ROCK HARDROCK | https://bestofrockfm.stream.vip/hardrock/mp3-256
 BEST OF ROCK.FM ALTERNATIVE ROCK | https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/
@@ -942,7 +944,6 @@ BEST OF ROCK.FM CLASSIC ROCK | https://bestofrockfm.stream.vip/classic/mp3-256/b
 BEST OF ROCK.FM DEUTSCH ROCK | https://bestofrockfm.stream.vip/deutsch/mp3-256/bestofrock.fm/
 BEST OF ROCK.FM METALLICA (MP3-256) | https://bestofrockfm.stream.vip/metallica/mp3-256/bestofrock.fm/
 BEST OF ROCK.FM PARTY ROCK | https://bestofrockfm.stream.vip/party/mp3-256/bestofrock.fm/
-BEST OF ROCK.FM RAMMSTEIN (MP3-256) | https://bestofrockfm.stream.vip/rammstein/mp3-256
 BEST OF ROCK.FM SOFT ROCK | https://bestofrockfm.stream.vip/softrock/mp3-256
 BEST OF ROCK.FM X-MAS ROCK | https://bestofrockfm.stream.vip/xmasrock/mp3-256/bestofrock.fm/
 BEST OF ROCK.FM ZURÜCK IN DIE 80ER | https://bestofrockfm.stream.vip/80rock/mp3-256/bestofrock.fm/
@@ -977,7 +978,7 @@ BIGFM DEEP & TECHHOUSE NITROX DJ-MIX | https://audiotainment-sw.streamabc.net/at
 BIGFM DEUTSCH RAP | http://streams.bigfm.de/bigfm-deutschrap-128-aac
 BIGFM DEUTSCHLAND | https://stream.bigfm.de/deutschland/mp3-128/radio-browser
 BIGFM DEUTSCHRAP RASIERT | https://stream.bigfm.de/rapfeature/mp3-128/radio-browser
-BIGFM DEUTSCHRAP RASIERT BRANDNEU | https://audiotainment-sw.streamabc.net/atsw-hiphopcharts-aac-128-5072262?sABC=6o272134%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernz.ovtsz.qr&aw_0_1st.playerid=stream.bigfm.de&amsparams=playerid:stream.bigfm.de;skey:1797726516
+BIGFM DEUTSCHRAP RASIERT BRANDNEU | https://audiotainment-sw.streamabc.net/atsw-hiphopcharts-aac-128-5072262?sABC=6o29p66q%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernz.ovtsz.qr&aw_0_1st.playerid=stream.bigfm.de&amsparams=playerid:stream.bigfm.de;skey:1797899885
 BIGFM EDM & PROGRESSIVE | http://streams.bigfm.de/nitrox-128-mp3
 BIGFM GROOVE NIGHT | https://stream.bigfm.de/groovenight/mp3-128/radio-browser
 BIGFM HAMBURG | https://stream.bigfm.de/hamburg/mp3-128/radio-browser
@@ -995,9 +996,9 @@ BIGFM OLD SCHOOL DEUTSCHRAP (AAC 64) | https://stream.bigfm.de/oldschooldeutschr
 BIGFM OLD SCHOOL DEUTSCHRAP (AAC 128) | https://stream.bigfm.de/oldschooldeutschrap/aac-128
 BIGFM OLDSCHOOL RAP | https://streams.bigfm.de/bigfm-oldschool-128-mp3
 BIGFM RAP FEATURE | http://streams.bigfm.de/bigfm-rapfeature-128-mp3?usid=0-0-H-M-D-60
-BIGFM RHEINLAND-PFALZ | https://stream.bigfm.de/rlp/mp3-128/radio-browser
+BIGFM RHEINLAND-PFALZ | http://streams.bigfm.de/bigfm-rlp-128-aac?usid=0-0-H-A-D-01
 BIGFM RIHANNA | https://stream.bigfm.de/rihanna/mp3-128/radiobrowser
-BIGFM SAARLAND | https://stream.bigfm.de/saarland/mp3-128/private
+BIGFM SAARLAND | https://streams.bigfm.de/bigfm-saarland-128-mp3
 BIGFM SES | https://stream.bigfm.de/turkey/aac-128/liveradioie
 BIGFM SLOW JAMZ | https://stream.bigfm.de/slowjamz/mp3-128/radiobrowser
 BIGFM SNOOP DOGG | https://stream.bigfm.de/snoopdogg/mp3-128/radiobrowser
@@ -1041,10 +1042,10 @@ BOB HAIR METAL | https://streams.radiobob.de/hairmetal/mp3-192/
 BOB! BEST OF ROCK | https://streams.radiobob.de/bob-bestofrock/mp3-192/homepage/
 BOB! METALLICA | https://streams.radiobob.de/metallica/mp3-192/homepage/
 BOB! NATIONAL | http://streams.radiobob.de/bob-national/mp3-192/streams.radiobob.de
-BOBS ALTERNATIVE ROCK | http://regiocast.streamabc.net/regc-radiobobalternativerock9577444-mp3-128-6672446?sABC=6o275soo%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797742523
+BOBS ALTERNATIVE ROCK | http://regiocast.streamabc.net/regc-radiobobalternativerock9577444-mp3-128-6672446?sABC=6o2n091q%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797916957
 BOBS DEATH METAL STREAM | http://streams.radiobob.de/deathmetal/mp3-192/streams.radiobob.de/
 BOBS GOTHIC ROCK-STREAM | https://streams.radiobob.de/gothic/mp3-192/streams.radiobob.de/
-BOBS GRUNGE | http://regiocast.streamabc.net/regc-radiobobgrunge4112801-mp3-128-1650510?sABC=6o270105%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797718277
+BOBS GRUNGE | http://regiocast.streamabc.net/regc-radiobobgrunge4112801-mp3-128-1650510?sABC=6o29n55o%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797891419
 BOBS PROG-ROCK | http://streams.radiobob.de/progrock/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1779454673&cb=255904096&listenerid=a0df82056a4342aea9aec3c99ff8ae60&metaid=a0df82056a4342aea9aec3c99ff8ae60_141a119b-4a97-4e66-9744-355dacdc53fe
 BOMFISCH RADIO | https://laut.fm/bomfisch-radio
 BONN RHEIN SIEG DIREKT | https://rbrs-live.cast.addradio.de/rbrs/live/mp3/high
@@ -1093,7 +1094,7 @@ BRGN RADIO | http://server35207.streamplus.de/stream
 BRILLUX RADIO | https://web.streams.brillux.radio/brillux-radio?aggregator=web
 BRITPOP | http://laut.fm/britpop
 BRITPOP (LAUT.FM) | https://stream.laut.fm/britpop
-BRONY RADIO GERMANY | http://radio.bronyradiogermany.com:8006/daydj
+BRONY RADIO GERMANY | https://radio.bronyradiogermany.com:8000/stream
 BRONY RADIO GERMANY (MANE STREAM) | http://radio.bronyradiogermany.com:8000/stream
 BRONY RADIO GERMANY (MOBILE STREAM) | http://radio.bronyradiogermany.com:8000/mobile
 BROWNIE_ON_TOUR | https://brownie-on-tour-radio.stream.laut.fm/brownie-on-tour-radio
@@ -1135,9 +1136,9 @@ CFR | https://stream.laut.fm/cfr
 CHAMPIONSHIP VINYL | https://championshipvinyl.stream.laut.fm/championshipvinyl
 CHANNEL-X | https://channelx.stream.laut.fm/channelx
 CHAOS RADIO | https://stream.laut.fm/chaos-radio
-CHARIVARI REGENSBURG | https://play.charivari.com/regensburg/rdpmp3?rp_source=1&=&&___cb=148515846818249
+CHARIVARI REGENSBURG | https://edge68.streamonkey.net/charivaristream-regensburg/stream/mp3?aggregator=web
 CHARIVARI RELAX | https://play.charivari.com/relax/webmp3/
-CHARTHITS.FM | http://charthits-high.rautemusik.fm/?upd-meta&upd-scheme=http&_art=dD0xNzk3NzM3OTM3JmQ9NGVjNWIzOWViNzI4ZmJiOTFhY2Y
+CHARTHITS.FM | http://charthits-high.rautemusik.fm/
 CHARTHITZ | https://charthitz.stream.laut.fm/charthitz
 CHARTMIXFM | https://chartmixfm.stream.laut.fm/chartmixfm
 CHARTRADIO | https://stream.laut.fm/chartradio
@@ -1147,7 +1148,7 @@ CHARTRADIO-GERMANY | https://chartradio-germany.stream.laut.fm/chartradio-german
 CHARTS 2016 | https://2016.stream.laut.fm/2016
 CHARTSBOX | https://stream.laut.fm/chartsbox
 CHAT-FIRE | http://stream.laut.fm/chat-fire
-CHILLEN | https://player.ffn.de/auszeitFM.mp3
+CHILLEN | http://player.ffn.de/auszeitFM.mp3
 CHILLER LOUNGE | https://chillerlounge.stream.laut.fm/chillerlounge
 CHILLHOUSE LIVE | https://stream.chillhouse-live.com/live
 CHILLOUT ANTENNE | https://s2-webradio.antenne.de/chillout/stream/mp3
@@ -1165,7 +1166,7 @@ CHRISTENFUN | http://christenfun.stream.laut.fm/christenfun
 CHRISTIAN METAL ROCK | https://christianmetalrock.stream.laut.fm/christian_metal_rock
 CHRISTIAN OLDIES | https://christianoldies.stream.laut.fm/christianoldies
 CHRISTLICHES RADIO MÜNCHEN | https://crm924.stream.laut.fm/crm924
-CHRISTMAS BY RAUTEMUSIK | http://christmas-high.rautemusik.fm/?upd-meta&upd-scheme=http&_art=dD0xNzk3Njk5NDU1JmQ9MDY0OGNlMGE5MDk1Y2UyYWM2MjY
+CHRISTMAS BY RAUTEMUSIK | http://christmas-high.rautemusik.fm/?upd-meta&upd-scheme=http&_art=dD0xNzk3ODcyMzE3JmQ9NjBlZWMzMmUxZDhjZjNhMjQ2NmQ
 CHRISTMAS CHANNEL | https://christmas-high.rautemusik.fm/?ref=rmwp
 CHRISTMAS MOVIE HITS | https://0nlineradio.radioho.st/0r-christmas-movie-hits/mp3-192?ref=radio-browser-info
 CHRISTMAS PIANO BY EPIC PIANO | https://stream.epic-piano.com/christmas-piano?ref=radiobrowser
@@ -1240,7 +1241,6 @@ CRAZYDANCEFOX | https://stream.laut.fm/crazydancefox
 CREATIVERADIO GERMANY | http://systemweb-server3.de:12100/8000
 CRM 92.4 | http://stream.laut.fm/crm924
 CRM 92.4 WORSHIP | http://stream.laut.fm/crm924_worship
-CT DAS RADIO | http://live.ctdasradio.de:8008/web-playlist
 CT DAS RADIO CAMPUS RADIO BOCHUM | https://live.ctdasradio.de/live
 CUBANRADIOLIVE | https://stream.laut.fm/cubanradiolive
 CUDI | https://denge-cudi.stream.laut.fm/denge-cudi
@@ -1253,7 +1253,7 @@ DAMPFRADIO OSTFRIESLAND | https://stream.laut.fm/dampfradio-ostfriesland
 DANCE | https://streams.80s80s.de/dance/mp3-192/homepage/
 DANCE ALARM | https://dancealarm.stream.laut.fm/dancealarm
 DANCE CLASSICS | https://danceclassics.stream.laut.fm/danceclassics
-DANCE CLUB RADIO | https://stream.laut.fm/danceclub
+DANCE CLUB RADIO | https://danceclubradio.stream.laut.fm/danceclubradio
 DANCE FAMILY RADIO | https://dance-family-radio.stream.laut.fm/dance-family-radio
 DANCE MUSIC RADIO | https://dance-music-radio.de:8002//;
 DANCE PARTY RADIO | https://dancepartyradio.stream.laut.fm/dancepartyradio
@@ -1294,7 +1294,7 @@ DARK MUZIC | https://darkmuzic.stream.laut.fm/darkmuzic
 DARK MYTHOS | https://dark-mythos.stream.laut.fm/dark-mythos
 DARK SOUND RADIO | https://stream.laut.fm/darksoundradio
 DARK SOUND UNITED | https://dark-sound-united.stream.laut.fm/dark-sound-united
-DARK STAR FM | http://stream.laut.fm/darkstarfm
+DARK STAR FM | https://radio-darkstar.stream.laut.fm/radio-darkstar
 DARK WORK RADIO | https://stream.laut.fm/dark-work-radio
 DARK ZERO RADIO | http://stream.laut.fm/darkzeroradio
 DARKCLUB-RADIO | https://darkclubradio.stream.laut.fm/darkclubradio
@@ -1353,10 +1353,10 @@ DELTA RADIO DER BESTE ROCKPOP RELOADED | https://streams.deltaradio.de/delta-pop
 DELTA RADIO DEUTSCH | http://streams.deltaradio.de/delta-deutsch/mp3-192/mediaplayer/
 DELTA RADIO FÖHNFRISUR | http://streams.deltaradio.de/delta-foehnfrisur/mp3-192/mediaplayerdeltaradio
 DELTA RADIO GRUNGE | http://streams.deltaradio.de/delta-grunge/mp3-192/mediaplayer
-DELTA RADIO HARD ROCK & HEAVY METAL | https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6o26q5s4%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1797707252
+DELTA RADIO HARD ROCK & HEAVY METAL | https://deltaradio.streamabc.net/regc-deltahardheavy-mp3-128-4714362?sABC=6o297no8%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1797880504
 DELTA RADIO HIP HOP | http://streams.deltaradio.de/hiphop/mp3-192/radiosure/
 DELTA RADIO INDIE | http://streams.deltaradio.de/delta-indie/mp3-192/mediaplayer
-DELTA RADIO ROCK UND HEAVY METAL | https://deltaradio.streamabc.net/regc-deltahardheavy-aacplus-64-4332345?sABC=6o277s1r%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1797750558
+DELTA RADIO ROCK UND HEAVY METAL | https://deltaradio.streamabc.net/regc-deltahardheavy-aacplus-64-4332345?sABC=6o2n3ro3%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.qrygnenqvb.qr&aw_0_1st.playerid=streams.deltaradio.de&amsparams=playerid:streams.deltaradio.de;skey:1797930675
 DELTA RADIO UNPLUGGED [AAC / 64 KBPS] | https://streams.deltaradio.de/delta-unplugged/aac-64/streams.deltaradio.de/
 DELTA RADIO UNPLUGGED [MP3 / 192 KBPS] | https://streams.deltaradio.de/delta-unplugged/mp3-192/streams.deltaradio.de/
 DELTA RADIO X-MAS | http://streams.deltaradio.de/x-mas/mp3-192/radiosure/
@@ -1479,14 +1479,14 @@ DOMINIK WAGNER | https://dominikwagner.stream.laut.fm/dominikwagner
 DOMRADIO | http://dispatcher.rndfnk.com/domradio/1000/mp3/128/stream.mp3
 DOMVI | http://stream.laut.fm/domvi
 DONALD'S RADIO | https://radio.donald.cat/listen/donalds_radio/radio.mp3
-DONAU 3 FM | https://edge21.streamonkey.net/donau3fm-live/stream/aacp?aggregator=smk-m3u-aac
+DONAU 3 FM | https://edge68.streamonkey.net/donau3fm-live/stream/aacp?aggregator=smk-m3u-aac
 DONSART | https://stream.laut.fm/donsart
 DOOWOP CORNER RÁDIÓ | https://stream.laut.fm/doowopcorner
 DOPAMINE FM | https://fm.lazers.st/seek/stream
 DOPPELSTOPP | https://doppelstopp.stream.laut.fm/doppelstopp
 DOPPELTGOSPEL | https://doppeltgospel.stream.laut.fm/doppeltgospel
 DORFKIND RADIO | https://frontend.streamonkey.net/antthue-dorfkindradio/stream/mp3
-DOUALA RADIO | http://stream.laut.fm/doualaradio
+DOUALA RADIO | https://doualaradio.stream.laut.fm/doualaradio
 DOUBLE BASS FM – VIEL MEHR ALS NUR MAINSTREAM! | https://double-bass-fm.stream.laut.fm/double-bass-fm
 DOWNBEAT RADIO | https://lounge.stream.laut.fm/lounge
 DRAGON RADIO | https://dragon-radio.stream.laut.fm/dragon-radio
@@ -1526,7 +1526,7 @@ DROSSELGASSENFREQUENZ | http://drosselgassenfrequenz.stream.laut.fm/drosselgasse
 DSC WEBRADIO | https://stream.laut.fm/d-s-c?nocache=1
 DSDR RADIO - DIE STIMME DER REVOLUTION | https://stream.dsdr.stream/radio.mp3
 DUBLAB DE | https://dublabde.out.airtime.pro/dublabde_a
-DUBLOVERS | http://tunein.mlc.fm/dublovers/?upd-meta&upd-scheme=http&_art=dD0xNzk3NjgzMTE1JmQ9NjEyNzJkY2YyMDk4NWQ2NDRiNjg
+DUBLOVERS | http://tunein.mlc.fm/dublovers/?upd-meta&upd-scheme=http&_art=dD0xNzk3ODU2MDY3JmQ9MDk5ZjRmMDRiMjFmOWFkMmZiOWM
 DUNKLER WELLE - DAS SCHWÄRZESTE RADIO IM NETZ | http://91.98.70.13/stream
 DURCHGEHOERT | https://stream.laut.fm/durchgehoert
 DWG LYRA | http://server34599.streamplus.de/;stream.mp3
@@ -1553,12 +1553,12 @@ EGOFM BW | https://cast.egofm.de/egofmbw.mp3?ar-distributor=ffa0&aw_0_req.gdpr=t
 EGOFM BW [HQ] | https://streams.egofm.de/egoFMBW-hq
 EGOFM CHILLOUT | https://streams.egofm.de/egoCHILLOUT-hq
 EGOFM CHILLOUT (AAC) | http://streams.egofm.de/egoCHILLOUT-lq
-EGOFM FAME | https://streams.egofm.de/egoFMHallOfFame-hq
+EGOFM FAME | http://cast.egofm.de/egofmhalloffame.mp3?ar-distributor=ffa0
 EGOFM FLASH (AAC) | http://streams.egofm.de/egoFLASH-lq
 EGOFM H&K [HQ] | https://streams.egofm.de/egoFMHK-hq
 EGOFM H&K [LQ] | https://streams.egofm.de/egoFMHK-lq
 EGOFM HALL OF FAME [LQ] | https://streams.egofm.de/egoFMHallOfFame-lq
-EGOFM JAZZ | https://streams.egofm.de/egoJAZZ-hq
+EGOFM JAZZ | https://cast.egofm.de/egofmjazz.mp3
 EGOFM KAVKA [HQ] | https://streams.egofm.de/egoFMKavka-hq
 EGOFM KAVKA [LQ] | https://streams.egofm.de/egoFMKavka-lq
 EGOFM PURE | https://streams.egofm.de/egoPURE-hq
@@ -1652,7 +1652,7 @@ ELLA RADIO - VOCAL LEGENDS | https://stream.ella-radio.de/ella-vocal-legends/mp3
 ELLA RADIO LIVESTREAM | https://stream.ella-radio.de/ella-livestream/mp3-192/?ref=radio-browser
 ELSTERWELLE | https://lausitzwelle.radionetz.de/lausitzwelle.mp3
 ELTRONIC | http://stream.laut.fm/eltronic
-ELVIS JUNKIE | https://elvisjunkie.stream.laut.fm/elvisjunkie
+ELVIS JUNKIE | http://elvisjunkie.stream.laut.fm/elvisjunkie
 EMRE BERLIN - ILAHI EZGI RADYO | https://ip154.radyotelekom.com.tr/9394/stream
 EMS-VECHTE-WELLE | http://live.radio-aktiv.de/evw.mp3
 EMSEFUNK | https://emsefunk.stream.laut.fm/emsefunk
@@ -1749,6 +1749,7 @@ ESOUNDS | http://stream.laut.fm/esounds
 ET-RADIO | https://stream.regenbogen2.de/etradio/mp3-128/radiobrowser
 ETS RADIO 2 | https://etsradio-2.stream.laut.fm/etsradio-2
 EUER-RADIO (WWW.EUER - RADIO.DE) | http://s2.euer.tv/audio320
+EURO RADIO | https://euroradio.stream.laut.fm/euroradio
 EURO SMOOTH JAZZ | http://stream.laut.fm/eurosmoothjazz
 EUROBEAT | http://stream.laut.fm/eurobeat
 EURODANCE | https://laut.fm/eurodance
@@ -1769,7 +1770,6 @@ FAF RECORDS 979 | https://stream.laut.fm/faf-records-979
 FANBLOCK RADIO | https://fanblock.stream.laut.fm/fanblock
 FANTASTICRADIO BAD HERSFELD | http://81.169.137.95:8100/;
 FANTASY LOUNGE | https://edge01.streamonkey.net/fantasy-lounge
-FANTASY RADIO | https://fantasyradio.stream.laut.fm/fantasyradio
 FARMINGFUNANDMORE | http://farmingfunandmore.stream.laut.fm/farmingfunandmore
 FASHBACK | https://flashback.stream.laut.fm/flashback
 FASTBALL MUSIC | https://fastballmusic.stream.laut.fm/fastballmusic
@@ -1841,12 +1841,12 @@ FLUX 60-ER | http://streams.fluxfm.de/60er/mp3-320/
 FLUX - 80S CHANNEL (320) | https://streams.fluxfm.de/80er/mp3-320/streams.fluxfm.de/
 FLUX ALTERNATIVERADIO | https://channels.fluxfm.de/alternative/externalembedflxhp/stream.mp3
 FLUX ELECTRONIC CHILLOUT | https://sfn.edge-ovh-gra5.streams.radiosphere.io/557b7263-9216-46b5-a813-a156ffbc9acb/channels/aa1a53ce-7743-444d-a0b9-115ba01c7321/stream.aac?quality=4&quality=4&source=fluxmusic.api.radiosphere.io&companionAds=true&aw_0_req.userConsentV2=CQLQfCgQLQfCgAfLoBDEBYFsAP_AAEPAAAigF7QFQACAAVAAuAB4AEEAJwAoABkADQAI4AXwAwgBuAGrAO4A7wB-gF1AOAAfsBFQC3gF7AH7AJAAqABcADwAIAAZAA0ACPAO4A7wB-gAAA
-FLUX FM | https://channels.fluxfm.de/FluxFM/externalembedflxhp/stream.mp3
+FLUX FM | http://streams.fluxfm.de/live/mp3-320/audio/
 FLUX FM 90ER | https://channels.fluxfm.de/90s/stream.mp3
 FLUX FM DUB RADIO [128 KBPS] | http://streams.fluxfm.de/dubradio/mp3-128/streams.fluxfm.de/
 FLUX HARD ROCK FM (320) | https://streams.fluxfm.de/hardrock/mp3-320/streams.fluxfm.de/
 FLUX KOMPENSATOR (320) | https://streams.fluxfm.de/fluxkompensator/mp3-320/audio/
-FLUX RADIO ALTERNATIVE (320) | http://streams.fluxfm.de/radioalt/mp3-320/streams.fluxfm.de/
+FLUX RADIO ALTERNATIVE (320) | https://streams.fluxfm.de/alternative/mp3-320/streams.fluxfm.de/https://www.fluxfm.de/
 FLUX-KOMPENSATOR (128) | https://streams.fluxfm.de/fluxkompensator/mp3-128
 FLUXFM 60S / 64K AAC | https://fluxmusic.api.radiosphere.io/channels/60s/stream.aac?quality=1
 FLUXFM 60S / 64K MP3 | https://fluxmusic.api.radiosphere.io/channels/60s/stream.mp3?quality=1
@@ -1856,44 +1856,44 @@ FLUXFM 2000ER / 320K MP3 | https://fluxmusic.api.radiosphere.io/channels/2000er/
 FLUXFM (320) | https://streams.fluxfm.de/live/mp3-320/audio/
 FLUXFM - 60S – DER 60ER CHANNEL | http://streams.fluxfm.de/60er/mp3-320/streams.fluxfm.de/
 FLUXFM - 70S – DER 70ER CHANNEL | http://streams.fluxfm.de/70er/aac-64/audio/
-FLUXFM - 80S - DER 80ER CHANNEL | http://fluxfm.streamabc.net/flx-80er-mp3-320-9596107?sABC=6o26pp67%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1797704807
-FLUXFM - BERLIN BEACH HOUSE RADIO | http://fluxfm.streamabc.net/flx-berlinbeachhouse-mp3-320-2854993?sABC=6o2738r0%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797732576
-FLUXFM - BOOMFM | http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o2742pp%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797735116
-FLUXFM - BOOMFM CLASSICS | http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-320-4725180?sABC=6o273006%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797730310
+FLUXFM - 80S - DER 80ER CHANNEL | http://fluxfm.streamabc.net/flx-80er-mp3-320-9596107?sABC=6o296sp9%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1797877705
+FLUXFM - BERLIN BEACH HOUSE RADIO | http://fluxfm.streamabc.net/flx-berlinbeachhouse-mp3-128-8501254?sABC=6o2n2rns%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797926575
+FLUXFM - BOOMFM | http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o29s673%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797912179
+FLUXFM - BOOMFM CLASSICS | http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-320-4725180?sABC=6o29q3rr%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797903342
 FLUXFM - CHILLHOP | http://streams.fluxfm.de/Chillhop/mp3-320/streams.fluxfm.de/
 FLUXFM - CHILLOUT RADIO | http://streams.fluxfm.de/chillout/mp3-320/streams.fluxfm.de/
-FLUXFM - CLUBSANDWICH | http://fluxfm.streamabc.net/flx-clubsandwich-aacplus-64-7964468?sABC=6o277r88%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797750408
+FLUXFM - CLUBSANDWICH | http://fluxfm.streamabc.net/flx-clubsandwich-mp3-320-3801354?sABC=6o2n2ps5%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797926133
 FLUXFM - DIE WUNDERSAME RAPWOCHE MIT MAULI UND STAIGER | http://streams.fluxfm.de/event03/mp3-128/streams.fluxfm.de/
 FLUXFM - DUBRADIO | http://streams.fluxfm.de/dubradio/mp3-320/streams.fluxfm.de/
-FLUXFM - ECLECTIC ELECTRIC | http://streams.fluxfm.de/freak/mp3-128/audio/play.m3
-FLUXFM - ELEKTROFLUX | http://fluxfm.streamabc.net/flx-elektroflux-mp3-320-1359322?sABC=6o272p65%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797729381
+FLUXFM - ECLECTIC ELECTRIC | http://streams.fluxfm.de/freak/aac-64/audio/play.m3
+FLUXFM - ELEKTROFLUX | http://fluxfm.streamabc.net/flx-elektroflux-mp3-320-1359322?sABC=6o29r020%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797906464
 FLUXFM - FERIENPROGRAMM | http://streams.fluxfm.de/event04/mp3-128/audio/play.m3
-FLUXFM - FLUXFORWARD | http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6o26p95q%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797704029
-FLUXFM - FLUXKOMPENSATOR | http://fluxfm.streamabc.net/flx-fluxkompensator-mp3-128-2993622?sABC=6o277s34%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797750580
-FLUXFM - FLUXLOUNGE | http://fluxfm.streamabc.net/flx-fluxlounge-mp3-320-6616851?sABC=6o26qr8s%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797709455
-FLUXFM - HARD ROCK | http://streams.fluxfm.de/hardrock/aac-64/streams.fluxfm.de/
-FLUXFM - HIPPIE TRIPPY GARDEN PRETTY | http://fluxfm.streamabc.net/flx-event02-mp3-320-7134332?sABC=6o26sr7o%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797717627
-FLUXFM - HOT R’N’B | http://streams.fluxfm.de/rnb/mp3-320/streams.fluxfm.de/
+FLUXFM - FLUXFORWARD | http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6o296po6%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797876918
+FLUXFM - FLUXKOMPENSATOR | http://fluxfm.streamabc.net/flx-fluxkompensator-mp3-128-2993622?sABC=6o2n3154%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797927252
+FLUXFM - FLUXLOUNGE | http://fluxfm.streamabc.net/flx-fluxlounge-mp3-320-6616851?sABC=6o29822s%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797882415
+FLUXFM - HARD ROCK | http://streams.fluxfm.de/hardrock/mp3-320/streams.fluxfm.de/
+FLUXFM - HIPPIE TRIPPY GARDEN PRETTY | http://fluxfm.streamabc.net/flx-event02-mp3-320-7134332?sABC=6o29nn91%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797892753
+FLUXFM - HOT R’N’B | http://streams.fluxfm.de/rnb/aac-64/streams.fluxfm.de/
 FLUXFM - INDIE DISCO | https://streams.fluxfm.de/indiedisco/mp3-320/streams.fluxfm.de/
-FLUXFM - JAZZRADIO SCHWARZENSTEIN | http://fluxfm.streamabc.net/flx-jazzradio-aacplus-64-1366806?sABC=6o277p5o%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797749851
-FLUXFM - JOHN REED RADIO | http://fluxfm.streamabc.net/flx-johnreedradio-mp3-320-7051829?sABC=6o274spo%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797738443
+FLUXFM - JAZZRADIO SCHWARZENSTEIN | http://fluxfm.streamabc.net/flx-jazzradio-aacplus-64-1366806?sABC=6o2n4535%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797932341
+FLUXFM - JOHN REED RADIO | http://fluxfm.streamabc.net/flx-johnreedradio-aacplus-64-5245546?sABC=6o2n2546%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797924166
 FLUXFM - JÄGERMUSIC RADIO | http://streams.fluxfm.de/jaegermusic/aac-64/streams.fluxfm.de/
-FLUXFM - KINDER | http://streams.fluxfm.de/kinder1/aac-64/streams.fluxfm.de/
-FLUXFM - KLUBRADIO | http://fluxfm.streamabc.net/flx-klubradio-aacplus-64-8993546?sABC=6o26op67%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797700711
-FLUXFM - KOOL KIDS | http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o272793%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1797728147
+FLUXFM - KINDER | http://streams.fluxfm.de/kinder1/mp3-320/streams.fluxfm.de/
+FLUXFM - KLUBRADIO | http://fluxfm.streamabc.net/flx-klubradio-aacplus-64-8993546?sABC=6o295s89%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797873545
+FLUXFM - KOOL KIDS | http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o29q7s7%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1797904375
 FLUXFM - MELIDES ART RADIO | https://streams.fluxfm.de/Melides/mp3-320/streams.fluxfm.de/
-FLUXFM - METALFM | http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6o26s94p%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797716300
-FLUXFM - MOBY’S VEGAN RADIO | http://fluxfm.streamabc.net/flx-event01-aacplus-64-9806072?sABC=6o2711q3%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797722579
-FLUXFM - NEOFM | http://fluxfm.streamabc.net/flx-neofm-aacplus-64-5150487?sABC=6o272634%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797727796
+FLUXFM - METALFM | http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6o29n3o2%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797890994
+FLUXFM - MOBY’S VEGAN RADIO | http://fluxfm.streamabc.net/flx-event01-aacplus-64-9806072?sABC=6o29o5n6%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797895590
+FLUXFM - NEOFM | http://fluxfm.streamabc.net/flx-neofm-aacplus-64-5150487?sABC=6o29pq62%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797901666
 FLUXFM - NEW YORKER INSTORE RADIO GERMANY | http://streams.fluxfm.de/nyir-ger/mp3-128/streams.fluxfm.de/
 FLUXFM - NEW YORKER INSTORE RADIO GLOBAL | http://streams.fluxfm.de/nyir-glob/mp3-320/streams.fluxfm.de/
-FLUXFM - OHRSPIEL | http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6o2789q8%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797753304
-FLUXFM - PASSPORT APPROVED | http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o277np8%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797749448
+FLUXFM - OHRSPIEL | http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-320-3394445?sABC=6o2n2rn3%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797926563
+FLUXFM - PASSPORT APPROVED | http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o2n2028%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797922856
 FLUXFM - SANTAFLUX | https://streams.fluxfm.de/event04/mp3-128/audio/
-FLUXFM - SOUND OF BERLIN | http://streams.fluxfm.de/soundofberlin/aac-64
-FLUXFM - STUDIO 56 | http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6o2773q5%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797747669
-FLUXFM - TECHNO UNDERGROUND | http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o276p30%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797745712
-FLUXFM - XJAZZ | http://fluxfm.streamabc.net/flx-xjazz-mp3-320-9220663?sABC=6o275s9p%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797742492
+FLUXFM - SOUND OF BERLIN | http://fluxfm.streamabc.net/flx-soundofberlin-mp3-128-4733149?sABC=6o298os4%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797884916
+FLUXFM - STUDIO 56 | http://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=6o2n1ns4%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797921524
+FLUXFM - TECHNO UNDERGROUND | http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o2n2548%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797924168
+FLUXFM - XJAZZ | http://fluxfm.streamabc.net/flx-xjazz-mp3-128-9269412?sABC=6o297p5q%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797880925
 FLUXFM - XRADIO – 90’S CHANNEL | http://fluxmusic.api.radiosphere.io/channels/90s/stream.mp3?quality=10
 FLUXFM ANIMA RADIO / 64K AAC | https://fluxmusic.api.radiosphere.io/channels/anima-radio/stream.aac?quality=1
 FLUXFM ANIMA RADIO / 64K MP3 | https://fluxmusic.api.radiosphere.io/channels/anima-radio/stream.mp3?quality=1
@@ -1929,7 +1929,7 @@ FLUXFM TRAUMEREI / 320K MP3 | https://fluxmusic.api.radiosphere.io/channels/trau
 FLUXFM YOGA SOUNDS / 64K AAC | https://fluxmusic.api.radiosphere.io/channels/yoga-sounds/stream.aac?quality=1
 FLUXFM YOGA SOUNDS / 64K MP3 | https://fluxmusic.api.radiosphere.io/channels/yoga-sounds/stream.mp3?quality=1
 FLUXKOMPENSATOR | http://streams.fluxfm.de/fluxkompensator/mp3-128/fluxfm.de_webplayer/
-FLYFLEW RADIO | http://stream.laut.fm/flyflew
+FLYFLEW RADIO | https://flyflew.stream.laut.fm/flyflew?ref=web-app&start_time=1732694806477
 FLÄMINGRADIO | https://azura.flaemingradio.de/listen/flaeming_radio/radio.mp3
 FM303 | https://fm303.stream.laut.fm/fm303
 FMRAUSCH: FM RAUSCH RADIO | https://fmrausch.stream.laut.fm/fmrausch
@@ -1948,6 +1948,7 @@ FRANK UND SALLYS RADIO | http://apollo.rserve.de:9986/
 FRANZÖSISCHE MUSIK | https://laut.fm/albumradiopopfrance
 FREAKSHOW | https://stream.laut.fm/freakshow
 FRED FILM RADIO(DEUTSCH) | https://s10.webradio-hosting.com/proxy/fredradioge/stream
+FREE FREE RADIO | https://admin.berlin2027.de/listen/berlin2027/radio.mp3
 FREESTYLE | https://freestyle.stream.laut.fm/freestyle
 FREIE RADIOS BERLIN BRANDENBURG | https://streaming.fueralle.org/fr-bb
 FREIE RADIOS BERLIN BRANDENBURG - FR-BB.ORG | http://ice.rosebud-media.de:8000/88vier
@@ -1958,7 +1959,7 @@ FREIES RADIO KASSEL | http://stream.freiesradio.org:8000/live.mp3
 FREIES RADIO NEUMÜNSTER | http://streaming.fueralle.org:8000/frn
 FREIES RADIO STUTTGART | https://streaming.fueralle.org/frs-hi.mp3
 FREIES RADIO WÜSTE WELLE | http://livestream.wueste-welle.de:8000/mp3
-FREIES SENDERKOMBINAT HAMBURG | http://stream.fsk-hh.org:8000/fsk.mp3
+FREIES SENDERKOMBINAT HAMBURG | http://stream1.datenkollektiv.net/fsk.mp3
 FREIZEIT | http://freizeit.stream.laut.fm/freizeit
 FREQUENZ SIEBENVIER | http://stream.laut.fm/frequenzsiebenvier
 FRESH4U BLACK | https://fresh4u-black.stream.laut.fm/fresh4u-black
@@ -2023,7 +2024,7 @@ GAME-TATION | https://game-tation.stream.laut.fm/game-tation
 GAMERNETFM | https://gamernetfm.stream.laut.fm/gamernetfm
 GAMERSONE | http://stream.laut.fm/gamersone
 GAMING GNOME FM | https://stream.laut.fm/gaming-gnome
-GANORIUM RADIO | https://stream.ganorium.com/
+GANORIUM RADIO | https://stream.laut.fm/ganorium-radio
 GARTENHEIM-RADIO | https://gartenheimradio.sp.radio.fm/stream
 GAY DANCE | https://stream.laut.fm/gay-dance?nocache=1
 GAY FM - PURE DANCE! | http://icepool.silvacast.com/GAYFM.mp3
@@ -2076,6 +2077,7 @@ GONG FM R'N'B | https://frontend.streamonkey.net/gongfm-rnb/stream/aacp
 GONG FM REGENSBURG | https://edge09.streamonkey.net/gongfm-regensburg/stream/mp3?aggregator=web
 GONG FM WORKOUT | https://frontend.streamonkey.net/gongfm-workout/stream/aacp
 GOOD-SOUND.DE | https://www.good-sound.de/goodsound.mp3
+GOOFIS FUNHOUSE RADIO | https://laut.fm/goofisfunhouseradio
 GOTHA LOUNGE | https://gotha-lounge.stream.laut.fm/gotha-lounge
 GOTHICA – LAUT.FM | http://stream.laut.fm/gothica
 GOTHICCOMMUNITYSTATION | https://stream.laut.fm/gothiccommunitystation
@@ -2224,8 +2226,8 @@ HITRADIO MATHILDENHOF | https://hitradio-mathildenhof.stream.laut.fm/hitradio-ma
 HITRADIO MMD | http://stream.laut.fm/hitradiommd
 HITRADIO N1 NÜRNBERG | https://edge11.streamonkey.net/fhn-hitradion1/stream/mp3?aggregator=webseite
 HITRADIO NRH | https://hitradio-nrh.stream.laut.fm/hitradio-nrh
-HITRADIO OHR | https://edge85.streamonkey.net/fho-hitradioohrlive/stream/aacp?aggregator=smk-m3u-aac
-HITRADIO OHR 90ER | https://edge62.streamonkey.net/fho-hitradioohr90er/stream/aacp?aggregator=smk-m3u-aac
+HITRADIO OHR | https://edge62.streamonkey.net/fho-hitradioohrlive/stream/aacp?aggregator=smk-m3u-aac
+HITRADIO OHR 90ER | https://edge69.streamonkey.net/fho-hitradioohr90er/stream/aacp?aggregator=smk-m3u-aac
 HITRADIO ONLINE | https://stream.laut.fm/hitradio-online
 HITRADIO RT1 | https://rt1.radio/pm13n
 HITRADIO RT1 AUGSBURG | https://rt1.radio/augsburg
@@ -2237,9 +2239,9 @@ HITRADIO RTL 80KB | https://web.radio.hitradio-rtl.de/hrrtl-top40/stream/aacp?ag
 HITRADIO RTL CHEMNITZ | https://web.radio.hitradio-rtl.de/hrrtl-dresden/stream/aacp?aggregator=direktlink
 HITRADIO RTL DRESDEN | https://edge64.radio.hitradio-rtl.de/hrrtl-dresden/stream/mp3?aggregator=direktlink
 HITRADIO RTL OLDIES | https://edge63.radio.hitradio-rtl.de/hrrtl-oldies/stream/mp3?aggregator=direktlink
-HITRADIO RTL SACHSEN | https://edge08.radio.hitradio-rtl.de/hrrtl-dresden/stream/mp3?aggregator=smk-m3u-mp3
+HITRADIO RTL SACHSEN | https://edge70.radio.hitradio-rtl.de/hrrtl-dresden/stream/mp3?aggregator=smk-m3u-mp3
 HITRADIO RTL SACHSEN - TOP 40 | http://streams.bcs-systems.de/hrrtl/top40/sachsen/mp3/radioplayer/web?
-HITRADIO RTL SCHLAGER | https://edge71.radio.hitradio-rtl.de/hrrtl-schlager/stream/mp3?aggregator=smk-m3u-mp3
+HITRADIO RTL SCHLAGER | https://edge23.radio.hitradio-rtl.de/hrrtl-schlager/stream/mp3?aggregator=smk-m3u-mp3
 HITRADIO SCHLAGER | http://stream.laut.fm/hitradio-schlager
 HITRADIO SONGS | https://hitradiosongs.stream.laut.fm/hitradiosongs
 HITRADIO X | http://clubclassics.stream.laut.fm/clubclassics
@@ -2307,11 +2309,11 @@ HÖRSPIELTALK | https://hoerspieltalk.stream.laut.fm/hoerspieltalk
 HÖRTALK HÖRSPIEL RADIO | http://stream.laut.fm/hoerspiel
 I LOVE 2 DANCE | http://stream02.iloveradio.de/iloveradio2.mp3?hadpreroll
 I LOVE ANIME/MANGA | https://iloveanimemanga.stream.laut.fm/iloveanimemanga
-I LOVE BASS BY HBZ | https://play.ilovemusic.de/ilm_ilovebass/
+I LOVE BASS BY HBZ | https://streams.iloveradio.de/iloveradio29.mp3
 I LOVE CHARTS | http://stream09.iloveradio.de/iloveradio9.mp3
 I LOVE GROOVE | http://streams.bigfm.de/grooveilr-128-mp3
 I LOVE HARDSTYLE | https://streams.ilovemusic.de/iloveradio21.mp3
-I LOVE HIP HOP | https://streams.ilovemusic.de/iloveradio3.mp3
+I LOVE HIP HOP | https://play.ilovemusic.de/ilm_ilovehiphop/
 I LOVE HITS HISTORY | http://stream04.iloveradio.de/iloveradio12.mp3
 I LOVE MASHUP | http://stream04.iloveradio.de/iloveradio5.mp3?hadpreroll
 I LOVE MUSIC - I LOVE CHILLHOP | https://streams.ilovemusic.de/iloveradio17.mp3
@@ -2342,20 +2344,20 @@ I LOVE THE BEACH | https://play.ilovemusic.de/ilm_ilovethebeach/
 I LOVE THE LOVE | http://stream10.iloveradio.de/iloveradio10.mp3
 I LOVE THE OFFICE | http://stream07.iloveradio.de/iloveradio15.mp3
 I LOVE THE SUN | http://stream01.iloveradio.de/iloveradio15.mp3
-I LOVE TOP 100 - CHARTS | http://stream04.iloveradio.de/iloveradio9.mp3?hadpreroll
+I LOVE TOP 100 - CHARTS | http://stream01.iloveradio.de/iloveradio9.mp3
 I LOVE WORKOUT | https://streams.ilovemusic.de/iloveradio23.mp3
 I LOVE X-MAS | https://play.ilovemusic.de/ilm_ilovexmas/
 IAMTHEDJ RADIO | https://iamthedjradio.stream.laut.fm/iamthedj_radio
 IBIZA CHILLOUT LOUNGE - AMBIENT, DEEP HOUSE, BALEARIC, SMOOTH JAZZ, ACOUSTIC, CHILL HOUSE, LO-FI, CHILLWAVE, DREAM POP, ELECTRO, TROPICAL HOUSE, SUNSET CHILL, CAFÉ DEL MAR, SOFT ELECTRONICA, SLOW HOUSE, AMBIENT, RELAX, EASY LISTENING, BEACH VIBES, SUMMER | https://0nlineradio.radioho.st/lounge-ibiza-chillout-lounge?ref=rb26
-ICE RADIO WALDKRAIBURG 1 MIX SPEZIAL | https://irw.tunefm.de:8070/stream
+ICE RADIO WALDKRAIBURG 1 MIX SPEZIAL | http://irw.tunefm.de:8310/stream
 ICE RADIO WALDKRAIBURG 2 +++ BAHNBRECHENDE SCHLAGER AUS 60 JAHREN +++ DEUTSCHSPRACHIG UND MUNDART HITS AUS DEUTSCHLAND - ÖSTERREICH - SCHWEIZ | https://irw.tunefm.de:8410/stream
 ICE RADIO WALDKRAIBURG 3 DOLCE VITA MIT ITALIENISCHEN HITS | https://irw.tunefm.de:8050/stream
 ICE RADIO WALDKRAIBURG 4 +++ NUR DAS BESTE AUS 70 JAHREN ROCK MUSIK | https://irw.tunefm.de:8310/stream
 ICE RADIO WALDKRAIBURG 5 POP | https://irw.tunefm.de:8210/stream
 ICE RADIO WALDKRAIBURG 6 CLUB DANCE | https://irw.tunefm.de:8510/stream
 ICERADIO GERMANY | https://www.iceradio.net/listen
-ICH HASSE SPORT - BARBARADIO - 64 KBPS AAC | https://regiocast.streamabc.net/regc-barbaradioihsport6144808-aacplus-64-5747983?sABC=6o272os9%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.oneonenqvb.qr&aw_0_1st.playerid=streams.barbaradio.de&amsparams=playerid:streams.barbaradio.de;skey:1797729273
-ICH HASSE SPORT - BARBARADIO - 192 KBPS MP3 | https://regiocast.streamabc.net/regc-barbaradioihsport6144808-mp3-192-1670017?sABC=6o276p52%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.oneonenqvb.qr&aw_0_1st.playerid=streams.barbaradio.de&amsparams=playerid:streams.barbaradio.de;skey:1797745746
+ICH HASSE SPORT - BARBARADIO - 64 KBPS AAC | https://regiocast.streamabc.net/regc-barbaradioihsport6144808-aacplus-64-5747983?sABC=6o29r2q6%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.oneonenqvb.qr&aw_0_1st.playerid=streams.barbaradio.de&amsparams=playerid:streams.barbaradio.de;skey:1797907158
+ICH HASSE SPORT - BARBARADIO - 192 KBPS MP3 | https://regiocast.streamabc.net/regc-barbaradioihsport6144808-mp3-192-1670017?sABC=6o2n3691%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.oneonenqvb.qr&aw_0_1st.playerid=streams.barbaradio.de&amsparams=playerid:streams.barbaradio.de;skey:1797928593
 ICHTYS RADIO | http://server33109.streamplus.de/;?type=http&nocache=100024
 ICON RADIO | http://iconradio.stream.laut.fm/icon_radio
 ILLERKANAL | http://stream.laut.fm/illerkanal
@@ -2413,7 +2415,7 @@ JAYHITS RADIO | https://jayhitsradio.stream.laut.fm/jayhitsradio
 JAZZ AMBIENCE | https://streams.fluxfm.de/JazzAmbi/mp3-320/streams.fluxfm.de/
 JAZZ CHRISTMAS | https://jazzchristmas.stream.laut.fm/jazzchristmas?t302=2023-12-19_08-05-17&uuid=43cac575-4695-4eca-baf1-5d2f18f5897b
 JAZZ CLASSICS | https://streams.fluxfm.de/JazzClassics/mp3-320/streams.fluxfm.de/
-JAZZ ESSENZ | http://stream.laut.fm/jazzessenz
+JAZZ ESSENZ | https://jazzessenz.stream.laut.fm/jazzessenz
 JAZZ FM | https://stream.laut.fm/radiojazz
 JAZZ LOFT RADIO | http://jazzloft.stream.laut.fm/jazzloft
 JAZZ ROCK FUSION | http://stream.laut.fm/jazzrockfusion
@@ -2425,14 +2427,14 @@ JAZZPEARLS | http://stream.laut.fm/jazzpearls
 JAZZRADIO AFTER HOURS | https://after-hours.stream.laut.fm/after-hours
 JAZZRADIO BERLIN | https://stream.jazzradio.net/s/0b114127-f311-4cd5-a820-72ab7a2543ae/radio.mp3
 JAZZRADIO GROOVEFM | http://streaming.groovefm.de/
-JAZZRADIO SCHWQRZENSTEIN | http://fluxfm.streamabc.net/flx-jazzradio-mp3-320-9214342?sABC=6o26q48o%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797706891
+JAZZRADIO SCHWQRZENSTEIN | http://fluxfm.streamabc.net/flx-jazzradio-mp3-320-9214342?sABC=6o297n4p%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797880396
 JAZZWELT | https://jazzwelt.stream.laut.fm/jazzwelt
 JCRADIO | http://stream.laut.fm/jcradio
 JCRADIO4M3 | http://stream.laut.fm/jcradio4m3
 JECKRADIO | https://stream.laut.fm/jeckradio
-JENNY.FM | http://stream2.jenny.fm:9000/
+JENNY.FM | http://stream1.jenny.fm:8500/
 JESUS | http://jesus.stream.laut.fm/jesus
-JESUS DEINE HOFFNUNG | http://stream.laut.fm/jesus-deine-hoffnung-radio
+JESUS DEINE HOFFNUNG | https://jesus-deine-hoffnung-radio.stream.laut.fm/jesus-deine-hoffnung-radio
 JNEW RADIO | https://jnew.stream.laut.fm/jnew
 JOERN | https://f111.rndfnk.com/ard/br/br1/schwaben/mp3/128/stream.mp3?cid=01FB9N5C4BXMKX1QXQ5P4GKJH4&sid=3HP7pbkeFGqt5wJUzteua4v8vBj&token=DrkYsiVSQIic1S1tG4P_VwsUfQl_up2PWVM3jdAcfAA&tvf=ynn3fB1dyBhmMTExLnJuZGZuay5jb20
 JOY - FUNKY SOUNDS 4 CENTRAL EUROPE | https://joy.stream.laut.fm/joy
@@ -2522,7 +2524,7 @@ KLASSIK RADIO - PURE MOZART | http://stream.klassikradio.de/mozart/mp3-128/vtune
 KLASSIK RADIO - PURE VERDI | http://stream.klassikradio.de/verdi/mp3-128/
 KLASSIK RADIO - ROCK MEETS KLASSIK | http://stream.klassikradio.de/rockclassic/mp3-128/www.klassikradio.de/
 KLASSIK RADIO - ROMANTISCHER ABEND | https://stream.klassikradio.de/romantik/mp3-192/select
-KLASSIK RADIO - SMOOTH | http://klassikr.streamabc.net/klr-smooth-mp3-128-7968529?sABC=6o26rps0%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbfher&aw_0_1st.playerid=radiosure&amsparams=playerid:radiosure;skey:1797713136
+KLASSIK RADIO - SMOOTH | http://klassikr.streamabc.net/klr-smooth-mp3-128-7968529?sABC=6o29957p%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbfher&aw_0_1st.playerid=radiosure&amsparams=playerid:radiosure;skey:1797887356
 KLASSIK RADIO - SWINGING CHRISTMAS | https://klassikr.streamabc.net/klr_t8btqytdgqw_drfy-aac-128-3828900?sABC=675890qo%230%23orq240r0103qo0337onr6o922140oq34%23&zrgnvq=p3pr279q-1961-4q5n-nrr8-r1958np6p5q4&ezfvq=fryrpg-jro&aw_0_1st.playerid=%26metaid%3Dc3ce279d-1961-4d5a-aee8-e1958ac6c5d4%26rmsid%3Dselect-web&amsparams=playerid:%26metaid%3Dc3ce279d-1961-4d5a-aee8-e1958ac6c5d4%26rmsid%3Dselect-web;skey:1733857499
 KLASSIK RADIO - TILL BRÖNNER | http://stream.klassikradio.de/tillbroenner/mp3-128/
 KLASSIK RADIO BACH | https://stream.klassikradio.de/purebach/aac-64/radiode/
@@ -2660,7 +2662,7 @@ LAUT.FM EUROBEAT | http://eurobeat.stream.laut.fm/eurobeat
 LAUT.FM EURODANCE | http://stream.laut.fm/eurodance
 LAUT.FM F4BIX | http://stream.laut.fm/f4bix
 LAUT.FM FANTASYRADIO | http://stream.laut.fm/fantasyradio
-LAUT.FM FREAKOUT | http://freakout.stream.laut.fm/freakout
+LAUT.FM FREAKOUT | http://stream.laut.fm/freakout
 LAUT.FM FREESTYLE | https://stream.laut.fm/freestyle
 LAUT.FM GERMANGRAP | http://stream.laut.fm/germangrap
 LAUT.FM GERMANWORSHIP | http://stream.laut.fm/germanyworship
@@ -2771,7 +2773,6 @@ LIPPE SOUND RADIO | https://stream.laut.fm/lippe-sound
 LIPPSTADT-FM | https://lippstadtfm.stream.laut.fm/lippstadtfm
 LISZT BY EPIC PIANO | https://stream.epic-piano.com/liszt?ref=radiobrowser
 LITERATUR-MUSIK | https://literatur-musik.stream.laut.fm/literatur-musik
-LIVESTREAM BIBELLESUNG DEUTSCH | http://segenswelle.de:8000/bibellesung-de
 LIVESTREAM BIBELLESUNG PLAUTDIETSCH | http://segenswelle.de:8000/bibellesung-pld
 LIVESTREAM BIBELLESUNG RUSSISCH | http://segenswelle.de:8000/bibellesung-ru
 LIVESTREAM BIBELLESUNG SPANISCH | http://segenswelle.de:8000/bibellesung-es
@@ -2822,6 +2823,7 @@ M1.FM - SOFTPOP | http://tuner.m1.fm/softpop.mp3
 M1.FM - TOP OF THE CHARTS | http://tuner.m1.fm/charts.mp3
 M1.FM CLUBMIX | https://tuner.m1.fm/clubmix.mp3
 M1.FM OLDIES | http://tuner.m1.fm/oldies.mp3
+M94.5 | https://stream.m945.de/m945-hq.mp3
 M'ERA LUNA FM | https://meralunafm.radionetz.de/meralunafm.mp3
 MABU BEATZ DUB TECHNO | http://78.47.31.164:8002/dub
 MABU BEATZ RADIO - MINIMAL | https://audio.mabu-beatz-radio.com:8003/minimal
@@ -2870,10 +2872,9 @@ MBG NEUWIED-GLADBACH | https://radio.mbg-gladbach.de:8443/live
 MBG VERSMOLD | https://server7.streamserver24.com:61424/stream
 MBGW GOTTESDIENST | https://webradio.mbgw.de/stream
 MBGW LIVE-STREAM | http://webradio.mbgw.de:8000/stream
-MDR | http://mdr-284280-0.sslcast.mdr.de/mdr/284280/0/mp3/high/stream.mp3
-MDR AKTUELL (LOW) | http://mdr-284340-0.sslcast.mdr.de/mdr/284340/0/mp3/high/stream.mp3
+MDR AKTUELL | http://mdr-284340-0.sslcast.mdr.de/mdr/284340/0/mp3/high/stream.mp3
 MDR JUMP | http://mdr-284320-0.cast.mdr.de/mdr/284320/0/mp3/high/stream.mp3
-MDR KLASSIK (AAC) | http://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/high/stream.mp3
+MDR KLASSIC | http://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/high/stream.mp3
 MDR KLASSIK MP3 256 | https://mdr-284350-0.sslcast.mdr.de/mdr/284350/0/mp3/max/stream.mp3
 MDR KULTUR (AAC, HIGH) | http://mdr-284310-0.sslcast.mdr.de/mdr/284310/0/mp3/high/stream.mp3
 MDR KULTUR KLASSIK IM KONZERT | http://mdr-284311-0.sslcast.mdr.de/mdr/284311/0/mp3/high/stream.mp3
@@ -2891,7 +2892,7 @@ MDR SCHLAGERWELT SACHSEN-ANHALT | http://mdr-990701-0.sslcast.mdr.de/mdr/990701/
 MDR SCHLAGERWELT THÜRINGEN | http://mdr-990601-0.sslcast.mdr.de/mdr/990601/0/mp3/high/stream.mp3
 MDR SPUTNIK | http://mdr-284330-0.cast.mdr.de/mdr/284330/0/mp3/high/stream.mp3
 MDR SPUTNIK (AAC) | http://mdr-284330-0.sslcast.mdr.de/mdr/284330/0/mp3/high/stream.mp3
-MDR SPUTNIK CLUB | http://mdr-284331-2.sslcast.mdr.de/mdr/284331/2/mp3/high/stream.mp3
+MDR SPUTNIK CLUB (AAC) | http://mdr-284331-2.sslcast.mdr.de/mdr/284331/2/mp3/high/stream.mp3
 MDR SPUTNIK INSOMNIA | http://mdr-284331-3.sslcast.mdr.de/mdr/284331/3/mp3/high/stream.mp3
 MDR SPUTNIK POPKULT | http://mdr-284331-4.sslcast.mdr.de/mdr/284331/4/mp3/high/stream.mp3
 MDR SPUTNIK ROBOTON | http://mdr-284331-5.sslcast.mdr.de/mdr/284331/5/mp3/high/stream.mp3
@@ -2923,7 +2924,7 @@ MELODIC ROCK | https://munichhh.stream.vip/live/mp3-192
 MELODIC-ROCK-INSIDE | https://melodic-rock-inside.stream.laut.fm/melodic-rock-inside
 MELOKNIGHT | https://stream.laut.fm/meloknight
 MEMORYHITS FM | https://memoryhits.stream.laut.fm/memoryhits
-MEMORYRADIO 1 | http://www.memoryradio.de:4000/
+MEMORYRADIO 1 | http://www.memoryradio.de/radio1
 MEMORYRADIO 2 | http://www.memoryradio.de:5000/
 MEMORYRADIO 32 KBIT/S | http://memoryradio.de:4100/;
 MERSEBLATTFM | https://stream.laut.fm/radioclubbing
@@ -2990,7 +2991,7 @@ MTC-FM | https://stream.laut.fm/mtc-fm
 MUHKI FM | https://radio.muhki-fm.de/listen/muhki_fm/radio.mp3
 MUNDART-RADIO | http://stream.laut.fm/mundartradio
 MUNICH VINYL RADIO | https://stream.munichvinylradio.de/listen/mvr/stream.aac
-MUNICH'S HARDEST HITS | http://munichhh.streamabc.net/munichhh-mhhlive-mp3-320-5827809
+MUNICH'S HARDEST HITS | http://munichhh.stream.vip/live/mp3-320/
 MUNICH.FM | https://stream.radio.co/s45c829d4f/listen
 MUNICHLIVE | https://munichlive.stream.laut.fm/munichlive
 MUSEUMSRADIO | http://museum.streamserver24.com:8000/stream
@@ -3125,7 +3126,7 @@ NORA OLDIES | http://streams.norawebstreams.de/nora-oldies/mp3-128/homepage/
 NORA WEBSTREAM | http://streams.norawebstreams.de/nora-live/mp3-128/homepage/
 NORA WEIHNACHTEN | http://streams.norawebstreams.de/nora-event01/mp3-192/streams.norawebstreams.de/
 NORDPOLRADIO | https://stream.laut.fm/nordpolradio
-NORDSEEWELLE 2 | https://nsw.streamabc.net/nsw-radionsw2-mp3-128-3629106
+NORDSEEWELLE 2 | https://stream.radio-nordseewelle.de/live/mp3-192/stream.radio-nordseewelle.de/
 NORDTV24 RADIO | https://radio.nordtv24.eu/listen/nordtv24_radio/radio.mp3
 NORTHCOAST | https://northcoast.stream.laut.fm/northcoast
 NOSTALGIE - DISCOFEVER | http://nrj.de/nostalgiediscofever
@@ -3143,7 +3144,7 @@ NRG REGGAE | http://nrj.de/reggae
 NRJ DANCE | https://edge09.streamonkey.net/energy-dance/stream/mp3?aggregator=shorty
 NRJ HAMBURG | https://frontend.streamonkey.net/energy-hamburg/stream/mp3
 NRJ SACHSEN - HIT MUSIC ONLY | https://nrj.de/sachsen
-NRW1 | http://audiotainment-sw.streamabc.net/atsw-bigfmnrw-mp3-128-1091112?sABC=6o276270%231%2363p0po933o71po559659o88qrs0po05o%23z3hzc3&listenerid=63c0cb933b71cb559659b88def0cb05b&aw_0_1st.playerid=m3ump3&amsparams=playerid:m3ump3;skey:1797743216
+NRW1 | http://audiotainment-sw.streamabc.net/atsw-bigfmnrw-mp3-128-1091112?sABC=6o2n08o3%231%232qsp4q189r6p77715547859203q8n440%23z3hzc3&listenerid=2dfc4d189e6c77715547859203d8a440&aw_0_1st.playerid=m3ump3&amsparams=playerid:m3ump3;skey:1797916851
 NRW PARADISO | https://streams.paradiso.de/Para-NRW/aac-64/Web/?aw_0_req.userConsentV2=CPw9PgAPw9PgAAFADBDEDTCsAP_AAEPAAAYgHvQBgAWAFzAP2AvMBuAD3gLzgBAFzAXmAAAA.YAAAAAAAAAAA
 NRW ROCKT! | https://stream.laut.fm/nrw_rockt
 NSR STADTRADIO | https://stream.laut.fm/nsr-das-stadtradio
@@ -3348,7 +3349,7 @@ PROGSCHUPPEN | https://stream.laut.fm/progschuppen
 PROJECT FM | https://project.stream.laut.fm/project
 PROMO.FABRIK-RADIO | https://stream.laut.fm/promofabrik-radio
 PRONOIZE RADIO | http://stream.laut.fm/pronoize-radio
-PSR LOVE-SONGS | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o277q43%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797750083
+PSR LOVE-SONGS | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o2n25qr%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797924318
 PSY | http://streamer.psyradio.org:8020/
 PSY TRANCE | https://stream.technolovers.fm/psytrance?ref=radiobrowser
 PSYCHEDELIC GOA TRANCE PRO DARKSPY | https://psychedelicgoatranceprodarkspy.stream.laut.fm/psychedelic_goa_trance_pro_darkspy
@@ -3384,39 +3385,39 @@ R. BOB POWER METAL | https://streams.radiobob.de/powermetal/mp3-192/homepage/?mo
 R. BOB ROCK HITS | https://streams.radiobob.de/bob-rockhits/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671407549&cb=993598045&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 R. BOB ROCK PARTY | https://streams.radiobob.de/rockparty/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671488618&cb=70777663&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 R. BOB SYMPHONIC METAL | https://streams.radiobob.de/symphmetal/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671584174&cb=203190390&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
-R.SA 1.000 90ER | http://rsa.streamabc.net/regc-rsa1000neunziger-mp3-192-5678094?sABC=6o278532%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797752114
-R.SA 1.000 ACHTZIGER | http://rsa.streamabc.net/regc-rsasachsen80er10007201078-mp3-192-1213115?sABC=6o271n98%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797724824
-R.SA 60ER OLDIES | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o2750o9%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797738681
+R.SA 1.000 90ER | http://rsa.streamabc.net/regc-rsa1000neunziger-mp3-192-5678094?sABC=6o2n428p%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797931660
+R.SA 1.000 ACHTZIGER | http://rsa.streamabc.net/regc-rsasachsen80er10007201078-mp3-192-1213115?sABC=6o29prq5%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797902037
+R.SA 60ER OLDIES | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o29s839%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797912633
 R.SA 60EW OLDIES | https://streams.rsa-sachsen.de/60er/mp3-192/homepage/?mode=preroll
 R.SA 70ER OLDIES | http://streams.rsa-sachsen.de/70er/mp3-192
-R.SA 80ER DISCO | http://rsa.streamabc.net/regc-rsasachsen80erdisco8061125-mp3-192-1208176?sABC=6o2736pr%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797732046
-R.SA 80ER HITS | http://rsa.streamabc.net/regc-rsasachsen80erhit6987502-mp3-192-7246852?sABC=6o277ons%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797749679
-R.SA 80ER ITALO DISCO HITS | http://rsa.streamabc.net/regc-rsasachsenitalo3107586-mp3-192-8734471?sABC=6o273r0r%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797733902
+R.SA 80ER DISCO | http://rsa.streamabc.net/regc-rsasachsen80erdisco8061125-mp3-192-1208176?sABC=6o29qnn8%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797905064
+R.SA 80ER HITS | http://rsa.streamabc.net/regc-rsasachsen80erhit6987502-mp3-192-7246852?sABC=6o2n22q5%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797923541
+R.SA 80ER ITALO DISCO HITS | http://rsa.streamabc.net/regc-rsasachsenitalo3107586-mp3-192-8734471?sABC=6o29r3p5%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797907397
 R.SA - 1.000 80ER | http://streams.rsa-sachsen.de/80er1000/mp3-192/streams.rsa-sachsen.de/
-R.SA - DAS BEATLES RADIO | http://rsa.streamabc.net/regc-rsasachsenbeatles9332348-mp3-192-8776045?sABC=6o26rn7q%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797712509
+R.SA - DAS BEATLES RADIO | http://rsa.streamabc.net/regc-rsasachsenbeatles9332348-mp3-192-8776045?sABC=6o298qs0%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797885424
 R.SA BEATLES | http://rsa.streamabc.net/regc-rsasachsenbeatles9332348-mp3-192-8776045?sABC=66r970p8%230%236080533n48sp2nrq0o4389q6o67o3qps%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1726574792
 R.SA BEATLES [64 KBPS] | http://streams.rsa-sachsen.de/rsa-beatles/aac-64/mediaplayerrsa
-R.SA CLASSIC ROCK | http://rsa.streamabc.net/regc-rsasachsenclassicrock3421631-mp3-192-7445731?sABC=6o2776p0%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797748416
-R.SA COUNTRY | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o279322%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797755682
+R.SA CLASSIC ROCK | http://rsa.streamabc.net/regc-rsasachsenclassicrock3421631-mp3-192-7445731?sABC=6o2n21op%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797923260
+R.SA COUNTRY | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o2n3p20%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797930016
 R.SA DAS SCHNARCHNASENRADIO | http://streams.rsa-sachsen.de/rsa-schnarchnase/mp3-192/streams.rsa-sachsen.de/
 R.SA DIETER BOHLEN STREAM | https://streams.rsa-sachsen.de/dieterbohlen/aac-64/streams.rsa-sachsen.de/
-R.SA DISCO | http://rsa.streamabc.net/regc-rsasachsendisco8844938-mp3-192-6537057?sABC=6o272922%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797728546
-R.SA HINHOERKANAL | http://rsa.streamabc.net/regc-rsasachsenhinhoer1324234-mp3-192-6238970?sABC=6o27302r%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797730350
+R.SA DISCO | http://rsa.streamabc.net/regc-rsasachsendisco8844938-mp3-192-6537057?sABC=6o29qn3p%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797904956
+R.SA HINHOERKANAL | http://rsa.streamabc.net/regc-rsasachsenhinhoer1324234-mp3-192-6238970?sABC=6o29r231%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797906993
 R.SA HINHÖRKANAL | http://streams.rsa-sachsen.de/rsa-hinhoer/mp3-128/streams.rsa-sachsen.de/
 R.SA ITALO DISCO | https://rsa.streamabc.net/regc-rsasachsenitalo3107586-mp3-128-5550303?
 R.SA LEIPZIG | https://rsa.streamabc.net/regc-rsalivesnlpz-mp3-192-9658437
-R.SA LIVE | https://rsa.streamabc.net/regc-rsalive-mp3-192-5989815?sABC=6o26qq6q%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797709165
-R.SA LIVE DRESDEN | http://rsa.streamabc.net/regc-rsalivesnddn-mp3-192-4941659?sABC=6o273s8r%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797734286
-R.SA MAXIS MAXIMAL | http://rsa.streamabc.net/regc-rsasachsenmaxis7484300-mp3-192-1153636?sABC=6o26s79q%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797715869
-R.SA MUSIK MIX NONSTOP | http://rsa.streamabc.net/regc-rsasachsenmusikmix4183965-mp3-192-1156593?sABC=6o274rq0%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797738192
-R.SA OLDIECLUB | http://rsa.streamabc.net/regc-rsasachsenoldies7771147-mp3-192-7903832?sABC=6o26po71%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797704561
-R.SA OSTROCK | http://rsa.streamabc.net/regc-rsasachsenostrock7923745-mp3-192-1162842?sABC=6o2759q7%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797741015
-R.SA ROCKZIRKUS | http://rsa.streamabc.net/regc-rsasachsenrockzirkus8440598-mp3-192-3220659?sABC=6o273268%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797730920
-R.SA ROLLING STONES RADIO | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o278qp0%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797754304
-R.SA SCHLAGER | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o27573p%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797740348
-R.SA SOMMER | http://rsa.streamabc.net/regc-rsasachsensommer1698422-mp3-192-4974319?sABC=6o26r229%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797710377
-R.SA WEIHNACHTSRADIO | http://rsa.streamabc.net/regc-rsasachsenevent017364573-mp3-192-8804524?sABC=6o278764%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797752676
-R.SH 80ER | http://regiocast.streamabc.net/regc-rsh80er1596559-mp3-192-2589793?sABC=6o2779s7%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efu.qr&aw_0_1st.playerid=streams.rsh.de&amsparams=playerid:streams.rsh.de;skey:1797749239
+R.SA LIVE | https://rsa.streamabc.net/regc-rsalive-mp3-192-5989815?sABC=6o298090%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797882000
+R.SA LIVE DRESDEN | http://rsa.streamabc.net/regc-rsalivesnddn-mp3-192-4941659?sABC=6o29r922%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797908770
+R.SA MAXIS MAXIMAL | http://streams.rsa-sachsen.de/maxis/mp3-128/streams.rsa-sachsen.de/
+R.SA MUSIK MIX NONSTOP | http://rsa.streamabc.net/regc-rsasachsenmusikmix4183965-mp3-192-1156593?sABC=6o29s2s0%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797911280
+R.SA OLDIECLUB | http://rsa.streamabc.net/regc-rsasachsenoldies7771147-mp3-192-7903832?sABC=6o297q79%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797881209
+R.SA OSTROCK | http://streams.rsa-sachsen.de/rsa-ostrock/mp3-192/
+R.SA ROCKZIRKUS | http://rsa.streamabc.net/regc-rsasachsenrockzirkus8440598-mp3-192-3220659?sABC=6o29qn76%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797905014
+R.SA ROLLING STONES RADIO | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o2n330n%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797927690
+R.SA SCHLAGER | http://rsa.streamabc.net/regc-rsasachsen60erold5866133-mp3-192-1592541?sABC=6o2n00os%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797914815
+R.SA SOMMER | http://rsa.streamabc.net/regc-rsasachsensommer1698422-mp3-192-4974319?sABC=6o298rrp%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.efn-fnpufra.qr&aw_0_1st.playerid=streams.rsa-sachsen.de&amsparams=playerid:streams.rsa-sachsen.de;skey:1797885676
+R.SA WEIHNACHTSRADIO | http://streams.rsa-sachsen.de/rsa-event01/mp3-192/streams.rsa-sachsen.de/
+R.SH 80ER | http://regiocast.streamabc.net/regc-rsh80er1596559-mp3-192-2589793?sABC=6o2n2584%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efu.qr&aw_0_1st.playerid=streams.rsh.de&amsparams=playerid:streams.rsh.de;skey:1797924228
 R.SH 90ER | http://streams.rsh.de/90er/mp3-192/homepage/
 R.SH - OLDIES | https://streams.rsh.de/oldies/mp3-192/
 R.SH AUF SYLT | http://streams.rsh.de/rsh-sylt/mp3-192/homepage/
@@ -3424,7 +3425,7 @@ R.SH DANCE | http://streams.rsh.de/dance/mp3-192/homepage/
 R.SH DEUTSCH | http://streams.rsh.de/deutsch/mp3-192/homepage/
 R.SH FRESH | http://streams.rsh.de/fresh/mp3-192/homepage/
 R.SH GUTE-LAUNE | http://streams.rsh.de/gutelaune/mp3-192/mediaplayer
-R.SH LIVE | http://rsh.streamabc.net/regc-rshlive-mp3-128-7643923?sABC=6o2749o0%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.efu.qr&aw_0_1st.playerid=streams.rsh.de&amsparams=playerid:streams.rsh.de;skey:1797736880
+R.SH LIVE | https://streams.rsh.de/deutsch/mp3-192/streams.rsh.de/
 R.SH MITTMANN MIX | http://streams.rsh.de/rsh-mittmannmix/mp3-192/homepage/
 R.SH MUSIK-MIX-NONSTOP | https://streams.rsh.de/musikmix/mp3-192/streams.rsh.de/
 R.SH RELAX | http://streams.rsh.de/relax/mp3-192/homepage/
@@ -3449,7 +3450,7 @@ RADIO 3 / RBB / MQ | http://www.rbbkultur.de/livemp3_m
 RADIO 4U | https://stream.laut.fm/radio-4-u
 RADIO 7 | https://streams.radio7.de/dab/mp3-192/web/
 RADIO 7 - 90ER BOYGROUPS | https://radio7.streamabc.net/87-90erboygroups-mp3-192-6990922
-RADIO 7 - VATERTAG HITS | https://radio7.streamabc.net/87-vatertaghits-mp3-192-4679373?sABC=6o27536r%230%23nq59s62359o2nr38nsp8150610pq18p9%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1797739374
+RADIO 7 - VATERTAG HITS | https://radio7.streamabc.net/87-vatertaghits-mp3-192-4679373?sABC=6o29s975%230%23nq59s62359o2nr38nsp8150610pq18p9%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1797912949
 RADIO 7 DANCE PARTY | https://radio7.streamabc.net/87-danceparty-mp3-192-7041831
 RADIO 8 - ANSBACH DE | https://live.radio8.de:8003/liver8
 RADIO 8 - MEGAHER(T)Z FÜR MITTELFRANKEN | https://live.radio8.de/radio8.mp3
@@ -3510,6 +3511,7 @@ RADIO AM BAD | https://stream.laut.fm/radio-am-bad-2
 RADIO AMAZING | http://radio-amazing.stream.laut.fm/radio-amazing
 RADIO AMR | https://c25.radioboss.fm:8425/stream
 RADIO ANDREO | https://stream.laut.fm/radio_andreo
+RADIO ANIMA ITALIANA | https://stream.laut.fm/radio-anima-italiana
 RADIO ANKERHERZ | https://fra-pioneer08.dedicateware.com:3035/stream
 RADIO ANNETT | https://s10.streamingcloud.online/stream/13550
 RADIO ANTANI | https://radioantani.ddns.net:8000/radio.mp3
@@ -3564,7 +3566,7 @@ RADIO BLACKPEARL | http://radioblackpearl.stream.laut.fm/radioblackpearl
 RADIO BLAESS - VOLKSMUSIK OLDIES | https://schwany.streampanel.cloud/10-blaess
 RADIO BLAU | http://stream.radioblau.de/
 RADIO BLAU MAIRLIST | http://icecast.radioblau.de:8000/247
-RADIO BOB | http://streams.radiobob.de/bob-live/mp3-192/streams.radiobob.de/
+RADIO BOB | http://streams.radiobob.de/bob-acdc/mp3-128/streams.radiobob.de/%20###%20AC/DC%20Collection
 RADIO BOB - 70ER ROCK [AAC / 64 KBPS] | https://streams.radiobob.de/70errock/aac-64/streams.radiobob.de/
 RADIO BOB - BLUES [AAC / 64 KBPS] | https://streams.radiobob.de/blues/aac-64/streams.radiobob.de/
 RADIO BOB - BLUES [MP3 / 192 KBPS] | https://streams.radiobob.de/blues/mp3-192/streams.radiobob.de/
@@ -3595,7 +3597,7 @@ RADIO BOB ROCK 80S | https://streams.radiobob.de/bob-80srock/mp3-192/homepage/?m
 RADIO BOB ROCK 90S | https://streams.radiobob.de/bob-90srock/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671496400&cb=665162086&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 RADIO BOB ROCK 2000S | http://streams.radiobob.de/2000er/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671496592&cb=731233259&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 RADIO BOB ROCK OLDIES STREAM | https://regiocast.streamabc.net/regc-radiobobrockoldies5305732-mp3-192-7451164
-RADIO BOB ROCKABILLY | https://streams.radiobob.de/bob-rockabilly/mp3-192
+RADIO BOB ROCKABILLY | http://streams.radiobob.de/bob-rockabilly/mp3-192/mediaplayer
 RADIO BOB STONER ROCK 64KBPS | https://streams.radiobob.de/stonerrock/aac-64/streams.radiobob.de/
 RADIO BOB UNPLUGGED | https://streams.radiobob.de/bob-chillout/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671329893&cb=578119&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 RADIO BOB! 70ER ROCK | https://streams.radiobob.de/70errock/mp3-192/streams.radiobob.de/
@@ -3607,7 +3609,7 @@ RADIO BOB! - ROCKPARTY | https://streams.radiobob.de/rockparty/mp3-192/streams.r
 RADIO BOB! - SYMPHONIC METAL | https://streams.radiobob.de/symphmetal/mp3-192/streams.radiobob.de/
 RADIO BOB! AC DC | https://streams.radiobob.de/bob-acdc/mp3-192/homepage/?mode=preroll&aw_0_1st.skey=1671324640&cb=215511618&aw_0_1st.playerid=radiobob_web&aw_0_req.userConsentV2=CPkIkEAPkIkEAAFADBDECvCsAP_AAEPAAAYgI9td_H__bW9j-f5_aft0eY1P9_rz7uQzDhfNk-4F3L_W_LwX52E7NF36tq4KmR4ku1LBIQNlHMHUDUmwaokVryHsak2cpSNKJ7BEknMZOydYGF9Pmxtj-QKY5v5_d3bx2D-t_9v-39z338VXn3d53-_02PDdV599Dfn9fR_b89KP9958v4v8_____3_e__3_74I9gEmGrcQBdmWODNoGEUCIEYVhIRQKACCgGFogIAHBwU7KwCfWECABAKAIwIgQ4AowIBAAAJAEhEAEgRYIAAARAIAAQAIAEIAGBgEFgBYGAQAAgGgYohQACBIAZEBEUpgQFQJBAS2VCCUFUhphAFWWAFAIjYKABEEgIpAAEBYOAYIkBKxYIEmKN8gBGCFAKJUIAgaADAAEEexEAGAAII9ioAMAAQR7GQAYAAgj2AAA.YAAAAAAAAAAA&aw_0_1st.kuid=kppidff_PQ5ovBN7&aw_0_1st.ksg=%5B%22vz9c46692%22%5D&listenerid=c47683ff451bdf8ebe068dea8a897b50
 RADIO BOB! BOB'S METALCORE | http://streams.radiobob.de/metalcore/mp3-192/streams.radiobob.de/
-RADIO BOB! BOBS 80ER ROCK | http://streams.radiobob.de/bob-80srock/mp3-192/streams.radiobob.de/
+RADIO BOB! BOBS 80ER ROCK | http://regiocast.streamabc.net/regc-radiobob80srock2115424-mp3-192-2080682?sABC=6o29p80q%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797900301
 RADIO BOB! BOBS 90ER ROCK | http://streams.radiobob.de/bob-90srock/mp3-192/streams.radiobob.de/
 RADIO BOB! BOBS ALTERNATIVE ROCK | http://streams.radiobob.de/bob-alternative/mp3-192/streams.radiobob.de/
 RADIO BOB! BOBS BEST OF ROCK - ALPHAELWEDRITSCH | http://streams.radiobob.de/bob-bestofrock/mp3-192/streams.radiobob.de/
@@ -3616,7 +3618,7 @@ RADIO BOB! BOBS DEATH METAL | http://streams.radiobob.de/deathmetal/mp3-128/stre
 RADIO BOB! BOBS FESTIVALSOMMER | http://streams.radiobob.de/bob-festival/mp3-192/streams.radiobob.de/
 RADIO BOB! BOBS GOTHIC ROCK | http://streams.radiobob.de/gothic/mp3-192/streams.radiobob.de/
 RADIO BOB! BOBS GRUNGE | http://streams.radiobob.de/bob-grunge/mp3-192/streams.radiobob.de/
-RADIO BOB! BOBS HARTE SAITE | http://regiocast.streamabc.net/regc-radiobobhartesaite4742158-mp3-192-1633493?sABC=6o276rpp%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797746380
+RADIO BOB! BOBS HARTE SAITE | http://regiocast.streamabc.net/regc-radiobobhartesaite4742158-mp3-192-1633493?sABC=6o2n12s0%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797919472
 RADIO BOB! BOBS KUSCHELROCK | http://streams.radiobob.de/bob-kuschelrock/mp3-192/streams.radiobob.de/
 RADIO BOB! BOBS LIVE-STREAM HESSEN | http://streams.radiobob.de/bob-live/mp3-192/mediaplayer
 RADIO BOB! BOBS METAL | http://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
@@ -3636,13 +3638,13 @@ RADIO BOB! DEATH METAL (192KBPS) | https://streams.radiobob.de/deathmetal/mp3-19
 RADIO BOB! DER DUNKLE PARABELRITTER | https://streams.radiobob.de/ritter/mp3-192/
 RADIO BOB! DONOTS | https://streams.radiobob.de/donots/mp3-192/streams.radiobob.de/
 RADIO BOB! ELECTRO ROCK | https://streams.radiobob.de/electrorock/mp3-192/streams.radiobob.de/
-RADIO BOB! EMO | https://regiocast.streamabc.net/regc-radiobobemo1934616-mp3-192-5631513?sABC=6o275nsn%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797741306
+RADIO BOB! EMO | https://regiocast.streamabc.net/regc-radiobobemo1934616-mp3-192-5631513?sABC=6o2n09q4%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797917140
 RADIO BOB! FURY IN THE SLAUGHTERHOUSE | https://streams.radiobob.de/fury/mp3-192/
 RADIO BOB! GUITAR HEROES | https://streams.radiobob.de/guitarheroes/mp3-192/
 RADIO BOB! HARTE SAITE | https://streams.radiobob.de/bob-hartesaite/mp3-192/streams.radiobob.de/
 RADIO BOB! IRON MADEN | https://streams.radiobob.de/bob-ironmaiden/mp3-192/
 RADIO BOB! KISS | https://streams.radiobob.de/kiss/mp3-192/
-RADIO BOB! LIVESTREAM HESSEN | http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o28s976%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797847414
+RADIO BOB! LIVESTREAM HESSEN | http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o29s3r8%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797911528
 RADIO BOB! M. SAMMET | http://streams.radiobob.de/sammet/mp3-192/mediaplayer/
 RADIO BOB! METAL (192KBPS) | https://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
 RADIO BOB! MITTELALTER-ROCK | http://streams.radiobob.de/mittelalter/mp3-128/streams.radiobob.de/
@@ -3667,7 +3669,7 @@ RADIO BOCHUM - OLDIES | http://rnrw.cast.addradio.de/rnrw-0140/deinoldieradio/mp
 RADIO BOCHUM - ROCK | http://rnrw.cast.addradio.de/rnrw-0140/deinrock/high/stream.mp3
 RADIO BOCHUM - TOP 40 | http://rnrw.cast.addradio.de/rnrw-0140/deintop40/high/stream.mp3
 RADIO BODY MUSIC | https://radio-body-music.stream.laut.fm/radio-body-music
-RADIO BOLLERWAGEN | https://stream.ffn.de/radiobollerwagen/mp3-192/stream.mp3
+RADIO BOLLERWAGEN | https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562
 RADIO BONN/RHEIN-SIEG | http://stream.lokalradio.nrw/rbrs
 RADIO BOOGIE-WOOGIE | https://radioboogie-woogie.stream.laut.fm/radio_boogie-woogie
 RADIO BREIDENBACH | http://radiobreidenbach.sp.radio.fm/stream
@@ -3675,11 +3677,11 @@ RADIO BREIDENBACH,AUTODJ | https://radiobreidenbach.sp.radio.fm/stream
 RADIO BREMEN 1 | https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3
 RADIO BREMEN 4 | https://icecast.radiobremen.de/rb/bremenvier/live/mp3/128/stream.mp3
 RADIO BRENNER | https://stream.laut.fm/radiobrenner
-RADIO BROCKEN | http://fhhalle.streamabc.net/fhhal-rblive-mp3-256-3654873?sABC=6o26sro9%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1797717689
+RADIO BROCKEN | http://fhhalle.streamabc.net/fhhal-rblive-mp3-256-3654873?sABC=6o29n219%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1797890585
 RADIO BROCKEN 80ER | https://stream.radiobrocken.de/80er/mp3-256
 RADIO BROCKEN 90ER | https://stream.radiobrocken.de/90er/mp3-256
 RADIO BROCKEN 2023 | https://stream.radiobrocken.de/live/mp3-256
-RADIO BROCKEN - KULTHITS | http://fhhalle.streamabc.net/fhhal-brocken80er-mp3-256-3155073?sABC=6o26o5rr%230%23815p2o5642oq6o530n6pqop2582r6rnq%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1797699054
+RADIO BROCKEN - KULTHITS | http://fhhalle.streamabc.net/fhhal-brocken80er-mp3-256-3155073?sABC=6o295prs%230%23815p2o5642oq6o530n6pqop2582r6rnq%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1797872879
 RADIO BROCKEN CHART-HITS | https://stream.radiobrocken.de/chart-hits/mp3-256
 RADIO BROCKEN FETENHITS | https://stream.radiobrocken.de/fete/mp3-256
 RADIO BROCKEN KINDERZEIT | https://stream.radiobrocken.de/kinderzeit/mp3-256
@@ -3751,10 +3753,11 @@ RADIO EGRENSIS | https://radio-egrensis.stream.laut.fm/radio-egrensis
 RADIO EINS | http://radioeins.de/stream
 RADIO EINS COBURG | http://rs3.stream24.net/radio-eins.mp3
 RADIO EINS / RBB / NEUER STREAM / NIEDRIGE QUALITÄT | http://www.radioeins.de/livemp3_s
+RADIO ELLINADIKO | https://radio.streamings.gr/proxy/radioellinadiko?mp=/stream
 RADIO EMDEN | https://laut.fm/emden
 RADIO EMERGENCY | https://azure.radio-emergency.de/listen/radio-emergency/radio.mp3
 RADIO EMERSACKER | https://laut.fm/emersacker
-RADIO EMSCHER LIPPE | https://stream.lokalradio.nrw/444zbzg
+RADIO EMSCHER LIPPE | https://stream.lokalradio.nrw/444zbz2
 RADIO EMSCHER LIPPE - DEIN 80ER RADIO | http://rnrw.cast.addradio.de/rnrw-0166/dein80er/high/stream.mp3
 RADIO EMSCHER LIPPE - DEIN 90ER RADIO | http://rnrw.cast.addradio.de/rnrw-0166/dein90er/high/stream.mp3
 RADIO EMSCHER LIPPE - DEIN DEUTSCHPOP RADIO | http://rnrw.cast.addradio.de/rnrw-0166/deindeutschpop/high/stream.mp3
@@ -3779,7 +3782,6 @@ RADIO ERZGEBIRGE LIVESTREAM [AAC 64] | http://streams.bcs-systems.de/slp/live/er
 RADIO ERZGEBIRGE R.SA 107.7 | https://stream.radioerzgebirge-online.de/erzradio.mp3
 RADIO ERZGEBIRGE WEIHNACHTSRADIO | https://web.radio.radioerzgebirge.de/radioerzgebirge-weihnachten/stream/mp3
 RADIO ESSEN | https://edge20.streamonkey.net/wf-radioessen
-RADIO EURO | https://radioeuro.stream.laut.fm/radioeuro
 RADIO EUROHERZ | https://web.stream.euroherz.de/radio-euroherz?aggregator=websiteplayer
 RADIO EUROHERZ (HQ) | http://webstream.euroherz.de/radio-euroherz.mp3
 RADIO EUROHERZ (LQ) | http://webstream.euroherz.de/radio-euroherz.aac
@@ -3792,6 +3794,7 @@ RADIO F.R.E.I. - FREIER RUNDFUNK ERFURT INTERNATIONAL | http://streaming.fuerall
 RADIO F.R.E.I. ERFURT | http://stream1.datenkollektiv.net/Radio-F.R.E.I
 RADIO FAAZ | http://www.radiofaaz.com/proxy.php/stream
 RADIO FAIRGROUND | https://rs18.stream24.net:80/radio-fairground.mp3
+RADIO FANTASY | https://frontend.streamonkey.net/fantasy-934/stream/mp3?aggregator=Online_Radio_Box
 RADIO FANTASY AUGSBURG | https://frontend.streamonkey.net/fantasy-934
 RADIO FETEN WORLD | https://radiofeten-world.stream.laut.fm/radiofeten-world
 RADIO FFN | https://player.ffn.de/radioffn.mp3
@@ -3899,9 +3902,9 @@ RADIO HAMBURG | https://frontend.streamonkey.net/rhh-1036?aggregator=linkradioha
 RADIO HAMBURG WEINACHTSHITS | https://stream.radiohamburg.de/christmas/mp3-192/linkradiohamburg/
 RADIO HAMLAR | https://laut.fm/radiohamlar
 RADIO HANAU | https://radiohanau.sp.radio.fm/stream
-RADIO HANNOVER | https://radio-hannover.divicon-stream.com/live/mp3-192/?upd-meta&upd-scheme=https&ref=homepage&amsparams=homepage&_art=dD0xNzk3NzUxNjIxJmQ9YTI2ODI4MDFlYjA5YzNkMjQ3YWQ
+RADIO HANNOVER | https://radio-hannover.divicon-stream.com/live/mp3-192/?upd-meta&upd-scheme=https&ref=homepage&amsparams=homepage&_art=dD0xNzk3OTI1NDUxJmQ9ZDEzY2Y4YjBjN2IyZGZjMDIzOTQ
 RADIO HASPE | https://stream.laut.fm/radiohaspe
-RADIO HBR | http://stream1.radiohbr.de/stream.mp3
+RADIO HBR | http://stream2.radiohbr.de:8080/stream.aac
 RADIO HBW | https://server26678.streamplus.de/stream.mp3
 RADIO HCJB | http://segenswelle.de:8000/hcjb
 RADIO HEADSHOT | https://stream.laut.fm/radio-headshot
@@ -3915,7 +3918,7 @@ RADIO HELLGATE | http://hellgate-radio.duckdns.org:8000/radio
 RADIO HERFORD | https://addrad.io/444z8vj
 RADIO HERNE | https://stream.lokalradio.nrw/444zchk
 RADIO HERZKLANG - VOLKSTÜMLICHE SCHLAGER | https://schwany.streampanel.cloud/8-herzklang
-RADIO HIP-HOP | https://hip-hop-fm.stream.laut.fm/hip-hop-fm
+RADIO HIP-HOP | https://hiphop.stream.laut.fm/hiphop
 RADIO HOCHSTIFT | http://stream.radiohochstift.de/444z9bg
 RADIO HOHENBURG | https://stream.laut.fm/radiohohenburg
 RADIO HOLIDAY | https://stream.radiogroup.de/radio-holiday/mp3-192/
@@ -3950,7 +3953,7 @@ RADIO KIEPENKERL | http://stream.lokalradio.nrw/NRWrknh
 RADIO KLANGBILD | https://stream.laut.fm/klangbild
 RADIO KRIOLA | https://stream.laut.fm/kriola
 RADIO KRUMMHÖRN | https://radio-krummhoern.stream.laut.fm/radio-krummhoern
-RADIO KW | https://edge12.streamonkey.net/wf-radiokw/stream/mp3?aggregator=smk-m3u-mp3
+RADIO KW | https://edge69.streamonkey.net/wf-radiokw/stream/mp3?aggregator=smk-m3u-mp3
 RADIO KÖ AUGSBURG | http://play.radio-koe.com/megaradiomix-koe/mp3-192/
 RADIO KÖLN | http://stream.lokalradio.nrw/444z7j4
 RADIO KÖLN - DEIN HIPHOP RADIO | https://stream.lokalradio.nrw/4458c4s
@@ -3969,11 +3972,11 @@ RADIO LAUSITZ - 90ER XXL | https://hermes.bcs-systems.de/radio-lausitz_90er_192k
 RADIO LAUSITZ - TOPHITS | https://streams.radiolausitz.de/slp/tophits/lausitz/aac/web
 RADIO LEGDEN | https://radio-legden.stream.laut.fm/radio-legden
 RADIO LEINEWELLE | http://rs18.stream24.net/leinewelle.ukw
-RADIO LEIPZIG | https://edge81.radio.radioleipzig.de/radioleipzig-live/stream/mp3?aggregator=smk-m3u-mp3
+RADIO LEIPZIG | https://edge70.radio.radioleipzig.de/radioleipzig-live/stream/mp3?aggregator=smk-m3u-mp3
 RADIO LEIPZIG - 80 ER KULTHITS | https://hermes.bcs-systems.de/radio-leipzig_80er_192k_mp3
 RADIO LEIPZIG - WIR LIEBEN LEIPZIG | https://hermes.bcs-systems.de/radio-leipzig_simulcast_64k_aac
-RADIO LEIPZIG FREITAGNACHT | https://edge18.radio.radioleipzig.de/radioleipzig-freitagnacht/stream/aacp?aggregator=smk-m3u-aac
-RADIO LEIPZIG ZWEI | https://edge80.radio.radioleipzig.de/radioleipzig-zwei/stream/mp3?aggregator=smk-m3u-mp3
+RADIO LEIPZIG FREITAGNACHT | https://edge21.radio.radioleipzig.de/radioleipzig-freitagnacht/stream/aacp?aggregator=smk-m3u-aac
+RADIO LEIPZIG ZWEI | https://edge64.radio.radioleipzig.de/radioleipzig-zwei/stream/mp3?aggregator=smk-m3u-mp3
 RADIO LENKA | http://s1.slotex.pl:7028/stream/
 RADIO LEON HAARDT. | http://stream.laut.fm/leon_haardt
 RADIO LEVERKUSEN | http://mp3.radioleverkusen.c.nmdn.net/radioleverkusen/livestream.mp3
@@ -4001,13 +4004,13 @@ RADIO MEGASTAR | https://radiomegastar.stream.laut.fm/radiomegastar
 RADIO MEMORIES | http://stream.laut.fm/radio-memories
 RADIO METALKULTUR | http://stream.laut.fm/radio-metalkultur
 RADIO METANASTIS | https://i4.streams.ovh:8028/live
-RADIO MIXTAPE | https://addrad.io/4459jsj
+RADIO MIXTAPE | https://mixtape-live.cast.addradio.de/mixtape/live/mp3/high
 RADIO MIXTAPE - 80ER | https://mixtape.cast.addradio.de/mixtape/80er/high/stream.mp3
 RADIO MIXTAPE - 90ER | https://mixtape.cast.addradio.de/mixtape/90er/high/stream.mp3
 RADIO MIXTAPE - OLDIES | https://mixtape.cast.addradio.de/mixtape/oldie/high/stream.mp3
 RADIO MIXTAPE - ROCK CLASSICS | https://addrad.io/445g61r
 RADIO MIXTAPE - SCHLAGER | https://mixtape.cast.addradio.de/mixtape/schlager/high/stream.mp3
-RADIO MK | https://stream.lokalradio.nrw/44542bb
+RADIO MK | https://radiomk.stream51.radiohost.de/radiomk-live_mp3-192
 RADIO MK (FOR NEO RADIO) | http://radiomk--di--nacs-ais-lgc--05--cdn.cast.addradio.de/radiomk/live/mp3/high?ar-distributor=ffa0&_art=dj0yJmlwPTk1LjE3OS4xMzkuMTA2JmlkPWljc2N4bC1icW1xNGF0cDcmdD0xNjkzMjMyMTQ5JnM9Nzg2NmYyOWMjYmRmZDAwMTllZTFiZWI4Yjk0YTc5ZDIzOTVhODA2Y2U
 RADIO MONACENSIS – MUNICH | https://monacensis.stream.laut.fm/monacensis
 RADIO MOTTEKSTREHLE | http://www.radioms.de:8300/fanradio.mp3
@@ -4062,10 +4065,10 @@ RADIO PALOMA WEIHNACHTS-SCHLAGER STREAM | https://pool.radiopaloma.de/RP-XMAS.mp
 RADIO PARALAX | http://radio-paralax.de:8000/;
 RADIO PARALAX - CHIPTUNE- & VIDEOGAME REMIXES - MOBILE STREAM | http://radio-paralax.de:8000/stream/2/;
 RADIO PARALAX - CHIPTUNE- & VIDEOGAME REMIXES - SSL STREAM | https://ssl.radio-paralax.de:8443/stream
-RADIO PARANOID | http://server14613.streamplus.de:35194/
+RADIO PARANOID | http://server14613.streamplus.de:35194/;
 RADIO PHIL | https://stream.laut.fm/radiophil
 RADIO PLASSENBURG | http://webstream.radio-plassenburg.de/radio-plassenburg.mp3
-RADIO PM EVENTS | https://server7.streamserver24.com:61414/stream
+RADIO PM EVENTS | https://server7.streamserver24.com:61414/;stream.mp3
 RADIO PM EVENTS SCHLAGER,OLDIES,VOLKSTÜMLICHES | http://94.130.140.213:21085/stream
 RADIO POLONIA | https://stream.laut.fm/radiopolonia
 RADIO POTSDAM | https://stream.radiogroup.de/radio-potsdam/mp3-192/?ref=website
@@ -4076,31 +4079,31 @@ RADIO PRIMATON | http://frontend.streamonkey.net/schweinfurt-primaton
 RADIO PRIMAVERA | https://live.stream.primavera24.de/primavera24-radioprimavera/stream/mp3
 RADIO PROTON | https://radio-proton.stream.laut.fm/radio-proton
 RADIO PSR | https://streams.radiopsr.de/psr-live/mp3-192/mediaplayer
-RADIO PSR 80ER | https://regiocast.streamabc.net/regc-psr80er2173775-mp3-192-2606798?sABC=6o26rr3n%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797713466
-RADIO PSR 90ER | https://regiocast.streamabc.net/regc-psr90er3200690-mp3-192-1068091?sABC=6o2747qq%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797736413
-RADIO PSR 90ER DANCE | https://regiocast.streamabc.net/regc-psr90erdance2408061-mp3-192-9728950?sABC=6o270318%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797718808
+RADIO PSR 80ER | https://regiocast.streamabc.net/regc-psr80er2173775-mp3-192-2606798?sABC=6o2991p2%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797886402
+RADIO PSR 90ER | https://regiocast.streamabc.net/regc-psr90er3200690-mp3-192-1068091?sABC=6o2n01n7%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797915047
+RADIO PSR 90ER DANCE | https://regiocast.streamabc.net/regc-psr90erdance2408061-mp3-192-9728950?sABC=6o29ns69%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797893993
 RADIO PSR 90ER / AAC 64 KBPS | https://streams.radiopsr.de/psr-90er/aac-64/streams.radiopsr.de
 RADIO PSR 2000ER | https://streams.radiopsr.de/2000er/mp3-192/www.radio-browser.info/
-RADIO PSR - GUTE LAUNE HITS | https://regiocast.streamabc.net/regc-psrgutelaune9800206-mp3-192-6005852?sABC=6o271872%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797724274
-RADIO PSR CHARTBREAKER | https://streams.radiopsr.de/psr-chartbreaker/mp3-192/www.radio-browser.info/
+RADIO PSR - GUTE LAUNE HITS | https://regiocast.streamabc.net/regc-psrgutelaune9800206-mp3-192-6005852?sABC=6o29p6s0%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797900016
+RADIO PSR CHARTBREAKER | https://regiocast.streamabc.net/regc-psrchartbreaker5635976-mp3-192-5362296?sABC=6o2n1s6r%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797922670
 RADIO PSR CHEMNITZ / AAC 64 KBPS | https://streams.radiopsr.de/psr-live-sn-chm/aac-64/streams.radiopsr.de
-RADIO PSR DEUTSCHPOP NONSTOP | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o278099%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797750937
+RADIO PSR DEUTSCHPOP NONSTOP | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o2n3oo3%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797929907
 RADIO PSR DRESDEN / AAC 64 KBPS | https://streams.radiopsr.de/psr-live-sn-ddn/aac-64
-RADIO PSR GROSSE KIDS | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o270s32%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797721906
-RADIO PSR HITS FUER KLEINE KIDS | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o26qosq%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797708797
+RADIO PSR GROSSE KIDS | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o29o337%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797894967
+RADIO PSR HITS FUER KLEINE KIDS | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o29816r%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797882222
 RADIO PSR LEIPZIG | https://regiocast.streamabc.net/regc-psrlivesnlpz-mp3-192-7083408
 RADIO PSR LIVE CHEMNITZ | https://regiocast.streamabc.net/regc-psrlivesnchm-mp3-192-4389082?sABC=65997qp8%230%238so4n4p4s0o2s8517ps15q31o48spn6q%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1704558024
-RADIO PSR LIVE DRESDEN | https://regiocast.streamabc.net/regc-psrlivesnddn-mp3-192-9227639?sABC=6o278po4%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797754036
-RADIO PSR PARTYMIX | https://regiocast.streamabc.net/regc-psrpartymix1801718-mp3-192-6173501?sABC=6o26o685%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797699205
+RADIO PSR LIVE DRESDEN | https://regiocast.streamabc.net/regc-psrlivesnddn-mp3-192-9227639?sABC=6o2n30n6%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797927078
+RADIO PSR PARTYMIX | https://regiocast.streamabc.net/regc-psrpartymix1801718-mp3-192-6173501?sABC=6o2960q7%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797873879
 RADIO PSR PARTYMIX / AAC 64 KBPS | https://streams.radiopsr.de/psr-partymix/aac-64/streams.radiopsr.de
-RADIO PSR POP DANCE | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o272399%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797727129
-RADIO PSR RELAX | https://regiocast.streamabc.net/regc-psrrelax9917959-mp3-192-7369155?sABC=6o270433%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797719091
-RADIO PSR SACHSENSONGS | https://regiocast.streamabc.net/regc-psrsachsensongs9259034-mp3-192-5039974?sABC=6o2738r1%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797732577
-RADIO PSR SINNLOS-TELEFON | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o26r4s1%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797711089
-RADIO PSR SOMMERHITS | https://regiocast.streamabc.net/regc-psrsommerhits1593682-mp3-192-7857306?sABC=6o274oqo%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797737435
+RADIO PSR POP DANCE | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o29rn2q%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797909037
+RADIO PSR RELAX | https://regiocast.streamabc.net/regc-psrrelax9917959-mp3-192-7369155?sABC=6o29np02%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797893122
+RADIO PSR SACHSENSONGS | https://regiocast.streamabc.net/regc-psrsachsensongs9259034-mp3-192-5039974?sABC=6o29r736%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797908278
+RADIO PSR SINNLOS-TELEFON | https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o298852%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797883986
+RADIO PSR SOMMERHITS | https://regiocast.streamabc.net/regc-psrsommerhits1593682-mp3-192-7857306?sABC=6o29sn24%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797913124
 RADIO PSR SOMMERHITS / AAC 64 KBPS | https://streams.radiopsr.de/sommerhits/aac-64/streams.radiopsr.de
-RADIO PSR SUPERMIX NONSTOP | https://streams.radiopsr.de/supermix/mp3-192/www.radio-browser.info/
-RADIO PSR WEIHNACHTS-SUPERHITS | https://regiocast.streamabc.net/regc-psrevent013140163-mp3-192-9512835?sABC=6o279999%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797757337
+RADIO PSR SUPERMIX NONSTOP | https://regiocast.streamabc.net/regc-psrsupermix1907597-mp3-192-8145790?sABC=6o2n2sp1%230%23soo71r37401s1n60986p08s65oo2s915%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797926849
+RADIO PSR WEIHNACHTS-SUPERHITS | https://regiocast.streamabc.net/regc-psrevent013140163-mp3-192-9512835?sABC=6o2n41n4%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1797931428
 RADIO Q | https://rqstream.radioq.de/stream/192.mp3
 RADIO QUEERLIVE | https://stream.laut.fm/queerlive
 RADIO RABENWIND | http://stream.laut.fm/rabenwind
@@ -4133,7 +4136,7 @@ RADIO REGENBOGEN BADEN-WÜRTTEMBERG | https://stream.regenbogen.de/karlsruhe/mp3
 RADIO REGENBOGEN CHRISTMAS HITS | https://stream.regenbogen.de/christmas/mp3-128/radiobrowser
 RADIO REGENBOGEN DEUTSCH POP | https://stream.regenbogen.de/deutschpop/mp3-128/radiobrowser
 RADIO REGENBOGEN FLASHBACK | https://stream.regenbogen.de/flashback/aac-128/radiobrowser
-RADIO REGENBOGEN KINDERLIEDER | http://streams.regenbogen.de/rr-kinderlieder-128-mp3
+RADIO REGENBOGEN KINDERLIEDER | https://stream.regenbogen.de/kinderlieder/mp3-128/radiobrowser
 RADIO REGENBOGEN KUSCHELROCK | https://stream.regenbogen.de/kuschelrock/mp3-128/radiobrowser
 RADIO REGENBOGEN METAL | http://streams.regenbogen.de/rr-metal-128-aac
 RADIO REGENBOGEN MODERN ROCK | http://streams.regenbogen.de/rr-modernrock-128-aac?usid=0-0-H-A-D-01
@@ -4142,9 +4145,9 @@ RADIO REGENBOGEN OLDIES | https://stream.regenbogen.de/oldies/mp3-128/radiobrows
 RADIO REGENBOGEN ROCK | https://stream.regenbogen.de/classicrock/mp3-128/radiobrowser
 RADIO REGENBOGEN SCHLAGER | https://stream.regenbogen.de/schlager/mp3-128/radiobrowser
 RADIO REGENBOGEN SOFT & LAZY | https://stream.regenbogen.de/softlazy/mp3-128/radiobrowser
-RADIO REGENBOGEN SOMMERHITS | https://stream.regenbogen.de/sommerhits/aac-128/radiobrowser
+RADIO REGENBOGEN SOMMERHITS | https://stream.regenbogen.de/sommerhits/mp3-128/radiobrowser
 RADIO REGENBOGEN SÜDBADEN | https://stream.regenbogen.de/freiburg/mp3-128/radiobrowser
-RADIO REGENBOGEN TANZBAR IN THE MIX | https://stream.regenbogen.de/inthemix/mp3-128/radiobrowser
+RADIO REGENBOGEN TANZBAR IN THE MIX | https://stream.regenbogen.de/inthemix/aac-128/homepage/
 RADIO REGENTRUDE | http://server36206.streamplus.de:10308/stream.mp3
 RADIO RFM (RUNDFUNK MEISSNER E.V.) | https://server4.streamserver24.com:43524/stream
 RADIO RHEINLAND | http://stream.laut.fm/radiorheinland
@@ -4181,7 +4184,7 @@ RADIO SAW SYNTHIE POP | https://stream.saw-musikwelt.de/saw-synthie-pop/stream.m
 RADIO SAW-70ER | https://stream.radiosaw.de/saw-70er/mp3-192/radio-browser/
 RADIO SAW-80ER | http://stream.saw-musikwelt.de/saw-80er/mp3-128/radio-browser/stream.mp3
 RADIO SAW-90ER | http://stream.saw-musikwelt.de/saw-90er/mp3-128/radio-browser/stream.mp3
-RADIO SAW-2000ER | http://stream.saw-musikwelt.de/saw-2000er/mp3-128/radio-browser/stream.mp3
+RADIO SAW-2000ER | https://stream.radiosaw.de/saw-2000er/mp3-192/radio-browser/
 RADIO SAW-FITNESS | http://stream.saw-musikwelt.de/saw-fitness/mp3-128/radio-browser/stream.mp3
 RADIO SAW-HITS FÜR KIDS | http://stream.radiosaw.de/saw-kids/mp3-128/radio-browser/stream.mp3
 RADIO SAW-IN THE MIX | https://stream.radiosaw.de/saw-in-the-mix/mp3-192/radio-browser/
@@ -4333,7 +4336,7 @@ RADIO WINSEN (LUHE) | http://stream.laut.fm/radiowinsenluhe
 RADIO WIPPERWELLE | https://wipperwelle.stream.laut.fm/wipperwelle
 RADIO WMW | https://rnrw.cast.addradio.de/rnrw-01a8/deinevent/high/stream.mp3?1707016884
 RADIO WNK | https://stream.laut.fm/radio-wnk
-RADIO WUPPERTAL | http://radiowuppertal.do-not-publish.com/radiowuppertal-live/mp3-192/?ar-distributor=f0d1&upd-meta&upd-scheme=http&ref=f0d1&amsparams=f0d1&_art=dD0xNzk3NzEzNTMyJmQ9ZDdlYmFmOWRmYzYzY2E5OGY3ZTg
+RADIO WUPPERTAL | http://radiowuppertal.do-not-publish.com/radiowuppertal-live/mp3-192/?ar-distributor=f0d1&upd-meta&upd-scheme=http&ref=f0d1&amsparams=f0d1&_art=dD0xNzk3ODkyNjI2JmQ9N2U0NTU2N2RjNTE2ODc3MGJiMGY
 RADIO X | http://stream.radiox.de:8000/live
 RADIO X - FRANKFURT | https://stream.radiox.de:8443/live
 RADIO Z | https://stream.radio-z.net/Radio-Z
@@ -4400,7 +4403,6 @@ RADIODOMINO | https://radiodomino.stream.laut.fm/radiodomino
 RADIOEINS COTTBUS | http://f111.rndfnk.com/ard/rbb/radioeins/cottbus/mp3/48/stream.mp3?cid=01FC1WHFSFWTTWFW1PFXJBT2DY&sid=2nufIyO5YvVYx3cuHSiGYlNT4DL&token=ulRSsCmo011H-hwwp6K1FdEBpmAKCfaJIKBJSZbjBak&tvf=gvlnh96oARhmMTExLnJuZGZuay5jb20
 RADIOEINS FRANKFURT | https://dispatcher.rndfnk.com/rbb/radioeins/frankfurt/mp3/mid
 RADIOEINS-RBB-56 KBIT/S | http://dispatcher.rndfnk.com/rbb/radioeins/live/mp3/low
-RADIOELLINADIKO | http://radio.streamings.gr:8050/live
 RADIOFLOH | https://stream.laut.fm/radiofloh
 RADIOFUNANDMORE,RADIOFUNANDMORE | https://radiofunandmore.sp.radio.fm/stream
 RADIOGAGA - WORLD'S FIRST 100% AI RADIO STATION | https://www.radiogaga.ai/stream
@@ -4430,7 +4432,7 @@ RAFIN | http://rafin.stream.laut.fm/rafin
 RAINER PETER | https://stream.lokalradio.nrw/4459m2r
 RAMMSTEIN РАДИО | https://stream.pcradio.ru/Rammstein-hi
 RAP2SOUL RADIO | https://rap2soul.stream.laut.fm/rap2soul
-RAPKINGS | http://stream.laut.fm/rapkings
+RAPKINGS | https://rapkings.stream.laut.fm/rapkings
 RAPRADIO24 | https://stream.laut.fm/rapradio24
 RARE GUITAR RADIO | http://stream.laut.fm/rareguitar
 RASTAMUSIC | https://rastamusic.streamguys.com/rastamusic.mp3
@@ -4441,7 +4443,7 @@ RAUTEMUSIK 90S | http://90s-high.rautemusik.fm/
 RAUTEMUSIK - CARRIBEAN WAVE | https://streams.rautemusik.fm/caribbean-wave/mp3-192/?ref=radiobrowser
 RAUTEMUSIK - TECHNO | https://streams.rautemusik.fm/techno/mp3-192?ref=radiobrowser
 RAUTEMUSIK CLUB | http://club-high.rautemusik.fm/
-RAUTEMUSIK CLUB 48KBS ACC | http://club-aacp.rautemusik.fm/?upd-meta&upd-scheme=http&_art=dD0xNzk3NjgyNjE3JmQ9YmNlZGM1ODQ3ZGEzMWY2ODdhYjc
+RAUTEMUSIK CLUB 48KBS ACC | http://club-aacp.rautemusik.fm/?upd-meta&upd-scheme=http&_art=dD0xNzk3ODU1NjYwJmQ9NjA4ZGZkNTg4OGU3NmU5ZWVkOGY
 RAUTEMUSIK CLUB / AAC 48 KBPS | https://club-aacp.rautemusik.fm/
 RAUTEMUSIK COFEE-MUSIC | https://streams.rautemusik.fm/coffee-music/mp3-192/?ref=radiobrowser
 RAUTEMUSIK COFFEE MUSIC | https://rautemusik.stream37.radiohost.de/coffee-music_mp3-192
@@ -4538,7 +4540,7 @@ ROCK 'N ROLLE | https://rocknrolle.stream.laut.fm/rocknrolle
 ROCK 'N' METAL | https://rocknmetalde.stream.laut.fm/rocknmetal_de
 ROCK A-Z | https://stream.laut.fm/rock-a-z
 ROCK AND MORE | https://rock-and-more.stream.laut.fm/rock-and-more
-ROCK ANTENNE | http://mp3channels.webradio.rockantenne.de/rockantenne
+ROCK ANTENNE | http://stream.rockantenne.de/deutschrock
 ROCK ANTENNE 70ER ROCK (MP3) | https://s2-webradio.rockantenne.de/70er-rock/stream/mp3
 ROCK ANTENNE 80ER ROCK (AAC) | https://stream.rockantenne.de/80er-rock/stream/aacp
 ROCK ANTENNE - 70ER ROCK | https://stream.rockantenne.de/70er-rock/stream/mp3
@@ -4553,7 +4555,7 @@ ROCK ANTENNE ALTERNATIVE | http://stream.rockantenne.de/alternative
 ROCK ANTENNE BIKER ROCK | https://stream.rockantenne.de/biker-rock/stream/
 ROCK ANTENNE BLUES ROCK | https://stream.rockantenne.de/blues-rock/stream/mp3
 ROCK ANTENNE CLASSIC PERLEN | http://mp3channels.webradio.rockantenne.de/classic-perlen
-ROCK ANTENNE COVERSONGS | http://stream.rockantenne.de/coversongs
+ROCK ANTENNE COVERSONGS | https://stream.rockantenne.de/coversongs/stream/aacp
 ROCK ANTENNE DEUTSCHROCK | https://stream.rockantenne.de/deutschrock/stream/mp3
 ROCK ANTENNE HAIR METAL | https://s9-webradio.rockantenne.de/hair-metal/stream
 ROCK ANTENNE HAMBURG | https://stream.rockantenne.hamburg/rockantenne-hamburg/stream/mp3
@@ -4617,7 +4619,7 @@ ROCKANTENNE HAMBURG (64 KBPS AAC) | https://mp3channels.rockantenne.hamburg/rock
 ROCKANTENNE HEAVY METAL (64 KBPS AAC) | http://mp3channels.webradio.rockantenne.de/heavy-metal.aac
 ROCKANTENNE LAGERFEUER ROCK | https://stream.rockantenne.de/lagerfeuer-rock/stream/mp3
 ROCKANTENNE MELODIC ROCK | http://stream.rockantenne.de/melodic-rock
-ROCKANTENNE MUNICH CITY NIGHTS | http://mp3channels.webradio.rockantenne.de/munich-city-nights
+ROCKANTENNE MUNICH CITY NIGHTS | https://s6-webradio.rockantenne.bayern/munich-city-nights/stream/mp3
 ROCKANTENNE MUNICH CITY NIGHTS (64 KBPS AAC) | http://mp3channels.webradio.rockantenne.de/munich-city-nights.aac
 ROCKANTENNE ROCK'N'ROLL (64 KBPS AAC) | http://mp3channels.webradio.rockantenne.de/rockandroll.aac
 ROCKANTENNE SYMPHONIC-ROCK | http://stream.rockantenne.de/symphonic-rock/stream/mp3
@@ -4662,9 +4664,9 @@ RPR1 BEST 80S | https://streams.rpr1.de/rpr-80er-128-mp3?usid=0-0-H-M-D-0
 RPR1 OLD SCHOOL HIP HOP | https://streams.rpr1.de/rpr-hiphop-128-mp3
 RPR1 PFALZ | https://streams.rpr1.de/rpr-kaiserslautern-128-mp3
 RPR1. 70ER | https://stream.rpr1.de/70er/mp3-128/radiobrowser
-RPR1. 70ER ROCK | https://streams.rpr1.de/rpr-70errock-128-mp3?usid=0-0-H-M-D-60
+RPR1. 70ER ROCK | https://stream.rpr1.de/70errock/mp3-128/radiobrowser
 RPR1. 80ER | https://stream.rpr1.de/80er/mp3-128/radiobrowser
-RPR1. 80ER ROCK | https://stream.rpr1.de/80errock/mp3-128/radiobrowser
+RPR1. 80ER ROCK | https://streams.rpr1.de/rpr-80errock-128-mp3?usid=0-0-H-M-D-60
 RPR1. 90ER DANCE | https://stream.rpr1.de/90erdance/mp3-128/radiobrowser
 RPR1. 90ER POP | https://stream.rpr1.de/90erpop/mp3-128/radiobrowser
 RPR1. 90ER ROCK | https://streams.rpr1.de/rpr-90errock-128-mp3?usid=0-0-H-M-D-60
@@ -4829,13 +4831,11 @@ SCHWANY HEIMATWELLE | https://hoamatwelle.schwany.de/
 SCHWANY HERZKLANG | https://herzklang.hoamatwelle.de/
 SCHWANY RADIO BLÄSS | https://blaess.hoamatwelle.de/
 SCHWANY SOUVENIR 1 | https://souvenir1.hoamatwelle.de/
-SCHWANY SOUVENIR 2 | https://souvenir2.spcast.eu/stream
-SCHWANY VOLKSMUSIKRADIO | https://fante.streampanel.cloud/1-schwany
+SCHWANY SOUVENIR 2 | https://souvenir2.hoamatwelle.de/
 SCHWANY WEIHNACHT | https://schwany.streampanel.cloud/14-weihnacht
-SCHWANY WEIHNACHT HTTP | http://charly.streampanel.cloud/14-weihnacht?time=1700396054
 SCHWARZ LAUSCHER | https://schwarzlauscher.stream.laut.fm/schwarzlauscher
 SCHWARZE SZENE | https://schwarzeszene.stream.laut.fm/schwarzeszene
-SCHWARZWALDRADIO | https://edge83.streamonkey.net/fho-schwarzwaldradiolive/stream/mp3?aggregator=smk-m3u-mp3
+SCHWARZWALDRADIO | https://edge67.streamonkey.net/fho-schwarzwaldradiolive/stream/mp3?aggregator=smk-m3u-mp3
 SCHWARZWALDRADIO (AAC, NEW STREAM URL AS OF 2023) | https://frontend.streamonkey.net/fho-schwarzwaldradiolive/stream/aacp?minvbr=6&maxvbr=6
 SCHWEDEN | https://schweden.stream.laut.fm/schweden
 SCHÜTZENFEST IM RADIO | https://laut.fm/schuetzenfestimradio
@@ -4979,7 +4979,7 @@ STAR TREK RADIO | http://startrek.stream.laut.fm/startrek
 STARCLUB-RADIO | http://stream.laut.fm/starclub-radio
 STARFM | http://stream.starfm.de/nrw/mp3-128/iradio
 STARFM BERLIN | https://stream.starfm.de/berlin/mp3-192/iradio
-STARSAT RADIO | http://starsat-live.cast.addradio.de/starsat/live/mp3/high/stream.mp3
+STARSAT RADIO | https://starsat-live.cast.addradio.de/starsat/live/mp3/high/stream.mp3
 STARTUP.RADIO | https://s2.radio.co/sb16d65602/listen
 STARZZ | https://stream.laut.fm/starzz
 STELLE FM | https://stream.laut.fm/stelle-fm
@@ -5033,7 +5033,7 @@ SUNSHINE LIVE - CHARTS | http://stream.sunshine-live.de/sp6/mp3-192/stream.sunsh
 SUNSHINE LIVE - CHILLOUT | http://stream.sunshine-live.de/sp8/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE - CLASSIC & VOCAL HOUSE | https://stream.sunshine-live.de/vocalhouse/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE - CLUBSOUND BERLIN | http://stream.sunshine-live.de/playlist1/mp3-192/stream.sunshine-live.de/
-SUNSHINE LIVE - DIE 80ER | http://stream.sunshine-live.de/80er/mp3-192/stream.sunshine-live.de/
+SUNSHINE LIVE - DIE 80ER | http://stream.sunshine-live.de/80er/mp3-192
 SUNSHINE LIVE - DIE 90ER | http://stream.sunshine-live.de/90er/mp3-192/stream.sunshine-live.de
 SUNSHINE LIVE - DRUM 'N' BASS | http://stream.sunshine-live.de/dnb/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE - EDM | http://stream.sunshine-live.de/edm/mp3-192/stream.sunshine-live.de/
@@ -5058,22 +5058,22 @@ SUNSHINE LIVE - PEACEFUL BEATS | http://stream.sunshine-live.de/winterchill/mp3-
 SUNSHINE LIVE - RADIOCLUB | https://stream.sunshine-live.de/radioclub/mp3-128
 SUNSHINE LIVE - RELAX | http://stream.sunshine-live.de/relax/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE - REMIX | http://stream.sunshine-live.de/remix/mp3-192
-SUNSHINE LIVE - SIMULCAST | https://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/
+SUNSHINE LIVE - SIMULCAST | https://sunsl.streamabc.net/sunsl-sslsimulcast-mp3-192-4434053
 SUNSHINE LIVE - SUMMER BEATS | http://sunsl.streamabc.net/sunsl-playlist2-mp3-192-4542868?sABC=5nq8747p%230%23rnoopr590o2qqrp5qsq2s8p24q12pp2n%23fgernz.fhafuvar-yvir.qr&amsparams=playerid:stream.sunshine-live.de;skey:1524135036
 SUNSHINE LIVE - TECH HOUSE | http://stream.sunshine-live.de/sp4/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE - TIME WARP | https://stream.sunshine-live.de/timewarp/aac-64/utm_source=radio.menu/
 SUNSHINE LIVE - TRANCE (64KBPS) | http://stream.sunshine-live.de/trance/aac-64/stream.sunshine-live.de/
-SUNSHINE LIVE - VOCAL TRANCE | https://sunsl.streamabc.net/sunsl-vocaltrance-mp3-192-5826863?sABC=6o27158o%230%23soo71r37401s1n60986p08s65oo2s915%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1797723531
+SUNSHINE LIVE - VOCAL TRANCE | https://sunsl.streamabc.net/sunsl-vocaltrance-mp3-192-5826863?sABC=6o29p426%230%23soo71r37401s1n60986p08s65oo2s915%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1797899302
 SUNSHINE LIVE - WORKOUT | http://sunsl.streamabc.net/sunsl-workout-mp3-192-3330865?sABC=5nr16rqq%230%23q40266oo6p321s1695o82262nq851ppo%23Jroenqvb-Cynlre&amsparams=playerid:Webradio-Player;skey:1524723421
 SUNSHINE LIVE BLUE | https://stream.sunshine-live.de/Blue/mp3-192
-SUNSHINE LIVE CHARTS AAC 64 | https://sunsl.streamabc.net/sunsl_dyxdwigvf_flmk-aacplus-64-6059500?sABC=6o276867%230%23soo71r37401s1n60986p08s65oo2s915%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1797744743
+SUNSHINE LIVE CHARTS AAC 64 | https://sunsl.streamabc.net/sunsl_dyxdwigvf_flmk-aacplus-64-6059500?sABC=6o2n0qs1%230%23soo71r37401s1n60986p08s65oo2s915%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1797918193
 SUNSHINE LIVE HARDSTYLE | http://stream.sunshine-live.de/hardstyle/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE HOUSE (AAC 64 KBPS) | https://stream.sunshine-live.de/house/aac-64/stream.sunshine-live.de
 SUNSHINE LIVE MELODIC BEATS | https://stream.sunshine-live.de/MelodicB/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE TECHNO | http://stream.sunshine-live.de/techno/mp3-192/stream.sunshine-live.de/
 SUNSHINE LIVE WERBEFREI | http://stream.sunshine-live.de/premium/mp3-192/stream.sunshine-live.de
 SUNSHINE LIVE – BOUNCE | https://stream.sunshine-live.de/bounce/mp3-192/
-SUNSHINE TRANCE | https://stream.sunshine-live.de/trance/mp3-192/stream.sunshine-live.de/
+SUNSHINE TRANCE | https://sunsl.streamabc.net/sunsl-trance-mp3-192-6936250?sABC=67s589q6%230%234313or3p195706q13n90589o7061s597%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1744144854
 SUNSHINE-LIVE CLASSICS | http://sunsl.streamabc.net/sunsl-classics-mp3-192-8423201?sABC=66r6n195%230%23oq8pq46039p8rr2r88688r02rs94rop4%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1726390677
 SUNSHINE-LIVE SCHRANZ | https://sunsl.streamabc.net/sunsl-sslschranz-mp3-192-6236329?sABC=699p91r4%231%2343pq3p07259r43178n04826qo6402p3n%23ubzrcntr&mode=preroll&aw_0_1st.skey=1771868643&cb=886423829&listenerid=43cd3c07259e43178a04826db6402c3a&metaid=43cd3c07259e43178a04826db6402c3a_1b063b2a-b15a-4b12-a2cb-3b55bfbbab17&aw_0_1st.playerid=homepage&amsparams=playerid:homepage;skey:1771868644
 SUNSHINELIVE X-MAS BEATS | https://stream.sunshine-live.de/xmasbeats/mp3-192/stream.sunshine-live.de/
@@ -5262,17 +5262,17 @@ TOWER TOWN CLASSIC POP | https://tower-town-classic-pop.stream.laut.fm/tower-tow
 TOWER TOWN CLASSIC ROCK | https://tower-town-classic-rock.stream.laut.fm/tower-town-classic-rock
 TOWER TOWN CLASSICS | https://tower-town-classics.stream.laut.fm/tower-town-classics
 TOWER TOWN EXTRA | https://tower-town-extra.stream.laut.fm/tower-town-extra
-TOWER TOWN FRESH | https://stream.laut.fm/radio-grafenwoehr-fresh
+TOWER TOWN FRESH | https://tower-town-fresh.stream.laut.fm/tower-town-fresh
 TOWER TOWN GERMANY | https://stream.laut.fm/tower-town-germany
-TOWER TOWN HIPHOP | https://stream.laut.fm/radio-grafenwoehr-hiphop
+TOWER TOWN HIPHOP | https://tower-town-hiphop.stream.laut.fm/tower-town-hiphop
 TOWER TOWN HIPHOP CLASSICS | https://tower-town-hiphop-classics.stream.laut.fm/tower-town-hiphop-classics
 TOWER TOWN HITS | https://tower-town-hits.stream.laut.fm/tower-town-hits
 TOWER TOWN HOT | https://tower-town-hot.stream.laut.fm/tower-town-hot
 TOWER TOWN KULT | https://tower-town-kult.stream.laut.fm/tower-town-kult
 TOWER TOWN KULTHITS | https://tower-town-kulthits.stream.laut.fm/tower-town-kulthits
 TOWER TOWN MUSIC MIX | https://tower-town-music-mix.stream.laut.fm/tower-town-music-mix
-TOWER TOWN NEW HIPHOP | https://tower-town-new-hiphop.stream.laut.fm/tower-town-new-hiphop
-TOWER TOWN NEW POP | https://tower-town-new-pop.stream.laut.fm/tower-town-new-pop
+TOWER TOWN NEW HIPHOP | https://stream.laut.fm/radio-grafenwoehr-new-hip-hop
+TOWER TOWN NEW POP | https://stream.laut.fm/radio-grafenwoehr-new-pop
 TOWER TOWN NEW ROCK | https://stream.laut.fm/radio-grafenwoehr-new-rock
 TOWER TOWN OBERFRANKEN | https://stream.laut.fm/tower-town-oberfranken
 TOWER TOWN OBERPFALZCLASSICS | https://tower-town-oberpfalzclassics.stream.laut.fm/tower-town-oberpfalzclassics
@@ -5289,11 +5289,11 @@ TOWER TOWN OLDIES | https://tower-town-oldies.stream.laut.fm/tower-town-oldies
 TOWER TOWN PARTY | https://tower-town-party.stream.laut.fm/tower-town-party
 TOWER TOWN PLUS | https://tower-town-plus.stream.laut.fm/tower-town-plus
 TOWER TOWN POP | https://tower-town-pop.stream.laut.fm/tower-town-pop
-TOWER TOWN RADIO | https://stream.laut.fm/radio-grafenwoehr
+TOWER TOWN RADIO | https://tower-town-radio.stream.laut.fm/tower-town-radio
 TOWER TOWN ROCK | https://tower-town-rock.stream.laut.fm/tower-town-rock
-TOWER TOWN STREET | https://stream.laut.fm/radio-grafenwoehr-street
+TOWER TOWN STREET | https://tower-town-street.stream.laut.fm/tower-town-street
 TOWER TOWN SWISS | https://stream.laut.fm/tower-town-swiss
-TOXORS MINIMALRADIO | http://95.216.245.239:8000/
+TOXORS MINIMALRADIO | http://toxor.de:8000/;
 TOXORS MINIMALRADIO (320K) | http://95.216.245.239:8000/stream/1/
 TRANCE MOTION FM | https://server35920.streamplus.de/stream.mp3
 TRANCEBASE.FM | http://listen.trancebase.fm/tunein-mp3-asx
@@ -5325,6 +5325,7 @@ TRIGGER.FM PAUL (SD STREAM) | https://paul-derbeat-sd-radio.triggerfm.de/
 TRIGGER.FM PONY (HD STREAM) | https://hd-radio.ponyradio.de/
 TRIGGER.FM PONY (SD STREAM) | https://sd-radio.ponyradio.de/
 TRIGGER.FM SOUFISTICATED (KEN.FM) (HD STREAM) | https://soufisticated-kenfm-hd-radio.triggerfm.de/
+TRIGGER.FM SOUFISTICATED (KEN.FM) (MOBILE STREAM) | https://soufisticated-kenfm-mobile-radio.triggerfm.de/
 TRIGGER.FM SOUFISTICATED (KEN.FM) (SD STREAM) | https://soufisticated-kenfm-sd-radio.triggerfm.de/
 TROOSTRADIO.NL | http://troostradio.stream.laut.fm/troostradio
 TRU | http://stream.laut.fm/tru
@@ -5356,7 +5357,7 @@ VELVET LOUNGE RADIO | https://velvetlounge.stream.laut.fm/velvetlounge
 VEROXFM | http://veroxfm.stream.laut.fm/veroxfm
 VIKING | https://stream.laut.fm/viking
 VINYL | https://vinyl.stream.laut.fm/vinyl
-VINYL MAXI FM | https://stream.laut.fm/vinyl-maxi-fm
+VINYL MAXI FM | http://vinyl-maxi-fm.stream.laut.fm/vinyl-maxi-fm
 VINYL XL | http://vinyl-xl.stream.laut.fm/vinyl-xl?t302=2018-04-06_02-25-09
 VIPE FM | https://stream.laut.fm/vipefm
 VOCAL JAZZ | https://streams.fluxfm.de/Vocal/mp3-320/streams.fluxfm.de/
@@ -5400,7 +5401,7 @@ WDR 2 SÜDWESTFALEN | http://wdr-wdr2-suedwestfalen.icecast.wdr.de/wdr/wdr2/sued
 WDR 3 | http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/128/stream.mp3
 WDR 3 HQ | http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3
 WDR 3 JAZZ | https://wdr-wdr3-jazz.icecast.wdr.de/wdr/wdr3/jazz/mp3/128/stream.mp3
-WDR 3 KLASSIK | https://wdr-wdr3-klassik.icecast.wdr.de/wdr/wdr3/klassik/mp3/128/stream.mp3
+WDR 3 KLASSIK | https://f111.rndfnk.com/ard/wdr/wdr3/klassik/mp3/128/stream.mp3?cid=01FC1TEEAYA0C4G4FNH6230ACS&sid=3L105W4H7QXAziVwboI7TJCiXms&token=Yz7eQdi8IIQ1xZlzXtPRMFjnZ-TIdB3VRvOqHWOC83Q&tvf=OJmRWGGx4BhmMTExLnJuZGZuay5jb20
 WDR 3 WORLD | https://d141.rndfnk.com/ard/wdr/wdr3/world/mp3/128/stream.mp3?cid=01FC1TNS2APWAHHW7QDA03C6Q6&sid=3L12uRiXwga3xHsQw1WAg2Gs4l7&token=VZMJiuPAgCbI2uMtHffx4kEeTAIABazs90sVc2MQsCI&tvf=182XlKWy4BhkMTQxLnJuZGZuay5jb20
 WDR 4 | https://addrad.io/4WRP9p
 WDR 4 AACHEN | http://icecast.wdr.de/wdr/wdr4/aachenundregion/mp3/128/stream.mp3

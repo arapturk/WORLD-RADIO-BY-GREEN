@@ -25,7 +25,6 @@ RÁDIO CUANDO CUBANGO 91.4 FM | https://stream.zeno.fm/n5r034egx4zuv
 RÁDIO CUANZA NORTE | https://paineldj.com.br:20145/stream
 RÁDIO CULTURA ANGOLA | https://paineldj5.com.br:20091/stream
 RÁDIO CUQUEMA | https://radios2.justweb.pt:8034/stream
-RÁDIO D'AGOSTO 92.0 | https://live.paineldj.com.br/proxy/radio1ago?mp=/stream
 RÁDIO ECCLÉSIA DE CAXITO | https://stream.zeno.fm/y4bcgcqifbbtv
 RÁDIO ESCOLA | https://centova87.instainternet.com/proxy/cfjluanda?mp=/stream
 RÁDIO ESSENCIAL | https://servidor22-3.brlogic.com:7338/live
@@ -40,7 +39,6 @@ RÁDIO KUIA BUE NOSTALGIA | https://a4.asurahosting.com:7790/radio.mp3
 RÁDIO LOBITO | https://paineldj5.com.br:20095/stream
 RÁDIO LUMBAMBA | https://stream.zeno.fm/l4feq7zw5d2uv
 RÁDIO LUNDA NORTE | https://paineldj6.com.br:20114/stream
-RÁDIO LUNDA SUL | https://paineldj6.com.br:20115/stream
 RÁDIO MAIS BENGUELA 96.3 FM | https://radios.justweb.pt/8046/stream
 RÁDIO MAIS HUAMBO | https://radios.justweb.pt/8044/stream
 RÁDIO MAIS HUÍLA | https://radios.justweb.pt/8048/stream

@@ -20,7 +20,7 @@ BRAVO! KIDS | https://audio.social3.hr/listen/bravo_kids/stream?3367
 BRAVO! POP | http://c5.hostingcentar.com:8354/stream?2340
 BRAVO! ROCK | http://c5.hostingcentar.com:8348/stream?1996
 BTB RADIO | https://stream.zeno.fm/u3zka7gtyhhvv
-CITY-RADIO 88.6 | http://s8.iqstreaming.com:8058/stream;
+CITY-RADIO 88.6 | http://s8.iqstreaming.com:8058/stream
 CLUB MUSIC RADIO - 70'S 80'S 90'S | http://cmr-hosting.com:8030/stream?type=http&nocache=773949
 CLUB MUSIC RADIO - CRO HITS | http://cmr-hosting.com:8060/stream?type=http&nocache=823456
 CLUB MUSIC RADIO - DANCE | https://cmr-hosting.com:7002/;stream/1
@@ -55,33 +55,33 @@ HAPPY FEST | http://c5.hostingcentar.com:8372/stream?4956
 HAPPY FM | http://c5.hostingcentar.com:9543/stream?4923
 HAPPY FM CROATIA | http://c5.hostingcentar.com:9543/stream?1820
 HAPPY FM KLAPE | http://c5.hostingcentar.com:8384/
-HAPPY FM LEGENDA | http://c5.hostingcentar.com:8396/
+HAPPY FM LEGENDA | http://c5.hostingcentar.com:8396/stream?8550
 HAPPY FM PARTY | http://c5.hostingcentar.com:8390/stream?4606
 HAPPY FM TAMBURA | http://c5.hostingcentar.com:8378/stream?3238
-HIT RADIO | http://s8.iqstreaming.com:8012/;stream.mp3
+HIT RADIO | http://s8.iqstreaming.com:8012/stream
 HKR | http://stream.hkr.hr:8000/hkr.mp3
 HRT - HR1 | https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3
 HRT - HR3 | https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
 HRT DRUGI PROGRAM | https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
-HRT GLAS HRVATSKE | http://27783.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
-HRT HR 1 - PRVI PROGRAM | http://27783.live.streamtheworld.com/PROGRAM1AAC_SC
+HRT GLAS HRVATSKE | http://25693.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
+HRT HR 1 - PRVI PROGRAM | http://27823.live.streamtheworld.com/PROGRAM1AAC_SC
 HRT HR 2 | https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
-HRT HR 2 - DRUGI PROGRAM | http://25643.live.streamtheworld.com/PROGRAM2AAC_SC
-HRT HR 3 - TREĆI PROGRAM | http://25643.live.streamtheworld.com/PROGRAM3AAC_SC
-HRT RADIO DUBROVNIK | http://27943.live.streamtheworld.com/DUBROVNIKAAC_SC
-HRT RADIO KNIN | http://25693.live.streamtheworld.com/KNINAAC_SC
-HRT RADIO OSIJEK | http://22193.live.streamtheworld.com/OSIJEKAAC_SC
-HRT RADIO PULA | http://28033.live.streamtheworld.com/PULAAAC_SC
-HRT RADIO RIJEKA | http://20133.live.streamtheworld.com/RIJEKAAAC_SC
-HRT RADIO SLJEME | http://27913.live.streamtheworld.com/SLJEMEAAC_SC
+HRT HR 2 - DRUGI PROGRAM | http://27783.live.streamtheworld.com/PROGRAM2AAC_SC
+HRT HR 3 - TREĆI PROGRAM | http://29103.live.streamtheworld.com/PROGRAM3AAC_SC
+HRT RADIO DUBROVNIK | http://23613.live.streamtheworld.com/DUBROVNIKAAC_SC
+HRT RADIO KNIN | http://25603.live.streamtheworld.com/KNINAAC_SC
+HRT RADIO OSIJEK | http://20043.live.streamtheworld.com/OSIJEKAAC_SC
+HRT RADIO PULA | http://20103.live.streamtheworld.com/PULAAAC_SC
+HRT RADIO RIJEKA | http://25643.live.streamtheworld.com/RIJEKAAAC_SC
+HRT RADIO SLJEME | http://25633.live.streamtheworld.com/SLJEMEAAC_SC
 HRT RADIO SLJEME (MP3) | https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
-HRT RADIO SPLIT | http://29103.live.streamtheworld.com/SPLITAAC_SC
+HRT RADIO SPLIT | http://27783.live.streamtheworld.com/SPLITAAC_SC
 HRT RADIO ZADAR | http://25553.live.streamtheworld.com/ZADARAAC_SC
 HRVATSKI KATOLICKI RADIO | https://stream.hkr.hr/hkr.mp3
-HRVATSKI RADIO - KLASIK | http://22653.live.streamtheworld.com/HR_CLASSICS_SC
-HRVATSKI RADIO - KLASIK (HRT) | http://25503.live.streamtheworld.com/HR_CLASSICSAAC_SC
-HRVATSKI RADIO - POP GLAZBA | http://27793.live.streamtheworld.com/HR_POP_SC
-HRVATSKI RADIO - ROCK | http://25703.live.streamtheworld.com/HR_ROCK_SC
+HRVATSKI RADIO - KLASIK | http://20103.live.streamtheworld.com/HR_CLASSICS_SC
+HRVATSKI RADIO - KLASIK (HRT) | http://20043.live.streamtheworld.com/HR_CLASSICSAAC_SC
+HRVATSKI RADIO - POP GLAZBA | http://25633.live.streamtheworld.com/HR_POP_SC
+HRVATSKI RADIO - ROCK | http://23613.live.streamtheworld.com/HR_ROCK_SC
 HRVATSKI RADIO KARLOVAC | http://s8.iqstreaming.com:8002/
 HRVATSKI RADIO OTOČAC | http://s8.iqstreaming.com:8024/stream
 HRVATSKI RADIO VALPOVŠTINA | http://s8.iqstreaming.com:8068/stream
@@ -109,7 +109,7 @@ NARODNI RADIO GOGA | https://cmr-hosting.com:7013/;
 NAXI HOUSE | http://naxidigital-house128.streaming.rs:8000/
 NOVI RADIO ZADAR | http://s8.iqstreaming.com:8022/stream
 OBITELJSKI RADIO IVANIĆ | http://s8.iqstreaming.com:8080/stream
-OTVORENI FITNESS | http://stream2.otvoreni.hr/fitness
+OTVORENI FITNESS | https://stream.otvoreni.hr/fitness
 OTVORENI LIVE | http://stream2.otvoreni.hr/otvoreni
 OTVORENI LOVE | https://stream2.otvoreni.hr/love
 OTVORENI RADIO - HOT | https://stream.otvoreni.hr/hot
@@ -123,7 +123,6 @@ POSLOVNI FM | https://ec2s.crolive.com.hr:2665/stream
 PRIGORSKI RADIO | http://s8.iqstreaming.com:8048/stream
 PROLAZNIK EVERGREEN LEPOGLAVA | https://s8.ssl-stream.com/prolaznik
 PRVI KARLOVACKI | http://s8.iqstreaming.com:8002/stream
-R. DALMACIJA | http://shoutcast.pondi.hr:8000/;
 RADIO 1 | https://azuracast.novi-net.net/radio/8020/radio1.aac
 RADIO 2 | http://listen.mitchfm.com/
 RADIO 4 YOU | http://84.16.232.202:7154/stream
@@ -147,6 +146,7 @@ RADIO DALMACIJA - FUREŠTA | http://c5.hostingcentar.com:8215/stream
 RADIO DALMACIJA - HAJDUČKE | http://c5.hostingcentar.com:8221/stream
 RADIO DALMACIJA - OLIVER | http://c5.hostingcentar.com:8275/stream
 RADIO DALMACIJA - ROKIJA | http://c5.hostingcentar.com:8209/stream
+RADIO DALMACIJA NEW | http://shoutcast.pondi.hr:8000/;
 RADIO DARUVAR | https://mcp1.mydataknox.com:8020/live.mp3
 RADIO DEEJAY | https://c2.hostingcentar.com/streams/radiodj/
 RADIO DEEJAY HR | http://live.deejay.hr:7002/;
@@ -159,7 +159,7 @@ RADIO GOSPIĆ | https://sonic.brzioblak.eu/8002/stream
 RADIO GRUBIŠNO POLJE | https://ec2s.crolive.com.hr:8215/stream
 RADIO HRVATSKO ZAGORJE KRAPINA | http://s8.iqstreaming.com:8072/stream
 RADIO ISKRICA | https://server4p.com/8010/stream/
-RADIO ISTRA | http://de4.streamingpulse.com:7117/stream
+RADIO ISTRA | http://uk1.streamingpulse.com:7117/stream
 RADIO ITALO DISCO NET | http://65.21.202.84:8356/stream
 RADIO JASKA | http://uk1.streamingpulse.com:7041/stream
 RADIO KAJ | http://s8.iqstreaming.com:8050/stream

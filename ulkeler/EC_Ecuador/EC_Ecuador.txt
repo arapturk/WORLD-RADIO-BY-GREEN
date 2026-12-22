@@ -21,7 +21,7 @@ COLAMBO RADIO | https://sonic.streamseguro.com/8002/stream
 COLOSAL | https://streamingecuador.net:9062/stream
 CONSTELACION 91.7 FM | https://sonicpanel.zonaradio.net/8016/stream
 CONSTRUYE RADIO | https://altair.streamerr.co/stream/8160
-CONTIGO FM 104.9 | https://panel.innovatestream.pe:10852/stream
+CONTIGO FM 104.9 | https://panel.innovatestream.pe:10852/;
 CORP. STEREO 94.1 | http://stream.zeno.fm/rgbmruwhtuhvv
 CUANDO LOS ACORDEONES LLORAN CON EL VALLENATO | https://stream.zeno.fm/19ttfrgaalbuv
 CUCO | https://pluralgo.radioca.st/bakan4
@@ -37,6 +37,7 @@ ECUAMIX HD RADIO | https://aacplus.rstreaminghd.com/8172/stream
 ECUATORIAL FM | https://listen.usuarios.space/ecuatorialfm/
 ERIZA TU PIEL CON BACHATA SENSUAL | https://stream.zeno.fm/nd6bctalciovv
 EXA FM | https://27423.live.streamtheworld.com/ECUADORAAC.aac
+EXPRESIUN FM 102.9 | https://usa3.lhdserver.es:8031/stream
 FB RADIO 105.7 FM | https://streamingecuador.com:7032/stream
 FLAMA PLUS 104.5 FM | https://streaming.viphosting.cl/8286/stream?ver=541539
 FM MUNDO 98.1 FM | https://streamingecuador.com:9810/stream
@@ -124,6 +125,7 @@ RADIO ALEGRIA | https://rr5100.globalhost1.com:8156/stream
 RADIO AMIGA | http://190.57.161.179:8000/stream
 RADIO AMÉRICA 104.5 FM | https://streamingecuador.com:7030/stream?1657848016283
 RADIO ANDINA | https://grupomundodigital.com:8580/stream
+RADIO ANTENA SUR 89.5FM (LA SEÑAL DE ORO DESDE PONCE ENRIQUEZ( | https://grupomundodigital.com:8504/antenashd
 RADIO ARMONÍA 100.1 FM | https://radiohdstreaming.com/radio/8040/armonia
 RADIO ATENAS | http://stream.zeno.fm/63feuw9ezs8uv
 RADIO AUDIORAMA 105.9 LA INOLVIDABLE | https://stream.zeno.fm/kaa9ryu4tm0uv
@@ -205,7 +207,6 @@ RADIO NACIONAL DEL ECUADOR | https://sonicpanel.zonaradio.net/8190/stream
 RADIO NAHYA | https://stream2.mcvhost.com/radionaya/
 RADIO NEXO | http://stream.zeno.fm/xvyq4g94fchvv
 RADIO ONDAS CAÑARIS FM | https://radio.cedia.org.ec/ondascanaris
-RADIO ONDAS QUEVEDEÑAS | https://streamingecuador.net/stream/oqradio
 RADIO ONLINE ECUADOR Y SU MÚSICA | https://sonic.streamseguro.com/8070/stream
 RADIO PALMERAS FM | https://accplus.tecnohost.ec:8002/stream
 RADIO PALTAS STEREO 106.9 FM | https://radio.kapchosting.com/9324/stream
@@ -222,7 +223,6 @@ RADIO RECUERDOS PLUS | https://stream.zeno.fm/fvlnsbhe0zitv
 RADIO RELOJ | https://radio.kapchosting.com/8018/stream
 RADIO RUMBA | https://streamingecuador.net:8078/RadioRumba
 RADIO SAMANTHA 89.3 FM | http://5.135.183.124:8153/stream
-RADIO SELVA | https://radio.kapchosting.com/8034/stream
 RADIO SEMILLAS DE AMOR | https://stream.zeno.fm/vkn46n2u4f0uv
 RADIO SIN FRONTERAS | https://cast5.my-control-panel.com/proxy/rsf/stream
 RADIO SON DE MANTA 93.3 FM | http://grupomundodigital.com:8649/live
@@ -230,6 +230,7 @@ RADIO SUCESOS 101.7 FM | https://icecast.radiosucesos.fm/radiosucesos
 RADIO SUCUMBÍOS 105.3 FM | http://aler.org:8000/radiosucumbios.mp3
 RADIO SUPER K | https://sonicpanel.zonaradio.net/8358/stream
 RADIO SUPER SOL - 96.3 FM | https://streamingecuador.com:8002/radiosupersol
+RADIO SUPREMA 93.1 FM | https://sonicpanel.zonaradio.net/8232/stream
 RADIO SUREÑA | https://sonicpanel.zonaradio.net/8010/stream
 RADIO SÚPER ESTACIÓN LATINA | https://streaming.radioestacion4.com/8044/stream
 RADIO TAMBILLO FM | https://stream.zeno.fm/sqdxmrmed8zuv
@@ -238,6 +239,7 @@ RADIO TENDENCIA DIGITAL | https://stream.zeno.fm/bkn38u8v5s8uv
 RADIO TOQUILLA PLUS | https://one.cloudstreaming.eu/proxy/radiomalchingui/stream
 RADIO TURBO 106.9 FM | https://streamingecuador.com/stream/radioturbogye
 RADIO ULTIMITO MIX | https://streampanel.online/8788/stream
+RADIO UNIVERSITARIA | https://radio.cedia.org.ec/uce-radio
 RADIO URBANA 96.1FM | https://pluralgo.radioca.st/urbana961
 RADIO VICIO DEL ECUADOR | https://stream.zeno.fm/0nkfsus0dnzuv
 RADIO VOCES LATINAS | https://aacplus.rstreaminghd.com/8022/stream

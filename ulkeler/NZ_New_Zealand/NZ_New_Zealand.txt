@@ -74,7 +74,7 @@ MORE FM WAIKATO | https://mediaworks.streamguys1.com/more-ham-high_icy
 MOREFM | https://mediaworks.streamguys1.com/more_net_icy
 MOUNTAINSIDE FM | http://stream.nrgkits.co.nz:5000/mountainside
 MOUTHFULL RADIO | https://mouthfull-radio.radiocult.fm/stream
-MUSHROOM ESCAPE | https://cast3.my-control-panel.com/proxy/jonatha1/escape?1664781783632
+MUSHROOM ESCAPE | http://listen.mushroomfm.com/escape-plain
 MUSHROOM FM | http://listen.mushroomfm.com/live-plain
 MY DEE JAY RADIO | https://radio.mydeejayradio.com/listen/my_dee_jay_radio/radio.mp3
 NEW ZEALAND CHINESE | https://s26.myradiostream.com/:20274/listen.mp3
@@ -89,6 +89,7 @@ OAMARU HERITAGE RADIO | http://202.9.116.204:8000/ohrweb
 ONE CHRISTIAN RADIO | https://radio.wanderingsheep.net:33001/onechristianradio
 PAEKAKARIKI | http://icecast.groundtruth.co.nz:8000/paekakfm.mp3
 PAEKAKARIKI 88.2FM | https://icecast.groundtruth.co.nz/paekakfm.aac
+PLANET SAUCE | https://s3.radio.co/s69edb566a/listen
 POSITIVELY MORRINSVILLE 87.7FM | https://c16.radioboss.fm:8262/stream?1652324863134
 POWER HIT FM 87.8 | https://pstnet1.shoutcastnet.com:16104/stream
 POWER HIT FM 87.8 - CHRISTCHURCH, NZ | http://listen.powerhitfm.co.nz:16100/stream
@@ -135,7 +136,7 @@ SANCTUARY - AAC | https://rhema-radio.streamguys1.com/rhema-sanctuary.aac
 SANCTUARY - MP3 | https://rhema-radio.streamguys1.com/rhema-sanctuary.mp3
 SANZLIVE | https://s3.radio.co/s47a56becc/listen
 SKI FM | https://s2.radio.co/s6436891bc/listen
-SLEEP RADIO | https://cast4.my-control-panel.com/proxy/sleeprad/stream?1721309187745
+SLEEP RADIO | http://65.109.81.84:9851/stream
 SMOOTH 105.6FM | https://servidor26.brlogic.com:7110/live
 SUB FM | https://fmsub.radioca.st/stream?type=http&nocache=140
 SWITCH FM GISBORNE | http://s8.myradiostream.com:56886/listen.m4a

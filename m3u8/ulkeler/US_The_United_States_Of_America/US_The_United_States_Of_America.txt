@@ -285,6 +285,7 @@ TUNEIN JUKEBOX OLDIES | https://lotus-music.stingray.com/manifest/TIN-901/tunein
 TUNEIN SAILING | https://lotus-music.stingray.com/manifest/TIN-306312/tunein_music/22591482-7757-426a-b40c-a4d15b1665dd/165000/manifest.m3u8?suid=1184ae74-0000-4000-8000-000000000000&playlist-id=22591482-7757-426a-b40c-a4d15b1665dd&experience-tier=FREE
 TUNEIN SMOOTH JAZZ | https://lotus-music.stingray.com/manifest/TIN-249973/tunein_music/59fbe35f-15e1-4694-8981-57f1e66dfcbc/165000/manifest.m3u8?suid=1184ae74-0000-4000-8000-000000000000&playlist-id=59fbe35f-15e1-4694-8981-57f1e66dfcbc&experience-tier=FREE
 TUNEIN SOFT ROCK HITS | https://lotus-music.stingray.com/manifest/TIN-249905/tunein_music/35ffc93a-d633-44fd-923d-1e37981f39a9/165000/manifest.m3u8?suid=1184ae74-0000-4000-8000-000000000000&playlist-id=35ffc93a-d633-44fd-923d-1e37981f39a9&experience-tier=FREE
+UCTV - UNIVERSITY OF CALIFORNIA | https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
 UNIVERSITY OF TEXAS RADIO | https://streams.kut.org/4428/playlist.m3u8
 UNIVERSITY RADIO HILO | https://live.amperwave.net/manifest/uofhawaii-kuhhlpaac-hlsc1.m3u8
 US105 | https://live.amperwave.net/manifest/townsquare-kusjfmaac-hlsc3.m3u8
@@ -342,6 +343,7 @@ WOXL MIX 96.5 | https://live.amperwave.net/manifest/saga-woxlfmaac-hlsc2.m3u8
 WPAQ 740AM 106.7FM VOICE OF THE BLUE RIDGE | https://live.amperwave.net/manifest/blueridgeradio-wpaqamaac-hlsc4.m3u8
 WPHM | https://ais-sa1.streamon.fm/7959_96k.aac/playlist.m3u8
 WPLK 800 AM | https://ais-sa1.streamon.fm/7072_24k.aac/playlist.m3u8
+WPOV-LP 107.7 "ASCEND FM" VINELAND, NEW JERSEY | https://www.ascendfm.com/livefeed/playlist.m3u8
 WPYX 106.3CLASS | https://stream.revma.ihrhls.com/zc1429/hls.m3u8?streamid=1429
 WQBE- FM | https://live.amperwave.net/manifest/bristolbroad-wqbefmaac-hlsc2.m3u8
 WQBZ 106.3 FORT VALLEY, GA, USA | https://stream.revma.ihrhls.com/zc3268/hls.m3u8
@@ -370,6 +372,7 @@ WUSW 1270 THE PATRIOT | https://live.amperwave.net/manifest/radioonebuffalo-wusw
 WVMT NEWSTALK 620 | https://live.amperwave.net/manifest/vox-wvmtamaac-hlsc.m3u8
 WVNA ROCK 105.5 | https://live.amperwave.net/manifest/singingriver-wvnafmaac-hlsc1.m3u8
 WVOR SUNNY102.3 | https://stream.revma.ihrhls.com/zc4579/hls.m3u8
+WVOW 1290 AM / 101.9 FM - LOGAN, WEST VIRGINIA | https://wvow-fm.streamitplayer.com/22543190/controller/link/action/playhls/type/live/id/100500/.m3u8
 WVWP-LP 101.1 WAYNE, WEST VIRGINIA | https://ais-sa1.streamon.fm/7127_24k.aac/playlist.m3u8
 WVYN 90.9/105.5 THE VINE MT. VERNOIN IL | https://ais-sa1.streamon.fm/7804_96k.aac/playlist.m3u8
 WWZY 107.1 THE BOSS | https://live.amperwave.net/manifest/press-wwzyfmaac-hlsc1.m3u8

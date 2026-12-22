@@ -2,13 +2,12 @@
 91FM | https://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio
 94FM רדיו גלי ישראל | https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio
 100FM - 100% MOVIES | http://gb25.streamgates.net/radios-audio/100Movies/icecast.audio
-101.5FM רדיו התחנה | https://cdn.cybercdn.live/Darom_1015FM/Live/icecast.audio
+101.5FM רדיו התחנה | https://cdn.cybercdn.live/Hatahana_1015/Live_Audio/icecast.audio
 101FM RADIO JERUSALEM | https://radio.streamgates.net/stream/101fm
 104.5FM RADIO זשכםמ | https://radio.streamgates.net/stream/1045fm
 #JOINT RADIO BEAT TRANCE | https://jointil.com/stream-beat
 #JOINT RADIO BLUES ROCK | https://jointil.com/stream-blues
 #JOINT RADIO REGGAE | https://jointil.com/stream-reggae
-????? ?????? - PRAYER RADIO | https://radio.sandrokob.online/stream
 ANTENNA WEB TEL AVIV | https://tinyurl.com/Antenna-Web-Tel-Aviv
 AVIVMEDIA | http://148.251.43.214:8127/stream
 BETTER RADIO | https://radio.betteradio.live/listen/better_radio/live

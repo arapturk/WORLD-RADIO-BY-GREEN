@@ -1,9 +1,9 @@
 5FM | https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac
-94.7 | http://22673.live.streamtheworld.com/FM947AAC_SC
+94.7 | http://20043.live.streamtheworld.com/FM947AAC_SC
 94.7 HIGHVELD STEREO | https://playerservices.streamtheworld.com/api/livestream-redirect/FM947_SC
-702 JOHANNESBURG | http://29103.live.streamtheworld.com/FM702_SC
+702 JOHANNESBURG | http://22733.live.streamtheworld.com/FM702_SC
 919 | https://edge.iono.fm/xice/112_low.aac
-947 | http://25453.live.streamtheworld.com/FM947_SC
+947 | http://27753.live.streamtheworld.com/FM947_SC
 AFRICAN PRAISE RADIO | https://usa3.fastcast4u.com/proxy/africanpraiserad?mp=/1
 AFROBEAT N1 FM | https://streamer.radio.co/s919e54210/listen
 AFROBEAT RADIO | https://broadcast.icast.world/listen/afrobeatradio/radio.mp3
@@ -19,12 +19,12 @@ BAYFM | https://zas7.ndx.co.za:8032/stream
 BIGODE GROSSO | https://cp-1.owh.radio.br/listen/owh_s35468/radio-mp3
 BOK RADIO | https://bokradio.highquality.radiostream.co.za/
 BOSVELD STEREO | http://capeant.antfarm.co.za:8000/Bosveld
-BOX CHILLWAVE | https://play.streamafrica.net/chillwave
+BOX CHILLWAVE | https://boxradio-edge-00.streamafrica.net/chillwave
 BURGSTUDIO | https://radio.burgstudio.co.za:8000/radio.mp3
 BUSH RADIO | https://zas4.ndx.co.za:9100/stream
 BY THE GRACE | http://s7.voscast.com:9580/
 CAPE COAST RADIO | https://stream.capecoastradio.co.za/listen/cape_coast_radio/radio.mp3?
-CAPE TALK | http://27943.live.streamtheworld.com/CAPE_TALK_SC
+CAPE TALK | http://20043.live.streamtheworld.com/CAPE_TALK_SC
 CAPE TALK 567 | https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk
 CAPE WINELANDS FM | https://stream.zeno.fm/x265y658k0quv
 CAPITAL RADIO 604 | https://streaming.galaxywebsolutions.com/proxy/capitalradio604?mp=/stream
@@ -127,7 +127,6 @@ RADIO ORANIA | https://stream.radio.co/s7adaa782c/listen
 RADIO OVERBERG 2 | https://zas7.ndx.co.za:8040/stream
 RADIO OVERVAAL | https://cast3.my-control-panel.com/proxy/overvaalstereo/stream
 RADIO PULPIT | https://edge.iono.fm/xice/189_medium.aac?ref=https%3A%2F%2Fwww.radiopulpit.co.za%2F&adToken=
-RADIO ROEPSEIN | https://fm1.cvdrbroadcastsolutions.com:8443/radio_roepsein.aac
 RADIO ROSESTAD 100.6 FM | https://edge.iono.fm/xice/122_medium.aac
 RADIO SARANGHAE | https://vm65162.streamerr.co/listen/radiosaranghae/radio.mp3
 RADIO SONDER GRENSE | http://25583.live.streamtheworld.com/RSGAAC.aac?dist=triton-widget&tdsdk=js-2.9&swm=false&pname=tdwidgets&pversion=2.9&banners=none&burst-time=15&sbmid=9395327b-94a6-4c64-fe05-7f9179443574
@@ -142,6 +141,7 @@ RAINBOW FM | https://edge.iono.fm/xice/237_low.aac
 RAINBOW GOSPEL RADIO | http://102.130.114.184:8000/Stream/1
 RAMKAT RADIO KAAPSTAD | https://uslradio.net:8008/stream
 RISE FM | https://edge.iono.fm/xice/73_medium.aac?ref=https%3A%2F%2Frisefm.co.za%2F&adToken=
+RMR | https://edge.iono.fm/xice/70_medium.aac
 ROCKBOX! RADIO | https://radio.9300.co.za/listen/rockbox-radio/radio.mp3
 RSG - RADIO SONDER GRENSE | https://playerservices.streamtheworld.com/api/livestream-redirect/RSG.mp3
 SAFFA ONAIR WORLD RADIO | http://stream.zeno.fm/k8cqvwu2za0uv

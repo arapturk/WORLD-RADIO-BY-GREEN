@@ -292,7 +292,7 @@ RADIO MAXIMA DEL PERU | https://maxradio.azuracast.com.es/listen/radio_maxima/AQ
 RADIO MEGA MIX 96.7 FM PERÚ | https://mdstrm.com/audio/5fada56fe4e09508207a7951/icecast.audio
 RADIO MEGA MIX SIEMPRE VA CON TIGO | https://sp.onliveperu.com/8120/stream
 RADIO MEGA STUDIO | https://stream.zeno.fm/bhqk1xt9fc9uv
-RADIO MEGAMIX | https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951?
+RADIO MEGAMIX | https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5fada56fe4e09508207a7951
 RADIO MEGAMIXFM94 | https://stream.zeno.fm/sdmilof7dpcvv
 RADIO MELODIA FM | https://stream.radiomelodia.com.pe:8000/radio.mp3
 RADIO METROPOLITANA AREQUIPA | https://maximacenterdata.com/8120/stream
@@ -420,7 +420,6 @@ RPP MUNDIAL (CHECK 25/11/2022) | https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/liv
 RPP NOTICIAS | https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio
 RPT RADIO - RADIO PARA TODOS | https://stream.zeno.fm/m2x1vzybpapvv
 RRI | https://dattavolt.com/8164/stream
-RUMBA MUSIC 106.9 FM "ESTA BUENAZA" | https://radio.sistemasandinos.org/7516/stream
 SABERMAZ | https://stream.zeno.fm/pu92rvkm6yzuv
 SAN MIGUEL DE COINA | https://server01.heplayer.com/8184/stream
 SANTA LUCÍA 93.7 FM | https://sp.dattavolt.com/8014/stream
@@ -437,7 +436,7 @@ STUDIO 92 (92.5 FM LIMA) | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/ice
 STUDIO DIGITAL | https://stream.zeno.fm/1y2aq08ymc9uv
 STUDIO MIX - PROGRESO, AMAZONAS EN VIVO | https://stream.zenolive.com/de2yzp59mg0uv
 STUDIOS SUR PERÚ - PUNO | https://stream.zeno.fm/vhpft4cffnotv
-SUPER MIX | https://stream.zenolive.com/3p8e4e8p3reuv
+SUPER MIX | https://stream.zeno.fm/cvncabbnzeruv
 SUPERSTEREO 105.5 FM | http://51.89.173.53:8031/
 TACNA RADIO ROCK & POP | https://stream.zeno.fm/yf095xadt18uv
 TELERADIO AMERICA OFICIAL | https://stream.zeno.fm/plmltzzenhvtv

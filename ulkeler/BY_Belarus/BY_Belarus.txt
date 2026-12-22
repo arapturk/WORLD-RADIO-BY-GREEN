@@ -4,11 +4,11 @@ APLUS BEAT | http://107.173.210.247:9000/aplus_beat_128
 APLUS ONE (AAC, 16 KB/S) | http://s.aplus.fm:9000/aplus_16.aac
 APLUS.FM ROCK | https://shoutcast.aplus.fm/aplus_rock_256
 CENTER FM | https://stream2.datacenter.by/stream
+COMFORT FM | https://comfortfm.by/play/stream.php
 HTTP://ICE-THE.MUSICRADIO.COM/CAPITALXTRANATIONALM | http://ice-the.musicradio.com/CapitalXTRANationalMP3
 HUMOR FM MINSK | http://live.humorfm.by:8000/veseloe
 LIDER FM | https://icecast.lider-fm.by/liderfm
 MFM BELARUS | https://radio.105fm.by/radio.105.0mfm
-RADIO ALESIA | https://air.alesia.live/alesia
 RADIO GRODNO 101.2 FM | http://live.alpha.by:7000/tuner_grodno
 RADIO MONTE CARLO LOUNGE | https://strw3.openstream.co/344?aw_0_1st.collectionid%3D7411%26stationId%3D7411%26publisherId%3D164%26k%3D1769798199
 RADIO R | https://radio.rossard.eu/listen/radio_r/radio.aac

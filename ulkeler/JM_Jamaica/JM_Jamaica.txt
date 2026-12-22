@@ -15,7 +15,7 @@ GHETTO VIBES RADIO | https://www.radioking.com/play/ghetto-vibes-radio-station
 GOSPEL FM JAMAICA | https://stream-37.zeno.fm/zpksre88rm0uv
 GRACE GOSPEL RADIO | https://server01.heplayer.com/8042/stream
 IAMJAMAICA RADIO STATION | https://stream.zeno.fm/bkgph8d1q98uv
-IRIE FM | https://usa19.fastcast4u.com:7430/;
+IRIE FM | https://stream.iriefm.net:8008/stream
 IRIE HOLIDAY SUNSHINE | https://stream.laut.fm/irieholidaysunshine
 IRIE STORM RADIO | https://auds1.intacs.com/iriestormradio
 ISLAND BUZZ RADIO | https://stream.zeno.fm/f6v9m47nxpltv

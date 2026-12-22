@@ -3,7 +3,7 @@
 973FM BLASTS THAT LAST | http://c16.radioboss.fm:8115/autodj
 987 | https://22393.live.streamtheworld.com/987FM_PREM.aac
 AXR MANILA | https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_MANILA.mp3
-AXR SINGAPORE | http://28093.live.streamtheworld.com/AXR_SINGAPORE_SC
+AXR SINGAPORE | http://28103.live.streamtheworld.com/AXR_SINGAPORE_SC
 BARAKATH RADIO | https://stream.rcs.revma.com/cy0s94xf268uv
 BEAM FM | https://beamfm.streeemer.com/listen/beam_fm/radio.aac
 BISME ISLAMIC RADIO | https://stream.rcs.revma.com/pcr8x50uty8uv
@@ -11,7 +11,7 @@ CAPITAL 958 RADIO | https://playerservices.streamtheworld.com/api/livestream-red
 CHAMPION INTERNET CHRISTIAN RADIO | https://icy.cloudrad.io/932980dd
 CLASS 95 RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/CLASS95_PREM.aac
 CNA 938 | https://playerservices.streamtheworld.com/api/livestream-redirect/938NOW_PREM.aac
-CNA 938 LIVE SINGAPORE | http://22903.live.streamtheworld.com/938NOW_PREM_SC
+CNA 938 LIVE SINGAPORE | http://28443.live.streamtheworld.com/938NOW_PREM_SC
 GOLD 905 RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/GOLD905_PREM.aac
 INDIEGO | https://playerservices.streamtheworld.com/api/livestream-redirect/INDIEGO_S01_PREM.aac
 JIA 883 RADIO | http://playerservices.streamtheworld.com/api/livestream-redirect/883JIAAAC.aac
@@ -22,7 +22,7 @@ MONEY 893 RADIO | http://playerservices.streamtheworld.com/api/livestream-redire
 MONEY FM 89.3 | https://22243.live.streamtheworld.com/MONEY_893AAC.aac?dist=sphradio-web&gdpr=0&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=f94bbefc-acee-4c13-ed7b-9accdb44b7a2
 NEON CURRENT | https://stream.neoncurrent.dev/radio.mp3
 OLI 968 RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac
-ONE FM 91.3 | https://27223.live.streamtheworld.com/ONE_FM_913AAC_SC
+ONE FM 91.3 | https://28093.live.streamtheworld.com/ONE_FM_913AAC_SC
 ONE FM 91.3 SPH AAC | http://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC.aac
 POWER 98 LOVE SONGS | https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGS.mp3
 RADIO MELODY WITH BROTHER BJORN | https://ssl.geckohost.nz/proxy/bjorn?mp=/stream&1703130377563
@@ -33,7 +33,7 @@ SYMPHONY 924 | https://playerservices.streamtheworld.com/api/livestream-redirect
 UFM 100.3 RADIO | http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
 UFM 1003 | https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
 UFM 1003 (MP3) | https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC
-WARNA | https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac
+WARNA | http://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FMAAC.aac
 WARNA 942 | https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac
 XRADIO | https://azura.xradio.zone/listen/xradio/radio.mp3
 XRADIO: THE WORLDWIDE SUPERSTATION | http://xradio.zone:9420/stream.mp3

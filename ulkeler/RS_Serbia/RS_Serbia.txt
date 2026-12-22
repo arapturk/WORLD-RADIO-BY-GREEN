@@ -75,7 +75,7 @@ NAXI 70-E 3 | https://naxidigital-70s128ssl.streaming.rs:8382/;
 NAXI 70E | https://naxidigital-70s128ssl.streaming.rs:8042/;
 NAXI 80E | https://naxidigital-80s128ssl.streaming.rs:8042/;
 NAXI 90S | https://naxidigital-90s128ssl.streaming.rs:8282/;stream.nsv
-NAXI - HYPE | https://naxidigital-hype128ssl.streaming.rs:8272/;
+NAXI - HYPE | https://naxidigital-hype128ssl.streaming.rs:8272/;stream.nsv
 NAXI ACTIVE RADIO | https://active96-naxinacional.streaming.rs:8557/
 NAXI ADORE | https://naxidigital-adore128ssl.streaming.rs:8332/;stream.nsv
 NAXI BLUES | https://naxidigital-blues128ssl.streaming.rs:8312/;stream.nsv
@@ -84,7 +84,6 @@ NAXI CAFE RADIO | https://naxidigital-cafe128ssl.streaming.rs:8022/;
 NAXI CHILLWAVE | http://naxidigital-chillwave128.streaming.rs:8320/
 NAXI CLASSIC RADIO | https://naxidigital-classic128ssl.streaming.rs:8032/;
 NAXI CLUBBING RADIO | https://naxidigital-clubbing128ssl.streaming.rs:8092/;
-NAXI DANCE RADIO | https://naxidigital-dance128ssl.streaming.rs:8112/;
 NAXI EVERGREEN RADIO | https://naxidigital-evergreen128ssl.streaming.rs:8012/;
 NAXI EX YU | https://naxidigital-exyu128ssl.streaming.rs:8242/;stream.nsv
 NAXI EXYU RADIO HTTP | http://naxidigital-exyu48.streaming.rs:8245/
@@ -113,9 +112,9 @@ NET-RADIO KACERAC /ARANDJELOVAC | https://stream.zeno.fm/enar78t52hhvv
 NISVILLE ONLINE RADIO | https://radio.nisville.com/listen/live/live
 NO LIMIT RADIO | http://91.150.98.148:8000/nolimithq.ogg
 NOSTALGIE RADIO BELGRADE - 105,2 MHZ | https://nostalgie128ssl.streaming.rs:9252/;stream.mp3
+OK PLUS RADIO | https://stream.okplus.rs/listen/plus/radio.mp3
 OK RADIO | https://sslstream.okradio.net/;?type=http&nocache=8804
 OK RADIO BOEM | https://stream.okplus.rs/listen/boem/radio.mp3
-OK RADIO PLUS | http://live.okplus.rs:8000/;stream.nsv
 OK RADIO PRELO | http://live.okplus.rs:8050/;*.mp3
 OP TOP RADIO | http://213.239.205.210:8112/;
 ORIGINAL FAST RADIO | https://az-de-01.worldradiobeat.com/listen/originalfastradio/live
@@ -254,7 +253,7 @@ RADIO S SPORT | https://stream.radios.rs:9078/stream
 RADIO S SPORT URBAN | https://stream.radios.rs:9080/stream
 RADIO S STAROGRADSKI | https://stream.radios.rs:9064/stream
 RADIO S TRAP & RAP | https://stream.radios.rs:9030/stream
-RADIO S XTRA | https://stream.radios.rs:9026/;*.mp3
+RADIO S XTRA | https://stream.radios.rs:9026/stream
 RADIO SAN LOZNICA | https://s1.skeletor.rs/san
 RADIO SAN UŽICE (107 FM) | https://radio.dukahosting.com:7052/stream?type=http&nocache=138
 RADIO SENI | https://server4p.com:7001/
@@ -269,7 +268,7 @@ RADIO SRCE KRAJINE | https://srv.mediastriming.com/8330/stream
 RADIO SREMAC 102.7 | https://mpc2.mediacp.eu:8282/sremac
 RADIO STARA ČARŠIJA | http://radio.dukahosting.com:8026/;
 RADIO STARCEVO | http://mpc2.mediacp.eu:8350/stream
-RADIO STARI GRAD | http://stream.rsg.rs:8043/;stream.nsv
+RADIO STARI GRAD | https://stream.rsg.rs/live/
 RADIO STUDIO B | http://radio.studiob.rs:8004/
 RADIO SUNSET | http://cmr-hosting.com:8425/stream
 RADIO TAVOR | http://radio.eparhijabacka.info:8000/RadioTavor
@@ -287,12 +286,12 @@ RADIO ŠUMADINAC | https://media.srb-streaming.com/stream/radio-sumadinac-uzivo
 RADIO ŠUMADINAC JUŽNI VETAR | https://media.srb-streaming.com/stream/radio-sumadinac-juzni
 RADIO ŠUMADINAC KRAJIŠKA | https://media.srb-streaming.com/stream/radio-sumadinac-krajiska
 RADIO ŠUMADINAC NARODNA | https://media.srb-streaming.com/stream/radio-sumadinac-narodna
-RADIO.D59B | http://n09.radiojar.com/gn6dqzhf9mzuv
+RADIO.D59B | http://n06.radiojar.com/gn6dqzhf9mzuv
 RED RADIO BEOGRAD | https://stream.redradio.rs/sid=1
 RESAVSKI RADIO | https://e3.radiomorava.rs/radio/8010/resavskiradio128.mp3
 RETRO PLUS FM | https://stream.zeno.fm/sq0b3qx5ztzuv
 RETRO PLUS FM 80S | https://stream.zeno.fm/qz4m0f6w768uv
-ROCK RADIO BEOGRAD | https://edge9.pink.rs/rockstream/
+ROCK BEOGRAD | https://edge9.pink.rs/rockstream
 RSG PARTY TIME | https://stream.rsg.rs/partytime/
 RSG RELAX | https://stream.rsg.rs/relax/
 SPA 105 | https://stream.it4radio.com/listen/spa105/radio.mp3

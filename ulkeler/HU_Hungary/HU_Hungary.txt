@@ -10,9 +10,6 @@ BALATON RÁDIÓ | http://91.82.85.41:8200/;
 BALATONICA | http://balatonica.hu:8000/stream_high
 BARTÓK RÁDIÓ | http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
 BASE FM | https://icast.connectmedia.hu/5401/live.mp3
-BDPST ROCK - 96 KBIT/S; | https://bdpstrock.hu/live_128.mp3
-BDPST ROCK - 192 KBIT/S | https://bdpstrock.hu/live.mp3
-BDPST ROCK - 320 KBIT/S | https://bdpstrock.hu/live_320.mp3
 BEST FM - BUDAPEST | https://icast.connectmedia.hu/5101/live.mp3/;
 BEST FM - EGER | http://icast.connectmedia.hu/5116/live.mp3/;
 BEST FM - NYÍREGYHÁZA | https://icast.connectmedia.hu/5115/live.mp3
@@ -145,7 +142,7 @@ LAZA RÁDIÓ - MULATÓS | https://stream.lazaradio.com/mulatos.mp3
 LUXFUNK BLACKMIX | https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream
 LUXFUNK DANCE | https://luxfunkbroadcast.com/proxy/luxfunkdance/stream
 LUXFUNK RADIO | https://luxfunkbroadcast.com/proxy/luxfunkradio/stream
-LÉPÉS RÁDIÓ | https://stream.nmih.hu:4002/live.mp3
+LÉPÉS RÁDIÓ | https://lepesradio.hu/live.mp3
 MAGIC DISCO | http://188.165.11.30:4420/live.mp3
 MAGYAR EVANGÉLIUMI RÁDIÓ | http://stream.radio.co/s3fd8d173f/listen
 MAGYAR KATOLIKUS RÁDIÓ | http://katolikusradio.hu:9000/live_hi.mp3
@@ -164,7 +161,6 @@ MERCY RÁDIÓ - MULATÓS | http://stream.mercyradio.eu/mulatos.mp3
 MIAMIFM | https://stream.zeno.fm/udvtbum3238uv
 MIRÁDIÓNKAT | https://s03.diazol.hu:7082/live.mp3
 MIXRADIO FRESH | http://adas.adasszerver.hu/live
-MNEWS RÁDIÓ | https://a5.asurahosting.com:6680/radio.mp3
 MOMO RÁDIÓ | https://s03.diazol.hu:7092/zene.mp3
 MOMÓ RÁDIÓ MESE | https://stream.diazol.hu:7092/mese.mp3
 MR1 - KOSSUTH RÁDIÓ | https://mr-stream.connectmedia.hu/4736/mr1.mp3
@@ -202,7 +198,7 @@ OXYGEN THE 80S HITS | https://oxygenmusic.hu:8443/oxygenthe80shits
 OXYGEN THE 90S HITS | https://oxygenmusic.hu:8443/oxygenthe90shits
 OXYGEN XMAS | http://oxygenmusic.hu:8000/xmas_320
 OXYGEN XMAS (320) | https://oxygenmusic.hu:8000/xmas_320
-OZONEFM | https://oxygenmusic.hu:8000/ozonefm_128
+OZONEFM | https://oxygenmusic.hu:8443/ozonefm_320
 PAKS FM | http://str2.42net.hu:8000/paks_fm
 PAPAGENO | https://onair7.xdevel.com/proxy/xautocloud_o3yj_837?mp=/stream/
 PARK FM | https://s03.diazol.hu:7142/stream.mp3
@@ -285,6 +281,7 @@ RÁDIÓ TESZMI | https://radioteszmi.hu/radio
 SHINE FM RADIO | https://s01.diazol.hu:10042/stream/;
 SIRIUS | https://icast.connectmedia.hu/5034/live.mp3
 SLÁGER FM | http://92.61.114.159:7812/slagerfm256.mp3
+SLÁGER FM - BUDAPEST | https://slagerfm.netregator.hu:7813/slagerfm128.mp3
 SOLA RÁDIÓ | https://stream1.virtualisan.net/prx/7000/live.mp3
 SPIRIT FM | http://s01.diazol.hu:10050/spweb1.mp3
 STREAMX RADIO | https://radio.streamxradio.live/listen/streamx_radio/radio.mp3
@@ -317,7 +314,6 @@ TÁSKA RÁDIÓ | http://live.taskaradio.com:7070/;stream.nsv#.mp3
 UNDERGROUND FM | https://stream.zeno.fm/bvq2abapyhhvv
 X MUSIC | https://ip169.ozelip.com/7774/play.mp3
 YOUVENTUS RÁDIÓ | http://s2.audiostream.hu/juventus_192k
-YOUVENTUS RÁDIÓ (96 KBPS) | https://youventusradio.hu/stream_96k
 ZALAN RADIO | https://stream.zeno.fm/kvqrsxeeafctv
 ZEBRÁDIÓ | https://hu-stream01.zebradio.hu:8443/zebradio
 ZEMPLÉN FM | https://oxygenmusic.hu:8443/zemplen

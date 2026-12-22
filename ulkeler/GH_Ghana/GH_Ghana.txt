@@ -49,7 +49,6 @@ EQUIPPERSGH | https://stream.zeno.fm/hnkp7o4cqh2tv
 EVANGELIST FM | https://listen.openstream.co/6827/audio
 EVANGELIST ODURO RADIO | https://listen.openstream.co/4103/audio
 FACULTY RADIO | https://stream.lensnetworks.com/proxy/faculty?mp=%2Fstream
-FIRE SERVICE RADIO | https://forwardmystream.com/gnfsofficial
 FLY RADIO GHANA | https://strw3.openstream.co/601
 FOX FM | https://foxfm-atunwadigital.streamguys1.com/foxfm
 FRIEN FM | https://stream.zeno.fm/lcoiamxfrdotv
@@ -155,6 +154,7 @@ THE ORIGINAL WORD RADIO | https://eu8.fastcast4u.com/proxy/emmazy3?mp=%2F1
 TIME FM | https://stream.zeno.fm/p1hec666rrhvv
 TONA RADIO | https://stream.zeno.fm/zx27mvh1geruv
 TORQ RADIO | https://s4.radio.co/se63becd16/listen
+TRUTH TO HEAVEN RADIO | https://shoutcast.k-planet.eu/9344/stream
 TW RADIO 88.9 FM | https://a00.w3gradle.com/a21.mp3
 VISION1 FM | https://stream.zeno.fm/xua5q9hfgg0uv
 VISION 102.7 FM | https://stream.lensnetworks.com/proxy/vision1027?mp=%2Fstream

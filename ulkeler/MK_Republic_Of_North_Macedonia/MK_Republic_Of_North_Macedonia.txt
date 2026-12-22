@@ -33,13 +33,6 @@ RETRO SKY RADIO 102.5 FM MACEDONIA (MP3 128 KBPS) | https://s1.skyradio.com.mk/r
 RFM 91.3 - NORTH MACEDONIA | http://213.133.109.18:10004/stream
 SAMO MK | https://radiostream.neotel.mk/samomk
 SKY RADIO 102.5 SKOPJE, MACEDONIA | https://s1.skyradio.com.mk/;*.mp3
-STAR RADIO (BOEMI) SKOPJE, MACEDONIA | https://radiostar.pro/stream/boemi.php
-STAR RADIO (EX-YU RETRO) SKOPJE, MACEDONIA | https://radiostar.pro/stream/exyuretro.php
-STAR RADIO (LIVE) SKOPJE, MACEDONIA | https://radiostar.pro/stream/starlive.php
-STAR RADIO (MK NARODNA) SKOPJE, MACEDONIA | https://radiostar.pro/stream/mknarodna.php
-STAR RADIO (PLUS) SKOPJE, MACEDONIA | https://radiostar.pro/stream/starplus.php
-STAR RADIO (URBAN FOLK) SKOPJE, MACEDONIA | https://radiostar.pro/stream/narodna.php
-STAR RADIO (WORLD HITS) SKOPJE, MACEDONIA | https://radiostar.pro/stream/worldretro.php
 STEREOLAB RADIO | https://radiostream.neotel.mk/stereolab
 STIL RADIO LIVE MACEDONIA | https://eu4.fastcast4u.com/proxy/stilradiomk?mp=/1
 TIME FM GEVGELIJA | https://s2.free-shoutcast.com/stream/18058

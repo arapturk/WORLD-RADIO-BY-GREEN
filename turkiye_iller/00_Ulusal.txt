@@ -2,13 +2,13 @@ ADANA SÜPER FM | http://yayin2.yayindakiler.com:4002/stream/;?type=mp3
 ALEM FM | https://turkmedya.radyotvonline.net/alemfmaac
 BEST FM | http://46.20.7.126:80/;?type=mp3
 BLOOMBERG HT RADYO | https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
-BORUSAN KLASİK | http://20103.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
+BORUSAN KLASİK | http://29053.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
 DREAM TÜRK | https://radyo.duhnet.tv/dreamturk
 EFKAR | https://playerservices.streamtheworld.com/api/livestream-redirect/EFKAR.mp3
 GREATEST HITS OF ALL TIME | https://playerservices.streamtheworld.com/api/livestream-redirect/SC030_SO1AAC.aac
 HABER TÜRK RADYO | http://haberturkradyo.radyotvonline.net/haberturkradyo
 HARD ROCK CAFE | https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION.mp3
-JOY FM | http://27823.live.streamtheworld.com/JOY_FMAAC_SC
+JOY FM | http://27863.live.streamtheworld.com/JOY_FMAAC_SC
 JOY FM ISTANBUL | http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
 JOYTÜRK AKUSTİK | https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac?/;stream.mp3
 JOYTÜRK FM | https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3
@@ -22,7 +22,7 @@ KRAL TÜRK FM | https://live.radyositesihazir.com/8032/stream
 LALEGÜL FM | https://icecast.netmedya.net/lalegulfm
 LİG RADYO | https://ligradyo.radyotvonline.net/ligradyo
 LİTERAL | https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac
-METRO FM | http://25643.live.streamtheworld.com/METRO_FMAAC_SC
+METRO FM | http://22193.live.streamtheworld.com/METRO_FMAAC_SC
 MORAL FM | https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwY2ZpcXdka29iYXZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik1kcEtfTUtQUm5xS3N4Mk8yXzl5YnciLCJpYXQiOjE3MzEyNzQ1ODIsImV4cCI6MTczMTI3NDY0Mn0.0eDtTzJb2qydtHkWls4Op4nmAZvg_Q9AyObMw0XOy50
 MYDONOSE TÜRK | https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3
 NTV RADYO | http://ntvrdwmp.radyotvonline.com/
@@ -68,6 +68,6 @@ TRT FM | https://trt.radyotvonline.net/trtfm
 TRT HABER RADYO | https://trt.radyotvonline.net/trthaber
 TRT RADYO 1 | https://trt.radyotvonline.net/trt1
 TÜM ZAMANLARIN EN İYİLERİ | https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac
-VIRGIN RADIO TÜRKİYE | http://25503.live.streamtheworld.com/VIRGIN_RADIO_SC
+VIRGIN RADIO TÜRKİYE | http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC
 YENİ POP | https://playerservices.streamtheworld.com/api/livestream-redirect/SC006_SO1AAC.aac
 YOL ARKADAŞIM | https://playerservices.streamtheworld.com/api/livestream-redirect/YOL_ARKADASIM128AAC_SC

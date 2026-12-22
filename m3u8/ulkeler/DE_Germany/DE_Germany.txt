@@ -29,7 +29,6 @@ HR1 192K AAC | https://hlshr1.akamaized.net/hls/live/2016533/hr1osthessen/192/se
 HR3 RHEIN-MAIN | https://hlshr3.akamaized.net/hls/live/2016536/hr3rheinmain/master.m3u8
 KPOP - ATOMICRADIO | https://listen.atomic.radio/kpop.m3u8
 LIGHT CHANNEL TV | https://streamer1.streamhost.org/salive/lctvde/chunklist_w507503087.m3u8
-MDR AKTUELL | https://radio-hls.mdr.de/hls/live/2112901/mdr-284340-0-hls/index.m3u8
 MDR JUMP - IM OSTEN ZU HAUSE UND IMMER DEINE LIEBLINGSHITS! | https://mdr-radio-hls.akamaized.net/hls/live/2112904/mdr-284320-0-hls/index.m3u8
 MDR KLASSIK | https://radio-hls.mdr.de/hls/live/2112906/mdr-284350-0-hls/index.m3u8
 MDR KULTUR | https://radio-hls.mdr.de/hls/live/2112903/mdr-284310-0-hls/index.m3u8

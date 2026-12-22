@@ -1,5 +1,6 @@
 4 THE MUSIC | https://streamlive2.hearthis.at:8000/9968224.ogg
 .QURAN RADIO | https://n09.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABjKoABHgAdULpynjQ7EwB6A
+A-HA | https://live.mystreaming.net/er/aha/icecast.audio
 ABDULWALI AL-ARKANI | https://serverkw.quran-uni.com:8238/
 AL ARABIYA 99 FM | https://stream.radiojar.com/s1mygd1frxquv
 AL KHALEEJIYA 100.9 FM | https://stream.radiojar.com/5wpf9e4erxquv
@@ -7,6 +8,9 @@ ALMAS FM / ألماس إف إم | https://radio.almasfm.com/listen/almasfm/radio
 ARTURO TOSCANINI - CLASSICAL RADIO | https://drive.uber.radio/uber/crarturotoscanini/icecast.audio
 AVRIL LAVIGNE | https://streaming.exclusive.radio/er/avrillavigne/icecast.audio
 BARBRA STREISAND | https://streaming.exclusive.radio/er/streisand/icecast.audio
+BARRY MANILOW | http://streaming.exclusive.radio/uber/easybarrymanilow/icecast.audio
+BARRY WHITE | https://live.mystreaming.net/er/barrywhite/icecast.audio
+BELINDA CARLISLE | https://live.mystreaming.net/er/belindacarlisle/icecast.audio
 BIG FM 106.2 UAE | https://funasia.streamguys1.com/live4
 BIG MELODIES | https://funasia.streamguys1.com/live9
 BLUES | http://i4.streams.ovh:8352/stream
@@ -67,7 +71,7 @@ C.R. - ROYAL CONCERT ORCHESTRA OF NETHERLANDS | http://drive.uber.radio/uber/crr
 C.R. - SCHUBERT | http://drive.uber.radio/uber/crschubert/icecast.audio
 C.R. - SHOSTAKOVICH | http://drive.uber.radio/uber/crshostakovich/icecast.audio
 C.R. - SIBELIUS | http://drive.uber.radio/uber/crsibelius/icecast.audio
-C.R. - SIMON RATTLE | https://drive.uber.radio/uber/crsimonrattle/icecast.audio
+C.R. - SIMON RATTLE | http://drive.uber.radio/uber/crsimonrattle/icecast.audio
 C.R. - STRAUSS | http://drive.uber.radio/uber/crstrauss/icecast.audio
 C.R. - STRAVINSKY | http://drive.uber.radio/uber/crstravinsky/icecast.audio
 C.R. - TCHAIKOVSKY | http://drive.uber.radio/uber/crtchaikovsky/icecast.audio
@@ -447,6 +451,7 @@ EXCLUSIVELY ZZ TOP | https://2.mystreaming.net/er/zztop/icecast.audio
 FATS WALLER JUST JAZZ | https://2.mystreaming.net/uber/jjrfatswaller/icecast.audio
 FAVRADIO UAE 96.1 FM | http://stream.hornhost.com:8109/
 FOR KIDS BATHTIME FUN | https://drive.uber.radio/uber/forkidzbathtimefun/icecast.audio
+FRED FILM RADIO | https://s10.webradio-hosting.com/proxy/fredradioar/stream/
 FUN RADIO FOR KIDS - BEDTIME STORIES | https://drive.uber.radio/uber/forkidzbedtimestories/icecast.audio
 GLORIA ESTEFAN | http://2.mystreaming.net/er/gloriaestefan/icecast.audio
 GREATEST HITS 1920'S | https://drive.uber.radio/uber/boomerang1920s/icecast.audio
@@ -592,7 +597,8 @@ ROCK THE WORLD - PUNK ROCK | https://drive.uber.radio/uber/rtwpunk/icecast.audio
 ROCK THE WORLD - STADIUM ROCK | https://drive.uber.radio/uber/rtwstadium/icecast.audio
 ROLLING STONES | https://streaming.exclusive.radio/er/rollingstones/icecast.audio
 SHARJAH | https://l3.itworkscdn.net/smcradiolive/smcradiolive/icecast.audio
-SPORTIFY BOLLYWOOD WORKOUT | https://drive.uber.radio/uber/sportifybollywood/icecast.audio
+SPORTIFY BOLLYWOOD WORKOUT | https://2.mystreaming.net/uber/sportifybollywood/icecast.audio
+SPORTIFY ROCK | https://drive.uber.radio/uber/sportifyrock/icecast.audio
 STAN GETT | https://drive.uber.radio/uber/jjrstangetz/icecast.audio
 STARBOX BLUES | https://drive.uber.radio/uber/starboxblues/icecast.audio
 STARBOX COUNTRY CLASSIC | https://drive.uber.radio/uber/starboxcountry/icecast.audio

@@ -1,10 +1,9 @@
 AMBIENTE 297 | https://listen.radioking.com/radio/297064/stream/343591
 AW ORANJESTAD | https://aruba.radioantennaweb.com/Oranjestad
-CANAL90 FM | https://c25.radioboss.fm:8187/live
+CANAL90 FM | https://stream.canal90.fm/live
 FRESH FM 1043 | http://www.coolaruba.com:8006/stream/;
 HITS 100 FM | https://streams.radiomast.io/f4b2dcfb-399c-4650-a64a-e4fb5b32717e?referer=onlinetingfm
 MAGIC 96.5 - ORANJESTAD | http://158.69.114.190:8072/;
-MASFM 105.1 | https://c13.radioboss.fm:8647/live?type=.mp3
 MASSIVE ARUB | http://surilive.com:8350/
 MASSIVE ARUBA | https://surilive.com:8350/
 OLDIES 99.9 ARUBA | https://stream.zeno.fm/ca2yy5vms68uv

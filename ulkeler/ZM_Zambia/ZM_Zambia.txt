@@ -23,7 +23,6 @@ HARMONY FM ZAMBIA | https://stream.zeno.fm/jacuwvyzkemvv
 HDGC ONLINE RADIO HOME OF CHAMPION | https://stream.zeno.fm/yi5xcstblmxtv
 HER FM | https://stream.zeno.fm/djxcrsdbv6puv
 HOPE FM ZAMBIA | https://carina.streamerr.co:8078/stream
-HOT FM 87.7 | http://s2.yesstreaming.net:7091/stream?type=.mp3%2F%3Bstream.mp3&_=1
 HYPE FM | https://stream.zeno.fm/dupvt1fgcewvv
 I AM CATHOLIC ZAMBIA ONLINE RADIO | https://ec4.yesstreaming.net:2015/stream
 IMIMBO FM | https://stream.zeno.fm/k2ryd9apkxhvv
@@ -54,6 +53,7 @@ POETIC JUICE FM | https://stream.zeno.fm/51107ezabzzuv
 POWER FM ZAMBIA | http://41.60.195.11:8000/stream.ogg
 Q FM ZAMBIA | https://s3.myradiostream.com:7620/listen.mp3
 RADIO CHIMWEMWE 91.7 FM | https://s19.myradiostream.com:18688/listen.mp3
+RADIO CHRISTIAN VOICE | https://streaming.shoutcast.com/rcv
 RADIO DELIGHT KWITONTA 89.7 FM | https://s43.myradiostream.com:23820/listen.mp3/
 RADIO MANO 89.3FM | https://stream.zeno.fm/ykxzsne4zkvuv
 RADIO MPONGWE | https://stream.zeno.fm/s1e9xquzk18uv

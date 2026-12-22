@@ -20,13 +20,12 @@ BROKENBEATS | https://stream.brokenbeats.net/tune
 CLASSIC RADIO | https://online.classicradio.ua/ClassicRadio
 COMA.FM | https://stream.radio.co/s4360dbc20/listen
 DJFM | https://cast.brg.ua/djfm_main_public_mp3_hq
-DJFM DANCE | https://cast.brg.ua/djfmdance_main_public_mp3_hq
 DJFM.UA [MP3 256K] | https://cast.fex.net/djfm_x
 DOGFM | https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3
 DR.DIO RADIO | https://drdio.studio/stream/live.mp3
 DREAMS ОДЕССА | https://myradio24.org/dreams
 EASEFM | https://stream.zeno.fm/hfd2rp0hr0hvv
-EQVE RADIO | https://myradio24.org/nazarik
+EQVE RADIO | http://myradio24.org/nazarik
 EUROPARUSSIA | http://europarussia.ru:8000/live
 FM 1 ПЕРШЕ РАДІО | http://195.138.81.134:8000/radio1-256
 FM DISCO MELODY | https://online.melodiafm.ua/MelodiaFM_Disco
@@ -110,7 +109,6 @@ RADIO ROKS HARD'N'HEAVY | http://online.radioroks.ua/RadioROKS_HardnHeavy_HD
 RADIO ROKS HD | http://online.radioroks.ua/RadioROKS_HD
 RADIO ROKS NEW ROCK | http://online.radioroks.ua/RadioROKS_NewRock_HD
 RADIO ROKS UKRAINIAN | http://online.radioroks.ua/RadioROKS_Ukr_HD
-RADIO SHANSON | https://cast.brg.ua/newshanson_main_public_mp3_hq
 RADIO SKOVORODA | http://stream.radioskovoroda.com:8000/radioskovoroda
 RADIO SKOVORODA MUSIC | http://stream.radioskovoroda.com:8060/skovoroda_music
 RADIO SOCIAL.NET.UA | http://radio.social.net.ua/live.mp3
@@ -144,7 +142,6 @@ TEREN.FM | https://online.teren.fm/teren_320
 TEST DUPLICATE CHECK | https://stream320.galychyna.fm/WebSite
 THE HIT MAN RADIO | http://uk2.internet-radio.com:8121/stream
 THE WEST POLE RADIO | https://online.z-polus.info/hq
-TIK TOK HITS | http://stream.europeanhitradio.com:8000/Stream_38.mp3
 TIM-FM | https://tim-fm.tim.ua/cheaac
 TOP RADIO FROM UKRAINE TO SPAIN | https://laut.fm/topradio
 TRANCE CENTURY | http://109.105.59.27:8000/tcr192

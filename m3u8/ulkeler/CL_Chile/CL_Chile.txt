@@ -6,3 +6,4 @@ RADIO PAULA | http://unlimited3-cl.dps.live/radiopaula/gotardis/audio/now/livest
 RADIO PAUTA | https://unlimited5-us.dps.live/radiopauta/gotardis/audio/now/livestream1.m3u8
 ROCKAXIS RADIO | https://cl-a9-p-e-pt11-audio.cdn.mdstrm.com/live-audio/5c0efabde4c87f3f2d3e8036/5de7fdb07e2fde0798203821/playlist.m3u8?aid=5c0efabde4c87f3f2d3e8036&pid=y17ljD0047v09HO15qERoDg1IHF4CMPc&sid=idOANFonoPKF755oWzoId1suQeSvQFai&uid=5bO0dwJoxlycdbJSRZf6jhlZ1cuSVVAK&es=cl-a9-p-e-pt11-audio.cdn.mdstrm.com&ote=1770300062726&ot=-zwH-pCa0tfwVqKtapOryA&proto=https&pz=us&cP=128000
 TELE13 RADIO 103.3 | https://mdstrm.com/audio/5c915613519bce27671c4caa/live.m3u8
+UFRO RADIO | https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8

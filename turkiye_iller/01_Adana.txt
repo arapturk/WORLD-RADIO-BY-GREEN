@@ -6,3 +6,4 @@ BARIŞ FM 103.2 | https://yayin2.canliyayin.org:9350/stream?/;stream.mp3
 EFSANE RADYO | https://host10.onlineradyotv.net:7007/stream
 RADYO DEVA ADANA | http://yayin.yayindakiler.com:3040/;stream.mp3
 RADYO RİTM | https://sslyayin.netyayin.net/erzurumritm?/;stream.mp3
+WERROZAN FM | https://werrad.io/stream

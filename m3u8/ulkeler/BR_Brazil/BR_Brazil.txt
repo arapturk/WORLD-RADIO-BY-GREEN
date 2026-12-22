@@ -42,13 +42,13 @@ RÁDIO CIDADE DE VITÓRIA FM | https://5a57bda70564a.streamlock.net/rcvit/rcvit.
 RÁDIO COMUNITÁRIA FM CIDADE | https://5a57bda70564a.streamlock.net/fmcidadepbhd/fmcidadepbhd.stream/playlist.m3u8
 RÁDIO CORAÇÃO 95.7 FM | https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8
 RÁDIO CRISTO VIVE | https://5a2b083e9f360.streamlock.net/cristovive/cristovive.stream/playlist.m3u8
+RÁDIO CÂMARA | http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 RÁDIO DIÁRIO DO SERTÃO | https://5a2b083e9f360.streamlock.net/pdsertao/pdsertao.stream/playlist.m3u8
 RÁDIO FMZ | https://soibcalonb.zoeweb.tv/z421-live/z421-live.stream/playlist.m3u8
 RÁDIO FORRÓ TRADICIONAL | https://forrotradicional.com.br/hls/radioforrotradicional/baixo.m3u8
 RÁDIO GAÚCHA | https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
 RÁDIO GOIÁS 104.9 FM | https://5a2b083e9f360.streamlock.net/goiasfmradio/goiasfmradio.stream/playlist.m3u8
 RÁDIO IBITURUNA FM | https://5a2b083e9f360.streamlock.net/ibiturunafm/ibiturunafm.stream/playlist.m3u8
-RÁDIO JORNAL DE RECIFE 90.3 FM | https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
 RÁDIO JUVENTUDE | https://5a57bda70564a.streamlock.net/juventudefm/juventudefm.stream/playlist.m3u8
 RÁDIO KBOING 100.3 FM | https://stream.knbcdn.com.br/kboing-fm/kbostream/playlist.m3u8
 RÁDIO MAANAIM | https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8

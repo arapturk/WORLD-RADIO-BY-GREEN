@@ -21,7 +21,7 @@ FREE | https://eliot.vestreams.com/8008/stream
 HIT RADIO BRČKO | http://51.254.61.148:8152/;autostart=1
 ISLAMSKI RADIO | http://eu3.fastcast4u.com:5762/stream
 KAKANJ, RADIO KAKANJ | http://cast2.name.ba:8067/
-KALESIJSKI BA | https://stream1.srvnetplus.com:18102/
+KALESIJSKI BA | http://5.9.95.57:8102/stream
 KALMAN RADIO | http://188.40.62.20:8004/stream
 KONTAKT RADIO | http://mojstream.eu:8114/kontaktradio
 KOPRIVLJANSKI RADIO | http://cast2.name.ba:8101/
@@ -76,8 +76,8 @@ RADIO KOPICE | http://158.69.119.6:8030/stream
 RADIO LAKTASI | https://radio.laktasiturizam.org/live
 RADIO LJUBUŠKI | https://s8.iqstreaming.com:8044/stream
 RADIO M | http://www.team-data.ba:8030/stream/
-RADIO M CAFE | https://team-data.ba:9032//;
-RADIO M PLUS | https://team-data.ba:10000/stream
+RADIO M CAFE | https://team-data.ba:9032/play?sid=1&t=1781439858301
+RADIO M PLUS | https://team-data.ba:10000/
 RADIO MAGIC | http://stream.iradio.pro:8034/radiomagic
 RADIO MAGIC MILIĆI | http://stream.iradio.pro:8034/;*.mp3
 RADIO MANGO | http://158.69.119.6:8780/stream
@@ -91,6 +91,7 @@ RADIO NOVI GRAD | http://s2.myradiostream.com:5584/
 RADIO OLOVO | http://sonicpanel.vmakerhost.com:8038/stream
 RADIO POSAVINA ZAGREB | http://cmr-hosting.com:8500/;stream.mp3
 RADIO POSTAJA ODZAK | https://stream.rcast.net/70602
+RADIO POSUŠJE | http://136.243.144.93:9994/
 RADIO RUJNICA ZAVIDOVICI | https://r.name.ba:7115/stream
 RADIO SAN | https://stream.master-dizajn.com/8020/stream
 RADIO SANA | http://quasar.shoutca.st:8174/stream

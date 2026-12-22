@@ -1,3 +1,4 @@
 PILOT FM | https://edge2.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=60c1fba2-77d4-4180-ab07-4f162b47f3fc
 PYLOT FM | https://edge1.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=mvmo6b6w-rxbyqldtul
+RADIO ALESIA | https://hls.alesia.live/alesia/aac_hifi.m3u8
 RADIO UNISTAR | https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8

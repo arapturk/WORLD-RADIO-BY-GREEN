@@ -12,7 +12,7 @@ CABINA 365 | https://emiteradio.com/proxy/cabina365?mp=%2Fstream
 CARAVANA DEPORTIVA | https://stream.zeno.fm/q2km9gqmymruv
 CESAR RADIO ROCK | https://cesarradiorock.stream.laut.fm/cesarradiorock
 CESAR THE CLASSIC | https://cesarradio.realserver.es/listen/the_classic_radio/radio.mp3
-CLASSICA FM | http://classicafm.scbbs.net:8000/;?type=http&nocache=839969
+CLASSICA FM | http://classicafm.scbbs.net:8000/;
 CLÁSICA 100.3 COCHABAMBA | http://radios.istbolivia.com:9976/;
 CRISTO VIENE LA RED | https://stream20.usastreams.com:7000/stream
 DOSIS DIARIA ONLINE | https://stream.dosisdiariabolivia.com/radio/8000/live
@@ -45,7 +45,6 @@ RADIO ACÚSTICA 90.7 | https://stream.zeno.fm/sndmg9nq0wzuv
 RADIO ALTA ENERGIA | https://stream.zeno.fm/z97828369f0uv
 RADIO AMERICAN DJ 99.9 HUANUNI | https://stream.zeno.fm/n2t6qq8cdchvv
 RADIO ANCORAIMES | https://sonic1.transmissaodigital.com/8116/stream
-RADIO ANTENA 2000 | https://cloudstream2032.conectarhosting.com/8202/stream
 RADIO AYMARA | http://stream.zeno.fm/du0x9skxum0uv
 RADIO BETANIA | https://emiteradio.com/proxy/radiobetania?mp=%2Fstream
 RADIO BUENA ONDA 90.3 | https://stream.zeno.fm/tvdgnpfbs8quv

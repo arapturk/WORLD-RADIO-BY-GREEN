@@ -18,6 +18,7 @@ RADIO 90 EURODANCE | https://myradio24.org/5967
 RADIO AZAMAT | https://listen4.myradio24.com/8162
 RADIO BULBUL | https://radiobulbul.stream.laut.fm/radiobulbul
 RADIO LUX FM | https://icecast.luxfm.kz/luxfm
+RADIO NOSTALGIE (KAZAKHSTAN) | https://listen7.myradio24.com/alexx333
 RADIO TENGRI FM | http://91.201.214.229:8000/tengrifm
 RADIO TMK | https://a4.radioheart.ru:9036/RH13170
 RUSSIAN DANCE RADIO | https://lux-radio.com:8015/stream

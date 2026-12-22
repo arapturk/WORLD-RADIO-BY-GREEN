@@ -18,7 +18,7 @@ DUEN RADIO | https://streams.radio.co/s07e510a23/listen
 ELVERUMSRADIOEN | https://lyd.radioene.no/elverum.mp3
 FM101 | http://ipradio.no:8000/FM101
 FM 8000 | https://radio8000.radioca.st/radio8000
-FNF.FM | https://eu2.fastcast4u.com/proxy/fnffm00?mp=/1
+FNF.FM | https://eu6.fastcast4u.com/proxy/arrahm00?mp=%2F1
 GUDBRANDSDALS RADIOEN | https://lyd.radioene.no/gdal.mp3
 GUOVDAGEAINNU LAGASRADIO | https://streaming.radio.co/s5b773f8d3/listen
 GYLNE HITS | http://comet.shoutca.st:8692/

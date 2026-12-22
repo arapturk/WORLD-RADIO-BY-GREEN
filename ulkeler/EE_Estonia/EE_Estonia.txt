@@ -42,13 +42,14 @@ NRJ ESTONIA | https://stream.skymedia.ee/live/NRJ
 NRJ TALLINN | https://edge03.cdn.bitflip.ee:8888/NRJ
 PCR.FM (PARNU CLUB RADIO) | https://pcrfm.radiocult.fm/stream
 PERERAADIO KURESSAARE | http://icecast.pereraadio.ee:8000/Kuressaare
+PERERAADIO TALLINN | http://icecast.pereraadio.ee:8000/Tallinn
 PERERAADIO TARTU | http://icecast.pereraadio.ee:8000/Tartu
 POWER HIT RADIO | https://ice.leviracloud.eu/phr96-aac?
 PUNK FM | https://sapircast.caster.fm:11309/OsZpV
 R2 EESTI | https://icecast.err.ee/r2eestikorge.mp3
 R2 ROCK | http://icecast.err.ee/r2rock.mp3
 R2EXTRA - RAP | http://icecast.err.ee/r2pkorge.mp3
-RAADIO 2 HQ | http://icecast.err.ee/raadio2korge.mp3
+RAADIO 2 (HQ) | http://icecast.err.ee/raadio2korge.mp3
 RAADIO 4 | http://icecast.err.ee/r4retro.mp3
 RAADIO 4 - ER4 | https://icecast.err.ee/raadio4madal.mp3
 RAADIO 7 | https://edge05.cdn.bitflip.ee:8888/R7

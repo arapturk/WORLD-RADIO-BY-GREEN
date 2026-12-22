@@ -12,7 +12,6 @@
 1MIX RADIO - TRANCE #1 (UK) 32KB AAC+ | http://fr2.1mix.co.uk:9000/aac
 1MIX RADIO - TRANCE #1 (UK) 128KB MP3 | http://fr2.1mix.co.uk:9000/128
 1MIX RADIO - TRANCE #1 (UK) 192KB MP3 | http://fr2.1mix.co.uk:9000/192
-1MIX RADIO - TRANCE #1 (UK) 320KB MP3 | http://fr2.1mix.co.uk:9000/320
 1MIX RADIO - TRANCE (UK) 32KB AAC+ | http://fr2.1mix.co.uk:9000/aacb
 1MIX RADIO - TRANCE (UK) 128KB MP3 | http://fr2.1mix.co.uk:9000/128b
 1MIX RADIO - TRANCE (UK) 192KB MP3 | http://fr2.1mix.co.uk:9000/192b
@@ -81,7 +80,7 @@
 121 RADIO | http://ukwesta.streaming.broadcast.radio:10650/121radio
 131 RETRO RADIO | https://s6.autopo.st/proxy/ojvelmda?mp=/stream
 210GO! | http://stream.aiir.com/9sfgl53a2j5uv
-242 RADIO | http://uk7.internet-radio.com:8168/stream
+242 RADIO | https://uk7.internet-radio.com/proxy/242radio?mp=/stream&1705137844878
 246 BAJAN VIBES RADIO | http://s32.myradiostream.com:6006/live
 1940S RADIO HS - PUMPKIN FM | https://cast2.asurahosting.com/proxy/1940sradio/stream
 1940S RADIO STATION | http://uk3.internet-radio.com:8082/stream
@@ -95,8 +94,8 @@ ABSOLUTE RADIO | http://stream-ar.planetradio.co.uk/absoluteradiohigh.aac??direc
 ABSOLUTE RADIO 00S | https://stream-ar.hellorayo.co.uk/absolute00shigh.aac
 ABSOLUTE RADIO 10S | https://stream-ar.hellorayo.co.uk/absolute10shigh.aac?direct=true&aw_0_1st.skey=1602676850
 ABSOLUTE RADIO 70S | https://stream-ar.hellorayo.co.uk/absolute70shigh.aac?direct=true&aw_0_1st.skey=1602676850
-ABSOLUTE RADIO 80S | https://stream-ar.hellorayo.co.uk/absolute80shigh.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
-ABSOLUTE RADIO 90S | http://stream-ar.planetradio.co.uk/absolute90shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
+ABSOLUTE RADIO 80S | http://stream-ar.planetradio.co.uk/absolute80shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
+ABSOLUTE RADIO 90S | https://stream-ar.hellorayo.co.uk/absolute90shigh.aac?aw_0_1st.skey=1602676850
 ABSOLUTE RADIO COUNTRY | https://stream-ar.hellorayo.co.uk/absolutecountryhigh.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=708024612780866
 ACADEMY FM FOLKESTONE | http://s2.xrad.io:8080/stream
 ACCESS RADIO 64K | http://uk1.streamingpulse.com:7034/128kmp3
@@ -141,6 +140,7 @@ ARABIKA RADIO - راديو أرابيكا | https://listen.arabika.co.uk/radio.m
 ARCHIVE RADIO | https://stream2.hippynet.co.uk/8228/stream
 ARENA RADIO | https://stream3.themediasite.co.uk:8318/stream
 ARFM | http://108.163.245.230:9016/stream
+ARGYLL FM | https://live.argyllfm.com/stream
 ARMAGH CITY RADIO | https://acrlive.radioca.st/stream?type=http&nocache=1702573713796
 ARP RADIO | https://arpradio.com:8443/listen/arp_radio/arp.mp3
 ARROWE SOUND | http://proxima.shoutca.st:8897/;
@@ -177,7 +177,7 @@ BBC WS EAST ASIA | https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_east_
 BCB RADIO 106.6FM | https://stream1.bcbradio.co.uk:8443/live128k.mp3
 BCFM | https://bcfmradiomain.radioca.st/live.mp3
 BEAT GEEKS RADIO | https://broadcast.shoutstream.co.uk:8050/stream
-BEAT ROUTE RADIO | http://titan.shoutca.st:8100/live
+BEAT ROUTE RADIO | https://beatrouteradio.radioca.st/autodj
 BEATS CENTRAL | https://radio.beatscentral.co.uk/listen/ukg/radio.mp3
 BEATZ N BASS UK | https://centova92.instainternet.com/proxy/xkpxtgpw/stream
 BEDFORD RADIO | http://stream6.hippynet.co.uk:8001/stream
@@ -194,7 +194,7 @@ BEYOND RADIO | https://stream.beyondradio.co.uk/radio/8000/high
 BFBS 2 | http://icy-e-05-gos.sharp-stream.com/ssvcbfbs2.mp3
 BFBS ALDERSHOT | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs13.aac
 BFBS BEATS | https://edge-audio-01-cr.sharp-stream.com/ssvcbfbs20.aac?device=bfbs_beats
-BFBS EDGE | http://edge-audio-w1-01.sharp-stream.com/ssvcbfbs22.mp3
+BFBS EDGE | http://edge-audio-w1-02.sharp-stream.com/ssvcbfbs22.mp3
 BFBS UK | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs1.aac
 BGFM | https://ice31.securenetsystems.net/BGFMRAD
 BHBN RADIO | https://uksoutha.streaming.broadcast.radio/stream/9400/BHBN?1699801420380=
@@ -228,7 +228,7 @@ BOOMERANG RADIO | http://listen.streamaudio.co:4105/stream
 BOOT BOY RADIO | https://streaming04.liveboxstream.uk/proxy/dwain?mp=/stream
 BOREALIS MUSIC RECORDS | https://leo.streamerr.co/8052/stream
 BOUNCE NATION RADIO | https://stream.stuallan.com/stream4
-BOUNCY VIBES RADIO | https://bouncy-host.co.uk/radio/8000/radio.mp3
+BOUNCY VIBES RADIO | https://bouncy-host.co.uk/listen/bouncy_vibes_radio/radio.mp3
 BOURNEMOUTH ONE | https://n10a-eu.rcs.revma.com/bq0p6qbnpucwv?rj-ttl=5&rj-tok=AAABm8kwEu0ATCenU6Ba4CGEmg
 BOX OFFICE RADIO | https://s2.citrus3.com:8400/stream
 BOX RADIO DREAMSCAPES | https://boxradio-edge-00.streamafrica.net/dreamscapes
@@ -294,7 +294,7 @@ CAPITAL FM EDINBURGH | http://ice-sov.musicradio.com/CapitalEdinburghMP3
 CAPITAL FM GLASGOW | http://media-the.musicradio.com/CapitalGlasgow?amsparams=playerid:UKRP;skey:1546958702&aw_0_req.gdpr=true&aw_0_1st.playerid=UKRP&amp;aw_0_1st.ts=1546958679&nmcuid=null&aw_0_1st.nmc=%5B%22%22%5D
 CAPITAL FM LONDON | http://media-ice.musicradio.com/CapitalMP3
 CAPITAL FM MANCHESTER | http://ice-the.musicradio.com/CapitalManchester
-CAPITAL FM NOTTINGHAMSHIRE | https://media-ice.musicradio.com/CapitalNottinghamshireMP3
+CAPITAL FM NOTTINGHAMSHIRE | https://media-ssl.musicradio.com/CapitalNottinghamshireMP3
 CAPITAL FM SOUTH COAST 103.2 | http://media-ice.musicradio.com/CapitalSouthCoastMP3
 CAPITAL LEICESTER | https://media-ssl.musicradio.com/CapitalLeicestershireMP3
 CAPITAL NORTH EAST (TYNE AND WEAR) | https://media-ice.musicradio.com/CapitalTyneWear
@@ -397,7 +397,7 @@ COVENTRY HOSPITAL RADIO | https://eu9.fastcast4u.com/proxy/coventry?mp=%2F1&fbcl
 CPR FM (DAB) | http://streams.anytek.co.uk:8345/live
 CPR FM (FM) | http://streams.anytek.co.uk:8020/live
 CPR FM (UK) | http://listen.streamaudio.co:4174/stream
-CRACKERS RADIO | https://crackersfresh.radioca.st/
+CRACKERS RADIO | https://crackersfresh.radioca.st/;
 CRASH | http://crashradio.org.uk/listen
 CRESCENT RADIO 97FM | https://radio.canstream.co.uk:8152/live.mp3
 CRFM 102.7 | https://stream.rcs.revma.com/rvhtaqdqsy3vv
@@ -588,6 +588,7 @@ FRISKY RADIO DEEP | https://stream.deep.friskyradio.com/
 FROME FM | https://stream2.hippynet.co.uk/stream/fromefm?
 FSN WORLD NEWS | https://www.fsnradionews.com/FSNNews/FSNWorldNews.mp3
 FUBAR RADIO | http://direct.sharp-stream.com/fubar_1.mp3?device=website
+FUGUS RADIO | http://shout.pucknell.co.uk:2082/file.mp3
 FUN KIDS JUNIOR | http://listen-funkids.sharp-stream.com/funkidsjunior.mp3
 FUN KIDS SOUNDTRACKS | https://stream.rcs.revma.com/x8wbda03tm0uv
 FUNK2DISCO | http://funk2disco.stream.laut.fm/funk2disco?t302=2019-10-08_17-09-47&uuid=242e4734-ae25-4995-bf64-11ae6ab5a169
@@ -754,7 +755,7 @@ HEART 10S | https://media-ssl.musicradio.com/Heart10sMP3
 HEART 70'S | https://media-ssl.musicradio.com/Heart70sMP3
 HEART 80S | https://media-ssl.musicradio.com/Heart80sMP3
 HEART 90S | https://media-ssl.musicradio.com/Heart90sMP3
-HEART BATH | http://media-sov.musicradio.com/HeartBathMP3
+HEART BATH | https://media-ssl.musicradio.com/HeartBathMP3
 HEART BEDFORD | https://media-ssl.musicradio.com/HeartBedfordshireMP3
 HEART BEDS/BUCKS/HERTS | https://media-ssl.musicradio.com/HeartBedsBucksHertsMP3
 HEART BERKSHIRE | https://media-ssl.musicradio.com/HeartBerkshireMP3
@@ -783,14 +784,14 @@ HEART LONDON 106.2 [AAC] | http://media-ice.musicradio.com/HeartLondon
 HEART LOVE | https://media-ssl.musicradio.com/HeartLoveMP3
 HEART MILTON KEYNES | https://media-ssl.musicradio.com/HeartMiltonKeynesMP3
 HEART MUSICALS | https://media-ssl.musicradio.com/HeartMusicalsMP3
-HEART NORFOLK | http://ice-sov.musicradio.com/HeartNorfolkMP3
+HEART NORFOLK | https://media-ssl.musicradio.com/HeartNorfolkMP3
 HEART NORTH DEVON | https://media-ssl.musicradio.com/HeartNorthDevonMP3
 HEART NORTH WALES | http://media-ice.musicradio.com/HeartNorthWalesMP3
 HEART NORTH WEST | https://media-ssl.musicradio.com/HeartNorthWestMP3
 HEART NORTHAMPTONSHIRE | https://media-ssl.musicradio.com/HeartNorthamptonshireMP3
 HEART NORTHANTS 96.6 | http://ice-sov.musicradio.com/HeartNorthamptonshireMP3
 HEART NOTTINGHAMSHIRE | https://media-ssl.musicradio.com/HeartNottinghamshireMP3
-HEART OXFORDSHIRE | http://media-sov.musicradio.com/HeartOxfordshireMP3
+HEART OXFORDSHIRE | https://media-ssl.musicradio.com/HeartOxfordshireMP3
 HEART PETERBOROUGH | http://media-ice.musicradio.com/HeartPeterboroughMP3
 HEART PLYMOUTH | https://media-ssl.musicradio.com/HeartPlymouthMP3
 HEART SOMERSET | https://media-ssl.musicradio.com/HeartSomersetMP3
@@ -799,13 +800,13 @@ HEART SOUTH HAMS | http://media-sov.musicradio.com/HeartSouthHamsMP3
 HEART SOUTH WALES | https://media-ssl.musicradio.com/HeartSouthWalesMP3
 HEART SOUTH WEST | http://media-the.musicradio.com/HeartCornwall
 HEART SUFFOLK | http://ice-sov.musicradio.com/HeartSuffolkMP3
-HEART SUSSEX | http://media-ice.musicradio.com/HeartSussexMP3?.mp3
+HEART SUSSEX | https://media-ssl.musicradio.com/HeartSussexMP3
 HEART TEESSIDE | https://media-ssl.musicradio.com/HeartTeessideMP3
 HEART TORBAY | https://media-ssl.musicradio.com/HeartTorbayMP3
 HEART TYNE & WEAR | https://media-ssl.musicradio.com/HeartTyneWearMP3
 HEART UK | http://media-ice.musicradio.com/HeartUKMP3
 HEART WEST MIDLANDS | https://media-ice.musicradio.com/HeartWestMidsMP3
-HEART WEST WALES | http://ice-sov.musicradio.com/HeartWestWalesMP3
+HEART WEST WALES | https://media-ssl.musicradio.com/HeartWestWalesMP3
 HEART WILTSHIRE | https://media-ssl.musicradio.com/HeartWiltshireMP3
 HEART XMAS | http://icecast.thisisdax.com/HeartXmasMP3
 HEART YORKSHIRE | https://media-ssl.musicradio.com/HeartYorkshireMP3
@@ -916,7 +917,7 @@ ICONICEXTRA | https://ukbeatz.radioca.st/stream
 ILR NETWORK | http://stream2.hippynet.co.uk:8222/stream
 IMPACT DIGITAL RADIO | http://uk1.streamingpulse.com:7060/stream
 IN2BEATS | https://in2radio.co.uk/IN2MP3
-INDEMAND DECADES (256KBPS MP3) | http://icecast.indemandradio.com:8888/1A
+INDEMAND DECADES (256KBPS MP3) | http://icecast.indemandradio.com:8888/2A
 INDIE SOUL RADIO | https://s2.citrus3.com:8404/stream
 INFERNO FM | https://engine.sleradiogroup.com/stream/inferno
 INFINITY RADIO UK | https://stream.infinityradio.uk:8100/stream
@@ -947,7 +948,6 @@ ITV | http://onj2.andrelouis.com:8000/itv
 IÚR FM | https://securestreams3.autopo.st:1414/iur
 J80S - FUN FACTS & TRACKS! | https://streamz.anytek.co.uk/proxy/justeighties/J80s
 JAM RADIO | http://stream.zeno.fm/n958khk73hhvv
-JAM RADIO UK | https://stream.jamradio.uk/live
 JAMBO! RADIO | https://stream3.themediasite.co.uk:8130/stream
 JASON FARLEY RADIO | https://halo.streamerr.co/listen/jason_farley_radio/radio.mp3
 JAZZ & CHILL | http://salalondon.ddns.net:8002/;.m3u
@@ -1138,7 +1138,7 @@ MARLOW FM 97.5 | https://marlowfm.radioca.st/stream
 MASJID E SALAAM BOLTON | https://msalaambolton.radioca.st/Stream
 MASJID QUBA LONDON | http://livemasjid.net/masjidequba.mp3
 MATRYOSHKA.FM (МАТРЁШКА) | http://213.159.214.57:8000/matryoshka
-MAZOOZIE | http://stream-mazoozie.creativedork.com/
+MAZOOZIE | https://stream-mazoozie.creativedork.com/
 MCR 106.6 | https://stream.rcs.revma.com/7mk07w52htpwv
 MCRBEE RADIO | https://s5.citrus3.com:2020/stream/pulseuk
 MDOG RADIO | https://stream2.hippynet.co.uk/stream/8212
@@ -1168,7 +1168,7 @@ MIX365 RADIO | https://cloud.mix365.co.uk:4435/listen/365radio/radio.mp3
 MIX 92.6 | https://stream4.hippynet.co.uk/stream/8012/stream
 MIX 92.6 (BACKUP) | http://stream4.hippynet.co.uk:8012/backup
 MIXX RADIO PRESTON | https://stream-hitsradio.creativedork.com/
-MKFM | http://95.217.34.48:8850/stream
+MKFM | https://mkfmradioplayer2.radioca.st/;stream.nsv?=&&___cb=838498533391580
 MODE RADIO LONDON | https://mode-london.radiocult.fm/stream
 MOE LOFI | http://stream.zeno.fm/3u1qndyk8rhvv
 MOJERAD.IO | https://s1.autopo.st/proxy/vps4005?mp=/stream
@@ -1365,7 +1365,7 @@ PUMPKINFM-BRITCOM4 | http://65.21.202.84:8618/stream
 PURBECK SOUNDS | https://streaming.radio.co/sea45037f6/listen
 PURE BEAT RADIO | https://cast6.asurahosting.com/proxy/purebeat/stream
 PURE DANCE | http://n06-eu.rcs.revma.com/53670r24eq3vv
-PURE RADIO | https://kathy.torontocast.com:4825/stream
+PURE RADIO | http://kathy.torontocast.com:4820/stream
 PURE WEST RADIO | https://uksoutha.streaming.broadcast.radio/stream/8580/purewest
 Q RADIO BELFAST | http://edge-audio-02-gos1.sharp-stream.com/qr967.mp3
 Q RADIO MID ANTRIM | http://edge-audio-02-gos1.sharp-stream.com/qr1070.mp3
@@ -1401,6 +1401,7 @@ RADIO CENTRAL 24 | http://philae.shoutca.st:8459/
 RADIO CHERWELL | https://uk6.internet-radio.com/proxy/cherwell?mp=/stream
 RADIO CHRISTMAS | https://streaming.radiochristmas.co.uk/RadioChristmas
 RADIO DANCE 90S | https://radiodance.streamingmedia.it/uk.aac
+RADIO DAWN 107.6 FM | https://radiodawn.radioca.st/stream
 RADIO DRAKE UK | http://quasar.shoutca.st:8015/stream
 RADIO DREAM | http://ec5.yesstreaming.net:3590/stream
 RADIO ELTON JOHN | https://hq3.yesstreaming.net/5/stream
@@ -1409,7 +1410,7 @@ RADIO ENGLAND - PUMPKIN FM | https://cast2.asurahosting.com/proxy/radioengland/s
 RADIO ENRG | https://edge.mixlr.com/channel/xssdg
 RADIO ESSENTIALS | http://stream3.themediasite.co.uk:8032/stream
 RADIO ESSEX | https://stream.aiir.com/ujzy590c3stvv
-RADIO EXE DEVON | http://n08-eu3.rcs.revma.com/rkefvzqakm3vv
+RADIO EXE DEVON | http://n04-eu1.rcs.revma.com/rkefvzqakm3vv
 RADIO EYESEE | https://icecast.bkwsu.eu/radio-eyesee.mp3
 RADIO FRIMLEY PARK | https://frimleypark.radioca.st/stream?icy=http
 RADIO GENERAL (WARRINGTON HOSPITAL RADIO) | http://46.4.40.213:8462/stream
@@ -1442,7 +1443,7 @@ RADIO MOUNT VERNON | https://n12.radiojar.com/ku02q7d2mewtv.m4a?1692523176=&rj-t
 RADIO MTV MADAGASCAR | https://a9.asurahosting.com/listen/radio_mtv_madagacar/radio.mp3
 RADIO NEW SPRINGS | http://stream.aiir.com/snlfrauztitvv
 RADIO NEWARK | https://stream.rcs.revma.com/5wamde34h5uvv
-RADIO NEWQUAY | http://s46.myradiostream.com:8816/stream
+RADIO NEWQUAY | https://s46.myradiostream.com/8816/listen.mp3
 RADIO NINESPRINGS | https://stream.radioninesprings.com/ninesprings-high?_=293441
 RADIO NORTH ANGUS | https://uk3-vn.mixstream.net/8192/listen.mp3
 RADIO NORTHSEA UK | https://listentomystream.com:8008/;
@@ -1465,7 +1466,6 @@ RADIO SALTIRE | https://ukwestb.streaming.broadcast.radio/radiosaltire
 RADIO SANTA - LONDON (MP3) | http://stream.zeno.fm/dpdd77k99f0uv
 RADIO SCARBOROUGH | https://s3.radio.co/s201b7a9d0/listen
 RADIO SEERAH | https://icecast.maxxwave.co.uk/radioseerah
-RADIO SIX INTERNATIONAL | http://www.radiosix.com/radiosix.mp3
 RADIO SKYE | https://streaming.broadcast.radio/radioskye
 RADIO SUDD | https://radio-sudd.radiocult.fm/stream
 RADIO TAMWORTH | https://securestreams.autopo.st:2602/live
@@ -1565,7 +1565,7 @@ RIVERSIDE RADIO | https://streaming04.liveboxstream.uk/proxy/mtunstil?mp=/stream
 RKNW PIRATE RADIO | http://quasar.shoutca.st:8108/stream
 RNIB CONNECT | https://n16a-eu.rcs.revma.com/yv4znr4xcg0uv?rj-ttl=5&rj-tok=AAABnl5wXO0Aet0lz4-9zVe5wQ
 ROCK RADIO UK | https://rock-radio-uk-d66e3635.radiocult.fm/stream
-ROCK.SCOT | https://uksoutha.streaming.broadcast.radio/caledonia-tx-ltd
+ROCK.SCOT | http://uksoutha.streaming.broadcast.radio:16641/caledonia-tx-ltd
 ROCKABILLY | https://rradio.fastserv.com/hifi
 ROCKIN50S RADIO | https://eu10.fastcast4u.com/rockin50s
 ROCKIT BRITISH COMEDY 1 | https://streaming04.liveboxstream.uk/proxy/roksta17/stream
@@ -1593,7 +1593,7 @@ RTM.FM | https://streams.radio.co/s3d2f05f8f/listen
 RUDEFM | http://78.129.228.187:8042/;stream.mp3
 RUISLIP LIVE | https://broadcast.shoutstream.co.uk/stream/8090
 RUNNRADIO | http://stream.radiojar.com/h2czvm3wpg8uv
-RUSTFM | https://listen.rustfm.com/listen/rustfm/radio.mp3
+RUSTFM | https://listen.rustradio.co.uk:8443/stream
 RUTLAND AND STAMFORD SOUND | https://stream.aiir.com/lqeblzjduoduv
 RWSFM 103.3 | https://s3.radio.co/s15a98efff/listen
 SABOTAGE | https://listen.radioking.com/radio/634/stream/2282
@@ -1630,7 +1630,7 @@ SIMULATOR RADIO | https://simulatorradio.stream/stream.mp3
 SINE FM | https://uksoutha.streaming.broadcast.radio/sinefm?1716196689781=
 SKYLINE RADIO - WOLVERHAMPTON (MP3) | http://stream.zeno.fm/gppe0uht9c0uv
 SLAVEFM | http://slavefm.duckdns.org/radio
-SLAY RADIO | http://relay1.slayradio.org:8000/
+SLAY RADIO | http://relay4.slayradio.org:8000/
 SLE RADIO ONE | https://engine.sleradiogroup.com/stream/sle-radio
 SLE RADIO RAVE | https://sleradiogroup.com/listen/sle_radio_rave/radio.mp3
 SLIM RADIO | https://a2.asurahosting.com:6260/radio.mp3
@@ -1680,7 +1680,7 @@ SMOOTH WILTSHIRE | https://media-ssl.musicradio.com/SmoothWiltshireMP3
 SOAR SOUND | https://icecast.maxxwave.co.uk/soarsound
 SOBER RADIO | https://stream.dulcet.cloud/sober
 SOHO RADIO | http://sohoradiomusic.doughunt.co.uk:8000/320mp3
-SOLAR RADIO | https://listen-msmn.sharp-stream.com/solarlow.mp3
+SOLAR RADIO | https://msmn2.co/proxy/mp3high11/stream
 SOLAR RADIO 256 | http://listen-msmn.sharp-stream.com/solarhigh.mp3
 SOLEIL RADIO | https://stream.rcs.revma.com/sa3ccwa9yy8uv
 SOLID GOLD GEM AM | http://4483.cloudrad.io:8130/;
@@ -1690,12 +1690,12 @@ SONANCE SESSIONS RADIO | https://ec6.yesstreaming.net:3780/
 SONATICA | http://148.251.43.231:8742/160;.mp3
 SONATICA CLASSICAL RADIO | http://orion.shoutca.st:8742/160
 SONIC STREAM | http://2319.cloudrad.io/;audio.mp3
-SOUL CENTRAL RADIO | http://65.21.202.84:8519/stream/
+SOUL CENTRAL RADIO | http://65.21.202.84:8519/stream
 SOUL CITY FM | http://radioradio.ddns.net:8000/soul
 SOUL CITY RADIO UK | https://sirius.nucast.co.uk/listen/soul_city_radio/radio.mp3
 SOUL CONNEXION RADIO | https://stream.soulconnexionradio.com/1045
 SOUL FOOD GOSPEL RADIO | https://phoebe.streamerr.co:3555/stream
-SOUL GROOVE RADIO | http://stream6.hippynet.co.uk:8023/automation
+SOUL GROOVE RADIO | http://stream6.hippynet.co.uk:8023/playout
 SOUL LEGENDS | https://streamer.radio.co/s60f3e59d1/listen
 SOUL RADIO ONLY CLASSIC SOUL | https://listen.soulradio.uk/uk
 SOUL RHYTHMS RADIO | http://forwardmystream.com/soulrhythmsradiouk
@@ -1798,6 +1798,7 @@ THE PEOPLE'S RADIO - A STAR CITIZEN COMMUNITY RADIO STATION | https://us1.stream
 THE PIT / NTS | https://stream-mixtape-geo.ntslive.net/mixtape34
 THE PRODIGY | https://stream.pcradio.ru/The_Prodigy-hi
 THE RADIO SHIP | http://s44.myradiostream.com:7826/listen.mp3
+THE RICHIE ALLEN SHOW | https://ukwesta.streaming.broadcast.radio/therichieallenshow
 THE SOUND OF TRANCE | http://s1.thesoundoftrance.co.uk:8000/
 THE SOUND RADIO | https://ukwesta.streaming.broadcast.radio/thesoundradio
 THE SOUNDS OF GTA / NTS | https://stream-mixtape-geo.ntslive.net/mixtape33
@@ -1827,7 +1828,6 @@ TMM 2 (HQ) | https://listen-msmn.sharp-stream.com/nme2high.mp3
 TOGETHER RADIO | http://opportunity.shoutca.st:8068/stream
 TONIC SKA RADIO | https://eu10.fastcast4u.com/tonicska
 TONY'S PLACE RADIO | https://tonysplace.co.uk/api/radio/stream
-TOOHOTRADIO.NET | https://stream.toohotradio.net/128
 TOP RIZZ RADIO | http://s3.radio.co/s143113707/listen
 TOP TUNES RADIO (MP3) | http://stream.zeno.fm/d9e0p8539f8uv
 TORBAY HOSPITAL RADIO | http://s29.myradiostream.com:15188/;
@@ -1847,7 +1847,7 @@ TREEHOUSE RADIO | http://s6.autopo.st:8515/live
 TRENT SOUND | https://stream2.hippynet.co.uk/stream/trentsound
 TRUCKERSFM | http://radio.truckers.fm/
 TRUCKSIM FM | https://radio.trucksim.fm:8010/radio.mp3
-TRUCKSTOPRADIO | https://oreo.truckstopradio.co.uk/radio/8000/radio.mp3
+TRUCKSTOPRADIO | https://oreo.truckstopradio.co.uk/listen/truckstopradio/radio.mp3
 TRUE FLAVAS | https://s34.myradiostream.com:4986/listen.mp3
 TRUST AM HOSPITAL RADIO | https://streaming.galaxywebsolutions.com:9034/stream
 TRUTH FM UK | https://radio.truth.fm:8000/uk
@@ -1856,8 +1856,8 @@ TUFFBONG REGGAE RADIO | https://s6.citrus3.com:11108/stream
 TUNESKOOL RADIO | https://c18.radioboss.fm:8423/stream
 TWR UK | https://direct.sharp-stream.com/twruk.mp3
 U105 | https://arqiva-nation-live-a.edge.audiocdn.com/12392_crpcvf37wuj
-UCB 1 | https://edge-audio-w1-04.sharp-stream.com:80/55_ucb_1_128_mp3
-UCB 2 | https://edge-audio-w2-03.sharp-stream.com:80/55_ucb_2_128_mp3
+UCB 1 | https://edge-audio-w1-03.sharp-stream.com:80/55_ucb_1_128_mp3
+UCB 2 | https://edge-audio-w2-04.sharp-stream.com:80/55_ucb_2_128_mp3
 UJIMA RADIO | https://radio.canstream.co.uk:8037/live.mp3
 UK 1940S RADIO | http://solid2.streamupsolutions.com:24929/stream
 UK BASS | https://www.ukbassradio.com/stream

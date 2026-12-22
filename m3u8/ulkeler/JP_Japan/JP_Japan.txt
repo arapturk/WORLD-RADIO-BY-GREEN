@@ -8,5 +8,5 @@ NHK WORLD RADIO 12 | https://master.nhkworld.jp/nhkworld-radio/playlist/kai/live
 NHK WORLD RADIO 13 | https://master.nhkworld.jp/nhkworld-radio/playlist/sin/live.m3u8
 NHK WORLD RADIO (KOREAN) | https://master.nhkworld.jp/nhkworld-radio/playlist/rs1/live.m3u8
 NHK WORLD RADIO-2 | https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media11/index.m3u8
-NHK-FM | https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
+NHKワールド・ラジオ日本 | https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
 NIGHTWAVE PLAZA (HLS) | http://radio.plaza.one/hls

@@ -93,7 +93,7 @@ RADIO SLOVEN'C | http://89.142.192.172/live
 RADIO SLOVENIJA 1 | https://mp3.rtvslo.si/prvi
 RADIO SORA | http://radio-sora.si:8000/radio-sora.mp3
 RADIO SRAKA | http://193.105.67.24:8006/
-RADIO STUDENT | http://kruljo.radiostudent.si:8000/hiq
+RADIO STUDENT | http://kruljo.radiostudent.si:8000/loq
 RADIO TERMINAL | https://air.radioterminal.si/live
 RADIO TOMI | http://93.103.130.12:8080/tomi.mp3
 RADIO TRIGLAV | http://live.radiotriglav.si/Triglav

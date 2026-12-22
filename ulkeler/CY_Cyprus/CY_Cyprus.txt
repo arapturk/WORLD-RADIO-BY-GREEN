@@ -58,5 +58,5 @@ VIVA FM 104.3 | https://stream1.themediasite.co.uk/8060/stream
 YDÜ FM | https://live.enerjiplay.com/stream/campusydu
 ZENITH | https://live3.istoikona.net:9836/stream
 ZUCCA RADIO | http://95.217.120.122/
-Ι.Μ. ΛΕΜΕΣΟΎ | http://93.109.209.123:9080/stream.mp3
+Ι.Μ. ΛΕΜΕΣΟΎ | https://stream.veblot.net/proxy/russianradio/stream/
 ΠΡΩΤΟ LIVE | https://r1.cloudskep.com/cybcr/cybc1/icecast.audio

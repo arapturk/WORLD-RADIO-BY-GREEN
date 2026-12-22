@@ -50,7 +50,6 @@ RADIO FIESTA | https://sp4.colombiatelecom.com.co/8026/stream
 RADIO IZCANAL | https://radio02.com:7090/stream
 RADIO JESÚS | https://streamingned.com:7114/stream
 RADIO LA CALIENTE 90.1 FM | http://streaming.rcs.com.sv:8014/stream
-RADIO LA CHVERE 100.9 | https://streaming.rcs.com.sv/proxy/chevere/stream
 RADIO LA PAZ FM | https://stream.consultoradas.com/8042/stream
 RADIO LÁSER ESPAÑOL | https://sp4.colombiatelecom.com.co/8030/stream
 RADIO LÁSER INGLÉS | https://sp4.colombiatelecom.com.co/8032/stream

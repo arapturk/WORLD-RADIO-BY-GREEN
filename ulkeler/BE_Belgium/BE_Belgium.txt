@@ -5,7 +5,7 @@
 100'5 DAS HITRADIO | https://stream.dashitradio.de/dashitradio/mp3-128/
 100,5 | http://stream.dashitradio.de/dashitradio/aac-48/stream.mp3
 10584 | http://s1.voscast.com:10584/stream
-"NAME": "'UNDEFINED' -> 'AFN 360 BENELUX'", | http://27913.live.streamtheworld.com/AFNE_BLX_SC
+"NAME": "'UNDEFINED' -> 'AFN 360 BENELUX'", | http://25583.live.streamtheworld.com/AFNE_BLX_SC
 AFRIKANA RADIO – LIVE AFRICAN | https://radio.afrikanabestsounds.com/listen/live_african/radio.mp3
 AJOIN MUSIC | https://play.ajoinmusic.be/ajoinmusic.mp3
 ANTENNA WEB BRUXELLES | https://tinyurl.com/Antenna-Web-Bruxelles
@@ -71,7 +71,7 @@ ENJOY | https://flux.radioflow.fr/enjoyradio/stream?t=1793895586668
 EQUINOXE, LA RADIO DÉCOUVERTE | https://stream.equinoxenamur.be/Equinoxe.mp3
 EVENTBE RADIO | https://eventbe.radioca.st/stream
 EXTRAFM | https://cast5.my-control-panel.com/proxy/marcel/stream
-FAMILIE RADIO ENJOY FM | https://live.radiostudio.be/enjoyfm
+FAMILIE RADIO ENJOY FM | http://live.radiostudio.be/enjoyfm
 FAMILY RADIO (BELGIË/BELGIQUE/BELGIEN) | http://www.clubfmserver.be:8000/family.mp3
 FG-XTRA | https://stream.rcs.revma.com/w33p2cfap98uv
 FG.BE - VLAANDEREN | http://radiofg.impek.com/fga
@@ -295,6 +295,8 @@ RADIO METEOR AALTER.BE | http://streams.movemedia.be/meteor
 RADIO MINERVA | http://streaming.radiominerva.be/minerva
 RADIO MOETOEN | http://shoutcast2.wirelessantwerpen.be:8412/radiomoetoen
 RADIO MOETOEN - VILVOORDE, BE | http://shoutcast2.wirelessantwerpen.be:8412/;
+RADIO MOL | https://radiomol.ice.infomaniak.ch/radiomol-192.mp3
+RADIO MONZA | http://stream1.intronic.nl/radiomonza
 RADIO MONZA - 106.5FM KINROOI, BE | http://streaming.intronic.nl/radiomonza
 RADIO MUSIC SAMBRE | http://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3
 RADIO NINOF | https://radioninof.stream.laut.fm/radioninof
@@ -313,14 +315,14 @@ RADIO PALOMA | https://ex52.voordeligstreamen.nl/8054/stream
 RADIO PALOMA POPPEL,BE | http://ex52.voordeligstreamen.nl/8054/stream
 RADIO PARADISE | https://phoebe.streamerr.co:3445/stream
 RADIO PARK FM | http://streams.movemedia.eu:8054/
-RADIO PARKIES | https://stream.radioparkies.com/listen/parkies/stream.mp3
+RADIO PARKIES - MEISE, BE | https://stream.radioparkies.com/listen/parkies/stream.mp3
 RADIO PASSION FM | https://radiopassionfm.ice.infomaniak.ch/radiopassionfm-32.mp3
 RADIO PHÉBUS | https://listen.radioking.com/radio/763067/stream/830111
 RADIO PLUS | https://radio2.pro-fhi.net:19073/stream
 RADIO PLUS GENT | http://live.radiostudio.be/plus
 RADIO PRIMA | https://live.radioprima.be:8000/web.mp3
 RADIO PSJC | https://listen.radioking.com/radio/41725/stream/78286
-RADIO PURE MUSIC | https://stream-52.zeno.fm/ndf785ewftzuv
+RADIO PURE MUSIC | https://stream.zeno.fm/ndf785ewftzuv
 RADIO QUARTZ | http://manager2.streaming-ingenierie.fr:8026/;stream.mp3
 RADIO QUI CHIFEL | http://5.39.80.55:8000/
 RADIO RAND | http://s44.myradiostream.com:8612/listen.m4a
@@ -334,10 +336,10 @@ RADIO SALAMANDRE ASBL | http://radiosalamandre.ice.infomaniak.ch/radiosalamandre
 RADIO SCORPIO - LEUVEN, BE | http://stream.radioscorpio.be/stream
 RADIO SINGJAAL | https://mscp2.live-streams.nl:8202/radiosingjaal
 RADIO STAD | https://shoutcast2.wirelessantwerpen.be/stad/live
+RADIO STAD LEGENDS | https://stream.rcs.revma.com/6d377vw1ps3vv
 RADIO STAR | https://stream.radiostar.be/
 RADIO STARS 98.5 FM | http://ks393340.kimsufi.com:8000/RadioStars-Ant
 RADIO STARS 98.5 FM & DAB+ (BELGIUM) | http://stream.radiostars.be:8000/RadioStars.mka
-RADIO STARS FM & DAB+ | https://proxy.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
 RADIO SUD | https://streaming.domainepublic.net/radiosud.mp3
 RADIO SUNSHINE 97,5 OSTBELGIEN | https://stream.radio-sunshine.info/live
 RADIO SUPERSTAR BELGIUM | http://95.216.112.183:8000/stream
@@ -349,7 +351,6 @@ RADIO UNISSONS© | https://listen.radioking.com/radio/407869/stream/460312
 RADIO UTOPIA BAAL, BE | http://radioutopia.beheerstream.nl:8030/stream
 RADIO VALENCIA 105 FM - MEER, BE | https://stream.radiovalencia.be/
 RADIO VIBRATION | https://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high.mp3
-RADIO VICTORIA | https://streamer1.radiovictoria.be/
 RADIO VINTAGE PLUS | https://radio2.pro-fhi.net/radio/9039/stream.mp3
 RADIO VIVANTE FM | https://radio.pro-fhi.net:19361/stream
 RADIO VRW | http://mediaserv38.live-streams.nl:8009/stream.nsv
@@ -415,6 +416,7 @@ SMART RADIO CITY | https://live.smartradio.city/listen/city/radio.mp3
 SOUNDTRACKFM | https://ais6.live-streams.nl:18033/soundtrackfm
 SPORT FM HOESELT | https://s11.ssl-stream.com/ssl/sportfm/stream
 STADRADIO TIENEN | http://shoutcast2.wirelessantwerpen.be:8414/;stream.mp3
+STADSRADIO HALLE | https://mscp2.live-streams.nl:8132/live
 STADSRADIO OMMELAND | http://54.36.89.71:8754/ommeland
 STADSRADIO VLAANDEREN | http://randstad.wirelessbelgie.be:8330/stream.mp3
 STAR FM BELGIUM | https://shoutcast2.wirelessbelgie.be/starfm
@@ -451,7 +453,7 @@ TOTAL DJ RADIO BELGIQUE | https://stream.zeno.fm/45cpsfuwpv8uv
 TRADCAN | https://dc1.serverse.com/proxy/wiupfvnu?mp=/TradCan
 TRENDY FM | http://stream.trendyfm.be/
 TROSFM | http://s16.myradiostream.com:9362/listen.mp3
-TRUDOFM | http://45.85.191.114:8073/stream
+TRUDOFM | https://mediaserv68.live-streams.nl:18073/stream
 TSF RADIO ALLROUND | http://ec5.yesstreaming.net:3430/stream
 TURKUAZ FM 107.8 SERAING, BE | http://stream.lfmradio.be/turkuaz
 ULTRASON | http://broadcast.infomaniak.ch/ultrason-high.mp3
@@ -501,7 +503,7 @@ XBEAT | https://radio.xbeat.org/stream1
 YOLO - LIFE IS LIKE A DANCE | https://streamingv2.shoutcast.com/yolo-life-is-like-a-dance
 YOUFM | https://youfm.ice.infomaniak.ch/youfm-96.aac
 YOUFM 106.9 MONS, BE | http://youfm.ice.infomaniak.ch/youfm-96
-ZEN GARDEN (MYNOISE RADIO) | http://zengarden.radio.mynoise.net/
+ZEN GARDEN (MYNOISE RADIO) | https://zengarden-mynoise.radioca.st/stream
 ZENFM | http://str.topradio.be/zenfm.mp3
 ZOE.RADIO | https://stream.zoe.radio/
 ZZROCK | https://axtran.radioca.st/stream

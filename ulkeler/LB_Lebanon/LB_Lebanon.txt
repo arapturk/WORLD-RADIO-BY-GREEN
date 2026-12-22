@@ -41,7 +41,7 @@ LBI RADIO OLDIES | https://lbioldies-lbnet2.radioca.st/stream
 LBI ZAMAN | http://dione.shoutca.st:8165/;
 LIBANO | https://c7.radioboss.fm:18299/stream
 LIGHT FM | https://playerservices.streamtheworld.com/api/livestream-redirect/LIGHTFMAAC_SC
-LIGHT FM 90.5 & 90.7 BEIRUT | http://21633.live.streamtheworld.com/LIGHTFMAAC_SC
+LIGHT FM 90.5 & 90.7 BEIRUT | http://25703.live.streamtheworld.com/LIGHTFMAAC_SC
 LOB ANAN RADIO | https://listen.radioking.com/radio/152170/stream/192625
 MAESTRO FM 90.9 | https://cast5.my-control-panel.com/proxy/tripoli1/stream
 MATRIX FM 103.5 LEBANON | https://play.matrixfmlebanon.com:8003/;stream.mp3

@@ -1,5 +1,6 @@
 AQUARELLE FM | http://93.115.137.75:8000/aquarellefm.mp3
 CITY FM | https://live.cityfm.md:8001/cityfm
+CRUCIAL VELOCITY RADIO | http://ais-sa2.cdnstream1.com/1369_128
 DANCE FM | https://stream.mmgmoldova.md:8443/dancefm
 DANCE FM MOLDOVA | http://37.233.41.76:8000/dancefm
 DEEPNOVA RADIO | https://a8.asurahosting.com:8820/radio.mp3

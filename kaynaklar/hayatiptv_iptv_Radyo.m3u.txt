@@ -9,7 +9,6 @@ Demokrat FM | http://yayin1.yayindakiler.com:3122/;?type=mp3
 Radyo Mola | http://yayin1.yayindakiler.com:2018/;?type=mp3
 Erzincan Radyo Tek | http://yayin2.yayindakiler.com:4202/;?type=mp3
 Radyo Time Türk | http://yayin.yayindakiler.com:4195/;?type=mp3
-Eskişehir Mavi Radyo | http://yayin1.yayindakiler.com:3140/;?type=mp3
 Karabük Magic FM | http://yayin1.yayindakiler.com:3032/stream/1/
 Kay Radyo | http://yayin.yayindakiler.com:3054/;?type=mp3
 Kral Pop Radyo | http://kralpopwmp.radyotvonline.com:80/;?type=mp3
@@ -65,15 +64,12 @@ Dijibox Rock Zone | http://46.20.7.108:80/;?type=mp3
 Radyo Eksen | http://46.20.3.198:80/;?type=mp3
 Hard Rock Cafe | https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_STATION.mp3
 Datça OnAir | https://onlineradiobox.com/json/tr/datcaonair/play?platform=web
-Brt Bayrak Int | http://sc.brtk.net:8004/;?type=mp3
-Dijibox Balkabağı | http://37.247.100.112:80/;?type=mp3
 Tourism FM | http://radyo.yayin.com.tr:5990/;?type=mp3
 Virgin Radio | http://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIOAAC_SC?dist=onlineradyodinle
 NTV Radyo | http://46.20.3.207:80/;?type=mp3
 NTV Spor Radyo | http://46.20.3.210:80/;?type=mp3
 Radyo Spor | http://46.20.7.103:8040/;?type=mp3
 Radyo Trafik | http://46.20.4.2:8000/;?type=mp3
-Brt Bayrak Türk Müziği | http://sc.brtk.net:8010/;?type=mp3
 Nostalji Türk FM | http://shoutcast.radyogrup.com:1010/;?type=mp3
 Pal Doğa FM | http://shoutcast.radyogrup.com:1040/;?type=mp3
 Türkü Radyo | http://radyo.turkuradyo.net:4591/;?type=mp3
@@ -99,7 +95,6 @@ Crt FM | http://yayin.canliyayin.org:8232/;?type=mp3
 Bizim Radyo Kilim | http://yayin.netyayin.net:2727/1
 Radyo Banko | http://yayin.netradyom.com:8050/RADYOBANKO
 Dijibox Jazzbar | http://46.20.7.109:80/;?type=mp3
-Brt Bayrak Klasik | http://sc.brtk.net:8006/;?type=mp3
 Radyo Voyage | http://voyagewmp.radyotvonline.com:80/;?type=mp3
 Radyo Gelişim | http://yayin.yayindakiler.com:4008/;?type=mp3
 Adana Süper FM | http://yayin2.yayindakiler.com:4002/stream/;?type=mp3
@@ -133,7 +128,6 @@ Radyo Mola | http://yayin1.yayindakiler.com:2018/;?type=mp3?
 Radyo 2000 | http://stream.taksimbilisim.com:8004/;?type=mp3?
 Radyo Time Türk | http://yayin.yayindakiler.com:4195/;?type=mp3?
 Erzincan Radyo Tek | http://yayin2.yayindakiler.com:4202/;?type=mp3?
-Eskişehir Mavi Radyo | http://yayin1.yayindakiler.com:3140/;?type=mp3?
 Radyo Flash | http://yayin2.yayindakiler.com:4096/;?type=mp3?
 Hatay Akdeniz FM | http://yayin.netyayin.net:7077/;?type=mp3?
 Arkadas FM | http://yayin.yayindakiler.com:4134/;?type=mp3?

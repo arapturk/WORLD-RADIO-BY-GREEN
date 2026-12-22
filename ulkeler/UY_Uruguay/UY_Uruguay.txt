@@ -1,11 +1,11 @@
 24 DE AGOSTO | https://24deagosto-zikoxweb.radioca.st/stream
 90.1 FM IDEAL | https://streaming3.locucionar.com/proxy/fmideal901?mp=%2Fstream
-90.3 FM DEL ESTE | http://usa15.ciudaddigital.com.uy:8010/DelEsteFM
 102.3 FM CORONILLA | https://streaming01.shockmedia.com.ar/9184/stream
 970 UNIVERSAL | https://970universal-3.nty.uy/
 ACUARIO FM 94.9 | https://radio25-zikoxstream.radioca.st/stream
 AIRE FM 100.3 | https://streaming3.hostingmontevideo.com/8064/stream
 ALFA FM 96.3 | http://radioonline.netgate.com.uy:8000/alfafm
+AMANECER FM 91.9 COLONIA | http://198.100.145.187:17700/;
 AMATISTA FM 90.7 | http://usa15.ciudaddigital.com.uy:8044/AmatistaFM
 AMERICA FM | http://emisiones.com.uy:8118/america
 ARAPEY (AM 1450) | http://emisiones.com.uy:8085/arapey
@@ -14,6 +14,7 @@ ATLANTIDA FM 89.9 | http://server-uk1.radioseninternet.net:8034/;
 AZUL FM 101.9 | https://azul-2.nty.uy/
 AZUL PUNTA DEL ESTE 93.5 | https://icecasthd.net/proxy/azulp/live
 BABEL FM 97.1 | https://radios.iwstreaming.uy/8030/stream
+BOHEMIA FM 98.9 PUNTA DEL ESTE | https://stream.radiopro.uy/listen/bohemia/bohemia?1797886540411
 BOLICHE RADIO | https://streaming1.locucionar.com/proxy/bolicheradio?mp=/stream
 BRAVA FM | https://fmbrava-2.nty.uy/
 CAFE EXPRESS RADIO | https://streaming5.locucionar.com/proxy/cafeexpress?mp=%2Fstream
@@ -22,6 +23,7 @@ CARVE DEPORTIVA | https://streamingcasazorrilla.innovanexo.com:8000/carvedeporti
 CASUPÁ FM 94.1 | https://stm1.ifantasy.com.br:7256/;
 CAUSES FM 89.1 | https://streaming.radiosenlinea.com.ar/8870/stream
 CELESTIAL FM 90.7 | https://cloudstream2036.conectarhosting.com/8032/stream
+CIUDADANA 92.3 FM CIUDAD DE LA COSTA | https://stream.radiopro.uy:8010/ciudadana
 CLÁSICA 650 AM | https://radios.iwstreaming.uy/8032/stream
 COLONIA AM 550 | https://playerservices.streamtheworld.com/api/livestream-redirect/COLONIA_ADP.aac
 COLUMBIA FM 88.5 | https://stm.gmpro.top:7008/;
@@ -50,36 +52,43 @@ EMISORA CHANA | https://stream.zenolive.com/u7c19u0u72quv
 EMISORA PRINCIPAL | https://s7.myradiostream.com/10764/listen.mp3?ver=755704
 EN LA RUTA RL RADIO | https://stream.zeno.fm/y9nn7kysfy8uv
 ESPACIO SPORT 91.5 FM | https://medios.ciudaddigital.com.uy:18098/EspacioFM
-EXITO FM 99.7 | http://salida.stream.com.uy:8506/stream
 FEDERAL FM 99.1 | http://usa15.ciudaddigital.com.uy:8040/FederalFM
 FELICIDAD - AM 1240 | http://medios.ciudaddigital.com.uy:8042/Felicidad
 FI.RADIO | https://cruradio.stream.laut.fm/cruradio
-FM BUENOS AIRES | http://radio.solumedia.com.ar:8352/stream
+FM BUENOS AIRES | https://01.solumedia.com.ar:8352/stream
 FM CIUDADELA 88.7 | https://streaming1.locucionar.com/proxy/fmciudadela887?mp=/stream
 FM CORDIALIDAD 94.9 | https://cordialidad-zikoxweb2.radioca.st/stream
 FM DEL CARMEN 105.3 | http://radios-online.info:2930/;
 FM DEL PLATA 95.5 | https://radiolatina.live:10850/stream
+FM DIGITAL 100.1 MINAS | https://sh1.radioonlinehd.com:8001/stream
 FM DÍAS DE GLORIA 101.9 | http://server.laradio.online:9114/;
+FM FLORIDA 89.3 | https://s2.rootuy.xyz/listen/fm_florida/stream
 FM HIT 90.3 URUGUAY | https://hit-1.nty.uy/stream
 FM INOLVIDABLE 93.1 | https://inolvidable-2.nty.uy/
 FM LA COSTA 88.3 | https://streaming3.hostingmontevideo.com:8074/stream
 FM LA LEY | https://streaming2.locucionar.com/proxy/laleyfm?mp=/stream
+FM LIBERTADOR 92.3 FLORIDA | https://fmlibertador-zikoxweb2.radioca.st/stream
 FM LIKE 91.9 | https://radiolatina.live:10848/stream
 FM MAGICA 93.5 | https://playerservices.streamtheworld.com/api/livestream-redirect/MAGICAAAC_SC
 FM NATURALEZA 88.1 | http://stm.gmpro.top:7006/
 FM PUNTA CUMBIA | https://server.laradio.online/proxy/eduardo_correa2?mp=%2Fstream
+FM RIO 90.9 NUEVA PALMIRA | https://sp2.servidorrprivado.com:10981/stream
 FM SAN RAMÓN | https://sanramon-zikoxweb.radioca.st/stream
+FM UNIVERSO 103.7 BELLA UNION | https://streaming2.locucionar.com/proxy/fmuniverso?mp=/stream
 FOR ME RADIO | https://stream.zeno.fm/khnx9d8tcg8uv
 FULL METAL CITY RADIO | https://stream.zeno.fm/rizy824qnlutv
 GALAXIA FM | https://stream.zeno.fm/bf4gt1pem0quv
 HERZ FM | https://streaming5.locucionar.com/proxy/herzfm?mp=%2Fstream
 HORIZONTE - FM 106.3 | http://1063fm.ddns.net:8025/online
+IDEAL FM 90.1 SANTA LUCÍA | https://streaming3.locucionar.com/proxy/fmideal901?mp=/stream
+IMPACTO 100.3 COLONIA | https://streaming3.hostingmontevideo.com/8012/stream
 IMPACTO FM - FRAY BENTOS | https://a3.asurahosting.com:7740/radio.mp3
 INDIE POP | https://indiepopradio.com.uy/stream
 INFO IDEAS RADIO | https://infoideas-zikoxweb2.radioca.st/stream.mp3
 INOLVIDABLES | https://streaming1.locucionar.com/proxy/inolvidables?mp=%2Fstream
 KAIROS FM URUGUAY | https://panel.streamenviron.com:8264/radiokairos
 LA BOTTEGA RADIO ONLINE | https://streaming6.locucionar.com:24048/stream
+LA CIEN 100.5 TRINIDAD | https://streaming5.locucionar.com/proxy/1005fm?mp=/stream
 LA CLAVE URUGUAY 92.9 FM | https://stream-151.zeno.fm/ndwvn44vebruv?zs=gsCKxmQESE6hL5yVzBYFAA
 LA DIARIA RADIO | https://radiolatina.live/8156/stream
 LA NUEVA DEL SUR | http://stream.zeno.fm/s6hdmgb9na0uv
@@ -97,19 +106,25 @@ MULTIMEDIOS RINCÓN FM 107.7 - FRAY BENTOS | https://rincon2-zikoxweb.radioca.st
 MUSICA EN EL AIRE | https://server-usa2.radioseninternet.net/9508/stream
 NEUTRAL FM | https://sp.dattavolt.com:7024/stream
 NOSTALGIA RADIO MONTEVIDEO | https://stm6.xcast.com.br:9494/
+NOVA 98.3 FM MELO | https://server.laradio.online/proxy/gerardo_maldonado?mp=/stream
 OCEANO FM | https://oceano-2.nty.uy/netradio/listen.mp3
 ONDA MARINA 106.3 FM | https://marina-2.nty.uy/
 PERFIL FM | https://radiosar.com:8086/stream
+PIEDRA ALTA FM 105.5 | https://radio.hostlagarto.com:9952/;
+PORTAL FM 98.1 ARTIGAS | https://s30.myradiostream.com/:32050/listen.mp3
 RADIO 41 | https://stream20.usastreams.com:7008/;
 RADIO 098 | https://stream.zeno.fm/aam2ts855p8uv
 RADIO ACTIVA FLORIDA 101.1 | https://streaming1.hostingmontevideo.com:7014/;
 RADIO ACUARELA | https://onlineradiobox.com/json/uy/acuarela/play?platform=web
+RADIO AGRARIA 1160 AM CERRO CHATO | https://stm.gmpro.top:7034/stream
 RADIO BELLA UNION | https://medios.ciudaddigital.com.uy:18092/BellaUnion
 RADIO CARMELO | https://server.laradio.online/proxy/martin_barragan05?mp=/stream
 RADIO CARVE | https://icecast21.innovanexo.com:9000/radiocarve850.mp3
 RADIO CENTENARIO | https://streamusa.netgate.com.uy/listen/centenario/centenario
 RADIO CHARRUA | https://cast.youngtech.radio.br/radio/8780/fm
 RADIO CHIVEO | https://comodin.uy/listen/chiveo/320.mp3
+RADIO CINCO 89.7 FM TRINIDAD | https://streaming6.locucionar.com:24454/stream
+RADIO CITY 95.1 DURAZNO | https://medios.ciudaddigital.com.uy:18030/CityFM
 RADIO CLARIN | https://radioclarin-zikoxweb.radioca.st/stream
 RADIO CONTINENTAL 1600 AM PANDO | https://server-usa2.radioseninternet.net/9316/stream
 RADIO CRISTAL 1470 AM LAS PIEDRAS | http://uk24freenew.listen2myradio.com:18927/;
@@ -117,10 +132,12 @@ RADIO CRISTIANA URUGUAY | https://stream.zeno.fm/2ymusw8xcfhvv
 RADIO CUAREIM 1270 AM | http://usa15.ciudaddigital.com.uy:29028/Cuareim
 RADIO CULTURA AM 1280 | https://radios.iwstreaming.uy/8034/stream
 RADIO CW 39 | https://salida.stream.com.uy:8508/stream
+RADIO DEL OESTE 1490 AM NUEVA HELVECIA | https://radiolatina.live/8106/stream
 RADIO DIFUSORA 33 | https://server-usa2.radioseninternet.net/8132/stream
 RADIO DISNEY URUGUAY | https://27383.live.streamtheworld.com/DISNEY_URY_MV.mp3
 RADIO DISNEY URUGUAY 103.7 (AAC STREAM) | https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_URY_MVAAC.aac
 RADIO DOLORES | https://streaming.criterioonline.com.ar/proxy/rdolores/stream.mp3
+RADIO DURAZNO 1430 AM | https://radiodurazno.uy/api/public/stream
 RADIO EL AGUANTADERO | https://streaming.gostreaming.com.ar/8096/;
 RADIO EL ESPECTADOR | https://espectador-1.nty.uy/
 RADIO ESTE | https://sonic.sistemahost.es/8022/stream
@@ -130,13 +147,17 @@ RADIO FM 99.1 | https://rr5100.globalhost1.com/8454/stream
 RADIO FOLCLORISIMA URUGUAY | https://stream.zeno.fm/ds3s00u3ry8uv
 RADIO FUTURA - 91.1 FM | https://radiolatina.live:10849/
 RADIO LA ZURDA | https://radios.solumedia.com:6270/stream
+RADIO LAVALLEJA 1420 AM | https://server-usa2.radioseninternet.net/8320/stream
 RADIO MARÍA URUGUAY | http://dreamsiteradiocp.com:8088/stream
 RADIO MAS FM | https://s1.radiosenialesfm.com:8020/radio.mp3
+RADIO NORTE 105.5 BELLA UNION | https://medios.ciudaddigital.com.uy:18044/NorteFM?_=1797874302198
 RADIO PATRIA | https://medios.ciudaddigital.com.uy:18052/PatriaAM
 RADIO PIPÍ CUCÚ | https://comodin.uy/radio/8000/320.mp3
 RADIO PIPÍ CUCÚ (128 KBPS) | https://comodin.uy/radio/8000/128.mp3
+RADIO POSITIVA 89.7 RIO BRANCO | https://autodj.nvradios.com/radio/8168/radio.mp3
 RADIO PRADO SUR | https://usa2.fastcast4u.com/proxy/wqzjjais?mp=/;
 RADIO PUNTO CENTRO | https://stream.zeno.fm/ks3a5u8yfm8uv
+RADIO REFLEJOS 90.7 NUEVA HELVECIA | https://radiolatina.live/8108/stream
 RADIO RIVERA CX144 AM 1440 | http://usa15.ciudaddigital.com.uy:8060/RiveraAM
 RADIO RÍO BRANCO | https://medios.ciudaddigital.com.uy:18164/RioBranco
 RADIO SAN CARLOS | http://198.49.65.43:10396/;
@@ -147,6 +168,8 @@ RADIO UNO DIGITAL | https://server-usa2.radioseninternet.net:10979/
 RADIO UNO FM | http://radio.hostlagarto.com:9822/
 RADIO UNO MONTEVIDEO | https://radiounom-zikoxweb2.radioca.st/stream
 RADIO URUGUAY 1050 | https://radios.iwstreaming.uy/8036/stream
+RADIO VIVA FM 96.7 PUNTA DEL ESTE | https://radioviva-3.nty.uy/
+RADIO YI 960 AM DURAZNO | https://medios.ciudaddigital.com.uy:18144/AM960
 RADIOCERO 104.3 FM | http://streamingcasazorrilla.innovanexo.com:9000/radiocero.mp3
 RADIOMARINDIA ON LINE | https://radios.iwstreaming.uy/8004/stream
 RADIOMUNDO | http://emisiones.com.uy:8088/mundo
@@ -154,8 +177,13 @@ RADIOWEBARTIGAS | https://stream.zeno.fm/zewz0kw5pzzuv
 RAMCER FM | https://strm112.1.fm/spanishparty_mobile_mp3
 RECITAL RADIO | https://recital-zikoxweb2.radioca.st/
 RETRO MUSIC URUGUAY | https://retroleo-zikoxweb.radioca.st/
+RITMO FM 88.1 MELO | https://server.laradio.online/proxy/guillermo_castro?mp=/stream&1797877092348=
+ROSARIO FM 89.9 COLONIA | https://streamrosariofm.digital:8004/stream
+SACRAMENTO FM 101.9 | https://radiolatina.live/8110/stream
 SAO RADIO | https://stream.zeno.fm/thzvvyz3zqruv
 SARANDI 690 | https://radiolatina.live:10977/sarandi
 SENAL ZOE | https://panel.lifestreammedia.net:8010/stream
 SPORT 890 | https://radiolatina.live:10976/sport
+SUR FM 107.1 TRINIDAD | https://https.nvradios.com/radio/9330/radio.mp3
+UNI RADIO 107.7 FM - MONTEVIDEO | http://uniradio.edu.uy:8008/uniradio
 ZORRILLA DE SAN MARTIN | https://server-usa2.radioseninternet.net/9312/stream

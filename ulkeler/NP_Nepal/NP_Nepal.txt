@@ -37,13 +37,13 @@ JANATA RADIO | https://www.hamropatro.com/api/radio/stream/5204489751494656
 JAYAPRITHVI F.M. | https://streaming.softnep.net:10824/
 JAYAPRITHVI FM | https://www.hamropatro.com/api/radio/stream/5668801058177024
 KALIKA F.M | https://www.hamropatro.com/api/radio/stream/38
-KALIKA FM 95.2 FM | https://streaming.softnep.net:10828/stream
+KALIKA FM | http://kalika-stream.softnep.com:7740/;
 KALIKA FM MUSICAL | https://www.hamropatro.com/api/radio/stream/5722620169289728
 KALINCHOWK FM | https://www.hamropatro.com/api/radio/stream/107
 KHOZEE RADIO | http://216.55.141.189:8060/stream/1/
 KHULAASA NEWS | https://www.hamropatro.com/api/radio/stream/5663048301805568
-KINGDOM VOICE FM | https://www.hamropatro.com/api/radio/stream/5096889982648320
 KOOL FM 90.3 | https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70
+KRISHI RADIO | https://www.hamropatro.com/api/radio/stream/5159000981110784
 KRISHNASAR FM | https://live.itech.host:8434/stream
 MAKALU FM | https://www.hamropatro.com/api/radio/stream/318
 MUSIC CITY | https://www.hamropatro.com/api/radio/stream/5685532208136192

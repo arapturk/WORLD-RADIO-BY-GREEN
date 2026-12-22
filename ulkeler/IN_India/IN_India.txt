@@ -19,6 +19,7 @@ AASMANRADIO | https://aasman_radio.ice.infomaniak.ch/aasmanradio.mp3
 ABEERADIO | https://abee.radioca.st/stream
 ABINAYAMFM | https://usa11.fastcast4u.com/proxy/ajaydk?mp=/;
 ABY_TAMIL_FM | https://stream-179.surfernetwork.com/nam8d1h6gxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYW04ZDFoNmd4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJuWWNjVVJsWFNLV0dIdmRrS1ZKQXpBIiwiaWF0IjoxNzg0NTMwOTk3LCJleHAiOjE3ODQ1MzEwNTd9.K7Ee7vExj1audPeIkkO4lbFBr7LXgNwoG4pkwD4d1kE
+ACOUSTIC ALTERNATIVE | https://usa3.fastcast4u.com/proxy/jkpanda06/stream/
 ADIRAI FM 90.4 | https://listen.radioking.com/radio/188161/stream/230320
 AGRA RADIO | https://stream.zeno.fm/m1krtxpk11zuv
 AHALIA FM | https://cast1.my-control-panel.com/proxy/ahaliafm/stream
@@ -88,7 +89,7 @@ BIG FM TAMIL 92.7 | http://radios.crabdance.com:8002/4
 BMZ RADIO | https://stream.zeno.fm/uy91e749fv8uv
 BOLLY923FM | https://stream.zeno.fm/k4hwu4qa4qzuv
 BOLLYWOOD 90S RADIO | https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE
-BOLLYWOOD 2000'S | https://drive.uber.radio/uber/bollywood2000s/icecast.audio
+BOLLYWOOD 2000'S | https://2.mystreaming.net/uber/bollywood2000s/icecast.audio
 BOLLYWOOD 2010'S | https://drive.uber.radio/uber/bollywood2010s/icecast.audio
 BOLLYWOOD ALKA YAGNIK | https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio
 BOLLYWOOD ARMAAN MALIK | https://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio
@@ -126,7 +127,7 @@ COVAI FM | https://stream.zeno.fm/kzd2e3tx24zuv
 DANCE ASIA RADIO | https://s1.citrus3.com:8124/stream
 DESI EVERGREEN 1 | http://cast2.asurahosting.com:8569/stream
 DESI HITS 2000S | https://www.desizoneradio.com/relay2
-DESI WORLD RADIO | https://stream.zeno.fm/4mbfcn4mf24tv
+DESI WORLD RADIO | https://stream.zenolive.com/4mbfcn4mf24tv
 DESIZONE RADIO | https://www.desizoneradio.com/relay1
 DHARISANAM-FM | https://stream.zeno.fm/b741tfumhm8uv
 DIPAK | http://stream.zeno.fm/2k6xfu1pvs8uv
@@ -191,7 +192,7 @@ HITS OF BOLLYWOOD | https://node-08.zeno.fm/a2gyqzwpwfeuv.aac?rj-ttl=5&rj-tok=AA
 HITS OF KISHOR KUMAR | http://stream.zeno.fm/pg6rqp8ztm0uv
 HITS OF LATA MANGESHKAR | http://stream.zeno.fm/g95zm67prfhvv
 HITS OF MOHAMMED RAFI | http://stream.zeno.fm/0zkr7x8ztm0uv
-HITSBOLLYWOOD | https://node-14.zeno.fm/rqqps6cbe3quv?rj-ttl=5&rj-tok=AAABccQyYG8AGJ3KW_903AafBw
+HITSBOLLYWOOD | https://stream-164.zeno.fm/rqqps6cbe3quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycXFwczZjYmUzcXV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik92MjllQWlLUjd1ZU9YU1hmYXZhX3ciLCJpYXQiOjE
 HOT NOW BANGLA | https://stream.radiotreetal.com/listen
 HUMSAFAR | https://ice2.securenetsystems.net/HUMSAFAR
 IBCTAMIL | https://rbx2.hnux.com/http://10454.cloudrad.io:6176/;stream.mp3
@@ -369,7 +370,6 @@ RADIO ILMUSSALAF | http://equinox.shoutca.st:9023/stream?
 RADIO INDIGO 91.9 FM IN PANAJI/BANGALORE | https://a5.asurahosting.com:8600/radio.mp3
 RADIO ISLAM | https://radioislamin.out.airtime.pro/radioislamin_a
 RADIO JAGRITI 90.4 FM | https://stream.zeno.fm/kgdue4hmffhvv
-RADIO JHALAK | https://usa3.fastcast4u.com/proxy/jkpanda06/stream
 RADIO KASOOT LIVE | https://azuracast.radiokasoot.com/radio/8000/listen
 RADIO KERAL | https://ice31.securenetsystems.net/RADIOKERAL
 RADIO KESARI 90.0 FM | https://stream.zeno.fm/7yhq985hnxhvv
@@ -394,7 +394,7 @@ RADIO NAMKIN | http://namkeen.riggrodigital.com:8888/stream
 RADIO NATAKA | http://172.93.108.138:5839/chok5648
 RADIO NAYA ANDAZ | https://radionayaandaz.out.airtime.pro/radionayaandaz_a
 RADIO NYRA USA | https://streams.radio.co/s8d06d0298/listen
-RADIO ONATTUKARA | https://stream.zeno.fm/fu94u25kqd0uv
+RADIO ONATTUKARA | http://stream.zeno.fm/fu94u25kqd0uv/;stream.mp3
 RADIO PANCHAJANYA | https://d3ctxlq1ktw2nl.cloudfront.net/staging/2023-8-27/24e94d7f-07dc-9d45-95d0-ddfbbda2b7ae.mp3
 RADIO PARAMANKURICHI TAMIL | http://proxima.shoutca.st:8009/stream
 RADIO PARBHANI 90.8 FM | http://85.25.185.202:8074/stream
@@ -438,7 +438,6 @@ RADIOBULAMASTI | https://c7.radioboss.fm:18052/stream
 RADIOCARAVAN | https://stream.voxx.pro/radio/8260/radio.mp3
 RADIOCENTRAL | https://casper.radioca.st/stream
 RADIODIL | https://us3.streamingpulse.com/ssl/radiodil2
-RADIOFAZA | https://radiocast.cr8tive-digital.com/radiofaza
 RADIOGIRMIT | https://stream.radiojar.com/g6dgm6m6p3hvv
 RADIOMATTOLI | https://cast1.my-control-panel.com/proxy/radiomattoli/stream
 RADIOMYTHRI | https://stream.zeno.fm/ekthuu9bfwzuv
@@ -491,7 +490,6 @@ SRI HARMANDIR SAHIB LIVE KIRTAN | https://radio.sikhnet.com/proxy/channel9/live
 SS RADIO NATHAM | https://cast6.asurahosting.com/proxy/ssradio/stream
 SUBIKSHAFM | https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1
 SUN-TAMIL-RADIO | https://stream.zeno.fm/yavek61461zuv.aac
-SUNO SHARDA - 90.8FM | https://streamasiacdn.atc-labs.com/shardaradio.aac
 SUNRISEFM BRX01 | http://stream.sunrisefm.nl:9600/stream
 SUNRISERADIO | https://stream1.themediasite.co.uk/8070/stream
 SURYAN FM CHENNAI | http://radios.crabdance.com:8002/3
@@ -520,6 +518,7 @@ TAMIL-PANPALAI | https://tamilpanpalai.radioca.st/ind
 TAMILARUVIFM | https://servidor18-4.brlogic.com:7740/live
 TAMILKATERUMBUFM | https://tamilkaterumbufm-prabak78.radioca.st/stream
 TAMILROCKYFM | https://centova71.instainternet.com/proxy/tamilrockyfm?mp=/stream
+TEKNO TRONIX FM | https://listen.nobexradio.com/station_teknotronixfm?ref=radiobrowser
 TELANGANA FM | https://skystream.skonlinedeals.in:8030/radio.mp3
 THAMBIFM | https://stream.zeno.fm/zsmqq429e2zuv
 THANDORA FM | https://stream-152.zeno.fm/7us8bucomafvv?zs=yRwr3HQaTluoJBVRZ_grUA

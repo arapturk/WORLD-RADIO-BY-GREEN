@@ -2,7 +2,7 @@
 80后音悦台 | https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts
 500 ÇIN ALTIN ŞARKISI | http://ls.qingting.fm/live/3412131.m3u8?bitrate=64
 947爱乐厅·中国现场 | https://rscdn.ajmide.com/r_3829/nglive_3829.m3u8
-ASIAFM HD音乐台【HTTPS】（HLS） | https://ls-hw.qtfm.cn/live/15318341/64k.m3u8?format=aac
+ASIAFM HD音乐台【HTTPS】（HLS） | https://ls-hw.qtfm.cn/live/15318341/64k.m3u8
 ASIAFM亚洲音乐台（HLS） | https://ls-hw.qtfm.cn/live/4581.m3u8
 AUTO FM汽车联播网（HLS） | https://ls-hw.qtfm.cn/live/15318569/64k.m3u8?format=aac
 BEIJING ART（HLS） | https://ls-hw.qtfm.cn/live/333.m3u8
@@ -54,7 +54,7 @@ CNR-17 قازاقشا راديو | http://satellitepull.cnr.cn/live/wxhygb/playl
 CRI HIT FM 广州（停播） | http://satellitepull.cnr.cn/live/wxhitfm/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174718013932472&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 CRI世界华声 | http://sk.cri.cn/hxfh.m3u8
 CRI中文环球广播·CRI CHINESE SERVICE | http://sk.cri.cn/hyhq.m3u8
-DLR-5 大连少儿广播（HLS） | https://ls-hw.qtfm.cn/live/5022506/64k.m3u8?format=aac
+DLR-5 大连少儿广播（HLS） | https://ls-hw.qtfm.cn/live/5022506/64k.m3u8
 FENGHUANG | http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 FM93（HLS） | https://ls-hw.qtfm.cn/live/4522.m3u8
 FM97 舟山交通音乐广播（HLS） | https://ls-hw.qtfm.cn/live/1161.m3u8
@@ -172,7 +172,7 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 德兴新闻综合广播 FM98.0 | http://218.64.164.152:5021/live_hls/1/playlist.m3u8
 怀集音乐之声(AAC) | https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac
 新安县乐享1007（HLS） | https://ls-hw.qtfm.cn/live/20500141/64k.m3u8
-无锡新闻综合广播AM1161（HLS） | https://ls-hw.qtfm.cn/live/2776/64k.m3u8
+无锡新闻综合广播AM1161（HLS） | https://ls-hw.qtfm.cn/live/2776/64k.m3u8?format=aac
 无锡新闻综合广播FM93.7（HLS） | https://ls-hw.qtfm.cn/live/2777/64k.m3u8?format=aac
 日照交通生活广播 RZBC-2（HLS） | https://ls-hw.qtfm.cn/live/4005.m3u8
 昌黎广播 FM97.8 | https://jwcdnqx.hebyun.com.cn/live/clxrmtzxzhgb/1500k/tzwj_video.m3u8
@@ -198,7 +198,7 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 百色综合广播 FM105.2 | https://vod.bsyjrb.cn/live/9cb859019bb6.m3u8
 百色音乐广播 FM87.6 | https://vod.bsyjrb.cn/live/82c95bdd98f2.m3u8
 盐城农村广播·经典882（HLS） | https://ls-hw.qtfm.cn/live/20332/64k.m3u8
-监利电台JIANLI NATIONAL RADIO（HLS） | https://ls-hw.qtfm.cn/live/15318507/64k.m3u8
+监利电台JIANLI NATIONAL RADIO（HLS） | https://ls-hw.qtfm.cn/live/15318507/64k.m3u8?format=aac
 盘山电台FM93.9 | http://live.ximalaya.com/radio-first-page-app/live/1069/64.m3u8
 祥符广播919（HLS） | https://ls-hw.qtfm.cn/live/20500156/64k.m3u8?format=aac
 禹州人民广播电台 调频FM93.4 | http://live.ximalaya.com/radio-first-page-app/live/2866/24.m3u8
@@ -207,7 +207,6 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 莫旗融媒FM103.5莫力达瓦综合广播 | https://live.ximalaya.com/radio-first-page-app/live/2899/64.m3u8?transcode=ts
 蚌埠交通文艺广播 FM98.4（HLS） | https://ls-hw.qtfm.cn/live/4577.m3u8
 衢州交通音乐广播 FM97.5 | https://rscdn.ajmide.com/r_1375/nglive_1375.m3u8
-衢州综合广播 FM105.3 | https://rscdn.ajmide.com/r_1374/nglive_1374.m3u8
 贵港综合广播 金曲1019 | https://play-a2.quklive.com/live/1763082752100268.m3u8
 都江堰935爱旅游（HLS） | https://ls-hw.qtfm.cn/live/20207773/64k.m3u8
 鄞州区1052LOVERADIO（HLS） | https://ls-hw.qtfm.cn/live/5022061/64k.m3u8

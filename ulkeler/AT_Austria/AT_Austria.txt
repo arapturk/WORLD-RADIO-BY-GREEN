@@ -5,7 +5,7 @@
 88.6 HARD ROCK | http://radio886.at/streams/88.6_Hard_Rock/mp3
 88.6 NEW ROCK | http://radio886.at/streams/88.6_New_Rock/mp3
 88.6 ROT-WEISS-ROCK | http://radio886.at/streams/88.6_Rot_Weiss_Rock/mp3
-1000 ELECTRONIC DANCE MUSIC | http://stream.laut.fm/1000-electronic-dance-music
+1000 ELECTRONIC DANCE MUSIC | http://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music
 4400 IRONCITY | https://stream.laut.fm/4400-ironcity
 A_A FRESH HITS | https://fresh-hits.stream.laut.fm/fresh-hits
 AIR-RADIO | https://streamsrv-airradio.kechit.eu/128
@@ -174,7 +174,7 @@ LOUNGEFM DIGITA | https://s35.derstream.net/digital.mp3
 MEDEX EXYU BALKAN | https://a5.asurahosting.com:7350/radio.mp3
 MEIN KINDERRADIO | https://stream01.zogl.net:8907/stream
 MELODIE EXKLUSIV | https://melodie-exklusiv.stream.laut.fm/melodie-exklusiv
-METAL RADIO | https://stream.radiotechnikum.at/METALRadio
+METAL RADIO | http://radio886.at/streams/88.6_Metal/mp3
 MINE FM | https://minefm.stream.laut.fm/minefm
 MODULAR STATION | https://broadcast.modular-station.com/listen/modular_station/radio.aac
 MOJ RADIO | https://eu4.fastcast4u.com/proxy/svidakov?mp=%2F1

@@ -1,6 +1,5 @@
 Afghanistan | AL JAZEERA | http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
 Afghanistan | ASIAFM | https://live.ximalaya.com/radio-first-page-app/live/999/64.m3u8?transcode=ts
-Afghanistan | JEFF | http://web.archive.org/web/20201128202306if_/https://live-cdn.pbskids.org/out/u/est.m3u8
 Afghanistan | MUJHE | http://web.archive.org/web/20201128210604if_/https://adultswim-vodlive.cdn.turner.com/live/squidbillies/stream_7.m3u8
 Afghanistan | NICK JR. 102.9 FM WAYBACK MACHINE | http://web.archive.org/web/20200815210240if_/https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream_7.m3u8
 Afghanistan | RADIO AZADI (RFE/RL) | https://rferl-ingest.akamaized.net/hls/live/2121749/axia01/master.m3u8
@@ -47,7 +46,6 @@ Argentina | SOL PLAY 91.5 FM | https://stream.arcast.tv:8443/fmsol/fmsol.stream/
 Argentina | STUDIO 92 | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/live.m3u8
 Argentina | URBANA PLAY 104.3 (10-2026) | https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8
 Argentina | VALE 97.1 | http://vale.stweb.tv:1935/vale/live/playlist.m3u8
-Argentina | WOX RADIO ROSARIO 88.3 FM | https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8
 Australia | 2AY ALBURY WODONGA | https://sa46.scastream.com.au/live/2ay_128.stream/playlist.m3u8
 Australia | 2GB 873 SYDNEY | https://28093.live.streamtheworld.com/2GBAAC_O/HLS/playlist.m3u8
 Australia | 2UE 954 AM SYDNEY | https://sa46.scastream.com.au/live/2ue_128.stream/playlist.m3u8
@@ -68,7 +66,7 @@ Australia | ABC 801KHZ AM CAIRNS QLD FAR NORTH QUEENSLAND LOCAL RADIO 20220701 |
 Australia | ABC 837KHZ AM ROCKHAMPTON QLD CENTRAL QUEENSLAND LOCAL RADIO 20231009 | https://mediaserviceslive.akamaized.net/hls/live/2038251/localcapricornia/masterhq.m3u8
 Australia | ABC AFL | https://mediaserviceslive.akamaized.net/hls/live/2038314/itinerantone/masterhq.m3u8
 Australia | ABC BALLARAT LOCAL RADIO | https://mediaserviceslive.akamaized.net/hls/live/2038263/localballarat/index.m3u8
-Australia | ABC CENTRAL COAST | https://streaming.abc-cdn.net.au/audio/hls/localcentralcoast.m3u8?source=web
+Australia | ABC CENTRAL COAST | https://mediaserviceslive.akamaized.net/hls/live/2038258/localcentralcoast/masterhq.m3u8
 Australia | ABC CLASSIC 2 | https://streaming.abc-cdn.net.au/audio/hls/classic2.m3u8?source=web
 Australia | ABC CLASSIC 2 HLS | https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8
 Australia | ABC CLASSIC (NSW) | https://streaming.abc-cdn.net.au/audio/hls/classicfmnsw.m3u8?source=web
@@ -83,7 +81,7 @@ Australia | ABC CLASSIC NT HLS | https://mediaserviceslive.akamaized.net/hls/liv
 Australia | ABC CLASSIC QLD HLS | https://mediaserviceslive.akamaized.net/hls/live/2038352/classicfmqld/index.m3u8
 Australia | ABC CLASSIC SA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038351/classicfmsa/index.m3u8
 Australia | ABC CLASSIC WA HLS | https://mediaserviceslive.akamaized.net/hls/live/2038349/classicfmwa/index.m3u8
-Australia | ABC COFFS COAST | https://streaming.abc-cdn.net.au/audio/hls/localcoffscoast.m3u8?source=web
+Australia | ABC COFFS COAST | https://mediaserviceslive.akamaized.net/hls/live/2038246/localcoffscoast/index.m3u8
 Australia | ABC COUNTRY | https://streaming.abc-cdn.net.au/audio/hls/abccountry.m3u8?source=web
 Australia | ABC COUNTRY 20220701 | https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/masterhq.m3u8
 Australia | ABC COUNTRY HLS | https://mediaserviceslive.akamaized.net/hls/live/2038322/abccountry/index.m3u8
@@ -152,7 +150,7 @@ Australia | ABC RADIO TROPICAL NORTH | https://streaming.abc-cdn.net.au/audio/hl
 Australia | ABC RADIO UPPER HUNTER | https://streaming.abc-cdn.net.au/audio/hls/localupperhunter.m3u8?source=web
 Australia | ABC RADIO WESTERN PLAINS | https://streaming.abc-cdn.net.au/audio/hls/localwesternplains.m3u8?source=web
 Australia | ABC RADIO WESTERN QUEENSLAND | https://streaming.abc-cdn.net.au/audio/hls/localwestqld.m3u8?source=web
-Australia | ABC RADIO WIDE BAY | https://streaming.abc-cdn.net.au/audio/hls/localwidebay.m3u8?source=web
+Australia | ABC RADIO WIDE BAY | https://mediaserviceslive.akamaized.net/hls/live/2038240/localwidebay/masterhq.m3u8
 Australia | ABC RADIO WIMMERA | https://streaming.abc-cdn.net.au/audio/hls/localwimmera.m3u8?source=web
 Australia | ABC TRIPLE J (NSW) | https://streaming.abc-cdn.net.au/audio/hls/triplejnsw.m3u8?source=web
 Australia | ABC TRIPLE J (NT) | https://streaming.abc-cdn.net.au/audio/hls/triplejnt.m3u8?source=web
@@ -348,6 +346,7 @@ Bangladesh | RADIO DIN RAAT 93.6 FM | https://mtv.sunplex.live/Radio-dinraat/tra
 Bangladesh | SPICE FM | https://stream.spicefmbd.com/stream.m3u8
 Belarus | PILOT FM | https://edge2.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=60c1fba2-77d4-4180-ab07-4f162b47f3fc
 Belarus | PYLOT FM | https://edge1.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=mvmo6b6w-rxbyqldtul
+Belarus | RADIO ALESIA | https://hls.alesia.live/alesia/aac_hifi.m3u8
 Belarus | RADIO UNISTAR | https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8
 Belgium | VRT DE TIJDLOZE | https://radio.vrtcdn.be/vrt/detijdloze/live.m3u8
 Bilinmeyen | 102.3 FM PORTO ALEGRE ZYD566 | http://1192747t.ha.azioncdn.net/primary/ita_poa.sdp/playlist.m3u8
@@ -428,13 +427,13 @@ Brazil | RÁDIO CIDADE DE VITÓRIA FM | https://5a57bda70564a.streamlock.net/rcv
 Brazil | RÁDIO COMUNITÁRIA FM CIDADE | https://5a57bda70564a.streamlock.net/fmcidadepbhd/fmcidadepbhd.stream/playlist.m3u8
 Brazil | RÁDIO CORAÇÃO 95.7 FM | https://5a57bda70564a.streamlock.net/coracaohd/coracaohd.stream/chunklist_w23782252.m3u8
 Brazil | RÁDIO CRISTO VIVE | https://5a2b083e9f360.streamlock.net/cristovive/cristovive.stream/playlist.m3u8
+Brazil | RÁDIO CÂMARA | http://stream3.camara.gov.br/radiocamara1t64/manifest.m3u8
 Brazil | RÁDIO DIÁRIO DO SERTÃO | https://5a2b083e9f360.streamlock.net/pdsertao/pdsertao.stream/playlist.m3u8
 Brazil | RÁDIO FMZ | https://soibcalonb.zoeweb.tv/z421-live/z421-live.stream/playlist.m3u8
 Brazil | RÁDIO FORRÓ TRADICIONAL | https://forrotradicional.com.br/hls/radioforrotradicional/baixo.m3u8
 Brazil | RÁDIO GAÚCHA | https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
 Brazil | RÁDIO GOIÁS 104.9 FM | https://5a2b083e9f360.streamlock.net/goiasfmradio/goiasfmradio.stream/playlist.m3u8
 Brazil | RÁDIO IBITURUNA FM | https://5a2b083e9f360.streamlock.net/ibiturunafm/ibiturunafm.stream/playlist.m3u8
-Brazil | RÁDIO JORNAL DE RECIFE 90.3 FM | https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
 Brazil | RÁDIO JUVENTUDE | https://5a57bda70564a.streamlock.net/juventudefm/juventudefm.stream/playlist.m3u8
 Brazil | RÁDIO KBOING 100.3 FM | https://stream.knbcdn.com.br/kboing-fm/kbostream/playlist.m3u8
 Brazil | RÁDIO MAANAIM | https://65492b4a9e231.streamlock.net/liverm/rmaac/playlist.m3u8
@@ -818,7 +817,7 @@ Canada | JAMMIN VIBEZ: REGGAE CLASSICS MIX | https://radio.jamminvibezonline.ca/
 Canada | K-ROCK 105.7 KINGSTON'S ROCK STATION | https://rogers-hls.leanstream.co/rogers/kin1057.stream/playlist.m3u8?environment=web&args=app_03
 Canada | KISS 105.3 OTTAWA - 90'S TO NOW! (WORKING STATION) | http://rogers-hls.leanstream.co:8000/rogers/ott1053.stream/48k/playlist.m3u8
 Canada | MAGIC 103 | https://hel-ais-relay3.leanstream.co/goldenwest/CKRCFM.stream/playlist.m3u8
-Canada | MOUNTAIN FM | https://rogers-hls.leanstream.co/rogers/squ1071.stream/48k/playlist.m3u8
+Canada | MOUNTAIN FM | https://rogers-hls.leanstream.co/rogers/can1065.stream/48k/playlist.m3u8
 Canada | NEWSTALK 770 AM CALGARY | http://corus-hls.leanstream.co/corus/CHQRAM.stream/playlist.m3u8
 Canada | OCEAN 98.5 | https://rogers-hls.leanstream.co/rogers/vic985.stream/48k/playlist.m3u8
 Canada | OTTAWA KISS 105.3 FM (CISSFM) | https://rogers-hls.leanstream.co/rogers/ott1053.stream/48k/playlist.m3u8
@@ -879,11 +878,12 @@ Chile | RADIO PAULA | http://unlimited3-cl.dps.live/radiopaula/gotardis/audio/no
 Chile | RADIO PAUTA | https://unlimited5-us.dps.live/radiopauta/gotardis/audio/now/livestream1.m3u8
 Chile | ROCKAXIS RADIO | https://cl-a9-p-e-pt11-audio.cdn.mdstrm.com/live-audio/5c0efabde4c87f3f2d3e8036/5de7fdb07e2fde0798203821/playlist.m3u8?aid=5c0efabde4c87f3f2d3e8036&pid=y17ljD0047v09HO15qERoDg1IHF4CMPc&sid=idOANFonoPKF755oWzoId1suQeSvQFai&uid=5bO0dwJoxlycdbJSRZf6jhlZ1cuSVVAK&es=cl-a9-p-e-pt11-audio.cdn.mdstrm.com&ote=1770300062726&ot=-zwH-pCa0tfwVqKtapOryA&proto=https&pz=us&cP=128000
 Chile | TELE13 RADIO 103.3 | https://mdstrm.com/audio/5c915613519bce27671c4caa/live.m3u8
+Chile | UFRO RADIO | https://mdstrm.com/audio/5e7d00bf57988307b310abff/live.m3u8
 China | 1分钟推理 | https://rscdn.ajmide.com/r_3183/nglive_3183.m3u8
 China | 80后音悦台 | https://live.ximalaya.com/radio-first-page-app/live/2684/64.m3u8?transcode=ts
 China | 500 ÇIN ALTIN ŞARKISI | http://ls.qingting.fm/live/3412131.m3u8?bitrate=64
 China | 947爱乐厅·中国现场 | https://rscdn.ajmide.com/r_3829/nglive_3829.m3u8
-China | ASIAFM HD音乐台【HTTPS】（HLS） | https://ls-hw.qtfm.cn/live/15318341/64k.m3u8?format=aac
+China | ASIAFM HD音乐台【HTTPS】（HLS） | https://ls-hw.qtfm.cn/live/15318341/64k.m3u8
 China | ASIAFM亚洲音乐台（HLS） | https://ls-hw.qtfm.cn/live/4581.m3u8
 China | AUTO FM汽车联播网（HLS） | https://ls-hw.qtfm.cn/live/15318569/64k.m3u8?format=aac
 China | BEIJING ART（HLS） | https://ls-hw.qtfm.cn/live/333.m3u8
@@ -935,7 +935,7 @@ China | CNR-17 قازاقشا راديو | http://satellitepull.cnr.cn/live/wxhy
 China | CRI HIT FM 广州（停播） | http://satellitepull.cnr.cn/live/wxhitfm/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174718013932472&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 China | CRI世界华声 | http://sk.cri.cn/hxfh.m3u8
 China | CRI中文环球广播·CRI CHINESE SERVICE | http://sk.cri.cn/hyhq.m3u8
-China | DLR-5 大连少儿广播（HLS） | https://ls-hw.qtfm.cn/live/5022506/64k.m3u8?format=aac
+China | DLR-5 大连少儿广播（HLS） | https://ls-hw.qtfm.cn/live/5022506/64k.m3u8
 China | FENGHUANG | http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 China | FM93（HLS） | https://ls-hw.qtfm.cn/live/4522.m3u8
 China | FM97 舟山交通音乐广播（HLS） | https://ls-hw.qtfm.cn/live/1161.m3u8
@@ -1053,7 +1053,7 @@ China | 张家口986音乐广播（HLS） | https://ls-hw.qtfm.cn/live/5021801/6
 China | 德兴新闻综合广播 FM98.0 | http://218.64.164.152:5021/live_hls/1/playlist.m3u8
 China | 怀集音乐之声(AAC) | https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac
 China | 新安县乐享1007（HLS） | https://ls-hw.qtfm.cn/live/20500141/64k.m3u8
-China | 无锡新闻综合广播AM1161（HLS） | https://ls-hw.qtfm.cn/live/2776/64k.m3u8
+China | 无锡新闻综合广播AM1161（HLS） | https://ls-hw.qtfm.cn/live/2776/64k.m3u8?format=aac
 China | 无锡新闻综合广播FM93.7（HLS） | https://ls-hw.qtfm.cn/live/2777/64k.m3u8?format=aac
 China | 日照交通生活广播 RZBC-2（HLS） | https://ls-hw.qtfm.cn/live/4005.m3u8
 China | 昌黎广播 FM97.8 | https://jwcdnqx.hebyun.com.cn/live/clxrmtzxzhgb/1500k/tzwj_video.m3u8
@@ -1079,7 +1079,7 @@ China | 澎湃907 江阴人民广播电台（HLS） | https://ls-hw.qtfm.cn/live
 China | 百色综合广播 FM105.2 | https://vod.bsyjrb.cn/live/9cb859019bb6.m3u8
 China | 百色音乐广播 FM87.6 | https://vod.bsyjrb.cn/live/82c95bdd98f2.m3u8
 China | 盐城农村广播·经典882（HLS） | https://ls-hw.qtfm.cn/live/20332/64k.m3u8
-China | 监利电台JIANLI NATIONAL RADIO（HLS） | https://ls-hw.qtfm.cn/live/15318507/64k.m3u8
+China | 监利电台JIANLI NATIONAL RADIO（HLS） | https://ls-hw.qtfm.cn/live/15318507/64k.m3u8?format=aac
 China | 盘山电台FM93.9 | http://live.ximalaya.com/radio-first-page-app/live/1069/64.m3u8
 China | 祥符广播919（HLS） | https://ls-hw.qtfm.cn/live/20500156/64k.m3u8?format=aac
 China | 禹州人民广播电台 调频FM93.4 | http://live.ximalaya.com/radio-first-page-app/live/2866/24.m3u8
@@ -1088,7 +1088,6 @@ China | 苏家屯区盛京FM105.6（HLS） | https://ls-hw.qtfm.cn/live/5022520/
 China | 莫旗融媒FM103.5莫力达瓦综合广播 | https://live.ximalaya.com/radio-first-page-app/live/2899/64.m3u8?transcode=ts
 China | 蚌埠交通文艺广播 FM98.4（HLS） | https://ls-hw.qtfm.cn/live/4577.m3u8
 China | 衢州交通音乐广播 FM97.5 | https://rscdn.ajmide.com/r_1375/nglive_1375.m3u8
-China | 衢州综合广播 FM105.3 | https://rscdn.ajmide.com/r_1374/nglive_1374.m3u8
 China | 贵港综合广播 金曲1019 | https://play-a2.quklive.com/live/1763082752100268.m3u8
 China | 都江堰935爱旅游（HLS） | https://ls-hw.qtfm.cn/live/20207773/64k.m3u8
 China | 鄞州区1052LOVERADIO（HLS） | https://ls-hw.qtfm.cn/live/5022061/64k.m3u8
@@ -1311,7 +1310,6 @@ Germany | HR1 192K AAC | https://hlshr1.akamaized.net/hls/live/2016533/hr1osthes
 Germany | HR3 RHEIN-MAIN | https://hlshr3.akamaized.net/hls/live/2016536/hr3rheinmain/master.m3u8
 Germany | KPOP - ATOMICRADIO | https://listen.atomic.radio/kpop.m3u8
 Germany | LIGHT CHANNEL TV | https://streamer1.streamhost.org/salive/lctvde/chunklist_w507503087.m3u8
-Germany | MDR AKTUELL | https://radio-hls.mdr.de/hls/live/2112901/mdr-284340-0-hls/index.m3u8
 Germany | MDR JUMP - IM OSTEN ZU HAUSE UND IMMER DEINE LIEBLINGSHITS! | https://mdr-radio-hls.akamaized.net/hls/live/2112904/mdr-284320-0-hls/index.m3u8
 Germany | MDR KLASSIK | https://radio-hls.mdr.de/hls/live/2112906/mdr-284350-0-hls/index.m3u8
 Germany | MDR KULTUR | https://radio-hls.mdr.de/hls/live/2112903/mdr-284310-0-hls/index.m3u8
@@ -1449,6 +1447,7 @@ India | RADIO MALABAR | https://d98pmgd7by0qx.cloudfront.net/radiomalabar.m3u8
 India | TAALFM | https://radio.mbconline.xyz/hls/tallfm.m3u8
 India | VB TELUGU HYDERABAD | https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8
 India | VBS AHMEDABAD | https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8
+India | VIVIDH BHARATI | https://d3hrxqn1tritdh.cloudfront.net/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
 India | VIVIDH BHARATI 102.8 FM IN HYDERABAD | https://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8
 India | VIVIDH BHARATI CUTTACK (VBS) | https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8
 India | VIVIDH BHARATI SERVICE (VBS) | https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
@@ -1459,7 +1458,6 @@ India | VIVIDHBHARATHITAMIL | https://air.pc.cdn.bitgravity.com/air/live/pbaudio
 India | VIVIDHBHARATIKANNADA | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8
 India | WION LIVE TV | https://d7x8z4yuq42qn.cloudfront.net/index_3.m3u8
 India | 印度德里广播电台 | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio231/hlspbaudio23132kbps.m3u8
-Indonesia | CNN INDONESIA | https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8
 Indonesia | FICOM CHANNEL | https://v3.siar.us/ficomchannel/live/playlist.m3u8
 Indonesia | GEN 103.1 FM SURABAYA NEW | http://103.246.184.62:1935/noice_genfmsby/gensbyic.stream/playlist.m3u8
 Indonesia | HOT 93.2 FM | https://wz.mari.co.id:1936/web_hotfm/hotfm/playlist.m3u8
@@ -1527,7 +1525,6 @@ Italy | M2O | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom
 Italy | NO NOME RADIO | https://radiodueindie-live.akamaized.net/hls/live/2032593/radiodueindie/radiodueindie/playlist.m3u8?auth=daEbicJbwaQa5aZalc_d3boaydTd0cMbya1-bMl8rY-c0-IlwvtEp&aifp=V001
 Italy | NONAMERADIO | https://radiodueindie-live.akamaized.net/hls/live/2032593/radiodueindie/radiodueindie/playlist.m3u8?auth=daEchcLcmcgctdAajcwaZd5dRb9akcFcQas-bPBmtI-c0-HlywtGt&aifp=V001
 Italy | NOSTREAM | https://nostream.mastodon.uno/hls/0/stream.m3u8
-Italy | PRIMOCANALE TV | https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/chunklist_w1626804143.m3u8
 Italy | RADIO CAPITAL 30 SONGS | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay30songs/radiodeejay30songs/play1.m3u8
 Italy | RADIO CAPITAL CLASSIC ROCK | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalclassicrock/playlist.m3u8
 Italy | RADIO CAPITAL FUNKY TOWN | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapitalfunkytown/radiocapitalfunkytown/master_ma.m3u8
@@ -1543,6 +1540,7 @@ Italy | RADIO LINETTI (DEEJAY LINUS WFM) | https://streamcdnr11-4c4b867c89244861
 Italy | RADIO M2O - DANCE | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2odance/radiom2odance/master_ma.m3u8
 Italy | RADIO M2O - ON AIR | https://streamcdnb3-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8
 Italy | RADIO TRST A | https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8
+Italy | RADIO YES | https://stream1.aswifi.it/radioyes/live/index.m3u8
 Italy | RADIOATTIVAINFORMAZIONE | https://radioattiva.duckdns.org/hls/radioattivainformazione/live.m3u8
 Italy | RADIOUNO | https://streamcdng2-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/radiounoita1/hls/radiounoita1_320/chunklist.m3u8
 Italy | RAI FRIULI VENEZIA GIULIA | https://streamcdng73-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/veneziaaudio1/hls/veneziaaudio_320/chunklist.m3u8
@@ -1564,7 +1562,7 @@ Japan | NHK WORLD RADIO 12 | https://master.nhkworld.jp/nhkworld-radio/playlist/
 Japan | NHK WORLD RADIO 13 | https://master.nhkworld.jp/nhkworld-radio/playlist/sin/live.m3u8
 Japan | NHK WORLD RADIO (KOREAN) | https://master.nhkworld.jp/nhkworld-radio/playlist/rs1/live.m3u8
 Japan | NHK WORLD RADIO-2 | https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media11/index.m3u8
-Japan | NHK-FM | https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
+Japan | NHKワールド・ラジオ日本 | https://masterpl.hls.nhkworld.jp/hls/r1/live/master.m3u8
 Japan | NIGHTWAVE PLAZA (HLS) | http://radio.plaza.one/hls
 Jordan | JRRADIO | https://jrtv-live.ercdn.net/jrradio/englishradiovideo.m3u8
 Jordan | MAIN JO | https://jrtv-live.ercdn.net/jrradio/jordanradiovideo.m3u8
@@ -1759,15 +1757,16 @@ Portugal | CMR - CORREIO DA MANHÃ RÁDIO | https://emdireto.cmradio.pt/audio2/o
 Portugal | RDP AFRICA (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
 Portugal | RDP INTERNACIONAL (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8?DVR
 Portugal | RTP MUNDO | https://streaming-live.rtp.pt/liveradio/rdpint80a/chunklist_DVR.m3u
+Portugal | RÁDIO ANTENA 1 | https://streaming-live.rtp.pt/liveradio/antena180a/chunklist.m3u8
 Portugal | RÁDIO COMERCIAL | https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
 Portugal | RÁDIO LUSITÂNIA | https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
 Portugal | RÁDIO ZIG ZAG | https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
 Portugal | SMOOTH JAZZ PORTUGAL | https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
-Puerto Rico | KQ 105 | https://televicentro.streamguys1.com/wkaqfm/playlist.m3u8
+Puerto Rico | KQ 105 | https://televicentro.streamguys1.com/wkaqfm/playlist.m3u8?key=96bc32e12ecb6b1bafd065de263d64235ff13cc93b57ff806196d3ecd0891325&aw_0_1st.playerId=kq105&source=kq105.com&us_privacy=1YNY&clientType=web&callLetters=WKAQ-FM&devicename=web-desktop&stationid=1846&dist=kq105.com&subscription_type=free&aw_0_1st.version=1.0_html5&aw_0_1st.playerid=kq105_floating_player](https://televicentro.streamguys1.com/wkaqfm/playlist.m3u8?key=96bc32e12ecb6b1bafd065de263d64235ff13cc93b57ff806196d3ecd0891325&aw_0_1st.playerId=kq105&source=kq105.com&us_privacy=1YNY&clientType=web&callLetters=WKAQ-FM&devicename=web-desktop&stationid=1846&dist=kq105.com&subscription_type=free&aw_0_1st.version=1.0_html5&aw_0_1st.playerid=kq105_floating_player
 Puerto Rico | LA MEGA 106.9 | https://liveaudio.lamusica.com/PR_WMEG/playlist.m3u8
 Puerto Rico | WABA | https://stream.eleden.com/waba.aac/waba.aac.stream/playlist.m3u8
 Qatar | AL JAZEERA - ENGLISH | https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
-Qatar | AL JAZEERA ARABIC | https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
+Qatar | AL JAZEERA ARABIC | http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
 Qatar | AL JAZEERA ENGLISH (AUDIO) | https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
 Qatar | QATAR RADIO | https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8
 Qatar | QBS RADIO 97.5 | https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/playlist.m3u8
@@ -1832,7 +1831,7 @@ Spain | 3CATINFO (RÀDIO) EN DIRECTE | https://directes-radio-int.3catdirectes.c
 Spain | 7TV CADIZ | https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
 Spain | [REE] RADIO EXTERIOR DE ESPAÑA | https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_720.m3u8
 Spain | A3S-INT | http://45.5.117.57:8999/play/a0gk/index.m3u8
-Spain | ARAGON PLAY | https://eu.mdstrm.com/audio/69934495897db8e420c636a4/live.m3u8
+Spain | ARAGON PLAY | https://eu.mdstrm.com/audio/699349cc460ec30e4113f42c/live.m3u8
 Spain | BETEVÉ EN DIRECTE | https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 Spain | CADENA 100 BARCELONA | https://cadena100bcn-cope.flumotion.com/playlist.m3u8
 Spain | CANAL MÁLAGA RTV | https://canalmalaga-radio-live-hls.flumotion.com/playlist.m3u8
@@ -1842,6 +1841,7 @@ Spain | CAPITAL RADIO VALENCIA | https://mdstrm.com/audio/67e287c809f9212593c3a7
 Spain | CATALUNYA MÚSICA | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-musica-hls/bitrate_1.m3u8
 Spain | CATALUNYA RÀDIO | https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/bitrate_1.m3u8
 Spain | CATALUNYA RÀDIO EXCLUSIU | https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8
+Spain | COPE CÓRDOBA | https://content1.avplayer.com/5b59760c073ef46a2e6b8f13/videos/68f8c731e66f6e6a4603a0a6/jit/2/hls-ts-5s/gcs/a-68f8c7362b8a568613046da5/v-68f8c7362b8a568613046da3.68f8c7362b8a568613046da4.68f8c7362b8a568613046da5/s-661a4d540b0bd57b8304/index-f3-v1.m3u8
 Spain | DABCLASSIC RADIO | https://studio.dabclassic.com/hls/dabclassic/live.m3u8
 Spain | DAZN LALIGA | https://13.hls.gd/ch2106/mono.m3u8?token=andreas80.v2_RuEn7ATvRxhYt-YUh3FkjxQWhQe2ccIFNY8Dwnrjp6czS7cRQngoN_OVp1jhwampYUx_1faz4PiELuU
 Spain | EITB EUSKAL KANTAK | http://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
@@ -1849,6 +1849,7 @@ Spain | EITB MUSIKA | https://multimedia.eitb.eus/live-content/eitbmusika-hls/ma
 Spain | EL TORO TV | https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/tracks-v1a1/mono.m3u8
 Spain | LANCELOT MEDIOS | https://5c0956165db0b.streamlock.net/radio/lancelot.stream_aac/playlist.m3u8
 Spain | MIXIA FM ESPAÑA | https://mixiafm.floot.app/_cdn/senal/mixia-fm-es.m3u8
+Spain | MOVISTAR PLUS | https://operator2.barfik.org/live/1kjkt63535/h95736w8fc/840094.m3u8
 Spain | NEGOCIOS.COM | https://streaming013.gestec-video.com/hls/negociostv.m3u8
 Spain | ONCA CERO ALZIRA | https://atres-live.ondacero.es/live/delegaciones/oc/alzira/master.m3u8
 Spain | ONDA CERO (EVENTOS 1) | https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8
@@ -1940,7 +1941,6 @@ Spain | ONDACERO MURCIA | https://radio-atres-live.ondacero.es/api/livestream-re
 Spain | PP | https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/media_0.m3u8
 Spain | RADIO5 MELILLA | https://rnelivestream.rtve.es/rne5/mel/master.m3u8
 Spain | RADIO 5 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8
-Spain | RADIO EDUNEU 1: ELECRRICCIRCUS | https://radio.eduneu.eu/hls/radio1/live.m3u8
 Spain | RADIO GALEGA | https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
 Spain | RADIO GALEGA MÚSICA | https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8
 Spain | RADIO MARBELLA | https://streaming.rtvmarbella.tv/hls/streamingradio.m3u8
@@ -1974,7 +1974,6 @@ Switzerland | PHOTEO FM - MAIN | https://photeo.fm/api/broadcast/photeo-main/pla
 Switzerland | PHOTEO GLOBAL BEATS FM | https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8
 Switzerland | PHOTEO SWISS & ALPINE FM | https://photeo.fm/api/broadcast/photeo-swiss/playlist.m3u8
 Syrian Arab Republic | ALTHANIA TV | https://live.kwikmotion.com/syriatvlive/syriatv_audio/playlist.m3u8
-Taiwan, Republic Of China | A-LINE RADIO | http://202.39.43.67:1935/live/RA000001/chunklist.m3u8
 Taiwan, Republic Of China | ALIAN96.3 原住民族廣播電台 | https://streamipcfapp.akamaized.net/live2/_definst_/fm963/playlist.m3u8
 Taiwan, Republic Of China | B&B RADIO 幫幫廣播網 | https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/bb/playlist.m3u8
 Taiwan, Republic Of China | GOGO RADIO FM 104.3(桃園) | https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/playlist.m3u8
@@ -1983,7 +1982,6 @@ Taiwan, Republic Of China | LOVE RADIO 羅東廣播電台 | https://stream.ginne
 Taiwan, Republic Of China | NEEDS RADIO 全球華語廣播網 | https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/needs/chunklist.m3u8
 Taiwan, Republic Of China | RTI 臺灣之音 | https://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/chunklist.m3u8
 Taiwan, Republic Of China | STARS RADIO星蹤之愛廣播網 | https://cdn280.ccdntech.com/live-http/_definst_/vod280_Live/stars/playlist.m3u8
-Taiwan, Republic Of China | 人人電台 好事聯播網FM98.9 | http://202.39.43.67:1935/live/RA000013/chunklist.m3u8
 Taiwan, Republic Of China | 桃園GO GO104.3 | https://stream.ginnet.cloud/live0119lo-p4rb/_definst_/fm1043/chunklist_w1108784103.m3u8
 Taiwan, Republic Of China | 正聲廣播電台FM104 | https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live1/chunklist_w872521607.m3u8
 Taiwan, Republic Of China | 民本廣播 AM 1296 | https://streamak0134.akamaized.net/live0134lh-5gst/_definst_/am1296/playlist.m3u8
@@ -2024,8 +2022,8 @@ The Philippines | DWEE ISLANDS FM 107.1 PAMPANGA | https://d2lfa0y84k5bwn.cloudf
 The Philippines | DZEX RADYO PILIPINO 1026 AM | https://radio.tv5.com.ph/truefm/audio.stream/playlist.m3u8
 The Republic Of Korea | ARIRANG RADIO | http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
 The Republic Of Korea | CBS JOY4U | https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
-The Republic Of Korea | CBS 음악 FM | https://m-aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8
-The Republic Of Korea | CPBC | https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NjU3NTUsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI0MzJkYWJkZC05NDU0LTQ3ZjktYmNlOS1kNzhjNjMwNWMxZGQiLCJpYXQiOjE3OTc3MjI1NTV9.n12O4ttky0ZRC0WAH-ifEpGF2KEu4s7EdGml_SU1vbE
+The Republic Of Korea | CBS 음악 FM | https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
+The Republic Of Korea | CPBC | https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc5NDA5NTAsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjYmI2ODczYS0yNjljLTRkMDUtODQ0Zi00MGY4MDE4MzdkZjIiLCJpYXQiOjE3OTc4OTc3NTB9.lItteyo6tveE_hRbySHlQ-83RYBrmS87dGSD5I0TFLc
 The Republic Of Korea | EBS FM 104.5 | http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8
 The Republic Of Korea | FEBC SEOUL 106.9 FM (서울극동방송) | http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
 The Republic Of Korea | FEBC 제주극동방송 FM 104.7 | http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
@@ -2037,16 +2035,16 @@ The Republic Of Korea | KBS 1라디오 | https://1radio.gscdn.kbs.co.kr/1radio_1
 The Republic Of Korea | KBS 2FM | https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMzk5NDh9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=g9LOWlKNDAXdfTm1rs9BAoJO86IPcimr5pb4e6kcXbZ81ldljpqfNWbkAnPgbKIHQjflSufkbhNIK3iQAhIa6bA0sp5WQELhHHUdX~JsqbzveFRNDzluJJTuDQYtBdcj5jhY9oXO~U602qsHWasRk5LG08~gNunMWWH0IRu2Px0oFjRpe1pc4XiY~uu3EgubXqmQMzkbkVaO-cozRMJTzpBeMa26C-1vRlrQi7sH3wTeSbo57AMeCmEfCvX66jCbdSgf~DnoHoSs000Kth025tbBCkklOxLF2t-0wJkhay9VjWAeYCj1HO1RnVs8S0Rq1UJVA7wi8mGkXbRdRG4P-A__
 The Republic Of Korea | KBS 2라디오 | https://2radio-ad.gscdn.kbs.co.kr/2radio_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMzI5MzR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Owr90L0sJl3I8~TKaWlaL0LHsmfNwsemhF5Gam4KaTVsVl93ZvK2xJ42ICEvbYLGTSAiorIZDO8hrgxGN7saON6wqCCCAq2pvqaAbKO702BilsvvLTCU9KMUJFpjCglJnDRXk03kCwj7Kv5URNHyyS9rpmnUBjD8wbgTcwsyDp3zBFYCwULffHIcYN5O9dH-pnaTjqXPGZdYYLBzY8kFxYipRRMH2LsZOSo6WQc6xvzQQ6Vt2HNY0Qsp6I1veeKy6hN8DCttqE050Kerhuj3aZTWQH810V7JM0VOyHYs4qXWzsc6N39iolDlE-pYfOnSvFhKYYsW7fX07gDDeXJXQg__
 The Republic Of Korea | KBS 3라디오 | https://3radio.gscdn.kbs.co.kr/3radio_192_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8zcmFkaW8uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxNTU0NDJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=nrAc1~PzhO5O6Px66tkWnZQ8YcIjIj6bCKezhY3WpRjjF3Gok~bb-sY0Wm0EdaT0xs7kIXZm~8pAQnkTLzaXPq9wKG-YrURVRAGKfi8gDAOl4NPp3PbZPtfoJm8644Y-LkZnyb2FHmqwNh-k1HJt9DM8KJnmYHlIcoK3Rk2QaP7ds2O-68OqebbZyBfqydNsXBUUc-Umi8IVqlCKeDSQ1wGfzJEQtAx-HxJugE7dDoEvgnpjwElhQbLrCAIEHaBdqE6-KCK0sEZBEsyxvnTFT08j1DXddLBAU8KnsnjxB9xfyXoJ7UfhOqV1JwuHteX4xzcQ7Yuj~8XHz4TFSWdgqQ__
-The Republic Of Korea | KBS CLASSIC FM | https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc4OTAzMzR9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=lwn~VFlnfM8yrR1xModlVBK5779EqKLIkwhfIjhM~F1xN9Zh~BcdpJBBdiEOp-eYSz37JuzrZIX5g2sJ37wswURs~OE9M--UQvOJJS1foES2UZ2MRnd9ex12MgCA1migPikkhrfHLv1EcTdN3N6Hmsbab1uIfN0YG6AmOJsu-g9BLEIqdkuf-jS24nzU8cve5r-BSti-saXWRFnMzvLn~RzY3qI2uPALTFyhNfAF~THxKRnuWelkXnT3VdZWRBPDuZr0U2lD3z0YBAB9udHpWr5e8rGsrwt~j~3O1SfzDxdkOZjiDwDZAcQl58DOLNgTC-faK4eqBvaBQt8w2LKwSw__
-The Republic Of Korea | KBS COOL FM | https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc4Njc2MzJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Ze3IkLytywi0DMm9yA4vtRYpLlCktb4G6oHA0uJuV3gWdTzxHW6TqELxPPliCyw9o7yOpXyFDq~cqJEvP2qdZ1mIvoZ-U8UDczoc6P6~cayH~R1CrWMbBKkzZF1JryjJ-cM-yG-qIRxwJh2GN5f21k7bZDBppElFzuxxsPgABIFSpGI4JEcQJ3APz7Wvi5GrZtUt6ZNJSm4CoPmJim6KESZZY6DJG2eMCtKkrcsSzlmX~-VCfBJxsgS~QoFIQmA2vtmjd2NH0pGIq6CrxK1QCLJnl5vMHQoutu6bve3Vr1R3JplqHllRI~~HyIUaKhC6xOCtp0TKDumw8bVst50BdQ__
-The Republic Of Korea | KBS_KOR | https://1radio-bora.gscdn.kbs.co.kr/1radio-bora-01/1radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMXJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg4NTcyM319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=h7iqpE4p-3kfXWuM5Y3djPZ4Hn7MITI8tvgCeTcdUL1aStTXxfa8gza1UmbE1SjyjrUCjvTpXA9eUkM1cphUhDJ2hZYXtpLIyCbvkqNMDCZzNHrMveHaVUFGePAvY8qzPCvY3rSgjCQi8B-4X3hF6NRI0B-R9gQPdLg5ojIWdGcrrM~C48cP~cMdER4dMzjcwyedkVs28OiBvQLrJRjs7mlp8UMRrjl5SB4OMFqzdJ0Qhd2jcPZq8MVVG8tR-GWN~jqKFwGC6h7qe4cC8C7UCihBnb5MtfDHTGDVw8~6jS6JoJ3ndQhWoOe7SQCLX8YVcf6dTWHkx4bIgOtIeLgxdA__
-The Republic Of Korea | KBS해피FM | https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg4OTI2NX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=GYLg~iwTNQuaE81-UmJkC1EczI1U5zDeGejPesfvksMsYQdJ6hngkogbj~B1nCBSgE1cdwdh17-VP-TAFHOx9hzCv5r8kQJtNztDwFS3gYuVGinFEIoPEPyzRrx8s9lopMvhtrWNQbneGW0-pEVWCGnCs5S80D85nhX912nuaFUCFnhuj5MnnyiBvcFTybq1l6-QtKKQAbBf-UFH~LcZv2OXUQJI0tue4UxfNJhJsDuvQpTMjGzGXT31o2UmNofUyL55wK0BzfG4hju5s0ssMGWPdXtWR476VPAQL1BCT13We9-H6SdgiPc5E6x1N7QZXK0mSGi9hoQJJbv5ThvqkA__
-The Republic Of Korea | MBC FM4U | https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
+The Republic Of Korea | KBS CLASSIC FM | https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwNjMxMzN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=HBk1-ykEVMwm~tRuAAABUeGEgy1dr5HV1ZZqBJcP9kFcxG8yO505Yf17xfKgLPKU2rPU1AsSHkqagakIXuOtgz3WzfKCheA4mMT8Qq-DOUhErEy35XGyxcEjKIJaOwyn6ZQmPYRJJQFTUg59I5Zn0kH~GOYKdfETF2y2uY7lYRzWvTeQogyod6TJBcKPw75TttUcAQog5pHEhzaz~p6NrRzp3vUjoupwU6vw3zXgEE6cvKrkrDAlzCvtZhFMVuEtl7lW-xEdMS1KouTnc1VYFcU6RVoASJa2BQmWIFb9Z3IzdhNLpWDwdYEhuhIxizcizDz6tYfstUYiPRN0471Qdg__
+The Republic Of Korea | KBS COOL FM | https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwNDE2NzJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=UsmvBUr7BcMx2FwruSMfxJgZWOUR1AyTYHuQBXNqgKiS4FejoXVlD1WHubx9MbhCuXIsY1CWizTyBhaLzqp09xKt6oFV1HlugeeTRE-Tqh6JrbLcPE206puJ8uib1EGy0~0jhbi07JQSoQrc-1Im3cT2sLyEProQ809aWlDpTtQkppKVZJVWRQAM16MFO44-krgxdgnwwxqZcCLW6WK50iiKYps9HuH4N4LyzbOD47tSErAMa4nI5KpOpLneW0loH8WzNvGbIGsQqsl2TPqS0GKxvid4hKmuxP4wrAD0FMfWHnIv~UJEIfDRqWoZZeWJPcDmkB4pBW-V5cW1qqgejQ__
+The Republic Of Korea | KBS_KOR | https://1radio-bora.gscdn.kbs.co.kr/1radio-bora-01/1radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMXJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODA1ODQ5MX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TgfEhB6ar~rUYFRlMAiSSh-qBuk81wqrJg1NJZG2U5IvCxAm1tYfRltmWHoU6eOx0pYkOzDnBkUpb6wITljXCaMQe3HKkcpC2iHhTycrV1Px8AU571W0Y-U~WO3DVRbWjsoPZp5O7vSATZrC4YKHgC0aF71Cv27hOaXpZz0ncE1sXkguIqWWWg6j~gZhRGljX1HN3~r2WnlA8zUM1g0k4XpOy~LV~vJm7a9vfO556Z-3nU5QnJGBbPqBldQ2rB8BvSqP2aK3fzmg1I0VYwXK~ktBJJo4tWLGd0-tZskFMuJ5uytvPFmItDinUxnluTcz8a76q52RJlYmuU~XpkqHcg__
+The Republic Of Korea | KBS해피FM | https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODA3MjgzMH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=WnLTcLiH9DZ8Jzgflq4dAWUyP076YuNGlb4svqnQ0w6Ru7EZzAEOM1WSewITiCM8w5Paj1sDgzutUgpdndBvl8~AT3VyuIK2ZBhmhJlyke25HU7GEB7718ToI7qIuDfA~1XA5rWFygCivaUvJmTGIrPzrbWpMWUlnsygIhazcucXRq1u8PoZA5FBZh2rql4g1dLfMXxikLaAftXqrA-SGy9dDCzAePiPan-TOb-DJuddUtQ7nNn7qWgbtKy4e1XFa4WyucomsqYk0zcS7m8VKgnv-TA~Ah85XVayw0hcYBRkKqoxMWBwsTSFDXXVQbEfwfAcQmOksdoyMzCj5l2O-A__
+The Republic Of Korea | MBC FM4U | http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
 The Republic Of Korea | MBC MUNHWA BANGSONG FM 4U | http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8
 The Republic Of Korea | MBC 표준FM | http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
 The Republic Of Korea | OBS 라디오 | https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
-The Republic Of Korea | SBS LOVE FM | https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NTAxNDQsInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZTI3NDNjNmItYzUzNi00ZjZhLTg3NDUtZTk0OWQxYjcyZTI2IiwiaWF0IjoxNzk3NzA2OTQ0fQ.Rjvob4sF6L6AOiSlY-61jAiPIXF9PNNagBClO-nLoG8
-The Republic Of Korea | SBS POWER FM | https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NjIwMTEsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjFkZmQ3MjZhLTRmYWYtNDM4Ni04NDllLWMzZWVhYTkxOGI1NyIsImlhdCI6MTc5NzcxODgxMX0.Si6pVVCU9ZrzudfN4gqggt74qdI30blIJSK8OOwjT14
+The Republic Of Korea | SBS LOVE FM | https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc5MjQxNDksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiZDIxYjk2M2EtYjY3ZS00MTQ3LTg3ZWItYmNkZjdlY2I2NDQ0IiwiaWF0IjoxNzk3ODgwOTQ5fQ.CKnCB6mnTXa6_jNyuWHN9SicP9gWvOkXdMy7wc-nEOU
+The Republic Of Korea | SBS POWER FM | https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc5Mzk2MDYsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjcyMmUwMjU2LThhZWUtNGUzNS05Y2FjLTA1NzYxNTEwYjhhYiIsImlhdCI6MTc5Nzg5NjQwNn0.rbZ_DM5qjPlHHUS4W3pVPZ00XXtWbGA6jBZAMTxJ_x4
 The Republic Of Korea | SBS 고릴라디오M | https://radiolive.sbs.co.kr/sbsdmbpc/sbsdmb.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTY5ODk4NDEsInBhdGgiOiIvc2JzZG1iLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNjhkNDhkNTYtMWUwZS00NTAwLWI5OWUtNTJiYzUxZDJjMzlmIiwiaWF0IjoxNzk2OTQ2NjQxfQ.x7yqJ7UOOEC8vA2MVgLa1ICXM_7zXiUiCevfnClvLdk
 The Republic Of Korea | SBS 파워FM | https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTcwMzI5MzYsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6Ijg1MTM5MzcyLTNkZjMtNDBmZS1iMzYwLTU0ZjVjOTI3YzgzNSIsImlhdCI6MTc5Njk4OTczNn0.2_dt0UYHZaUUeScgI2MPGqafnyMa2RdbvHc1olX7vGU
 The Republic Of Korea | TBN 교통방송 | http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8
@@ -2071,6 +2069,7 @@ The Russian Federation | EUROPA PLUS 128AAC | http://hls-02-europaplus.emgsound.
 The Russian Federation | EUROPA PLUS K-POP | https://hls-01-europaplus-kpop.emgsound.ru/europaplus-kpop/112/playlist.m3u8
 The Russian Federation | EUROPAPPLUS FRESH | http://hls-01-fresh.emgsound.ru//9//playlist.m3u8
 The Russian Federation | GANGSTA DEEP BY DFM.RU | https://hls-01-dfm.hostingradio.ru/gangstadeep/playlist.m3u8
+The Russian Federation | MOYCHAY | https://r.moychay.ru/radio.m3u8
 The Russian Federation | RADIO GROZNY | https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/hls_live/index.m3u8
 The Russian Federation | RADIO RBC — MOSCOW | https://hls-01-rbc.hostingradio.ru/rbc-fed0/playlist.m3u8
 The Russian Federation | RADIO RECORD DISCO FUNK | https://hls-01-radiorecord.hostingradio.ru/record-discofunk/112/playlist.m3u8
@@ -2535,6 +2534,7 @@ The United States Of America | TUNEIN JUKEBOX OLDIES | https://lotus-music.sting
 The United States Of America | TUNEIN SAILING | https://lotus-music.stingray.com/manifest/TIN-306312/tunein_music/22591482-7757-426a-b40c-a4d15b1665dd/165000/manifest.m3u8?suid=1184ae74-0000-4000-8000-000000000000&playlist-id=22591482-7757-426a-b40c-a4d15b1665dd&experience-tier=FREE
 The United States Of America | TUNEIN SMOOTH JAZZ | https://lotus-music.stingray.com/manifest/TIN-249973/tunein_music/59fbe35f-15e1-4694-8981-57f1e66dfcbc/165000/manifest.m3u8?suid=1184ae74-0000-4000-8000-000000000000&playlist-id=59fbe35f-15e1-4694-8981-57f1e66dfcbc&experience-tier=FREE
 The United States Of America | TUNEIN SOFT ROCK HITS | https://lotus-music.stingray.com/manifest/TIN-249905/tunein_music/35ffc93a-d633-44fd-923d-1e37981f39a9/165000/manifest.m3u8?suid=1184ae74-0000-4000-8000-000000000000&playlist-id=35ffc93a-d633-44fd-923d-1e37981f39a9&experience-tier=FREE
+The United States Of America | UCTV - UNIVERSITY OF CALIFORNIA | https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
 The United States Of America | UNIVERSITY OF TEXAS RADIO | https://streams.kut.org/4428/playlist.m3u8
 The United States Of America | UNIVERSITY RADIO HILO | https://live.amperwave.net/manifest/uofhawaii-kuhhlpaac-hlsc1.m3u8
 The United States Of America | US105 | https://live.amperwave.net/manifest/townsquare-kusjfmaac-hlsc3.m3u8
@@ -2592,6 +2592,7 @@ The United States Of America | WOXL MIX 96.5 | https://live.amperwave.net/manife
 The United States Of America | WPAQ 740AM 106.7FM VOICE OF THE BLUE RIDGE | https://live.amperwave.net/manifest/blueridgeradio-wpaqamaac-hlsc4.m3u8
 The United States Of America | WPHM | https://ais-sa1.streamon.fm/7959_96k.aac/playlist.m3u8
 The United States Of America | WPLK 800 AM | https://ais-sa1.streamon.fm/7072_24k.aac/playlist.m3u8
+The United States Of America | WPOV-LP 107.7 "ASCEND FM" VINELAND, NEW JERSEY | https://www.ascendfm.com/livefeed/playlist.m3u8
 The United States Of America | WPYX 106.3CLASS | https://stream.revma.ihrhls.com/zc1429/hls.m3u8?streamid=1429
 The United States Of America | WQBE- FM | https://live.amperwave.net/manifest/bristolbroad-wqbefmaac-hlsc2.m3u8
 The United States Of America | WQBZ 106.3 FORT VALLEY, GA, USA | https://stream.revma.ihrhls.com/zc3268/hls.m3u8
@@ -2620,6 +2621,7 @@ The United States Of America | WUSW 1270 THE PATRIOT | https://live.amperwave.ne
 The United States Of America | WVMT NEWSTALK 620 | https://live.amperwave.net/manifest/vox-wvmtamaac-hlsc.m3u8
 The United States Of America | WVNA ROCK 105.5 | https://live.amperwave.net/manifest/singingriver-wvnafmaac-hlsc1.m3u8
 The United States Of America | WVOR SUNNY102.3 | https://stream.revma.ihrhls.com/zc4579/hls.m3u8
+The United States Of America | WVOW 1290 AM / 101.9 FM - LOGAN, WEST VIRGINIA | https://wvow-fm.streamitplayer.com/22543190/controller/link/action/playhls/type/live/id/100500/.m3u8
 The United States Of America | WVWP-LP 101.1 WAYNE, WEST VIRGINIA | https://ais-sa1.streamon.fm/7127_24k.aac/playlist.m3u8
 The United States Of America | WVYN 90.9/105.5 THE VINE MT. VERNOIN IL | https://ais-sa1.streamon.fm/7804_96k.aac/playlist.m3u8
 The United States Of America | WWZY 107.1 THE BOSS | https://live.amperwave.net/manifest/press-wwzyfmaac-hlsc1.m3u8
@@ -2631,7 +2633,6 @@ The United States Of America | Z89 | https://ample.revma.ihrhls.com/zc5277/32_13
 The United States Of America | Z93 HUDSON VALLEY | https://stream.revma.ihrhls.com/zc1493/hls.m3u8
 The United States Of America | Z107.7 ST. LOUIS | http://stream.revma.ihrhls.com/zc1297/hls.m3u8
 The United States Of America | ÆTERNARE RADIO | https://stream.aeternare.com/playlist.m3u8
-Trinidad And Tobago | STAR 94.7 | https://fms.ttrn.org/live/star947.sdp/chunklist_w2060647527.m3u8
 Türkiye | 90'LAR TÜRKÇE POP | https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
 Türkiye | 90LAR RADYO HOME | https://moondigitaledge.radyotvonline.net/90lar/playlist.m3u8
 Türkiye | A HABER | https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
