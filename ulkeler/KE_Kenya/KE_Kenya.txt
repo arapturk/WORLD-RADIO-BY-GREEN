@@ -6,7 +6,6 @@ ALLIZINIC FM | http://allzic43.ice.infomaniak.ch/allzic43.mp3
 ANTENNA WEB NAIROBI | https://tinyurl.com/Antenna-Web-Nairobi
 AT254 RADIO | https://s127.radiolize.com/radio/8100/radio.mp3
 BAHARI FM | https://baharifm-atunwadigital.streamguys1.com/baharifm
-BETHEL RADIO (KENYA) | https://a5.asurahosting.com:7290/Kenya
 BIBLIA HUSEMA | https://bhbradio-atunwadigital.streamguys1.com/bhbradio
 BLACKPEN RADIO | https://stream.zeno.fm/9b4rnt8gfphvv
 CAMBRIDGE RADIO | https://stream.zeno.fm/4gwr8bpxuchvv
@@ -83,7 +82,6 @@ MUUGA FM | https://muugafm-atunwadigital.streamguys1.com/muugafm
 MWANANCHI RADIO MAUA | https://stream.zeno.fm/uhsiqpfczaquv
 NATION FM | http://stream.radiojar.com/3by7s8eg65quv
 NORTH RIFT RADIO | https://stream.northriftradio.fynradio.com/
-NRG RADIO | https://uksouth.streaming.broadcast.radio/nrg
 NYAMASARIA FM RADIO | https://stream.zeno.fm/5pyefbubf8utv
 OSIEPE FM | https://osiepefm-atunwadigital.streamguys1.com/osiepefm
 PANGO RADIO | https://stream.zeno.fm/xqg3tdbcz98uv

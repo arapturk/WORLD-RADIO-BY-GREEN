@@ -72,7 +72,6 @@ LA VOZ DEL PACOREDO | https://stream-50.zeno.fm/9zxyvh9vrhruv
 LA X 102.1 FM | https://audio.livecastnet.com:2535/stream
 LA Z101 FM | https://streaming.z101digital.com/z101?cb=1779372229211
 LAGO FM - BRUTALMENTE JOVEN | https://cast6.asurahosting.com/proxy/deivy/stream
-LATIDOS FM | http://72.29.87.97:8010/
 LATINA 104 | https://radio.dominiserver.com/proxy/latina104?mp=/stream
 LOS 40 REPÚBLICA DOMINICANA | https://stream.zeno.fm/sse58hcighnvv?dist=los40-web-live_streaming_play
 MACANUDO | https://qolradio.com/macanudo

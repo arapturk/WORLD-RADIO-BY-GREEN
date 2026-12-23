@@ -89,7 +89,7 @@ BIG FM TAMIL 92.7 | http://radios.crabdance.com:8002/4
 BMZ RADIO | https://stream.zeno.fm/uy91e749fv8uv
 BOLLY923FM | https://stream.zeno.fm/k4hwu4qa4qzuv
 BOLLYWOOD 90S RADIO | https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE
-BOLLYWOOD 2000'S | https://2.mystreaming.net/uber/bollywood2000s/icecast.audio
+BOLLYWOOD 2000'S | https://drive.uber.radio/uber/bollywood2000s/icecast.audio
 BOLLYWOOD 2010'S | https://drive.uber.radio/uber/bollywood2010s/icecast.audio
 BOLLYWOOD ALKA YAGNIK | https://drive.uber.radio/uber/bollywoodalkayagnik/icecast.audio
 BOLLYWOOD ARMAAN MALIK | https://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio
@@ -125,7 +125,7 @@ CLUB ASIA RADIO | https://s3.citrus3.com:8320/stream
 COMMUNITY RADIO BENZIGER | https://icecast.octosignals.com/benziger
 COVAI FM | https://stream.zeno.fm/kzd2e3tx24zuv
 DANCE ASIA RADIO | https://s1.citrus3.com:8124/stream
-DESI EVERGREEN 1 | http://cast2.asurahosting.com:8569/stream
+DESI EVERGREEN 1 | http://directchannel1.hindihits.top/
 DESI HITS 2000S | https://www.desizoneradio.com/relay2
 DESI WORLD RADIO | https://stream.zenolive.com/4mbfcn4mf24tv
 DESIZONE RADIO | https://www.desizoneradio.com/relay1
@@ -271,7 +271,7 @@ MAZHAI-FM | https://stream.zeno.fm/yu4c9ms3h2zuv
 MELLISAI-FM | https://stream.zeno.fm/e9hsbbbey4zuv
 MINNALFM | https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC.aac
 MIRCHITOP20 | https://drive.uber.radio/uber/bollywoodnow/icecast.audio
-MIXIFY | https://server.mixify.in/listen/listen/radio.mp3
+MIXIFY | https://server.mixify.in/listen/evergreen/radio.mp3
 MIXIFY BENGALI HITS | https://server.mixify.in/listen/bangla/radio.mp3
 MIXIFY ENGLISH HITS | https://server.mixify.in/listen/english/radio.mp3
 MIXIFY EVERGREEN HITS | https://server.mixify.in:8010/
@@ -329,7 +329,6 @@ PRANAYAMRADIO | https://stream.zeno.fm/g2zves9gdwzuv
 PSALMSRADIO | https://s2.citrus3.com:8046/stream
 PUDUGAI CITY FM | https://server1.mahamediacast.com/proxy/pudhugaicityfm/stream
 PUDUGAI-ISAI-FM | https://pudhugaisaifm-prabak78.radioca.st/stream
-PUERILE AWAZ 107.8FM | https://icecast.bkwsu.eu/radio-awaz-pune.mp3
 PUNJAB ROCKS RADIO | http://radio.punjabrocks.com:9988/;
 RAD | https://drive.uber.radio/uber/bollywoodlove/icecast.audio
 RADIO90FM | https://ice42.securenetsystems.net/CR90?type=.mp3
@@ -438,6 +437,7 @@ RADIOBULAMASTI | https://c7.radioboss.fm:18052/stream
 RADIOCARAVAN | https://stream.voxx.pro/radio/8260/radio.mp3
 RADIOCENTRAL | https://casper.radioca.st/stream
 RADIODIL | https://us3.streamingpulse.com/ssl/radiodil2
+RADIOFAZA | https://radiocast.cr8tive-digital.com/radiofaza
 RADIOGIRMIT | https://stream.radiojar.com/g6dgm6m6p3hvv
 RADIOMATTOLI | https://cast1.my-control-panel.com/proxy/radiomattoli/stream
 RADIOMYTHRI | https://stream.zeno.fm/ekthuu9bfwzuv
@@ -490,6 +490,7 @@ SRI HARMANDIR SAHIB LIVE KIRTAN | https://radio.sikhnet.com/proxy/channel9/live
 SS RADIO NATHAM | https://cast6.asurahosting.com/proxy/ssradio/stream
 SUBIKSHAFM | https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1
 SUN-TAMIL-RADIO | https://stream.zeno.fm/yavek61461zuv.aac
+SUNO SHARDA - 90.8FM | https://streamasiacdn.atc-labs.com/shardaradio.aac
 SUNRISEFM BRX01 | http://stream.sunrisefm.nl:9600/stream
 SUNRISERADIO | https://stream1.themediasite.co.uk/8070/stream
 SURYAN FM CHENNAI | http://radios.crabdance.com:8002/3
@@ -544,7 +545,6 @@ UNIVERSAL HEALTH RADIO (தமிழ்) | https://radio.universalhealthradio.or
 V V | http://music2.vvradio.co.in:2802/stream2
 VADIVELU COMEDY | https://stream.zeno.fm/02n962ezyp8uv
 VAGAI-TAMIL-FM | https://vtfm2020-vtfm.radioca.st/stream
-VAIGAI FM | https://centova1.dribbcast.com/proxy/vaigaifm/stream
 VALIPOKAN-FM | https://stream.zeno.fm/dcts7v7sef9uv
 VANAVILFM - ARR RADIO | https://s7.yesstreaming.net:8038/stream
 VANAVILFM - RADIO MAESTRO | https://s7.yesstreaming.net:8092/stream
@@ -557,6 +557,6 @@ VRISHTI | https://stream.zeno.fm/bps115unz5uvv
 VSVP TECH FM | http://stream.zeno.fm/egprld1sdsvvv
 WORLDTOWORLDRADIO | https://streaming.radio.co/s4f2cc35de/listen
 YAAZHISAI-FM | https://stream.zeno.fm/nxb2dpmmhm8uv
-YUGAMRADIO | https://s6.yesstreaming.net:19012/stream;
+YUGAMRADIO | https://s6.yesstreaming.net:19012/stream
 YUWAVE TAMIL RADIO ONLINE | http://janus.shoutca.st:8004/stream
 தமிழ் வானொலி​ TAMIL RADIO | https://centova.aarenworld.com/proxy/894tamilfm/stream

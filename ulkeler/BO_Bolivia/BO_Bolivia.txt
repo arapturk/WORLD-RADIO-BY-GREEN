@@ -129,7 +129,7 @@ RED UYUNI: RADIO RECUERDOS | https://emiteradio.com/proxy/uyuni2?mp=/stream
 RETRO 90 MUSIC | https://stream.zeno.fm/5cqwrss3exhvv
 RETRO HITS BOLIVIA | https://sc10.conectarhosting.com/proxy/retrohits3/stream
 SOY BOLIVIA RADIO | https://stream.zeno.fm/jgim8wnr5rqvv
-STEREO 97 | https://stream.consultoradas.com/8340/stream
+STEREO 97 | https://stream.consultoradas.com:8340/stream
 STEREO HITS RADIO | https://live.turadiotv.com/8018/stream
 SUCREMANTA TV | https://stream.zeno.fm/gli54dgn5kwuv
 SUPER CLASICOS HUANUNI | https://stream.zeno.fm/1z7bt08y0nhvv

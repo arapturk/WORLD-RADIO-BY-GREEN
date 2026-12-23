@@ -56,7 +56,7 @@
 696 RADIO | https://stream.radiojar.com/696radio
 902.GR | https://icecast.902.gr:8001/904
 904 | http://icecast.902.gr:8000/904
-905 ROCK 90.5 | https://sh.onweb.gr:8905/stream?type=http&nocache=13
+905 ROCK 90.5 | https://sh.onweb.gr:8905/stream
 984 KRITI | http://cast4.my-control-panel.com:9003/stream
 1055 ROCK | https://radio.1055rock.gr:31056/live
 1055 ROCK - THESSALONIKI - RADIO2 | http://radio.1055rock.gr:30000/1055?ver=324406
@@ -126,7 +126,7 @@ ARCADIA ΤΡΊΠΟΛΗ | https://n01.radiojar.com/g34k4f92n74tv?rj-ttl=5&rj-tok=
 ARIA FM 107.4 | https://cast4.magicstreams.gr/sc/oisvampg/stream
 ARION KIDS | https://ice2.onestreaming.com/arionkids
 ARION LAIKOS | https://ice2.onestreaming.com/arionlaikos
-ARION RADIO | https://link.onestreaming.com/arion
+ARION RADIO | https://ice2.onestreaming.com/arionstigmes
 ARK OF RARE SOUNDS | https://a4.asurahosting.com/listen/arkofraresounds/radio.mp3
 ART FM | https://i2.streams.ovh:2200/ssl/artfm?mp=/stream
 ARTY | https://radio.streamings.gr/proxy/artyradio?mp=/stream
@@ -160,8 +160,8 @@ BEST GREEK | https://stream.bestgreek.info/bestgreek
 BEST GREEK 128K | https://stream.bestgreek.info/bestgreek128
 BHASA FM | https://audio.cloudrad.io/32760028/live
 BLACK RADIO | https://solid48.streamupsolutions.com/proxy/qcnwnozj?mp=/stream
+BLE 92.5 | http://radio.lancom.gr:8006/stream2
 BLE 93 | https://ice.greekstream.net/diavlos93
-BLE 93.3 | http://radio.lancom.gr:8004/stream3?1547809557220
 BLE 93.3 KOZANI | http://radio.lancom.gr:8006/stream3
 BLU RADIO | https://streamyourdream.org:8100/stream
 BLUBLU RADIO | http://go.radioin.audio:8488/;
@@ -184,7 +184,8 @@ CADENCE RADIO | https://stream.zeno.fm/ua3cvuufbkhvv
 CAFE 102.4 | https://s6.onweb.gr/8046/;
 CAMARA | https://n06.radiojar.com/252ry9dgytzuv?rj-ttl=5&rj-tok=AAABeKi3emcATmr2vFF6A41gwQ
 CAMPOS RADIO | https://tls-chrome.live24.gr/166?http://eco.onestreaming.com:8103/stream
-CAPITAL 90.7 | https://hotsoft.net.gr:9100/?1741851418662
+CANDIA 93.6 | https://www.fmlive.gr/8004/stream
+CAPITAL 90.7 | https://hotsoft.net.gr:9100/?1732451962720
 CAPITAL 107 | https://neos.win:59350/stream
 CAPTAIN-RADIO.COM | https://i4.streams.ovh:2200/ssl/captainr?mp=/stream
 CAVO PARADISO | http://s5.onweb.gr:8488/;
@@ -204,6 +205,7 @@ CITIZEN | https://sp3.streams.ovh/8082/;
 CITY 100 | https://eco.onestreaming.com/proxy/cityfm/stream
 CITY 106.1 | https://i2.streams.ovh:7050/live
 CITY INTERNATIONAL | http://radio.lancom.gr:8012/stream5
+CITY OF PRIMO 106.1 | http://radio.lancom.gr:8014/stream6
 CLEARJET | http://fra-pioneer01.dedicateware.com:1090/stream
 CLUB FM GR | https://stream-32.zeno.fm/z8cp1nqwhnruv?zs=sUtan8GnTDGarEqChfudfg&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
 COCKTAIL VIBES | https://stream1.srvnetplus.com/proxy/radiovibesgr/stream
@@ -214,7 +216,7 @@ COOL 90.7 | https://sh.onweb.gr/8826/stream?cb=1792956290600
 CORFU DEE JAY 97.5 | https://sh.onweb.gr:7083/stream?type=http&nocache=35812
 COSMORADIO 95.1 | https://eco.onestreaming.com/proxy/cosmoradio/stream
 COSMOS 93 | http://cast5.magicstreams.gr:8132/;listen.pls
-COSMOS 93.2 | https://neos.win:59320/stream
+COSMOS 97.1 | https://rdst.win:59710/
 COSMOTRANCE RADIO | https://azuracast.eradioweb.com:8800/radio.mp3
 CREATIVE COMMONS RADIO | https://ccradio.ellak.gr/listen/gfoss_ccradio/radio.mp3
 CRETA FANS | https://sc2.streamwithq.com:2000/stream/offifans
@@ -243,6 +245,7 @@ DISCO 101.1 | https://stream-152.zeno.fm/8uhaz4x25bhvv?zs=96P8STqCRQKyBa82jb6QKQ
 DISCO CAFE | https://azuracast.streams.ovh:8260/radio.mp3
 DISCO NET RADIO ATHENS | https://stream1.468.gr/8004/stream
 DISCOMANIA | http://radio2.discomaniaradio.com:7000/live
+DJ GRIGORIS 306 | https://rdst.win:48140/stream
 DJ RADIO FM GR | https://webinternetradios.eu:59260/
 DJ YANNI | https://usa15.fastcast4u.com/proxy/djyanniradio?mp=/stream
 DJKOSTIS WEB RADIO | https://s6.e-resellers.gr/8044/stream
@@ -433,7 +436,7 @@ HIT 93.5 | https://radio.escape-media.gr:8008/stream
 HIT ELLINIKOS | https://solid9.streamupsolutions.com/proxy/zvbgdllc?mp=/stream
 HIT RADIO GREECE | http://23.81.33.82:24952/stream
 HOLIDAY 95.7 | https://eco.onestreaming.com/proxy/holiday949/stream
-HOME 89.1 | http://185.14.203.115:8004/stream?type=http&nocache=109
+HOME 89.1 | https://streaming.home891.gr/stream?type=http&nocache=808
 HOOK RADIO | https://stream3.proradio.gr/listen/hook/hookog
 HOT FM 104.6 GREECE | https://hotfm.live24.gr/hotfm
 HOT LIPS | http://netradio.live24.gr/radiohotlips
@@ -460,7 +463,6 @@ IONIO 99.9 | http://167.114.131.90:5192/;listen.pls
 IONION FM | https://stream3.proradio.gr/listen/ionion/ionionfm?refresh=1708805871017
 IRAKLIS RADIO | https://centova.gr-net.gr/proxy/iraklisradio/stream
 ISLAND 88.6 | https://sp3.streams.ovh/8014/stream
-ISTIAIA 100.4 | https://stream.myip.gr/proxy/radioist2?mp=/stream
 JACKSON PALACE | https://jacksonspalace.radioca.st/stream?type=http&nocache=220
 JADORE | https://i6.streams.ovh:2200/ssl/jadore?mp=/stream
 JAY | http://s2.e-resellers.gr:8000/stream?type=http&nocache=1555
@@ -558,7 +560,6 @@ LOUD 88.8 | http://s3.onweb.gr:8888/
 LOUTRAKI FM | https://sp3.streams.ovh:8044/stream?type=http&nocache=1419
 LOVE 97.5 | https://loveradio.live24.gr/loveradio-1000
 LOVE FM GR | https://radio.1055rock.gr:32669/live
-LUCIANO PAVAROTTI | http://air.radioart.com/fLuciano_pavarotti.mp3
 MAD 107 AGRINIO | https://i4.streams.ovh/sc/madradio/stream
 MAD RADIO 106.2 FM | http://mediaserver.mad.tv/stream
 MAGIA 104.7 | https://s2.e-resellers.gr/proxy/magiafm1047/stream
@@ -622,14 +623,13 @@ MORE 103.9 | https://free.rcast.net/68849
 MORE FM 103.9 ALEXANDROUPOLI | http://37.139.5.45:8000/more
 MORIAS | http://live.e-streaming.eu:8120/;
 MOUSIKA ONEIRA | https://stream.zeno.fm/rapfrc1bvuwuv
-MOUSIKO KANALI | http://stream1.mousikokanali.gr:8100/mc?.mp3
 MOUSIKOS 98.6 | https://netradio.live24.gr/mousikos986
 MOUSIKOTHERAPIA | https://everestcast.streams.ovh:1940/stream
 MOUSIRADIO | https://sp.streams.ovh/8054/stream?1684218845784
 MOVEMENT.RADIO 1 | https://movementathens.out.airtime.pro/movementathens_a
 MUSIC 102.1 | http://i3.streams.ovh:12022/stream
 MUSIC 892 | https://netradio.live24.gr/music892
-MUSIC ART CLUB | http://eu9.fastcast4u.com:8090/;
+MUSIC ART CLUB | https://eu9.fastcast4u.com/proxy/musicart?mp=/1
 MUSIC CLUB 105.8 | https://antares.dribbcast.com/proxy/music1058?mp=/stream
 MUSIC FM - JUST MUSIC (128 KBPS) | http://solid33.streamupsolutions.com:8036/live2
 MUSIC FM – JUST MUSIC | https://solid33.streamupsolutions.com/proxy/kxxuovvv/live
@@ -728,7 +728,7 @@ PAVLOS VASILEIOU LIVE | https://mcr2.streams.gr:10032/stream
 PEIRAIKI EKKLESIA 91.2 | https://impradio2.bytemasters.gr/8002/stream
 PELLA 103.3 | https://i7.streams.ovh/sc/pellafm/stream
 PELOPONNISOS 104.1 | https://i.streams.ovh/sc/peloponnisosfm/stream
-PEMPTOUSIA FM | http://n11.radiojar.com/48cz219puzzuv?rj-ttl=5&rj-tok=AAABeRN9wesAFTQFvTg0K7vGZg
+PEMPTOUSIA FM | http://stream.radiojar.com/48cz219puzzuv
 PENTAGRAMMO | https://webinternetradio.eu:48110/
 PEPPER 96.6 | https://netradio.live24.gr/pepper9660?1702833223
 PICASSO 102.7 | http://n0b.radiojar.com/s87smqqfewzuv?rj-ttl=5&rj-tok=AAABePDGEF4AVlnUeTPoZNV1Dw
@@ -774,7 +774,7 @@ RADIO1 FM 88 | https://cast2.radiohost.ovh/8000?mp=%2Fstream%2F
 RADIO 9 | https://solid55.streamupsolutions.com/proxy/gygasbfj?mp=/live
 RADIO 69 GR | https://cast2.radiohost.ovh/radio69?mp=/stream
 RADIO 78KAI45 | https://rdst.win:37845/stream
-RADIO 88MISO | http://solid33.streamupsolutions.com:30000/stream
+RADIO 88MISO | https://solid33.streamupsolutions.com/proxy/sxxaojkx?mp=/stream
 RADIO 91.5 | https://sp.streams.ovh/8008/stream
 RADIO 108 | http://s5.onweb.gr:8498/;
 RADIO 108 MYTILENE | http://s5.onweb.gr:8498/
@@ -829,7 +829,6 @@ RADIO ART - DEEP FOCUS & CONCENTRATION | https://air.radioart.online/fDeep_focus
 RADIO ART - DIDGERIDOO | http://air.radioart.com/fDidgeridoo.mp3
 RADIO ART - DREAMSCAPES | http://air.radioart.com/fDreamscapes.mp3
 RADIO ART - ERIC SATIE | http://air.radioart.com/fEric_satie.mp3
-RADIO ART - ETHNIC | https://live.radioart.com/fEthnic.mp3
 RADIO ART - FADO | https://live.radioart.com/fFado.mp3
 RADIO ART - FILM SCORES | http://air.radioart.com/fFilm_scores.mp3
 RADIO ART - FLAMENCO | http://air.radioart.com/fFlamenco.mp3
@@ -838,6 +837,7 @@ RADIO ART - FOLK AND SOFT ROCK(2) | http://air.radioart.com/fFolk_and_soft_rock.
 RADIO ART - FOR STUDY | http://air-tunein.radioart.com/fFor_study.mp3
 RADIO ART - FOR STUDY(2) | http://air.radioart.com/fFor_study.mp3
 RADIO ART - FRANZ SCHUBERT | http://air.radioart.com/fFranz_schubert.mp3
+RADIO ART - FUSION | http://live.radioart.com/fFusion.mp3
 RADIO ART - GEORGE HANDEL | http://air.radioart.com/fGeorge_handel.mp3
 RADIO ART - GREEK ART FOR KIDS | http://air.radioart.com/fGreek_art_for_kids.mp3
 RADIO ART - GREEK ART MOOD UP | http://air.radioart.com/fGreek_art_contemporary.mp3
@@ -951,6 +951,7 @@ RADIO ART - VOCAL CHILLOUT | http://air.radioart.com/fVocal_chillout.mp3
 RADIO ART - VOCAL JAZZ | https://live.radioart.com/fVocal_jazz.mp3
 RADIO ART - VOCAL LEGENDS | https://live.radioart.com/fVocal_legends.mp3
 RADIO ART - VOCAL LOUNGE | http://air.radioart.com/fVocal_lounge.mp3
+RADIO ART - WIND | http://air.radioart.com/fWind_works.mp3
 RADIO ART - WISDOM | http://air.radioart.com/fWisdom.mp3
 RADIO ART - WORK | http://air.radioart.com/fFor_work.mp3
 RADIO ART - WORKOUT CLASSICAL | http://air.radioart.com/fClassical.mp3
@@ -985,6 +986,8 @@ RADIO GAMMA | https://radiogamma.live24.gr/radiogamma
 RADIO GOLD 103.3 FM GREECE | http://radiogold.live24.gr/radiogold?
 RADIO GOLD @NET | http://radiogold.live24.gr/radiogold
 RADIO GREY | https://eu10.fastcast4u.com:15360/;?type=http&nocache=1737135527
+RADIO HERSONISSOS 97.2 | https://www.fmlive.gr/8008/stream
+RADIO ISTIAIA | http://stream.myip.gr:9220/stream
 RADIO KOS 98 FM | https://play.streams.gr:22082/stream
 RADIO KYKLOS | https://azuracast.streams.ovh/radio/8120/radio.mp3?
 RADIO LADY | https://webinternetradios.eu:48830/
@@ -1015,7 +1018,7 @@ RADIO PARIS | http://n04.radiojar.com/kddqnna7yxmtv?rj-ttl=5&rj-tok=AAABeMfuEA8A
 RADIO PATRA 106,5 | https://live.cast-control.eu:2000/stream/radiopatra
 RADIO PIERIA 104.2 FM | https://rpieria.radioca.st/;stream.mp3
 RADIO PIRATE LIVE | https://www.radioking.com/play/radio-pirate-live
-RADIO PLAY 91.5 FM STEREO (GR XANTHI) | https://s6.onweb.gr:7026/live
+RADIO PLAY 91.5 FM STEREO (GR XANTHI) | http://s6.onweb.gr:8058/
 RADIO POLITIA | https://eco.onestreaming.com/proxy/politia/stream
 RADIO PROFI | https://stream.zeno.fm/3nxv8d219f8uv
 RADIO SAROTHRON | https://radios.studio110.eu/radio/8010/radio.mp3
@@ -1090,10 +1093,10 @@ ROXX RADIO | http://n08.radiojar.com/aay95tkmb?1676622496=&rj-tok=AAABhl6Gxj0AhP
 RTPRESS GR | https://stream.rtpress.gr:8000/live
 RYTHMOS FM | http://eco.onestreaming.com:8217/stream.nsv
 RYTHMOS FM.GR | https://n01.radiojar.com/g4tyehk5yvduv.mp3
-S-FRESH 91.2 | https://ams-pioneer02.dedicateware.com:1060/;?type=http&nocache=1680528746
+S-FRESH 91.2 | https://ams-pioneer02.dedicateware.com:1060/;listen.pls
 SAMOTHRAKI WEB RADIO | https://eco.onestreaming.com/proxy/samothraki/stream
 SAMPOTAZ | https://eu10.fastcast4u.com/sampotaz
-SANTORINI 106.4 | http://eco.onestreaming.com:8316/stream?type=http&nocache=55775
+SANTORINI 106.4 | https://eco.onestreaming.com/proxy/santorini1/stream
 SANTORINI JAZZ RADIO | https://stream.santorinijazzradio.com/a2vmt89kd5uvv
 SATRADIO | https://fra-pioneer08.dedicateware.com:1370/
 SAVE RADIO | https://sonic.streams.ovh:8018/stream?type=http&nocache=21
@@ -1209,7 +1212,7 @@ TIAMO GR | https://i5.streams.ovh/sc/tiamo/stream
 TIGER GRADIO | https://everestcast.streams.ovh/2390
 TIME 90.9 | https://solid67.streamupsolutions.com/proxy/rmjbkagy/stream
 TIVOLI | https://radio.streamings.gr/proxy/yellownewstream?mp=/stream
-TO PIKAP | http://comet.shoutca.st:8430/live?1513679743968
+TO PIKAP | https://radiopikap.radioca.st/stream
 TOC RADIO | https://ec5.yesstreaming.net:1245/stream
 TOP 93 | https://netradio.live24.gr/topfm93patra
 TOP 96.9 | https://stream.peiraiasfm.com/stream
@@ -1309,7 +1312,7 @@ ZUCCA RADIO | https://stream.zuccaradio.com/stream
 ΕΛΛΗΝΆΔΙΚΟ 102 | https://webradios.stream:8020/live
 ΕΛΛΗΝΙΚΌ LOVEROCKRADIO | https://premium.streams.gr:8010/stream
 ΕΡΤ KOSMOS | https://radiostreaming.ert.gr/ert-kosmos
-ΕΡΤ OPEN 106,7 | http://radio.ertopen.com/erasport
+ΕΡΤ OPEN 106.7 | https://netradio.live24.gr/erasport
 ΕΡΩΤΙΚΌΣ 103 | https://onairmediagroup.live24.gr/erotikosxanthi
 ΚΑΣΤΟΡΙΆ 93 | https://i2.streams.ovh/sc/radiokastoria/stream
 ΚΛΑΡΊΝΑ 24 FM | https://s2.e-resellers.gr/proxy/klarina24fmradio/stream
@@ -1318,7 +1321,7 @@ ZUCCA RADIO | https://stream.zuccaradio.com/stream
 ΛΑΪΚΌΣ 88 | https://sp1.19cloudsnetwork.gr/8002/stream
 ΛΥΔΊΑ 94.2 | https://rdst.win:59450/stream
 ΜINORE 96.1 | https://eu3.fastcast4u.com/proxy/nmarog00?mp=/1
-ΜΆΧΗ FM | https://24streams.gr:8100/stream?ver=461868
+ΜΆΧΗ FM | https://cast4.magicstreams.gr:2200/ssl/sc_gr40c?mp=/stream&title=%CE%A5%CE%A0%CE%91%CE%A1%CE%A7%CE%A9%20FM%20101.4&name=Listen.pls
 ΜΕΣΣΑΤΊΔΑ 98 | https://cast4.magicstreams.gr:2200/ssl/rnamozwi?mp=/stream&1668884587044
 ΜΠΛΕ 99 | http://s3.onweb.gr:8016/stream?type=http&nocache=906097
 ΝΗΣΙΏΤΙΚΑ 24/7 | https://n0f.radiojar.com/f4uubny2uexb?1709758100=&rj-tok=AAABjhWQEEQAcVrb65vN3wqd0A&rj-ttl=5

@@ -2,7 +2,7 @@
 24HORASMUSICA | https://streaming01.radiosenlinea.com.ar/9048/stream
 94.3 FM DEL ESTE | http://radio.cdehosting.net:8040/;
 100% REGGAETON RADIO | https://stream.zeno.fm/8wup8yd9dm0uv
-ABC CARDINAL 730AM | http://sc.abc.com.py:8000/stream
+ABC CARDINAL 730AM | https://ny1.radio.primcast.com/8342/stream
 ADULT CONTEMPORARY MUSIC RELAXING | https://stream.zeno.fm/7evvcp3u0p8uv
 AMABMAY FM 100.5 | http://cp9.serverse.com:7221/amambayfm
 AMAMBAY FM | http://cp9.serverse.com:7221/stream
@@ -12,7 +12,6 @@ CUMBIA GRUPERAS EXITOS INMORTALES RADIO | https://stream.zeno.fm/thzq84ehbpquv
 CUMBIA PARA RECORDAR CON MONCHI BOGARIN | https://stream.zeno.fm/hc09xmcym18uv
 CUMBIA VILLERA (LA VIEJA ESCUELA) RADIO | https://stream.zeno.fm/0f4cs2u1krruv
 EDUCACIÓN FM 99.7 | https://proxy01.servidorenlinea.net/cdehosting/8050/;
-ELECTROLEVEL RADIOMIX | http://212.84.160.3:6265/
 ESTACION 105 105.1 FM | http://radio.host.com.py:9460/;
 ESTO ES KCHAK CON MONCHI BOGARIN RADIO | https://stream.zeno.fm/kd0p50swchruv
 FANANPY RADIO | https://stream.zeno.fm/8p9ypyq537zuv
@@ -67,7 +66,7 @@ RADIO MANGORE | https://streampy.radiosparaguay.com/8006/stream
 RADIO MARIA | https://dreamsiteradiocp2.com/proxy/rmparaguay2?mp=%2Fstream
 RADIO MARIA PARAGUAY | http://dreamsiteradiocp.com:8090/stream
 RADIO METRO | https://radio.host.com.py/8110/stream
-RADIO MONTECARLO | https://cast1.asurahosting.com/proxy/montecarlonew/stream
+RADIO MONTECARLO | http://cast1.asurahosting.com:7127/stream
 RADIO NACIONAL DEL PARAGUAY 920 AM | http://audio.radionacional.gov.py:8085/920
 RADIO NARANJATY | https://naranjaty.com/listen/radio_naranjaty/player.mp3
 RADIO NEULAND | https://radio.host.com.py/8058/stream
@@ -86,7 +85,7 @@ RADIO VALLENATOS CLÁSICOS | http://stream.zeno.fm/z07vyxbqz8quv
 RADIO VICTORIA ONLINE | http://streamsoymedios.com:8006/stream
 RADIO WEB CLASICOS | https://stream.zeno.fm/x1et8y8xh2zuv
 RADIO YACARE | https://stream.laut.fm/radio_yacare
-RADIO YSAPY | http://streamsoymedios.com:8014/stream
+RADIO YSAPY | https://streamsoymedios.com/8014/stream
 RADIO ZP30 | https://s3.radio.co/s45d51c072/listen
 REGGAETON EXITOS DE ANTES RADIO | https://stream.zeno.fm/n7o0ckhslbdvv
 REGGAETON EXITOS DE HOY | https://stream.zeno.fm/z6hdhgcpq18uv

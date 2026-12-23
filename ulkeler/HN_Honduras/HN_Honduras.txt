@@ -27,13 +27,13 @@ EXCLUSIVA RADIO | https://stream.zeno.fm/4k9pk46gyneuv
 FM FAMA 97.7 | https://s9.myradiostream.com/46498/listen.mp3
 GALAXIA DIGITAL | https://sonicpanelpro.com/8020/stream
 GD DUBAI | https://streaming.exclusive.radio/er/gratefuldead/icecast.audio
+GIRASOL STEREO 102.3 FM | https://stream.playerlive.info:8037/live.aac
 HALLEL RADIO | https://azuracast.dataserv.cc/listen/hallel_radio/radio.mp3
 HCH RADIO | https://radio.hch.tv/stream
 HRN 670 KHZ | https://securestreams7.autopo.st/?uri=http://216.152.154.134/HRN?=hrn670khz
 HRVC RADIO | https://stream.playerlive.info:8021/HRVC.aac
 INEDITAL | https://stream.laut.fm/inedital
 KAIROS FM | https://c7.radioboss.fm:18255/KAIROSFM
-LA BUENISIMA 91.7 FM | https://icecasthd.net/proxy/buenisima/stream
 LA MEGA | https://stream.zeno.fm/jvzrqahonfbtv
 LA RADIO GLOBAL | https://sonicpanel.us/8022/stream
 LA TOP 102.9 FM - SAN PEDRO SULA, HONDURAS | https://us9.maindigitalstream.com/ssl/latop102
@@ -113,7 +113,6 @@ SUPER 100 | https://playerservices.streamtheworld.com/api/livestream-redirect/SU
 SUPER 100 TEGUCIGALPA 100.1 | http://26653.live.streamtheworld.com/SUPER100_SC
 SUPER CLASICA 2 | https://stream.zeno.fm/66z3zu1ahhruv
 SUPER RADIO HN | https://stream.zeno.fm/vb8s7crfv0quv
-TIC TAC ESTEREO | https://icecasthd.net/proxy/tictac/stream
 ULTRA FM HN | https://playerservices.streamtheworld.com/api/livestream-redirect/ULTRAAAC_SC
 ULTRAFM | https://playerservices.streamtheworld.com/api/livestream-redirect/ULTRA.mp3
 VISION MISIONERA HN FM | https://stream.zeno.fm/nya98qsfrd0uv

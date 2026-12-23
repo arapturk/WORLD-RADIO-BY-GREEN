@@ -10,6 +10,9 @@ BALATON RÁDIÓ | http://91.82.85.41:8200/;
 BALATONICA | http://balatonica.hu:8000/stream_high
 BARTÓK RÁDIÓ | http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
 BASE FM | https://icast.connectmedia.hu/5401/live.mp3
+BDPST ROCK - 96 KBIT/S; | https://bdpstrock.hu/live_128.mp3
+BDPST ROCK - 192 KBIT/S | https://bdpstrock.hu/live.mp3
+BDPST ROCK - 320 KBIT/S | https://bdpstrock.hu/live_320.mp3
 BEST FM - BUDAPEST | https://icast.connectmedia.hu/5101/live.mp3/;
 BEST FM - EGER | http://icast.connectmedia.hu/5116/live.mp3/;
 BEST FM - NYÍREGYHÁZA | https://icast.connectmedia.hu/5115/live.mp3
@@ -139,7 +142,6 @@ LAHMACUN RADIO | https://streaming.lahmacun.hu/radio/8000/radio.mp3
 LAKIHEGY RÁDIÓ | http://lakihegyradio.hu/player/stream.php
 LAZA RÁDIÓ - LIVE | https://stream.lazaradio.com/live.mp3
 LAZA RÁDIÓ - MULATÓS | https://stream.lazaradio.com/mulatos.mp3
-LUXFUNK BLACKMIX | https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream
 LUXFUNK DANCE | https://luxfunkbroadcast.com/proxy/luxfunkdance/stream
 LUXFUNK RADIO | https://luxfunkbroadcast.com/proxy/luxfunkradio/stream
 LÉPÉS RÁDIÓ | https://lepesradio.hu/live.mp3
@@ -173,7 +175,6 @@ MUSTÁR RÁDIÓ | http://193.138.125.14:8500/;
 MÁRIA RÁDIÓ | http://honlap.mariaradio.hu:8000/mr
 NEMZETISÉGI ADÁSOK | http://mr-stream.mediaconnect.hu/4743/mr4.aac
 NEONFM | https://stream.zeno.fm/q52f6x75038uv
-NEXT FM | https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039
 NONSTOP RADIO | https://stream.zeno.fm/d3yzcvuetuhvv
 NST MUSIC FM | https://free.rcast.net/70948
 NÓTA FM - 48K AAC+ | http://live.notafm.hu:8000/notafm
@@ -227,7 +228,6 @@ RADIO OZORA | https://trance.out.airtime.pro/trance_a
 RADIO SMILE | https://smile.str.42net.hu/stream/;
 RADIO SUNRISE | https://s03.diazol.hu:7172/stream
 RADIO-D - JAZZ | http://radio-d.hu:8000/jazz
-RADIO-D - MAGYAR NÓTA | http://radio-d.hu:8000/magyarnota
 RADIO-D - MUSICAL | http://radio-d.hu:8000/musical
 RADIO-D - OPERA | http://radio-d.hu:8000/opera
 RADIO-D - OPERETT | http://radio-d.hu:8000/operett
@@ -314,6 +314,7 @@ TÁSKA RÁDIÓ | http://live.taskaradio.com:7070/;stream.nsv#.mp3
 UNDERGROUND FM | https://stream.zeno.fm/bvq2abapyhhvv
 X MUSIC | https://ip169.ozelip.com/7774/play.mp3
 YOUVENTUS RÁDIÓ | http://s2.audiostream.hu/juventus_192k
+YOUVENTUS RÁDIÓ (96 KBPS) | https://youventusradio.hu/stream_96k
 ZALAN RADIO | https://stream.zeno.fm/kvqrsxeeafctv
 ZEBRÁDIÓ | https://hu-stream01.zebradio.hu:8443/zebradio
 ZEMPLÉN FM | https://oxygenmusic.hu:8443/zemplen

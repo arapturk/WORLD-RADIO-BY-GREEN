@@ -1,3 +1,4 @@
+54HOUSE.FM CLUB | https://54house.fm:9013/stream
 ANTENA M | http://radioservis.me:8010/antenamlive
 ARENA RADIO | https://radio.elmag.me/arena.mp3
 AW ANTIVARI | https://montenegro.radioantennaweb.com/Antivari
@@ -48,3 +49,4 @@ RADIO TIVAT | https://radio.dukahosting.com/8008/stream
 RADIO ĆIRILICA | https://halo.streamerr.co/listen/cirilica/radio.mp3
 REGGAENERACIJA MONTENEGRO | http://5.189.179.77:8000/stream
 SKADAR | http://radioservis.me:8050/radioskadar
+SONA MONTENEGRO | http://malta1491.startdedicated.de:8000/main

@@ -84,6 +84,7 @@ NAXI CAFE RADIO | https://naxidigital-cafe128ssl.streaming.rs:8022/;
 NAXI CHILLWAVE | http://naxidigital-chillwave128.streaming.rs:8320/
 NAXI CLASSIC RADIO | https://naxidigital-classic128ssl.streaming.rs:8032/;
 NAXI CLUBBING RADIO | https://naxidigital-clubbing128ssl.streaming.rs:8092/;
+NAXI DANCE RADIO | https://naxidigital-dance128ssl.streaming.rs:8112/;
 NAXI EVERGREEN RADIO | https://naxidigital-evergreen128ssl.streaming.rs:8012/;
 NAXI EX YU | https://naxidigital-exyu128ssl.streaming.rs:8242/;stream.nsv
 NAXI EXYU RADIO HTTP | http://naxidigital-exyu48.streaming.rs:8245/
@@ -176,6 +177,7 @@ RADIO GONG | https://mojaudio.stream/proxy/gongradio/stream
 RADIO GRAND | https://s9.yesstreaming.net:7080/
 RADIO IN | https://radioinnis-naxinacional.streaming.rs:8622/;
 RADIO IN BEOGRAD | https://radio3-64ssl.streaming.rs:9212/;*.mp3
+RADIO ISTOCNIK | https://streaming.shoutcast.com/radioistocnik-
 RADIO JAT | https://streaming.tdiradio.com/radiojat.mp3
 RADIO JUGOVIĆ | https://radio.dukahosting.com:7042/;
 RADIO KAROLINA | https://streaming.karolina.rs/karolina.mp3
@@ -268,7 +270,7 @@ RADIO SRCE KRAJINE | https://srv.mediastriming.com/8330/stream
 RADIO SREMAC 102.7 | https://mpc2.mediacp.eu:8282/sremac
 RADIO STARA ČARŠIJA | http://radio.dukahosting.com:8026/;
 RADIO STARCEVO | http://mpc2.mediacp.eu:8350/stream
-RADIO STARI GRAD | https://stream.rsg.rs/live/
+RADIO STARI GRAD | http://stream.rsg.rs:8043/;stream.nsv
 RADIO STUDIO B | http://radio.studiob.rs:8004/
 RADIO SUNSET | http://cmr-hosting.com:8425/stream
 RADIO TAVOR | http://radio.eparhijabacka.info:8000/RadioTavor
@@ -291,7 +293,7 @@ RED RADIO BEOGRAD | https://stream.redradio.rs/sid=1
 RESAVSKI RADIO | https://e3.radiomorava.rs/radio/8010/resavskiradio128.mp3
 RETRO PLUS FM | https://stream.zeno.fm/sq0b3qx5ztzuv
 RETRO PLUS FM 80S | https://stream.zeno.fm/qz4m0f6w768uv
-ROCK BEOGRAD | https://edge9.pink.rs/rockstream
+ROCK RADIO BEOGRAD | https://edge9.pink.rs/rockstream/
 RSG PARTY TIME | https://stream.rsg.rs/partytime/
 RSG RELAX | https://stream.rsg.rs/relax/
 SPA 105 | https://stream.it4radio.com/listen/spa105/radio.mp3

@@ -7,7 +7,6 @@ AIR DELHI FM GOLD | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio
 AIR DHARMAPURI | https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8
 AIR FM GOLD DELHI | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8
 AIR FM GOLD KOLKATA | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio05764kbps.m3u8
-AIR FM RAINBOW BANGALORE | https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8
 AIR FM RAINBOW DELHI | https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8
 AIR JEYPORE | https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8
 AIR KARAIKAL | https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8
@@ -37,7 +36,6 @@ AKASHVANI DEVIKULAM | https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829d
 AKASHVANI FM RAINBOW KOLKATA | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio058/hlspbaudio05864kbps.m3u8
 AKASHVANI GODHRA | https://radio.wavespb.com/live/3fa69e2c950b70e8/3fa69e2c950b70e8.m3u8
 AKASHVANI GUJARATI | https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8
-AKASHVANI HYDERABAD | https://radio.wavespb.com/live/1c701f7b70df2568/1c701f7b70df2568.m3u8
 AKASHVANI KODAIKANAL | https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
 AKASHVANI KOTHAGUDEM | https://radio.wavespb.com/live/8416764ec0889597/8416764ec0889597.m3u8
 AKASHVANI LIVE NEWS 24X7 | https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8
@@ -64,7 +62,6 @@ DABABA RADIO | https://dababaradio.com/stream/dababa.m3u8
 FM GOLD MUMBAI | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8
 FM RAINBOW 101.4 CHENNAI | https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8
 FM RAINBOW DELHI 32 KBPS | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00432kbps.m3u8
-FM RAINBOW HYDERABAD | https://radio.wavespb.com/live/3a02c5c035815bb9/3a02c5c035815bb9.m3u8
 FM RAINBOW MUMBAI | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio008/hlspbaudio008_Auto.m3u8
 FM RAINBOW VIJAYAWADA | https://radio.wavespb.com/live/bad174fd7eac38d0/bad174fd7eac38d0.m3u8
 FM SIMHAPURI NELLORE | https://radio.wavespb.com/live/8bc9175bb717c13b/8bc9175bb717c13b.m3u8
@@ -79,12 +76,9 @@ MADURAIFM | https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8
 RAAGAM | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8
 RADIO CHINAR 90.4FM | https://d3413g2ooyoexr.cloudfront.net/radiochinar.m3u8
 RADIO KOCHI | https://d3caeelfr0kslf.cloudfront.net/radiokochi.m3u8
-RADIO MALABAR | https://d98pmgd7by0qx.cloudfront.net/radiomalabar.m3u8
 TAALFM | https://radio.mbconline.xyz/hls/tallfm.m3u8
-VB TELUGU HYDERABAD | https://radio.wavespb.com/live/89969ad91f106dde/89969ad91f106dde.m3u8
 VBS AHMEDABAD | https://radio.wavespb.com/live/983903b6acb669f3/983903b6acb669f3.m3u8
 VIVIDH BHARATI | https://d3hrxqn1tritdh.cloudfront.net/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
-VIVIDH BHARATI 102.8 FM IN HYDERABAD | https://air.pc.cdn.bitgravity.com/air/live/pbaudio034/playlist.m3u8
 VIVIDH BHARATI CUTTACK (VBS) | https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8
 VIVIDH BHARATI SERVICE (VBS) | https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
 VIVIDH BHARATI TELUGU VIJAYAWADA | https://radio.wavespb.com/live/0beac8e921bbfdbb/0beac8e921bbfdbb.m3u8

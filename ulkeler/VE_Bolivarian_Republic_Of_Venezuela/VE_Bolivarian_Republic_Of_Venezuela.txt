@@ -80,7 +80,6 @@ COPACABANA STEREO | https://server6.globalhostla.com:9074/stream
 CORDILLERA 104.7 FM | https://stream.zeno.fm/fjjqaatp19wtv
 COSTA DE ORO FM | https://stream.zeno.fm/a07x8r77cm8uv
 COSTERA 102.7 FM | https://streamingned.com:7112/stream
-CRIOLLISIMA YARACUY 104.9 FM | https://radiostream.interven.ca/listen/criollisima/radio.mp3
 CRISTIANARADIO | https://control.voztream.com/8002/stream
 CRISTO VIVE | https://stream.zeno.fm/sptmp43xa0hvv
 CROSSOVERISIMA STEREO | https://stream.zeno.fm/qn4k9d7u0qzuv
@@ -122,7 +121,7 @@ EVOLUSSIUN 92.9 FM | https://laradiossl.online:8150/live
 EXITOS 99.9 FM | https://acp4.lorini.net:2070/stream
 EXPLOSIÓN LLANERA | https://stream.zeno.fm/zfb295czmxhtv
 FABULOSA | https://stream.zeno.fm/yslud6l1muptv
-FAMA 92.1 FM | https://stream.zeno.fm/odpbyg4jziitv
+FAMA 93.9 FM | https://stream.zeno.fm/4tqq9xmttnwuv
 FANTASTICO | https://stream.zeno.fm/oieskljmbruvv
 FAVORITA 106.1 FM | https://sp.wnetserver.com/8046/stream
 FEID RADIO | https://stream.zeno.fm/cuksgpflzacvv
@@ -135,6 +134,7 @@ FM MUNDIAL 104.1 | https://onlineradiobox.com/json/ve/lafmmundial/play?platform=
 FRECUENCIA FEELING 97.1 FM | https://server6.globalhostla.com:9332/stream
 FRECUENCIALATINA | https://stream.zeno.fm/0wysz3m9am1vv
 FREE COVER | https://stream.zeno.fm/hoprw0kyrzdvv
+FRENESI FM | https://server6.globalhostla.com:8018/stream
 FUTURO 92.9 FM | https://a11.asurahosting.com:7820/radio.mp3
 GAITAS 365 | https://stream.zeno.fm/0apwy5nevmqtv
 GAITAS ZULIANAS | https://stream.zeno.fm/otzqtzm2ceztv
@@ -143,6 +143,7 @@ GENTLEMENS @DJNEZUX | https://stream.zeno.fm/y6zlb93en1guv
 GIGA FM | https://stream.intervalohost.com/gigafm/stream
 GLOBALRADIO 747 | https://stream.zeno.fm/wbx2e4b45qzuv
 GRANDÍSIMO 100.9 FM | https://stream.zeno.fm/kacwzuluofetv
+GUAICAIPURO STEREO | https://stream.zeno.fm/0e5x9tdm7e9uv
 GUANAREÑA 98.3 FM | https://laradiossl.online:10175/;?_=1#.mp3
 HELL RADIO | https://stream.zeno.fm/1qdz8d88mg0uv
 HOT 94.1 FM (HOT SPORTS) | https://acp2.lorini.net:58300/stream
@@ -196,6 +197,7 @@ LAGO DE MARACAIBO | https://stream.zeno.fm/yjjhvrie4k8uv
 LARADIOVEGUERA | https://stream.zeno.fm/bqq7nn18by8uv
 LAS MINITECAS ORIGINALES | https://streaming.supermezclashosting.com/8504/stream
 LASSER 97.7 FM | https://server6.globalhostla.com:8010/stream
+LATINA 101.9 FM | https://radiostream.interven.ca/listen/latina101.9fm/radio.mp3
 LATINA MIX | https://stream.zeno.fm/ontngolpskutv
 LATINA STEREO 107.9 FM | https://stream.zeno.fm/maxyg1sqkbjtv
 LATINO 102 FM 102.7 | https://stream.zeno.fm/b85p32t2kwzuv
@@ -313,6 +315,7 @@ RADIO DINÃ¡MICA 1490 AM | https://guri.tepuyserver.net/8040/stream
 RADIO DYLAN | https://stream.laut.fm/radiodylan
 RADIO EDIFICA2 NETWORK | https://stream.zeno.fm/mvy6mq1d8ravv
 RADIO EXPANSIÓN | https://stream.zeno.fm/ynifmljdgo9vv
+RADIO FAVORITA "LA DE LA CANTA CRIOLLA DE VENEZUELA" | https://radiofavorita.co/radio_favorita.php/stream/1
 RADIO FE Y ALEGRÍA - CD. GUAYANA 103.1FM | https://worldradio.online/proxy/?q=http://aler.org:8000/ciudadguayana.aac&plugin_id=13399&site_id=15942544
 RADIO FOLCLORLLANERO | https://stream.zeno.fm/hcvjvmprjveuv/;type=mp3
 RADIO FOLCLORLLANERO.COM | https://stream.zeno.fm/l76pe09wvurtv
@@ -368,7 +371,7 @@ RITMICA 95 FM | https://stream.zeno.fm/py7qb9j6cykvv
 RITMO TU FM | https://a4.asurahosting.com:7800/
 ROCAFM CLASICOS CARACAS | http://protostar.shoutca.st:8370/
 ROSARIO 95.9 FM | https://servers58.com/proxy/radio3comve?mp=%2Fstream
-RUMBA 95.9 FM | https://stream.zeno.fm/3bj24wn9tipvv
+RUMBA 97.7 FM | https://stream.zeno.fm/omxryu6eennvv
 RUMBA 100.1 BARQUISIMETO FM | https://cast10.plugstreaming.com:2020/stream/r1001/;
 RUMBA 104.9 ANZOATEGUI FM | https://cast10.plugstreaming.com:2020/stream/r1049/;
 RUMBERA 98.7 FM | https://stream.zeno.fm/85y72q4wzdfuv
@@ -406,6 +409,7 @@ SUPRAMIX FIESTA | https://app0103.sonicpanelradio.com/8050/stream
 TAMA STEREO | https://guri.tepuyserver.net/8457/stream
 TANEK ANGLO STEREO | https://stream.zeno.fm/1oxdo8alnz9vv
 THE MASTER MUSIC LA ESTACION MAESTRA | https://stream.zeno.fm/ia6tnoeqdazuv
+THE POWER MUSIC FM | https://app0102.sonicpanelradio.com/8540/stream
 TITAN 98.5 FM | https://stream.zeno.fm/lesdx3dsyblvv
 TODAY 104.1 FM | https://stream.zeno.fm/63x7apc4vc9uv
 TOP 97 | https://stream.zeno.fm/ijvuwdg95dctv

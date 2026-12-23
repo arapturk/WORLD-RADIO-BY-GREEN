@@ -159,7 +159,7 @@ RADIO GOSPIĆ | https://sonic.brzioblak.eu/8002/stream
 RADIO GRUBIŠNO POLJE | https://ec2s.crolive.com.hr:8215/stream
 RADIO HRVATSKO ZAGORJE KRAPINA | http://s8.iqstreaming.com:8072/stream
 RADIO ISKRICA | https://server4p.com/8010/stream/
-RADIO ISTRA | http://uk1.streamingpulse.com:7117/stream
+RADIO ISTRA | http://de4.streamingpulse.com:7117/stream
 RADIO ITALO DISCO NET | http://65.21.202.84:8356/stream
 RADIO JASKA | http://uk1.streamingpulse.com:7041/stream
 RADIO KAJ | http://s8.iqstreaming.com:8050/stream
@@ -186,6 +186,7 @@ RADIO MEGATON | https://chopin.bizmusic.net/radio/8030/radio.mp3
 RADIO MREZNICA | https://stream3.dns69it.com/*.mp3
 RADIO NASICE | https://s8.iqstreaming.com:8038/stream
 RADIO NOVA GRADIŠKA | http://comet.shoutca.st:8050/
+RADIO NOVI MAROF | https://ec2s.crolive.com.hr:1295/stream
 RADIO NU | https://slusaj.hr:10445/stream?type=http&nocache=634
 RADIO OGULIN | http://144.76.172.23:8002/stream.mp3
 RADIO ORAHOVICA | https://ec2s.crolive.com.hr:2595/stream
@@ -201,9 +202,8 @@ RADIO SJEVERNI FM | https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=cha
 RADIO SLAVONIJA | http://s8.iqstreaming.com:8026/;
 RADIO SLUNJ | http://s8.iqstreaming.com:8070/
 RADIO SOVA | http://evcast.mediacp.eu:1960/stream
-RADIO SRCE POSAVINE | http://s2.free-shoutcast.com:18246/
 RADIO STUBICA | http://radiostubica.hc.hr:7006/stream
-RADIO STUDENT | http://161.53.122.184:8000/AAC128.aac
+RADIO STUDENT 100.5 | http://161.53.122.184:8000/AAC128.aac
 RADIO SUNCE | http://shoutcast.pondi.hr:8002/;*.mp3
 RADIO SVIRAJKA | https://stream.zeno.fm/29c91ysennruv
 RADIO TECHNO DANCE KNEGINEC | http://stream.zeno.fm/8d2pyzm5wp8uv

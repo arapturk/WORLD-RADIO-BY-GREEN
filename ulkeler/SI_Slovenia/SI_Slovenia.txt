@@ -89,12 +89,10 @@ RADIO ROŠKA | http://stream.zeno.fm/q7300aptbwzuv
 RADIO SALOMON | http://84.52.138.44/Salomon
 RADIO SI | https://mp3.rtvslo.si/rsi
 RADIO SI - RADIO SLOVENIJA INTERNATIONAL | http://mp3.rtvslo.si/rsi
-RADIO SLOVEN'C | http://89.142.192.172/live
 RADIO SLOVENIJA 1 | https://mp3.rtvslo.si/prvi
 RADIO SORA | http://radio-sora.si:8000/radio-sora.mp3
 RADIO SRAKA | http://193.105.67.24:8006/
-RADIO STUDENT | http://kruljo.radiostudent.si:8000/loq
-RADIO TERMINAL | https://air.radioterminal.si/live
+RADIO STUDENT | http://kruljo.radiostudent.si:8000/hiq
 RADIO TOMI | http://93.103.130.12:8080/tomi.mp3
 RADIO TRIGLAV | http://live.radiotriglav.si/Triglav
 RADIO VESELJAK | http://195.95.158.131:9060/
@@ -103,7 +101,7 @@ RADIO ZELENI | https://jurepeterka.radioca.st/
 RADIO ZICA | http://live.1chi.si/zica
 RADIO ŠTAJERSKI VAL | https://stream.stajerskival.si:8443/live
 RETRO RADIO | https://zvok.ragla.si/gr
-ROCK MARIBOR | https://live.radio.si/RockMB?t=1732114443550
+ROCK MARIBOR | http://live.rockmaribor.si/RockMB
 ROCK RADIO | http://stream3.radiocenter.si:9032/;
 ROCK RADIO BEST BALLADS SLO | https://stream.nextmedia.si/proxy/rocks_1?mp=/stream
 ROCK RADIO CLASSICS | https://stream.nextmedia.si/proxy/rocks_3

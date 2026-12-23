@@ -5,7 +5,7 @@ NATIONAL RADIO OF KAMPUCHEA | http://119.82.252.6:8080/broadwave.mp3
 PHNOM PENH RADIO FM 103 | http://radio99.servradio.com:9294/
 POP RADIO 21 | https://listen.radioking.com/radio/318317/stream/365846
 RNK FM 96 (RADIO NATIONAL KAMPUCHEA) | http://119.82.252.6:8181/broadwave.mp3
-SANGKEM RADIO | https://live.sangkemtv.com/radio.mp3
+SANGKEM RADIO | https://live.sangkemtv.com/radio.mp3?src=radiobrowser
 SWEET FM 88 (SIEM REAP) | https://n12.rcs.revma.com/whn9hqwstk3vv
 VAYO FM | https://radio.vayofm.com/vayofm
 WOMEN'S RADIO | https://a3.asurahosting.com/listen/women-radio/radio.mp3

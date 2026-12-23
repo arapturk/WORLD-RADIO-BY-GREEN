@@ -1,6 +1,6 @@
 AL TOPE RADIO | https://server.laradio.online/proxy/edwin_chacon?mp=/stream
 AM ORIGINAL 1180 VERAGUAS | http://rosetta.shoutca.st:9264/stream
-ANTENA 8 | https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC.aac
+ANTENA 8 | https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC_SC
 ANTENNA WEB PANAMA | https://tinyurl.com/Antenna-Web-Panama
 BAUTISTA | https://stream.zeno.fm/ptduhpdcd2zuv
 BEAT LIFE PANAMA | https://cast4.asurahosting.com/proxy/ondabra2/stream

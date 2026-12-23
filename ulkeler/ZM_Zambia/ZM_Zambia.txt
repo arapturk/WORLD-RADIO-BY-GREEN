@@ -1,6 +1,5 @@
 3 FM 97.3 | https://stream.zeno.fm/7fwg1ezf0d0uv
 5FM RADIO ZAMBIA | http://ca9.rcast.net:8014/;stream.mp3
-96.5 ROCK FM | http://broadcast.shoutcheap.com:8702/stream
 AFROZAM RADIO | https://stream.zeno.fm/yandf6mhsuhvv
 ANOINTED VOICE FM | https://stream.zeno.fm/xiih9uyj16jvv
 ANTENNA WEB LUSAKA | https://tinyurl.com/AntennaWebLusaka
@@ -23,6 +22,7 @@ HARMONY FM ZAMBIA | https://stream.zeno.fm/jacuwvyzkemvv
 HDGC ONLINE RADIO HOME OF CHAMPION | https://stream.zeno.fm/yi5xcstblmxtv
 HER FM | https://stream.zeno.fm/djxcrsdbv6puv
 HOPE FM ZAMBIA | https://carina.streamerr.co:8078/stream
+HOT FM 87.7 | http://s2.yesstreaming.net:7091/stream?type=.mp3%2F%3Bstream.mp3&_=1
 HYPE FM | https://stream.zeno.fm/dupvt1fgcewvv
 I AM CATHOLIC ZAMBIA ONLINE RADIO | https://ec4.yesstreaming.net:2015/stream
 IMIMBO FM | https://stream.zeno.fm/k2ryd9apkxhvv

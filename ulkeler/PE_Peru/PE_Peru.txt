@@ -56,8 +56,8 @@ FUEGO - USQUIL | https://server01.heplayer.com/8112/stream
 FUEGO CRISTIANO | https://mediastreamm.com/8072/stream
 FULL RADIO | https://stream.zeno.fm/r3xpt7fk1k0uv
 FULL TECHNO | https://servistreampro.info:8320/
-GENERACION KPOP | http://stream9.mexiserver.com:8242/stream
 GENERACIÓN 90 RADIO | https://stream.zeno.fm/kya29yx9ssmuv
+GENERACIÓN KPOP | https://stream9.mexiserver.com:7122/stream?icy=http
 HISPAROCKAS RADIO ONLINE | https://stream-281.surfernetwork.com/nhu7v3guz08uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW
 HTR MUSICA ANDINA ONLINE | https://stream-285.surfernetwork.com/9m28hxg42rhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5bTI4aHhnNDJyaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJRMmhBQno1SFFuaUZFV0I1eFlwbnRRIiwiaWF0IjoxNzg4MzE3OTQ2LCJleHAiOjE3ODgzMTgwMDZ9.dcSrHDlpSYeq-eZVyjtaroKCsjcuKv0c6fvzor-Mf2Y
 HUASCARÁN RADIO(HUARAZ) | https://stream.mediatexcomunicaciones.com:7029/
@@ -68,7 +68,6 @@ JOV RADIO | https://stream.zeno.fm/ssr3g09333duv
 JVM LA ESTACIÓN (CUSCO) | https://stream.laut.fm/jvmlaestacion
 KADENA RADIO | https://cloudstream.oppublicidad.com/8006/stream
 KAIZEN LIVE RADIO | https://radiostreaming.pro/8386/stream
-KARIBEÑA | https://karibena.egostreaming.pe/radio/6898b6e52d9e088a6de159/
 KAROLINA FM, TE LLEVA A TU MEJOR EPOCA | https://radio.livestreamingmundial.com:8016/stream
 KE BRAVA | https://stream.zenolive.com/59947b1wfuquv
 KODAMA STATION | https://cast.kodamastation.com:8000/Rd320.mp3
@@ -133,7 +132,7 @@ PSYCHOFM TU MUSICA TU TIEMPO | https://stream.zeno.fm/3ayqswuka8zuv
 RADIO 33 SUD - LDS | https://stream.zeno.fm/y3v6jff5i0buv
 RADIO 90S CHIMBOTE ONLINE | https://stream-283.surfernetwork.com/z7sb4usufoltv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6N3NiNHVzdWZvbHR2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImhFUW9tYWdlUjZtWXBrM2xObjRRbnciLCJpYXQiOjE3ODgxNTA1NTUsImV4cCI6MTc4ODE1MDYxNX0.GqnCdz8WTFB33RApM48QBAw5g19gHU888WYIUvzZBdo
 RADIO 200 BICENTENARIO | https://stream.zeno.fm/wgs6m5ewe48uv
-RADIO 1160 LIMA | https://us-b4-p-e-pb13-audio.cdn.mdstrm.com/live-audio-aw/6598b6e1261d9e088a6de859?aid=658ddcc0b2c7835d48fee06d&pid=G3FnIvg2s2uxHg1lIbLUlWa3cFT5KPBg&sid=XAAefdCCMC9B9MvNg9TwqdstYTKnk3li&uid=Nkdb2uczAeFQEIGw1fojci2BEYfd4Tye&es=us-b4-p-e-pb13-audio.cdn.mdstrm.com&ote=1711464716330&ot=YgiDR9HDtOJKN3UCFo0-xg&proto=https&pz=us&cP=128000&awCollectionId=658ddcc0b2c7835d48fee06d&liveId=6598b6e1261d9e088a6de859&listenerId=Nkdb2uczAeFQEIGw1fojci2BEYfd4Tye
+RADIO 1160 LIMA | https://mdstrm.com/audio/6598b6e1261d9e088a6de859/icecast.audio?property=.com
 RADIO 1550, LA RADIO JOVEN. HUANCAYO. 88.9 FM. | https://streaming.virtugo.digital:8002/stream
 RADIO A 94.9 | https://stream.zeno.fm/qxsaiqu7pn4tv
 RADIO A LA RADIO DEL AMOR | https://stream-288.zeno.fm/qxsaiqu7pn4tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeHNhaXF1N3BuNHR2IiwiaG9zdCI6InN0cmVhbS0yODguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImxqcElNWWxnVDZtYXZnbzV3aGZvTVEiLCJpYXQiOjE3Nzk0OTQ4MjksImV4cCI6MTc3OTQ5NDg4OX0.9X5_UkeAynh7irQeCXVCFUSmMddqNXjgAJMsLyQiMTk
@@ -358,7 +357,6 @@ RADIO SHACK MUSIC | https://c30.radioboss.fm:18415/stream
 RADIO SILENCIO 102.5 FM | https://maxradio.azuracast.com.es:8020/SILENCIOFM.mp3
 RADIO SINPATRONES | https://panelautodj.innovatestream.pe:10685/
 RADIO SINTONÍA | https://stream.zeno.fm/guwvvx2nephvv
-RADIO SJL | https://stream.zeno.fm/9bpf54sn17zuv
 RADIO SMOOTH JAZZ INSTRUMENTAL | https://stream.zeno.fm/00rt0rdm7k8uv
 RADIO SOL DE LOS ANDES | https://cloudstream2036.conectarhosting.com/8036/stream
 RADIO SONICA | https://sonica-zikoxweb2.radioca.st/stream
@@ -424,6 +422,7 @@ SABERMAZ | https://stream.zeno.fm/pu92rvkm6yzuv
 SAN MIGUEL DE COINA | https://server01.heplayer.com/8184/stream
 SANTA LUCÍA 93.7 FM | https://sp.dattavolt.com/8014/stream
 SHADYBEER RADIO | https://stream.zeno.fm/mkpe3p40dnzuv
+SJL RADIO | https://stream.zeno.fm/6256hg67bpeuv
 SMOOTH JAZZ RADIO - ALL STARS | https://stream.zeno.fm/jfqwqi07epluv
 STACION JUVENIL | https://stream.zeno.fm/wmzmwkbor8guv
 STEREO CLUB | https://stream.zeno.fm/fc16pv56y4zuv
@@ -436,13 +435,12 @@ STUDIO 92 (92.5 FM LIMA) | https://mdstrm.com/audio/5fada553978fe1080e3ac5ea/ice
 STUDIO DIGITAL | https://stream.zeno.fm/1y2aq08ymc9uv
 STUDIO MIX - PROGRESO, AMAZONAS EN VIVO | https://stream.zenolive.com/de2yzp59mg0uv
 STUDIOS SUR PERÚ - PUNO | https://stream.zeno.fm/vhpft4cffnotv
-SUPER MIX | https://stream.zeno.fm/cvncabbnzeruv
+SUPER MIX | https://stream.zenolive.com/3p8e4e8p3reuv
 SUPERSTEREO 105.5 FM | http://51.89.173.53:8031/
 TACNA RADIO ROCK & POP | https://stream.zeno.fm/yf095xadt18uv
 TELERADIO AMERICA OFICIAL | https://stream.zeno.fm/plmltzzenhvtv
 TENTACIÓN SUREÑA | https://stream.zeno.fm/18sb67xyqzzuv
 TOP LATINO | https://online.radiodifusion.net:8028/stream
-TROPIKANA RADIO | https://radios.cosit.pe/8007/stream.mp3
 TROTAMUNDOS | https://listen.radioking.com/radio/213811/stream/256930
 ULTRA STEREO | https://sonic.globalstream.pro/8022/stream
 VINILO ¡TU RADIO RETRO! 70S, 80S, 90S, 2000 | https://panel.innovatestream.pe:10924/stream

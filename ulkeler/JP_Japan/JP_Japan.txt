@@ -7,12 +7,14 @@ AFN THE EAGLE | https://playerservices.streamtheworld.com/api/livestream-redirec
 AISA RADIO ALPS | https://aisa.radioalps.com/radio
 ALL CLASSICAL NEW RELEASES | https://mpc1.mediacp.eu:8038/stream
 ALL CLASSICAL PIANO CHAMBER WORKS AND CONCERTOS | https://mpc1.mediacp.eu:8040/stream
+ALR JAZZ RADIO | http://195.154.79.204:8638/stream
 AN OPERA CELEBRATION | https://mpc1.mediacp.eu/stream/beethoveninsequence
 ANIME PARA TI | https://stream.zeno.fm/qpn8mkt8c4duv
 ANIMENFO | https://stream.zenolive.com/xwa8ckz7mzzuv.aac
 ANTENNA WEB TOKYO | https://tinyurl.com/Antenna-Web-Tokyo
 ASHIYARADIO〜アシヤ・ラヂヲ〜 | https://s3.radio.co/sc8d895604/listen
 ASIA DREAM RADIO - JAPAN HITS | https://quincy.torontocast.com:2020/stream.mp3
+BEACON FM | https://cast5.asurahosting.com/proxy/sunesis/stream
 BEETHOVEN PIANO SONATAS | https://mpc1.mediacp.eu/stream/globaltopcharts
 BIG B RADIO #JPOP | https://antares.dribbcast.com/proxy/jpop?mp=/s
 BOX : JAPAN CITY POP - 日本のシティポップ | https://play.streamafrica.net/japancitypop
@@ -50,6 +52,7 @@ JUSTPLAY | https://justplay.stream.laut.fm/justplay
 KAMAKURA FM | https://stream.laut.fm/kamakura
 KAWAII ANIME RADIO | http://158.69.227.214:8137/stream
 MIKU RADIO | https://miku.fm/listen/miku/mp3-320
+MONTMORORADIO | http://uk24freenew.listen2myradio.com:8315/;stream.mp3
 MOON MISSION | https://uk5.internet-radio.com/proxy/mmr?mp=/stream
 MOON MISSION RECORDINGS | http://uk5.internet-radio.com:8306/
 MOON MISSION RECORDINGS, TOKYO DEEP AND ELECTRONIC | https://uk5.internet-radio.com/proxy/mmr?mp=/stream;
@@ -76,7 +79,6 @@ RADICRO (レディクロ) | https://radicrojapan.out.airtime.pro/radicrojapan_b
 RADIO EIGEKAI INDIES | https://stream.radiojar.com/66zgtscuc1duv
 RADIO HAYAMA | https://server10.reliastream.com/proxy/radiohayama
 RADIO LEBLON | https://sonicpanel.oficialserver.com/8254/stream
-RADIO SHIGA | https://sv10.hdradios.net:21920/stream
 RAINWAVE ALL | https://relay.rainwave.cc/all.mp3?1:MF0d8GHw2d
 RCVFM | https://stream.rcvfm.fr:8000/rcv32k.aac
 REAL LOVE MUSIC - RADIO FUTURE FUNK | https://stream-152.zeno.fm/48533y95cnruv?zs=doyTUcjfTvCVtBOS3nlI8g

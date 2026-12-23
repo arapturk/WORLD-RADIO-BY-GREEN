@@ -16,7 +16,7 @@
 97.0 RADIO CITY | https://cast1.my-control-panel.com/proxy/richar16/stream
 99.5 GLOBAL FM BAHAMAS | http://ice64.securenetsystems.net/GLOBALBS
 102.3 HEART FM | https://stream.zeno.fm/c7wmzug90rhvv
-104.4 KABOOZI FM | http://162.244.80.52:8732/stream.mp3
+104.4 KABOOZI FM | http://162.244.80.52:8732/;stream.mp3
 107.3 BBC RADIO UGANDA | https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_west_africa
 107.9 PEARL FM | https://dc4.serverse.com/proxy/pearlfm/stream/1/
 AFRIBEATS MIXNET RADIO | https://stream.zeno.fm/duf0fay5kpduv
@@ -61,7 +61,6 @@ DW NEWS | https://dw.audiostream.io/dw/1027/mp3/64/dw08
 EAST AFRICA RADIO | https://eatv.radioca.st/;
 EJAZZ RADIO | https://eu1.reliastream.com/proxy/ejazzug?mp=/stream
 ENJIRI RADIO (MP3) | http://stream.zeno.fm/xdb8nazajqcvv
-ETOIL AKARAMOJA FM | https://www.radiocomnetu.org/etoilakaramoja-stream
 EXODUS COMFORT RADIO | http://stream.zeno.fm/k2zma0qewtjvv
 FREE SPORTS RADIO | https://stream.zeno.fm/31nnibfpnxktv
 FREEDOM EXPERIENCE RADIO | https://live.ionradios.com:1045/stream
@@ -139,6 +138,7 @@ RX RADIO | https://c14.radioboss.fm:18223/stream?1615807421100=
 SANCTUARY FM - KAMPALA (MP3) | http://stream.zeno.fm/vyx334hsbphvv
 SCRIPTURE FOR AMERICA | http://67.225.254.37:5530/
 SDA MISSIONS RADIO | https://stream-57.zeno.fm/mkkr2bcgkf9uv
+SDN RADIO | https://radios.solumedia.com/6432/stream
 SHALOM RADIO JINJA (MP3) | http://stream.zeno.fm/rvnov6bmdhsvv
 SKY NEWS | https://video.news.sky.com/snr/news/snrnews.mp3
 SKYNET FM | https://stream-44.zeno.fm/1uhqawtfk5zuv

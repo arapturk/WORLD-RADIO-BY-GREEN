@@ -383,7 +383,7 @@ EXCLUSIVELY PINK FLOYD | https://streaming.exclusive.radio/er/pinkfloyd/icecast.
 EXCLUSIVELY PINK FLOYD - HITS | https://streaming.exclusive.radio/er-app/pinkfloydhits/icecast.audio
 EXCLUSIVELY POST MALONE | http://streaming.exclusive.radio/er/postmalone/icecast.audio
 EXCLUSIVELY PRINCE | https://streaming.exclusive.radio/er/prince/icecast.audio
-EXCLUSIVELY PRINCE HITS | https://streaming.exclusive.radio/er/princehits/icecast.audio
+EXCLUSIVELY PRINCE HITS | https://nl4.mystreaming.net/er/princehits/icecast.audio
 EXCLUSIVELY QUEEN | https://nl4.mystreaming.net/er/queen/icecast.audio
 EXCLUSIVELY QUEEN - HITS | https://streaming.exclusive.radio/er-app/queenhits/icecast.audio
 EXCLUSIVELY RADIO - CHARLIE PARKER | https://streaming.exclusive.radio/er/charlieparker/icecast.audio
@@ -448,7 +448,7 @@ EXCLUSIVELY WHITNEY HOUSTON | https://streaming.exclusive.radio/er/whitneyhousto
 EXCLUSIVELY WILLIE NELSON | https://nl4.mystreaming.net/er/willienelson/icecast.audio
 EXCLUSIVELY YES | https://streaming.exclusive.radio/er/yes/icecast.audio
 EXCLUSIVELY ZZ TOP | https://2.mystreaming.net/er/zztop/icecast.audio
-FATS WALLER JUST JAZZ | https://2.mystreaming.net/uber/jjrfatswaller/icecast.audio
+FATS WALLER JUST JAZZ | https://nl4.mystreaming.net/uber/jjrfatswaller/icecast.audio
 FAVRADIO UAE 96.1 FM | http://stream.hornhost.com:8109/
 FOR KIDS BATHTIME FUN | https://drive.uber.radio/uber/forkidzbathtimefun/icecast.audio
 FRED FILM RADIO | https://s10.webradio-hosting.com/proxy/fredradioar/stream/

@@ -10,6 +10,7 @@ CONEXIONES DEL AYER | https://stream.conexionpositivaradio.com/listen/conexiones
 CONEXIÓN POSITIVA RADIO | https://stream.conexionpositivaradio.com/listen/conexion_positiva/radio.mp3
 CRC 89.1 RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC.aac
 DABAR RADIO | https://a1.asurahosting.com:8720/radio.mp3/;
+ELITE RADIO 88.5 FM | https://stream20.usastreams.com/8008/stream
 ESTEREO VISIÓN 98.3 FM | https://live.turadio.stream:7009/
 FARO DEL CARIBE 97.1 FM Y 1080 AM | https://sp.unoredcdn.net/8032/stream
 FRECUENCIA CCI | https://streaming.radio.co/s6729aeaac/listen
@@ -41,6 +42,7 @@ RADIO NOSARA | https://sonicpanel.zonaradio.net/8038/stream
 RADIO OMEGA 105.1 FM | https://centova.hostingtico.com:7008/;
 RADIO PULSO DE FE 24/7 | https://pulsodefe.org/api/radio/stream
 RADIO SINFONOLA | https://live.turadio.stream:7006/
+SEÑAL RADIO ELITE | https://stream20.usastreams.com/8008/;
 SUPER RADIO 102.3 | http://superradio.rtvhd.net:8010/stream/1/
 TIQUICIA ROCK | https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
 TV RADIO GRACIA Y VERDAD | https://radio.grscr.com/listen/radio_gracia_y_verdad/radio.mp3

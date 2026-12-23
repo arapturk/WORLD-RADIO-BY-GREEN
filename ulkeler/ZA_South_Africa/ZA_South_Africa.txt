@@ -6,12 +6,11 @@
 947 | http://27753.live.streamtheworld.com/FM947_SC
 AFRICAN PRAISE RADIO | https://usa3.fastcast4u.com/proxy/africanpraiserad?mp=/1
 AFROBEAT N1 FM | https://streamer.radio.co/s919e54210/listen
-AFROBEAT RADIO | https://broadcast.icast.world/listen/afrobeatradio/radio.mp3
 AFROBEATS FM | https://audio.afrobeatsfm.com:8443/;
 AL HUSNAA QURAN RADIO | https://stream.zeno.fm/pyc8kax6f2zuv
 ALGOA FM | http://edge.iono.fm/xice/54_high.mp3
 ALL JAZZ RADIO ZA | https://zas3.ndx.co.za:8056/stream
-AMAPIANO FM | https://stream-37.zeno.fm/xs6zeac1ts8uv?zs=Tf36JxfyQTKE-KteyZLrww
+AMAPIANO FM | https://stream.zeno.fm/xs6zeac1ts8uv
 ATIAWA TOA FM | https://icast1.streamcom.net/Atiawa
 AUDIO LOUNGE 247 | https://a13.asurahosting.com/listen/audio_lounge_247/radio.mp3
 AWR AFRIKAANS INTERNET RADIO | https://uslradio.net/8042/stream
@@ -96,6 +95,7 @@ MIRCHI FM | https://vm65162.streamerr.co/listen/mirchi/radio.mp3
 MIX 93.8 FM | https://edge.iono.fm/xice/113_medium.aac
 MORE BOUNCE TO THE OUNCE | https://streaming.coollective.nl:8443/MoBounce
 MOUTSE COMMUNITY | https://zas7.ndx.co.za:8042/stream
+MOXX RADIO | https://pstnet3.shoutcastnet.com:10364/stream
 MUNGHANA LONENE | https://27743.live.streamtheworld.com/MUNGANALONENEAAC_SC
 MZANSI FM | https://a7.asurahosting.com:6850/radio.mp3
 NCDOH RADIO THE HEALTHY SOUND FROM NORTHERN CAPE DEPARTMENT OF HEALTH | https://stream-154.zeno.fm/grjnbwcxbneuv
@@ -108,7 +108,7 @@ PHALAPHALA FM | https://playerservices.streamtheworld.com/api/livestream-redirec
 PITCH RADIO | http://stream.zeno.fm/etw8vx9knm0uv
 POWER 98.7 | https://edge.iono.fm/xice/65_medium.aac
 PRETORIA FM | https://edge.iono.fm/xice/362_medium.aac?ref=https%3A%2F%2Fwww.pretoriafm.co.za%2F
-RADIO 786 | http://stream.krypton.co.za:8040/stream/
+RADIO 786 | https://stream.krypton.co.za/proxy/radio786?mp=/stream
 RADIO AL ANSAAR | https://edge.iono.fm/xice/467_high.aac
 RADIO ATLANTIS 107.9FM | https://edge.iono.fm/xice/127_medium.aac?ref=https%3A%2F%2Fwww.radioatlantis.org.za%2F&adToken=
 RADIO BLOEM | https://stream.zeno.fm/9fg1eqywrf9uv
@@ -127,6 +127,7 @@ RADIO ORANIA | https://stream.radio.co/s7adaa782c/listen
 RADIO OVERBERG 2 | https://zas7.ndx.co.za:8040/stream
 RADIO OVERVAAL | https://cast3.my-control-panel.com/proxy/overvaalstereo/stream
 RADIO PULPIT | https://edge.iono.fm/xice/189_medium.aac?ref=https%3A%2F%2Fwww.radiopulpit.co.za%2F&adToken=
+RADIO ROEPSEIN | https://fm1.cvdrbroadcastsolutions.com:8443/radio_roepsein.aac
 RADIO ROSESTAD 100.6 FM | https://edge.iono.fm/xice/122_medium.aac
 RADIO SARANGHAE | https://vm65162.streamerr.co/listen/radiosaranghae/radio.mp3
 RADIO SONDER GRENSE | http://25583.live.streamtheworld.com/RSGAAC.aac?dist=triton-widget&tdsdk=js-2.9&swm=false&pname=tdwidgets&pversion=2.9&banners=none&burst-time=15&sbmid=9395327b-94a6-4c64-fe05-7f9179443574
@@ -179,6 +180,7 @@ UMSINGA FM | https://stream.zeno.fm/sact73uquzzuv
 URBAN FUSION RADIO | http://stream.zeno.fm/wcy3kh4pqv8uv?ver=896973
 VAULT RADIO 404 | https://radio.baronvonvault.com/listen/vault_radio_404/radio.mp3
 VCR - 90.6 FM STEREO | https://radio2.eclipse-streaming.co.za/listen/vaal_community_radio/radio.mp3
+VIBE FM | https://zas3.ndx.co.za:8016/stream
 VICTORS RADIO | https://a13.asurahosting.com/listen/victors_radio_/radio.mp3
 VIPER-OCEANIA SOUND REVOLUTION | https://vipersoundrevolution.radioca.st/viper-oceania-sound-revolution.fm
 VIVA NATION RADIO | https://servidor34-3.brlogic.com:7056/live?source=website

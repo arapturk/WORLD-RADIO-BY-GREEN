@@ -41,7 +41,7 @@ HOTSWINKI | https://stream.laut.fm/hotswinki
 HROMADSKE RADIO | http://91.218.212.67:8000/stream
 INFORMATOR FM | https://main.inf.fm:8101/;?type=http&nocache=221893
 JAM PROGRESSIVE | https://jam5.uk/listen/progressiveua/radio.mp3
-JAZZ RADIO | http://online.radiojazz.ua/RadioJazz
+JAZZ RADIO | https://online.radiojazz.ua/RadioJazz
 K-POP 24 | https://lux.radio.tvstitch.com/k-pop-sd
 K-POP RADIO | https://online.radioplayer.ua/KpopRadio
 KEXXX FM | https://listen6.myradio24.com/82192
@@ -56,7 +56,7 @@ KMUSIC RADIO | https://stream.zeno.fm/z9x8zy7747zuv
 KYIV 98 FM | https://cdn.vsnw.net:8943/kyiv_fm_128k
 LIQUI RADIO | http://stream.zeno.fm/ug59eq099yzuv
 LIVE.DY CHAT SOUND | https://www.myinstants.com/media/sounds/live-dy-chat-sound.mp3
-LOUNGE FM | https://cast.mediaonline.net.ua/loungefm320
+LOUNGE FM | https://cast.mediaonline.net.ua/chillout320
 LOUNGE FM ACOUSTIC | https://cast.mediaonline.net.ua/acoustic320
 LOUNGE FM CHILL OUT | https://cast.mediaonline.net.ua/chillout
 LOUNGE FM TERRACE | https://cast.mediaonline.net.ua/terrace320
@@ -142,6 +142,7 @@ TEREN.FM | https://online.teren.fm/teren_320
 TEST DUPLICATE CHECK | https://stream320.galychyna.fm/WebSite
 THE HIT MAN RADIO | http://uk2.internet-radio.com:8121/stream
 THE WEST POLE RADIO | https://online.z-polus.info/hq
+TIK TOK HITS | http://stream.europeanhitradio.com:8000/Stream_38.mp3
 TIM-FM | https://tim-fm.tim.ua/cheaac
 TOP RADIO FROM UKRAINE TO SPAIN | https://laut.fm/topradio
 TRANCE CENTURY | http://109.105.59.27:8000/tcr192

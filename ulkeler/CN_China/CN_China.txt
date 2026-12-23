@@ -11,7 +11,7 @@ ALXA MONGOLIAN RADIO | http://lhttp.qingting.fm/live/5022555/64k.mp3
 ANISON动漫音乐台 | http://pool.anison.fm:9000/AniSonFM(320)?
 ASIA EXTREME FM | https://stream.zeno.fm/v4a0afms4awvv
 ASIAFM HD音乐台【HTTPS】 | https://lhttp.qtfm.cn/live/15318341/64k.mp3
-ASIAFM HD音樂臺 | http://funradio.cn:8000/funradio
+ASIAFM HD音樂臺 | http://asiafm.hk:8000/asiahd
 ASIAFM 亚洲热歌台【2023.10.17】 | http://hot.asiafm.net:8000/asiafm
 ASIAFM 亚洲粤语台【2023.10.18】 | http://yyt.asiafm.net:8000/asiafm
 AUTO FM汽车联播网 | https://lhttp.qtfm.cn/live/15318569/64k.mp3
@@ -37,12 +37,11 @@ CLUB HOT | https://stream.zeno.fm/189p85yqyhhvv
 CNR-1 中国之声 | https://lhttp.qtfm.cn/live/15318317/64k.mp3
 CNR-3 音乐之声 | http://antiserver.kuwo.cn/anti.s?rid=MUSIC_190038250&response=res&format=mp3|aac&type=convert_url&br=128kmp3&agent=iPhone&callback=getlink&jpcallback=getlink.mp3
 DLR-3 大连体育广播 | https://lhttp.qingting.fm/live/1085/64k.mp3
-DLR-5 大连少儿广播 | https://lhttp.qtfm.cn/live/5022506/64k.mp3
+DLR-5 大连音乐广播 | https://lhttp.qingting.fm/live/1084/64k.mp3
 DUKEBOX RADIO中国站 惠灵顿国际学校中国校区电台 | https://stream1.themediasite.co.uk:7006/stream
 FIRST FINANCIAL BROADCAST | https://lhttp.qingting.fm/live/276/64k.mp3
 FM93 | https://lhttp.qingting.fm/live/4522/64k.mp3
 FM97 舟山交通音乐广播 | https://lhttp.qingting.fm/live/1161/64k.mp3
-FM98.3如皋人民广播电台 | https://lhttp-hw.qtfm.cn/live/20207734/64k.mp3
 FM98.6城市音乐广播·信都区融媒体中心 | https://lhttp.qingting.fm/live/20500196/64k.mp3
 FM99.1大连都市之声广播 | https://lhttp.qtfm.cn/live/1086/64k.mp3
 FM101仙居融媒体广播 | https://lhttp-hw.qtfm.cn/live/5021908/64k.mp3
@@ -51,7 +50,7 @@ FM104.1北岳之声 浑源人民广播电台 | https://lhttp-hw.qtfm.cn/live/202
 FM104.7 澧县人民广播电台 | https://lhttp-hw.qtfm.cn/live/15318178/64k.mp3
 FM105平阳电台 | https://lhttp-hw.qtfm.cn/live/5022624/64k.mp3
 FM891线上音乐台 | https://lhttp.qtfm.cn/live/20500215/64k.mp3
-FM998 舟山新闻综合广播 | https://lhttp-hw.qtfm.cn/live/5022650/64k.mp3
+FM998 舟山新闻综合广播 | https://lhttp.qingting.fm/live/1160/64k.mp3
 FRED FILM RADIO(中文) | https://s10.webradio-hosting.com/proxy/fredradiocn/stream
 FUJIAN NEWS | https://lhttp.qingting.fm/live/1731/64k.mp3
 GENSOKYO RADIO | https://stream.gensokyoradio.net/1
@@ -70,6 +69,7 @@ HEBEI NEWS | https://lhttp.qingting.fm/live/1644/64k.mp3
 HEBEI RURAL | https://lhttp.qingting.fm/live/1650/64k.mp3
 HEBEI TRAFFIC | https://lhttp.qingting.fm/live/1646/64k.mp3
 HOUSE REMIX SET2023 | https://stream.zeno.fm/seq238fmesytv
+JIAXING NEWS | https://lhttp.qingting.fm/live/1154/64k.mp3
 JINLIN VILLAGE | https://lhttp.qingting.fm/live/3977/64k.mp3
 KIANGSI FINANCIAL RADIO | http://lhttp.qingting.fm/live/5021665/64k.mp3
 KIANGSI TOURIST RADIO | http://lhttp.qingting.fm/live/20133/64k.mp3
@@ -147,7 +147,7 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 上海长三角之声广播 FM89.9 | https://lhttp-hw.qtfm.cn/live/275/64k.mp3
 上海麗都廣播電台 1940'S SHANGHAI VINTAGE JAZZ SHIDAIQU RADIO | https://radio.nitro-server.uk/listen/1940sshanghaioldtimesmusicradio/radio.mp3
 东方音乐电台 THMR | https://radio.yunmoan.cn/radio/touhou/320k
-中国·汤阴 FM90.5 | https://lhttp-hw.qtfm.cn/live/20500205/64k.mp3
+中国·汤阴 FM90.5 | http://lhttp.qingting.fm/live/20212269/64k.mp3?
 中江综合广播年代音乐994 | https://lhttp.qtfm.cn/live/20500148/64k.mp3
 中華衛視 RADIO | https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fstream.zeno.fm%2Fmqk26vrxshstv
 临淄广播·公信971 | https://lhttp-hw.qtfm.cn/live/20212204/64k.mp3
@@ -156,12 +156,12 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 北海交通音乐广播 BTR FM99.1 | https://lhttp.qtfm.cn/live/20211621/64k.mp3
 北碚综合广播·重庆嘉陵之声FM88.7 | https://lhttp-hw.qtfm.cn/live/20211692/64k.mp3
 北部湾之声 THE VOICE OF BEIBU GULF | https://lhttp-hw.qtfm.cn/live/1757/64k.mp3
-吉林旅游广播(2) | https://lhttp.qingting.fm/live/20487/64k.mp3
+吉林旅游广播(2) | https://lhttp.qingting.fm/live/1303/64k.mp3
 听梦想FM | https://lhttp-hw.qtfm.cn/live/4917/64k.mp3
 呼图壁县5G智慧电台 | https://lhttp.qtfm.cn/live/20500188/64k.mp3
-唐县经典913 | https://lhttp-hw.qtfm.cn/live/20500222/64k.mp3
+唐县经典913 | https://lhttp-hw.qtfm.cn/live/15318538/64k.mp3
 嘉兴交通经济广播 FM92.2 | https://lhttp-hw.qtfm.cn/live/1135/64k.mp3
-嘉兴对农广播 FM88.2 | https://lhttp.qingting.fm/live/15318549/64k.mp3
+嘉兴对农广播 FM88.2 | https://lhttp-hw.qtfm.cn/live/1136/64k.mp3
 嘉兴综合广播 FN104.1 | https://lhttp-hw.qtfm.cn/live/1154/64k.mp3
 固安县融媒体中心综合广播 FM107.9 | https://lhttp-hw.qtfm.cn/live/20500225/64k.mp3
 固安综合广播 1079音乐有话说 | https://lhttp-hw.qtfm.cn/live/20211619/64k.mp3
@@ -172,7 +172,7 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 威海交通广播FM102.2 FM95.0 AM1557 | https://lhttp-hw.qtfm.cn/live/20671/64k.mp3
 威海综合广播FM105.1 FM107.3 AM1206 | https://lhttp-hw.qtfm.cn/live/20669/64k.mp3
 威海音乐广播FM90.7 FM88.3 | https://lhttp-hw.qtfm.cn/live/15318612/64k.mp3
-孝昌964电台 | https://lhttp-hw.qtfm.cn/live/15318546/64k.mp3
+孝昌964电台 | http://lhttp.qingting.fm/live/5021555/64k.mp3?
 宁海新闻综合广播 FM98.9 | https://lhttp-hw.qtfm.cn/live/5022406/64k.mp3
 安丘924(FM92.4) | http://lhttp.qingting.fm/live/20212216/64k.mp3
 安溪FM946茶频率 | https://lhttp.qtfm.cn/live/5022135/64k.mp3
@@ -184,9 +184,8 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 常熟市融媒体中心综合广播 声动1008 | https://lhttp-hw.qtfm.cn/live/2792/64k.mp3
 广西教育广播 私家车930 | https://lhttp-hw.qtfm.cn/live/1756/64k.mp3
 广西文艺广播 FM950广西音乐台 | https://lhttp-hw.qtfm.cn/live/4875/64k.mp3
-广西经济广播 970女主播电台 | https://lhttp-hw.qtfm.cn/live/1754/64k.mp3
+广西经济广播 970女主播电台 | https://lhttp-hw.qtfm.cn/live/20500047/64k.mp3
 广西综合广播 新闻910 | https://lhttp-hw.qtfm.cn/live/1753/64k.mp3
-廊坊戏曲广播·飞扬105 | http://lhttp.qingting.fm/live/20211678/64k.mp3
 开平电台 飞扬956 | https://lhttp-hw.qtfm.cn/live/5037/64k.mp3
 张家口986音乐广播 | https://lhttp.qtfm.cn/live/5021801/64k.mp3
 怀远人民广播电台 FM95.1 | https://lhttp-hw.qtfm.cn/live/5021993/64k.mp3
@@ -195,7 +194,7 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 扬州邗江广播FM96.7 | https://lhttp-hw.qtfm.cn/live/20211632/64k.mp3
 新安县乐享1007 | https://lhttp.qtfm.cn/live/20500141/64k.mp3
 新都区广播电视台综合广播 新声905 | https://lhttp-hw.qtfm.cn/live/20500221/64k.mp3
-新野综合广播 FM89.8 | http://lhttp.qingting.fm/live/5022382/64k.mp3
+新野综合广播 FM89.8 | https://lhttp-hw.qtfm.cn/live/20500242/64k.mp3
 无锡新闻综合广播AM1161 | https://lhttp.qtfm.cn/live/2776/64k.mp3
 无锡新闻综合广播FM93.7 | https://lhttp.qtfm.cn/live/2777/64k.mp3
 日照交通生活广播 RZBC-2 | https://lhttp-hw.qtfm.cn/live/4005/64k.mp3
@@ -208,7 +207,7 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 桐梓电台 综合广播 | https://stream.zeno.fm/689zc32y4x8uv
 永康电台FM106.6 | https://lhttp-hw.qtfm.cn/live/15318602/64k.mp3
 江夏综合广播 魅力FM1064城市生活音乐广播 | https://lhttp-hw.qtfm.cn/live/5022716/64k.mp3
-江门新会电台 MP3 | https://lhttp-hw.qtfm.cn/live/20500035/64k.mp3
+江门新会电台 MP3 | https://lhttp-hw.qtfm.cn/live/5022660/64k.mp3
 沈阳新民广播FM103.9 | http://lhttp.qingting.fm/live/5022535/64k.mp3
 测试23 | http://d.liveatc.net/rcss2
 测试24 | http://d.liveatc.net/vhhh5
@@ -216,7 +215,7 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 测试26 | http://d.liveatc.net/rjsf
 济源广播电台FM102.0 | https://lhttp.qingting.fm/live/5022142/64k.mp3
 浦东文艺生活广播 城市沸点FM100.1 | http://lhttp.qingting.fm/live/5022341/64k.mp3
-浦东综合广播 东上海之声FM106.5 | http://lhttp.qingting.fm/live/21355/64k.mp3
+浦东综合广播 东上海之声FM106.5 | https://lhttp-hw.qtfm.cn/live/21355/64k.mp3
 涞水县怀旧音乐广播895 | https://lhttp.qtfm.cn/live/20211619/64k.mp3
 涞水县流行音乐广播999正青春 | https://lhttp-hw.qtfm.cn/live/20211620/64k.mp3
 涿州综合广播年代音乐959 | https://lhttp.qtfm.cn/live/5021381/64k.mp3
@@ -244,13 +243,13 @@ ZOEYRRMUSIC | https://stream.zeno.fm/oedlk517cufvv
 苏家屯区盛京FM105.6 | https://lhttp.qtfm.cn/live/5022520/64k.mp3
 蚌埠交通文艺广播 FM98.4 | https://lhttp-hw.qtfm.cn/live/4577/64k.mp3
 蚌埠综合广播 FM107.9 AM765 | https://lhttp-hw.qtfm.cn/live/20154/64k.mp3
-襄州综合广播 都市965汽车音乐广播 | https://lhttp-hw.qtfm.cn/live/20500108/64k.mp3
+襄州综合广播 都市965汽车音乐广播 | http://asiafm.vip:8000/fm965
 西宁新闻综合广播 FM95.6 | http://lhttp.qtfm.cn/live/5022282/64k.mp3
 贵港综合广播/贵港金曲1019/FM101.9 | https://lhttp-hw.qtfm.cn/live/20697/64k.mp3
 都江堰935爱旅游 | https://lhttp.qtfm.cn/live/20207773/64k.mp3
 鄞州区1052LOVERADIO | https://lhttp.qtfm.cn/live/5022061/64k.mp3
 金堂综合广播FM88.9 成都年代音乐怀旧好声音 | https://lhttp-hw.qtfm.cn/live/20500160/64k.mp3
-镇海104.7 NICE FM | https://lhttp-hw.qtfm.cn/live/20033/64k.mp3
+镇海104.7 NICE FM | https://lhttp-hw.qtfm.cn/live/15318388/64k.mp3
 长兴人民广播电台·UP RADIO FM97.3太湖之声 | https://lhttp.qtfm.cn/live/5022311/64k.mp3
 长春经济广播U FM88.0 | http://lhttp.qingting.fm/live/4850/64k.mp3
 长沙BIG RADIO 快乐886 | http://lhttp.qingting.fm/live/20847/64k.mp3

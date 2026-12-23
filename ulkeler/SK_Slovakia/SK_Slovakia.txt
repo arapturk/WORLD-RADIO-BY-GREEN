@@ -64,7 +64,7 @@ RADIO ZABAVA | https://stream.zeno.fm/eyac00cx1nhvv
 REGINA VÝCHOD | https://icecast.stv.livebox.sk/regina-ke_128.mp3
 REPETE | http://stream.rusyn.fm/rusyny-low.mp3
 RTVS R JUNIOR | https://icecast.stv.livebox.sk/junior_128.mp3
-RUSYN FM | https://stream.rusyn.fm/rusyny.mp3
+RUSYNFM | http://stream.rusyn.fm/rusyny.mp3
 RÁDIO 7 | https://play.radio7.sk/128
 RÁDIO AETTER | http://stream.aetter.sk:8000/aetter
 RÁDIO BESTFM | https://stream3.bestfm.sk:8000/aac

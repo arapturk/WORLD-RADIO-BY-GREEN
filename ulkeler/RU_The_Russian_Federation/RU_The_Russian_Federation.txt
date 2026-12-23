@@ -22,7 +22,7 @@
 101.RU NEOCLASSICAL | http://pub0101.101.ru:8000/stream/pro/aac/64/275?
 101.RU OPÉRA | https://srv01.gpmradio.ru/stream/pro/aac/64/96
 101.RU ROBBIE WILLIAMS | https://srv01.gpmradio.ru/stream/pro/aac/64/138
-101.RU SANDRA | https://srv01.gpmradio.ru/stream/pro/aac/64/179
+101.RU SANDRA | https://srv11.gpmradio.ru:8443/stream/pro/aac/64/179
 101.RU SCORPIONS | https://srv01.gpmradio.ru/stream/pro/aac/64/113
 101.RU TRANCE | http://pub0101.101.ru:8000/stream/trust/mp3/128/19?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpcCI6Ijc5LjI1My4xMy43MSIsInVzZXJhZ2VudCI6Ik1vemlsbGFcLzUuMCAoWDExOyBMaW51eCB4ODZfNjQ7IHJ2Ojk0LjApIEdlY2tvXC8yMDEwMDEwMSBGaXJlZm94XC85NC4wIiwidWlkX2NoYW5uZWwiOiIxOSIsInR5cGVfY2hhbm5lbCI6ImNoYW5uZWwiLCJleHAiOjE2MzY4ODYwMzJ9.0vfq2B5eNRtuEwE42pHUS9Sf_GosTmrQs0aHcPvbFj8
 101.RU АЛЕКСЕЙ БРЯНЦЕВ | https://pub0201.101.ru/stream/pro/aac/64/144
@@ -35,12 +35,15 @@
 (( RES )) | https://res.lirz.ru/listen/res/radio.mp3
 -=- RELAX-FM -=- | https://pub0102.101.ru:8443/stream/trust/mp3/128/461?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJrZXkiOiJlZDU4MTY4MDliN2ZkYzg3NWQ2NWE1YzY4YmUzYTE0MyIsIklQIjoiMTc4LjE3OC4yMDUuMzEiLCJVQSI6Ik1vemlsbGEvNS4wIChMaW51eDsgQW5kcm9pZCAxMzsgTTIxMDFLNkcgQnVpbGQvVEtRMS4yMjEwMTMuMDAyKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSAgQ2hyb21lLzEyNy4wLjY1MzMuMTAzIE1vYmlsZSBTYWZhcmkvNTM3LjM2IiwiUmVmIjoiaHR0cHM6Ly9yZWxheC1mbS5ydS8iLCJ1aWRfY2hhbm5lbCI6IjQ2MSIsInR5cGVfY2hhbm5lbCI6ImNoYW5uZWwiLCJ0eXBlRGV2aWNlIjoicGhvbmUiLCJEZXZpY2UiOiJNMjEwMUs2RyBCdWlsZCIsIkJyb3dzZXIiOiJDaHJvbWUiLCJTeXN0ZW0iOiJBbmRyb2lkIiwiZXhwIjoxNzI1MjYzMDk3fQ.XT9_PNt1Cixo0yW3LpEgsIJNkL5bEmfkTJ_otq4ZyxA
 [GTA IV] ELECTRO CHOC [GTARADIO.NET] | https://audio.gtaradio.net/4/dance_mix
+[GTA IV] FUSION FM [GTARADIO.NET] | https://audio.gtaradio.net/4/fusion_fm
 [GTA IV] INTERNATIONAL FUNK 99 [GTARADIO.NET] | https://audio.gtaradio.net/4/afro_beat
 [GTA IV] JAZZ NATION RADIO 108.5 [GTARADIO.NET] | https://audio.gtaradio.net/4/jazz_nation
 [GTA IV] K109 THE STUDIO [GTARADIO.NET] | https://audio.gtaradio.net/4/k109_the_studio
 [GTA IV] LIBERTY CITY HARDCORE [GTARADIO.NET] | https://audio.gtaradio.net/4/hardcore
 [GTA IV] LIBERTY ROCK RADIO 97.8 [GTARADIO.NET] | https://audio.gtaradio.net/4/liberty_rock
+[GTA IV] MASSIVE B SOUNDSYSTEM 96.9 [GTARADIO.NET] | https://audio.gtaradio.net/4/bobby_konders
 [GTA IV] RADIO BROKER [GTARADIO.NET] | https://audio.gtaradio.net/4/dance_rock
+[GTA IV] RAM JAM FM [GTARADIO.NET] | https://audio.gtaradio.net/4/ramjamfm
 [GTA IV] SAN JUAN SOUNDS [GTARADIO.NET] | https://audio.gtaradio.net/4/san_juan_sounds
 [GTA IV] SELF ACTUALIZATION FM [GTARADIO.NET] | https://audio.gtaradio.net/4/meditation
 [GTA IV] THE BEAT 102.7 [GTARADIO.NET] | https://audio.gtaradio.net/4/beat_95
@@ -407,14 +410,13 @@ LEFTFIELD | http://79.120.39.202:8000/leftfield
 LEGEND FM | https://legendfm.in/player/relaying.php
 LEOPARD RADIO - A SPOTTY SOUND | http://radio-server.imfurry.ru:8000/iceleo192
 LFM | https://s05.volnorez.com/live-app/900927
-LIGHTRADIO | https://lightradio.radiostream.pro/mp3
 LIKE ФМ ВОРОНЕЖ 88.8 FM | http://s0.radioheart.ru:8000/like36tuner
 LIQUID DNB STATION | http://95.47.244.172:8000/live
 LIVE UNDERFROUND RADIO | http://198.7.62.157:8043/live
 LOFI РАДИО | http://live.lofiradio.ru:8000/lofi_mp3_320
 LOFI-1 | https://live.lofiradio.ru/lofi_mp3_128
 LOVE CITY 3D | http://radio.lovecity3d.com:4100/stream
-LOVE RADIO | http://87.244.47.90:8000/rh
+LOVE RADIO | http://control1.craftradio.ru:8000/195_0bf80e58
 LOVEIS RADIO | https://myradio24.org/3355
 LUTE - RADIO CAPRICE | http://79.120.12.130:8004/lute
 LUXURY LOUNGE - CHILLWAVE & RETROWAVE | http://188.40.109.122:8000/ices2
@@ -440,6 +442,7 @@ METALCHET | https://myradio24.org/metalchet
 METARADIO | https://s2.metaradio.ru/mradio.aacp
 MFM | https://eu.stream4cast.com/proxy/mfmradio/stream
 MIDDLE EASTERN MUSIC - RADIO CAPRICE | http://79.111.119.111:8004/middleeast
+MIDTEMPO RADIO | https://radio.midtempo.net/stream
 MIKULSKI_24/7 ( ಠ┏ل͜┓ಠ ) | https://icecast.mikulski-radio.ru:8443/stream
 MILICZEJSKAYA VOLNA | https://radiomv.hostingradio.ru:80/radiomv256.mp3
 MINEPLAY FM | https://radio.nedodev.ru/stream
@@ -578,7 +581,6 @@ RADCAP - MATH ROCK | http://79.120.39.202:8004/mathrock
 RADCAP - MATHCORE | http://79.120.39.202:8004/mathcore
 RADCAP - MEDIEVAL METAL ROCK | http://213.141.131.10:8004/medievalmetal
 RADCAP - MELODIC DEATH METAL | http://79.120.77.11:9091/;
-RADCAP - MELODIC HEAVY METAL | http://79.111.119.111:8000/melodicheavy
 RADCAP - MELODIC METALCORE | http://79.111.14.76:8004/melodicmetalcore
 RADCAP - MELODIC POWER METAL | http://79.111.119.111:8004/melodicpower
 RADCAP - METALCORE | http://79.120.39.202:8004/metalcore
@@ -811,6 +813,7 @@ RADIO CAPRICE - MEDIEVAL FOLK | http://213.141.131.10:8004/medievalfolk
 RADIO CAPRICE - MEDIEVAL MUSIC | http://213.141.131.10:8000/medieval
 RADIO CAPRICE - MELODIC DEATH METAL | http://79.120.77.11:8000/melodicdeath
 RADIO CAPRICE - MELODIC HARD ROCK | http://79.111.14.76:8000/aor
+RADIO CAPRICE - MELODIC HEAVY METAL | http://79.111.119.111:8000/melodicheavy
 RADIO CAPRICE - MELODIC POWER METAL | http://79.111.119.111:8000/melodicpower
 RADIO CAPRICE - MINIMAL TECH HOUSE | http://79.111.119.111:8000/mintechhouse
 RADIO CAPRICE - MINIMAL TECH HOUSE [1] | http://79.111.119.111:8002/mintechhouse
@@ -865,7 +868,7 @@ RADIO CAPRICE - PUNK ROCK | http://79.120.77.11:8002/punk
 RADIO CAPRICE - RAPCORE | http://79.120.39.202:9043/;
 RADIO CAPRICE - RENAISSANCE MUSIC | http://213.141.131.10:8000/renaissance
 RADIO CAPRICE - ROCK / METAL BALLADS | http://79.120.77.11:8002/rockballads
-RADIO CAPRICE - ROCK BALLADS | http://79.120.77.11:9059/;stream.aac
+RADIO CAPRICE - ROCK BALLADS | http://79.120.77.11:8000/rockballads
 RADIO CAPRICE - ROOTS REGGAE | http://79.111.119.111:9047/
 RADIO CAPRICE - RUSSIAN CLUB DANCE MUSIC [1] | http://79.120.77.11:8002/clubru
 RADIO CAPRICE - RUSSIAN CLUB DANCE MUSIC [2] | http://79.120.77.11:8000/clubru
@@ -1006,7 +1009,6 @@ RADIO OLIMP 104.5 FM | https://online.olimpfm.ru/olimp?1723041635
 RADIO ORPHEUS | https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3
 RADIO PASSAZH | https://listen.radiopassazh.ru/mp3-128
 RADIO PATRIOT | http://radio.mixto.ru:8001/patriot
-RADIO PIRAMIDA | http://www.nazarovo-online.ru:8080/piramida/nazarovo
 RADIO PLED | http://radiopled.org:9000/radio_pled
 RADIO PORTAL NOVOVORONEZH | http://icecast-ext.dimfm.ru:8000/portal
 RADIO PRIBOY | http://radio05.ru:8000/priboyfm
@@ -1149,7 +1151,7 @@ RUSSIAN SONGS | http://s2.cdnradio.ru/ru-hd
 RUSSKOE RADIO | https://stream.skymedia.ee/live/RR_AAC?no-cache=1710341223893
 RUSSKOE RADIO - MOSKVA 105.7 FM | http://rusradio.hostingradio.ru/rusradio96.aacp
 RUWORSHIP 256 | https://s.ruworship.ru:8125/radio
-RUWORSHIP ПСАЛОМ | https://s.ruworship.ru:8155/stream
+RUWORSHIP ПСАЛОМ | https://s.ruworship.ru:8035/radio
 SADE | https://stream.pcradio.ru/Sade-hi
 SAKHA FM | https://icecast-saha.cdnvideo.ru/saha
 SANDRA | https://stream.pcradio.ru/Sandra-hi
@@ -1167,6 +1169,7 @@ SKA PUNK / CORE / TWO TONE - CAPRICE RADIO | http://79.111.119.111:8000/skapunk
 SKURATOV RADIO | https://s47.radiolize.com/radio/8120/radio.mp3
 SLIDE GUITAR / CAPRICE RADIO | http://213.141.131.10:8000/slideguitar
 SMOOTH JAZZ (РАДИО JAZZ) | https://jfm1.hostingradio.ru:14536/sjstream.mp3
+SOHO FM | https://listen4.myradio24.com/sohofm
 SOLOVIEV FM | https://solovievfm.hostingradio.ru/solovievfm32.aacp
 SOUL BLUES | http://79.111.14.76:8000/soulblues
 SOUL BLUES - RADIO CAPRICE | http://79.111.14.76:8004/soulblues
@@ -1216,6 +1219,7 @@ VFM | https://s.fmplay.ru/1620e629
 VIOLIN - RADIO CAPRICE | http://213.141.131.10:8004/violin
 VIPRA | https://vipra.matradio.ru/stream/live
 VISUAL / NAGOYA / OSHARE / ANGURA KEI - CAPRICE RADIO | http://79.120.12.130:8000/visualkei
+VLADIVOSTOK FM | http://vladfm.ru:8000/vfm
 VLADIVOSTOKFM_4 | https://audio.gtaradio.net/4/vladivostok
 VOICES OF THE UNIVERCE | https://stream.cassiopeia-station.ru:1175/stream
 VOLNA FM | https://listen5.myradio24.com/nvolna
@@ -1249,7 +1253,7 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 ВОКАЛОИД РАДИО (VOCALOID RADIO ON MIKUPA.RU) | http://aska.ru-hoster.com:8093/mikuparu
 ВРЕМЯ ДЖАЗА - РАДИО MONTE CARLO | https://montecarlo.hostingradio.ru/montecarlo96.aacp
 ВСЕМИРНАЯ РАДИОСЕТЬ // WORLD RADIO NETWORK – RUSSIA | http://streaming.edmradio.online:8025/WRN-R
-ГОВОРИТ МОСКВА | https://dorognoe.hostingradio.ru:8000/dorognoe1945.mp3
+ГОВОРИТ МОСКВА | https://listen7.myradio24.com/alexx333
 ГОВОРИТ МОСКВА - GOVORIT MOSKVA | https://media.govoritmoskva.ru/radio/rufm.mp3
 ГРАД ПЕТРОВ САНКТ ПЕТЕРБУРГ 73.10 УКВ | http://stream.grad-petrov.ru:8093/mp3
 ДАЛЬНОБОЙ-2 | https://listen7.myradio24.com/4807
@@ -1264,7 +1268,7 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 МАЯТНИК ФУКО (RECORD) | https://radio-srv1.11one.ru/record192k.mp3
 МОЙГИДТВ — АУДИОЭКСКУРСИИ (MOYGID.ONLINE) | https://moygid.online/radio.mp3
 МОНТЕ КАРЛО WINTER CUP | https://mc-wintercup.hostingradio.ru/wintercup96.aacp
-МЯТА GOLD | http://radiorecord.hostingradio.ru/gold96.aacp
+МЯТА GOLD | https://drh-connect.dline-media.com/gold
 НАШЕ 2.0 | https://nashe1.hostingradio.ru:18000/nashe20-128.mp3
 НЕСТАНДАРТ (AAC • 64) | https://listen.radionestandart.ru:8200/64.aac
 ОГОНËК | https://misato.ru-hoster.com:8037/stream
@@ -1279,7 +1283,7 @@ ZYDECO / CAJUN / CREOLE MUSIC - RADIO CAPRICE | http://213.141.131.10:8002/zydec
 РАДИО 100 | http://37.113.131.86:8000/100fm
 РАДИО "БЕЛАРУСЬ" / RADIO BELARUS | https://media2.datacenter.by/stream/belarusru/stream
 РАДИО "РЕДКИЕ РЫБЫ" - RARE FISHES RADIO | https://listen1.myradio24.com/8317
-РАДИО ASMR - МАССАЖ ДЛЯ ВАШИХ УШЕЙ!😍 | http://live.lofiradio.ru:8000/asmr_mp3_320
+РАДИО ASMR - МАССАЖ ДЛЯ ВАШИХ УШЕЙ!😍 | https://live.lofiradio.ru/asmr_mp3_320
 РАДИО JAZZ | http://79.120.77.11:8000/jazz
 РАДИО JAZZ 89.1 256KBPS | https://nashe1.hostingradio.ru/jazz-256
 РАДИО JAZZ CLASSIC | http://jfm1.hostingradio.ru:14536/ijstream.mp3

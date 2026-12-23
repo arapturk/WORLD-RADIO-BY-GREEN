@@ -104,7 +104,7 @@ AURATON | https://auraton.stream.laut.fm/_a_u_r_a_t_o_n_
 AUTODJ | https://bayern.streampanel.cloud:11145/stream
 BACHATA NATION RADIO | https://stream.zeno.fm/vwcq5n2rruhvv
 BACK2NOIZE RADIO | https://securestreams4.autopo.st:1558/Back2Noize
-BARIX RADIO | http://barix-ice.streamguys1.com/barix_hi
+BARIX RADIO | https://barix-ice.streamguys1.com/barix_hi
 BASSPISTOL RADIO | https://radio.basspistol.com/radio.mp3
 BEAR METAL RADIO | https://cast5.asurahosting.com/proxy/bear?mp=/stream
 BIBELRADIO | http://rs1.stream24.org:9160/stream
@@ -247,6 +247,7 @@ OPENBROADCAST.CH / MP3 | http://stream.openbroadcast.ch/256.mp3
 OPTION MUSIQUE | http://stream.srg-ssr.ch/m/option-musique/mp3_128
 PHOTEO BISTRO, FOOD & WINE FM | https://photeo.fm/api/stream/photeo-bistro.mp3
 PHOTEO DEEP WORK & CODING FM | https://photeo.fm/api/stream/photeo-focus.mp3
+PHOTEO SELECT MASTERPIECES FM | https://photeo.fm/api/stream/photeo-select.mp3
 PHOTEO SKI, POWDER & APRES FM | https://photeo.fm/api/stream/photeo-ski.mp3
 PHOTEO THERMAL SPA & SLEEP FM | https://photeo.fm/api/stream/photeo-spa.mp3
 PHOTEO TOP 100 GLOBAL CHARTS FM | https://photeo.fm/api/stream/photeo-top100.mp3
@@ -263,7 +264,6 @@ PODKAST.FM | https://podkastfm.ice.infomaniak.ch/podkastfm-128.aac
 POP RADIO ONE | https://listen.radioking.com/radio/388453/stream/439981
 POP / RADIO SWISS | https://stream.srg-ssr.ch/m/rsp/mp3_128
 POWER UP RADIO | https://powerupradio.ice.infomaniak.ch/powerupradio-192.mp3
-PROVODA.CH LEGACY MP3 | https://station.waveradio.org/provodach.mp3?irqlzgjdlfohjixsouex
 PSYTRANCELICIOUS | https://stream.laut.fm/psytrancelicious
 PSYTRANCERADIO | http://laut.fm/psytrancelicious
 PUBLIC DOMAIN CLASSICAL | http://relay.publicdomainradio.org/classical.mp3
@@ -348,7 +348,7 @@ RADIO ENZIAN | https://stream.laut.fm/radioenzian
 RADIO EVIVA | https://stream.streambase.ch/reviva/mp3-192/direct/
 RADIO FEBBRE | https://c2.radioboss.fm/stream/1149
 RADIO FESTNOZ | https://srv.webradiomanager.fr:1595/stream
-RADIO FM1 | https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6499o8o6%230%230016or1p1r381r4485n244q3016qs660%23qverpg&aw_0_1st.playerid=direct&amsparams=playerid:direct;skey:1687795894
+RADIO FM1 | https://stream.streambase.ch/radiofm1/mp3-192/chmedia-radio-web/1781426097046_90149623?metaid=1781426094456_98706427
 RADIO FREIBURG | https://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
 RADIO FREUNDESDIENST SCHWEIZ | http://radiofdch.ice.infomaniak.ch/radiofdch.mp3
 RADIO GAIA | https://strm112.1.fm/radiogaia_128
@@ -370,7 +370,7 @@ RADIO MARIA SWITZERLAND | http://dreamsiteradiocp.com:8020/stream
 RADIO MAXXIMA | https://maxxima.mine.nu/maxxima.aac
 RADIO MELODY | https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374
 RADIO MELODY SCHWEIZ | https://stream.streambase.ch/rm/mp3-192/mytuner/
-RADIO MUNOT | https://munot.ch-central-4.streaming.deliver.media/munot_mp3_128
+RADIO MUNOT | https://radio-munot.api.radiosphere.io/channels/channel-demo/stream.mp3?quality=4
 RADIO NEUE HOFFNUNG (RNH) | https://s5.radio.co/seeece1f6b/listen
 RADIO NIESEN | http://server31677.streamplus.de:10074/stream.mp3
 RADIO NORD VAUDOIS | https://rnvradionordvaudois.ice.infomaniak.ch/rnvradionordvaudois-128.mp3
@@ -418,7 +418,7 @@ RADIO SRF 2 KULTUR | https://stream.srg-ssr.ch/m/drs2/aacp_32
 RADIO SRF 2 KULTUR (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf2/aac/192
 RADIO SRF 3 | http://stream.srg-ssr.ch/m/drs3/mp3_128
 RADIO SRF 3 (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf3/aac/192
-RADIO SRF 4 NEWS | http://stream.srg-ssr.ch/m/drs4news/mp3_128
+RADIO SRF 4 NEWS | http://stream.srg-ssr.ch/srgssr/srf4news/aac/96
 RADIO SRF 4 NEWS (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf4news/aac/192
 RADIO SRF MUSIKWELLE | http://stream.srg-ssr.ch/m/drsmw/aacp_96
 RADIO SRF VIRUS - INDIE ROCK | http://streaming.swisstxt.ch/m/drsvirus/mp3_128
@@ -432,7 +432,6 @@ RADIO SVIZZERA CLASSICA | http://stream.srg-ssr.ch/m/rsc_it/mp3_128
 RADIO SWISS CLASSIC | http://stream.srg-ssr.ch/srgssr/rsc_de/aac/192
 RADIO SWISS CLASSIC DE (AAC 192) | https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192
 RADIO SWISS CLASSIC FR | https://stream.srg-ssr.ch/srgssr/rsc_fr/aac/192
-RADIO SWISS CLASSIC FRENCH | http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
 RADIO SWISS CLASSIC IT (AAC 192) | https://stream.srg-ssr.ch/srgssr/rsc_it/aac/192
 RADIO SWISS CLASSIC ITALIAN | http://stream.srg-ssr.ch/srgssr/rsc_it/aac/96
 RADIO SWISS JAZZ | http://stream.srg-ssr.ch/m/rsj/mp3_128
@@ -458,7 +457,7 @@ RADIOFR. FREIBURG | http://radiofreiburg.ice.infomaniak.ch/radiofreiburg-high.mp
 RADIOFR. FRESH | https://radiofresh.ice.infomaniak.ch/radiofresh.aac
 RADIOFR. FRIBOURG | http://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
 RADIONET+ | https://radionetplus.ice.infomaniak.ch/radionetplus-high.mp3
-RADIOSWISS | https://swiss-radio.stream.laut.fm/swiss-radio
+RADIOSWISS | http://stream.laut.fm/radioswiss
 RBG GOSPEL MUSIC | https://listen.radioking.com/radio/291364/stream/337651
 RBSW 4 SURPRISE RADIO | https://stream.laut.fm/rbsw4-surpriseradio
 RCM LA RADIO 13 ÉTOILES | https://play.radioking.io/rcmlaradio
@@ -470,7 +469,7 @@ RETE UNO / 32K AAC+ | https://stream.srg-ssr.ch/m/reteuno/aacp_32
 RFB RADIO FRÉQUENCE BLEUE | https://listen.radioking.com/radio/413467/stream/467686
 RFJ | https://rfj.ice.infomaniak.ch/rfj-high.mp3
 RFT POP | https://www.digris.ch/stream/ea902c14-7d6a-49a2-b660-0d2d4c39f703
-RHÔNE FM | http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3
+RHÔNE FM | http://rhonefm.ice.infomaniak.ch/rhonefm-high.aac
 RJB | https://rjb.ice.infomaniak.ch/rjb-high.mp3
 ROCK AND ROLL | https://stream.laut.fm/rockandrollradio
 ROCK MUSIC | https://stream.laut.fm/rock-music

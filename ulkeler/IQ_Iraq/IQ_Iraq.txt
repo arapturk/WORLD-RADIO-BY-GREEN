@@ -2,7 +2,6 @@ AHMET KAYA - ANNE BUL BENI ANNE | https://stream.zeno.fm/mk6qxx8hpm0uv
 AL RASHEED FM | https://streaming.shoutcast.com/alrasheed-fm?1719771692024
 AL-BILAD RADIO/YAQOUBI | https://streamer.radio.co/sb38bf6e66/listen
 ALSERAJ RADIO ISLAM | https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1
-ALSERAJ RADIO QURAN | http://192.99.170.8:5550/stream
 ANKAWA | http://178.32.146.187/proxy/radioankawa?mp=/1/
 BABYLON FM | https://eu7.fastcast4u.com/proxy/babylonarabia?mp=%2F1
 DARUSALAM RADIO | https://streams.radio.co/s0975ec186/listen

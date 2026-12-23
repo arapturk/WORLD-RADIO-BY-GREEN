@@ -3,6 +3,7 @@ ANT1 CYPRUS | https://r1.cloudskep.com/radio2/ant1fm/icecast.audio
 ASTRA FM | https://securestreams2.autopo.st:1106/stream
 AW RADIO LARNACA | https://cyprus.radioantennaweb.com/Larnaca
 BARKING CATS | https://stream.radiojar.com/metdnagugs8uv
+BAYRAK RADYOSU | http://sc.brtk.net:8002/*.mp3
 BFBS CYPRUS | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac
 BITRRCORD | https://c10.radioboss.fm:18095/stream
 BUTTERFLY RADIO CYPRUS | https://stream.zeno.fm/5a5phs9qkkhvv

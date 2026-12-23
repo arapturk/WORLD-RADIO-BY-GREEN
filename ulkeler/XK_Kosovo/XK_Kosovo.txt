@@ -2,7 +2,6 @@
 GLAM RADIO | https://stream.glamradio.fm:8443/glamradio
 KLAN KOSOVA FM | http://s4.radio.co/sd1d1904dc/listen
 RADIO CRITERIA | https://www.radiocriteria.com/stream
-RADIO DUKAGJINI | http://s6.voscast.com:8824/;stream.mp3
 RADIO HELIX 104.4 FM | https://radyo1.radyo-dinle.tc:8276/stream
 RADIO K4 SHQIP | http://fm.radiokfor.com:8080/;
 RADIO KOSOVA 1 | http://82.114.72.2:8088/

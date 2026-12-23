@@ -165,7 +165,9 @@ RADIOS | https://lyd.radios.no/radios_hq
 RADIOSIGNAL | https://streamer.radio.co/sd0ae56707/listen
 RADIOSTAVANGER | https://driver.radiostavanger.no/listen/radiostavanger/lav
 RADIØ BØ | https://nettradio.radiobo.com/radiobo-high
+REBELMUR RADIO | https://panel-eu-2.radiocast.net/listen/rebelmur-radio-428/radio.aac
 SABBATH RADIO | https://listen.radioking.com/radio/460760/stream/516014
+SCANSAT | https://stream.scansat.no/scansat_hq
 SCANSAT RADIO (SCANDINAVIAN SATELLITE RADIO) | https://stream.rcast.net/67165
 SOLØR RADIOEN | https://lyd.radioene.no/solor.mp3
 STUDENTRADIOEN | https://radio.srib.no/listen/studentradioen_i_bergen/srib.mp3

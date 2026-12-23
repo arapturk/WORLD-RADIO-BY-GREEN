@@ -36,7 +36,6 @@ PLAY MIX | http://stream.radiojar.com/ev2tqttc49bwv
 PRI RADIO | https://a1.asurahosting.com:8780/radio.mp3
 PRIME GOLD | https://play.primeradio.al/primegold
 PRIME RADIO | https://play.primeradio.al/prime
-PRIME SHQIP | https://play.primeradio.al/primeshqip
 RADIO 4+ | https://play.4plusmedia.tv/radio.mp3
 RADIO 7 | https://rpn.bozztv.com/radio/Med7-RadioTirana/icecast.audio
 RADIO AKSA | https://fire.doscast.com:8064/stream

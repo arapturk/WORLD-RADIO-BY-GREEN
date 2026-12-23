@@ -21,7 +21,7 @@ COLAMBO RADIO | https://sonic.streamseguro.com/8002/stream
 COLOSAL | https://streamingecuador.net:9062/stream
 CONSTELACION 91.7 FM | https://sonicpanel.zonaradio.net/8016/stream
 CONSTRUYE RADIO | https://altair.streamerr.co/stream/8160
-CONTIGO FM 104.9 | https://panel.innovatestream.pe:10852/;
+CONTIGO FM 104.9 | https://panel.innovatestream.pe:10852/stream
 CORP. STEREO 94.1 | http://stream.zeno.fm/rgbmruwhtuhvv
 CUANDO LOS ACORDEONES LLORAN CON EL VALLENATO | https://stream.zeno.fm/19ttfrgaalbuv
 CUCO | https://pluralgo.radioca.st/bakan4
@@ -125,7 +125,6 @@ RADIO ALEGRIA | https://rr5100.globalhost1.com:8156/stream
 RADIO AMIGA | http://190.57.161.179:8000/stream
 RADIO AMÉRICA 104.5 FM | https://streamingecuador.com:7030/stream?1657848016283
 RADIO ANDINA | https://grupomundodigital.com:8580/stream
-RADIO ANTENA SUR 89.5FM (LA SEÑAL DE ORO DESDE PONCE ENRIQUEZ( | https://grupomundodigital.com:8504/antenashd
 RADIO ARMONÍA 100.1 FM | https://radiohdstreaming.com/radio/8040/armonia
 RADIO ATENAS | http://stream.zeno.fm/63feuw9ezs8uv
 RADIO AUDIORAMA 105.9 LA INOLVIDABLE | https://stream.zeno.fm/kaa9ryu4tm0uv
@@ -142,7 +141,6 @@ RADIO CANELA EL ORO 100.7 FM | https://canelaradio.makrodigital.com/stream/canel
 RADIO CANELA IMBABURA 92.7 FM | https://canelaradio.makrodigital.com/stream/canelaradioibarra
 RADIO CANELA MANABÍ 102.5 FM | https://canelaradio.makrodigital.com/stream/canelaradiomanabi
 RADIO CANELA MORONA SANTIAGO 91.7 FM | https://canelaradio.makrodigital.com/stream/canelaradiomacas
-RADIO CANELA NAPO 106.1 FM | https://canelaradio.makrodigital.com/stream/canelaradionapo
 RADIO CANELA PICHINCHA | https://canelaradio.makrodigital.com/stream/canelaradioquito
 RADIO CARACOL AMBATO 91.3 FM | https://rr5100.globalhost1.com:8122/stream
 RADIO CARAVANA 750 AM GUAYAQUIL | https://streamingecuador.net:9006/stream
@@ -202,11 +200,12 @@ RADIO MARIA (CUENCA) | http://radioserver11.profesionalhosting.com:9069/stream
 RADIO MARIA ECUADOR | http://dreamsiteradiocp4.com:8010/stream
 RADIO MIX 105.7 FM | https://streaming.ecuaradios.com/radiomix/stream
 RADIO MOKAWA 93.9 FM | http://stream.hdserver.biz:9474/stream
-RADIO MÁGICA 87.7 (ECUADOR) | https://usa10.fastcast4u.com:1680/;?type=http&nocache=1683302387
+RADIO MÁGICA 87.7 (ECUADOR) | https://usa10.fastcast4u.com:1680/;?type=http&nocache=1683305161
 RADIO NACIONAL DEL ECUADOR | https://sonicpanel.zonaradio.net/8190/stream
 RADIO NAHYA | https://stream2.mcvhost.com/radionaya/
 RADIO NEXO | http://stream.zeno.fm/xvyq4g94fchvv
 RADIO ONDAS CAÑARIS FM | https://radio.cedia.org.ec/ondascanaris
+RADIO ONDAS QUEVEDEÑAS | https://streamingecuador.net/stream/oqradio
 RADIO ONLINE ECUADOR Y SU MÚSICA | https://sonic.streamseguro.com/8070/stream
 RADIO PALMERAS FM | https://accplus.tecnohost.ec:8002/stream
 RADIO PALTAS STEREO 106.9 FM | https://radio.kapchosting.com/9324/stream
@@ -231,7 +230,6 @@ RADIO SUCUMBÍOS 105.3 FM | http://aler.org:8000/radiosucumbios.mp3
 RADIO SUPER K | https://sonicpanel.zonaradio.net/8358/stream
 RADIO SUPER SOL - 96.3 FM | https://streamingecuador.com:8002/radiosupersol
 RADIO SUPREMA 93.1 FM | https://sonicpanel.zonaradio.net/8232/stream
-RADIO SUREÑA | https://sonicpanel.zonaradio.net/8010/stream
 RADIO SÚPER ESTACIÓN LATINA | https://streaming.radioestacion4.com/8044/stream
 RADIO TAMBILLO FM | https://stream.zeno.fm/sqdxmrmed8zuv
 RADIO TAMBO MIX | https://stream.zeno.fm/gey7t9er11zuv

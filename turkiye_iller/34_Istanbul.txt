@@ -12,7 +12,7 @@ DİNAMO.FM DİSCOTHEQUE | http://channels.dinamo.fm/discotheque-mp3
 DİNAMO.FM LOCODYNO | http://channels.dinamo.fm/locodyno-mp3
 DİNAMO.FM SLEEP | http://channels.dinamo.fm/sleep-mp3
 DİNAMO.FM SMOG | http://channels.dinamo.fm/smog-mp3
-DURAK TURK RADYO TV | https://live.sinirsizhost.com.tr:8046/
+DURAK TÜRK RADYO TV | https://live.sinirsizhost.com.tr/8046/stream
 ENDERUN FM | http://yayin2.canliyayin.org:7052/;*.mp3
 FIND A CUTİE <3 | https://stream.zeno.fm/lyl2uv7fcvovv
 GÖZYAŞI FM | http://yayin1.canliyayin.org:8700/;*.mp3
@@ -24,7 +24,7 @@ LOOPS RADIO ELEKTRONİCA STATION | https://ssl22.radyotelekom.com/8232/stream
 LOOPS RADIO HOUSE STATION | https://loopsdeep.ozelip.com/7806/stream
 LOOPS RADIO PROGRESSİVE | https://progressive.ozelip.com/7670/stream
 LOOPS RADIO TECHNO | https://ip179.ozelip.com/7688//asistan/stream/
-RADIO CORAX | https://stream.coraxonline.com/rdcx128.aac
+RADIO CORAX | https://stream.coraxonline.com/rdcx128.mp3
 RADIO GLAMORİZE | https://live.radioglamorize.com/stream1
 RADIO ZETZET | http://173.249.25.121:8000/
 RADYO BAŞAKŞEHİR | https://icecast.netmedya.net/rbasaksehir

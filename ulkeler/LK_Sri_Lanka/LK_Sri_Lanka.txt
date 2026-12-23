@@ -28,6 +28,7 @@ NETH FM | https://cp11.serverse.com/proxy/nethfm/stream
 PARANI GEE | http://151.80.42.191:8288/stream
 POTHIKAI FM | https://pothikaifm-unicast2u.radioca.st/stream.mp3
 PRINCE FM | https://radio-station.widhura.lk/listen/prince-fm/radio.mp3
+PUNNAGAI RADIO | https://stream.punnagaivaanoli.com/live/
 RADIO CONCH WAVE | https://radio-station.widhura.lk/listen/radio-conch-wave/radio.mp3
 RADIO PLUS EVERGREEN | https://altair.streamerr.co:8072/evergreenlive
 RADIO PLUS HITZ | https://altair.streamerr.co/stream/8054

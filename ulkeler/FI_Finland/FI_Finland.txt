@@ -4,13 +4,13 @@ DOUBLECLAP RADIO | https://s3.radio.co/scfd7273b2/listen
 FIN EST FM | http://212.47.220.188:8000/listen.mp3
 FINNRADIO | https://servidor39-5.brlogic.com:7076/live
 FUGEFM | https://streaming.broadcast.radio/fugefm
-HAMSI FM | http://radyo.hamsi.fm:8050/stream.nsv
 HAULFM | https://stream.haul.fm/haulmpfm.mp3
 HYPR DEMOSCENE RADIO | https://hypr.website/hypr.mp3
 JÄRVIRADIO | https://jarviradio.radiotaajuus.fi:9000/jr
 JÄRVIRADIO PUHE | https://jarviradio.radiotaajuus.fi:9000/jrpuhe
 KAAOS RADIO 24H CHILL | http://stream.kaaosradio.fi:8000/chill
 KAAOS RADIO TECHNO ELECTRO | http://stream.kaaosradio.fi:8000/stream2
+KAAOSRADIO - 24H | http://stream.kaaosradio.fi:8000/stream
 KAAOSRADIO CHIPTUNE | http://stream.kaaosradio.fi:8000/chip
 KARJALAINEN SYKE | https://radio.diks.fi/karjalainensyke
 KASARI | https://stream-redirect.bauermedia.fi/kasari/kasari_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
@@ -19,7 +19,6 @@ KESÄSEURARADIO | https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b
 KISS | https://stream-redirect.bauermedia.fi/kiss/kiss_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 LBC | http://ice-sov.musicradio.com/LBCLondon
 MOI WEB RADIO | https://everestcast.streams.ovh/MOIWebRadio
-NINJABOX 24/7 | https://djuplink.com/ninjabox.mp3
 NRJ | https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 PRIDE RADIO | https://streaming.radioplay.fi/fi_pride_128.mp3
 RADIO 316 | https://live.radio316.fi/listen/radio316/radio.mp3

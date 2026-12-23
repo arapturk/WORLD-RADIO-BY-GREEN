@@ -30,6 +30,7 @@ M2O | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/maste
 NO NOME RADIO | https://radiodueindie-live.akamaized.net/hls/live/2032593/radiodueindie/radiodueindie/playlist.m3u8?auth=daEbicJbwaQa5aZalc_d3boaydTd0cMbya1-bMl8rY-c0-IlwvtEp&aifp=V001
 NONAMERADIO | https://radiodueindie-live.akamaized.net/hls/live/2032593/radiodueindie/radiodueindie/playlist.m3u8?auth=daEchcLcmcgctdAajcwaZd5dRb9akcFcQas-bPBmtI-c0-HlywtGt&aifp=V001
 NOSTREAM | https://nostream.mastodon.uno/hls/0/stream.m3u8
+PRIMOCANALE TV | https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/chunklist_w1626804143.m3u8
 RADIO CAPITAL 30 SONGS | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay30songs/radiodeejay30songs/play1.m3u8
 RADIO CAPITAL CLASSIC ROCK | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalclassicrock/playlist.m3u8
 RADIO CAPITAL FUNKY TOWN | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapitalfunkytown/radiocapitalfunkytown/master_ma.m3u8
@@ -45,9 +46,9 @@ RADIO LINETTI (DEEJAY LINUS WFM) | https://streamcdnr11-4c4b867c89244861ac216426
 RADIO M2O - DANCE | https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2odance/radiom2odance/master_ma.m3u8
 RADIO M2O - ON AIR | https://streamcdnb3-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8
 RADIO TRST A | https://streamcdnr7-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/friuliaudio1/hls/friuliaudio_320/chunklist.m3u8
-RADIO YES | https://stream1.aswifi.it/radioyes/live/index.m3u8
 RADIOATTIVAINFORMAZIONE | https://radioattiva.duckdns.org/hls/radioattivainformazione/live.m3u8
 RADIOUNO | https://streamcdng2-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/radiounoita1/hls/radiounoita1_320/chunklist.m3u8
+RADIOUNOITA | https://radiounoita-live.akamaized.net/hls/live/2032820/radiounoita/radiounoita/radio1_256/chunklist.m3u8
 RAI FRIULI VENEZIA GIULIA | https://streamcdng73-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/veneziaaudio1/hls/veneziaaudio_320/chunklist.m3u8
 RAI NEWS 24 | https://streamcdnb3-8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/rainews1/hls/rainews_2400/chunklist.m3u8
 RAI RADIO 1 FVG | https://8e7439fdb1694c8da3a0fd63e4dda518.msvdn.net/veneziaaudio1/hls/playlist_mo.m3u8?auth=daEbMaiabaSbObsdycNb3b2bDccbjcoboa_-bPQhvY-c0-IjzusEr&aifp=V001

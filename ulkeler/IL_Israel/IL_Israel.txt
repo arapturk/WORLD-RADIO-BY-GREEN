@@ -16,7 +16,7 @@ DESCUBRE LA BIBLIA RADIO 24/7 | https://icy.cloudrad.io/1975a353
 DIZGRAF RADIO | https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3
 ECO99FM | https://eco-live.mediacast.co.il/99fm_aac
 ECO 99FM | https://eco01.livecdn.biz/ecolive/99fm_aac/icecast.audio?hash=1559501510715.m4a
-ELI NISMAN RADIO | http://listen6.myradio24.com:9000/25715
+ELI NISMAN RADIO | https://listen6.myradio24.com/25715
 FREEFM.LK - ISRAEL SINHALA RADIO | https://stream.zeno.fm/safpyxcy2ebtv
 GALEI ZAHAL | http://glzwizzlv.bynetcdn.com/glz_mp3
 GALGALATZ 91.8 FM | https://glzwizzlv.bynetcdn.com/glglz_mp3?awCollectionId=misc&awEpisodeId=glglz
@@ -109,7 +109,7 @@ UP2DANCE RADIO | https://icecast.live/up2dance
 YABOOS FM | https://stream.yaboos.fm/live
 YSTREAM | https://ystream.live/ystream-mp3
 ZE ROCK RADIO | https://rocky.kupernet.com/stream
-ЛУЧШЕЕ РАДИО | https://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz
+ДУША КАВКАЗА | https://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz
 גלגלצ - GLGLZ | https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE
 הקצה - HAKATZE | http://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
 כאן 88 | https://29073.live.streamtheworld.com/KAN_88.mp3

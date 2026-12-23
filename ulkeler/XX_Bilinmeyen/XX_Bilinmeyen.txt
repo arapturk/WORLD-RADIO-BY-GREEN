@@ -185,21 +185,21 @@ BIGFM BADEN-WÜRTTEMBERG | http://streams.bigfm.de/bigfm-bw-128-mp3
 BIGFM BIGBALKAN | http://streams.bigfm.de/bigfm-balkan-128-mp3
 BIGFM BIGSES | http://streams.bigfm.de/bigfm-turkey-128-mp3
 BIGFM CHARTS | http://streams.bigfm.de/bigfm-charts-128-mp3
-BIGFM DANCE | http://streams.bigfm.de/bigfm-dance-64-aac
+BIGFM DANCE | http://streams.bigfm.de/bigfm-dance-128-mp3
 BIGFM DEUTSCH RAP | http://streams.bigfm.de/bigfm-deutschrap-64-aac
 BIGFM DEUTSCHER HIP-HOP | http://streams.bigfm.de/bigfm-dhiphopcharts-128-aac
 BIGFM DEUTSCHLAND ORIGINAL | http://streams.bigfm.de/bigfm-deutschland-128-aac?usid=0-0-H-A-D-30
 BIGFM EDM & PROGRESSIVE | http://streams.bigfm.de/bigfm-nitroxedm-128-aac
-BIGFM GROOVE NIGHT | http://streams.bigfm.de/bigfm-groovenight-128-mp3
-BIGFM HIP HOP | http://streams.bigfm.de/bigfm-hiphop-128-mp3
+BIGFM GROOVE NIGHT | http://streams.bigfm.de/bigfm-groovenight-128-aac
+BIGFM HIP HOP | http://streams.bigfm.de/bigfm-hiphop-64-aac
 BIGFM LATIN BEATS | http://streams.bigfm.de/bigfm-latinbeats-128-mp3
 BIGFM MASHUP | http://streams.bigfm.de/bigfm-mashup-128-mp3
-BIGFM OLDSCHOOL RAP & HIP-HOP | http://streams.bigfm.de/bigfm-oldschool-128-aac
-BIGFM RAP FEATURE | http://streams.bigfm.de/bigfm-rapfeature-128-aac
-BIGFM REGGAE VIBEZ | http://streams.bigfm.de/bigfm-reggaevibes-128-mp3
-BIGFM RHEINLAND-PFALZ | http://streams.bigfm.de/bigfm-rlp-128-mp3
+BIGFM OLDSCHOOL RAP & HIP-HOP | http://streams.bigfm.de/bigfm-oldschool-128-mp3
+BIGFM RAP FEATURE | http://streams.bigfm.de/bigfm-rapfeature-64-aac
+BIGFM REGGAE VIBEZ | http://streams.bigfm.de/bigfm-reggaevibes-64-aac
+BIGFM RHEINLAND-PFALZ | http://streams.bigfm.de/bigfm-rlp-64-aac
 BIGFM RNB | http://streams.bigfm.de/bigfm-rnb-64-aac
-BIGFM ROCK AM RING | http://streams.bigfm.de/bigfm-rockamring-64-aac
+BIGFM ROCK AM RING | http://streams.bigfm.de/bigfm-rockamring-128-mp3
 BIGFM SUNSET LOUNGE | http://streams.bigfm.de/bigfm-sunsetlounge-128-aac
 BIGFM URBAN CLUB BEATS | http://streams.bigfm.de/bigfm-urbanclubbeats-128-aac
 BIGFM US RAP | http://streams.bigfm.de/bigfm-usrap-128-aac
@@ -261,12 +261,12 @@ DARK METAL-RADIO | http://stream.laut.fm/dark-metal-radio
 DARKLUPU | http://stream.laut.fm/darklupu
 DE ESPRIT 128 | https://stream.laut.fm/esprit
 DE INSTRUMENTÁL 128 | http://android.powersender.de:8030/rmninstrumental
-DELTA RADIO - ANDERS XMAS | http://streams.deltaradio.de/x-mas/aac-64
+DELTA RADIO - ANDERS XMAS | http://streams.deltaradio.de/x-mas/mp3-192
 DELTA RADIO - BUZZ BEAT BOUTIQUE | http://streams.deltaradio.de/delta-bbb/aac-64
 DELTA RADIO - I LOVE HAMBURG | http://streams.deltaradio.de/hh/aac-64
 DELTA RADIO - KPOP | http://streams.deltaradio.de/kpop/aac-64
 DELTA RADIO - TOP100 DANCE | http://streams.deltaradio.de/dance/aac-64
-DELTA RADIO - TOP100 DEUTSCHRAP | http://streams.deltaradio.de/deutschrap/aac-64
+DELTA RADIO - TOP100 DEUTSCHRAP | http://streams.deltaradio.de/deutschrap/mp3-192
 DELTA RADIO - TOP100 MALLE PARTY | http://streams.deltaradio.de/malle/mp3-192
 DELTA RADIO - TOP100 PARTY | http://streams.deltaradio.de/party/mp3-192
 DELTA RADIO - UNPLUGGED | http://streams.deltaradio.de/delta-unplugged/aac-64
@@ -305,6 +305,7 @@ ESPRESS FM | http://cast4.audiostream.com.br:8648/aac
 EURORADIO.FM | http://stream.euroradio.fm:8000/euroradio1
 EURORADIO.FM - ТОЛЬКI BY | http://stream.euroradio.fm:8000/euroradio5
 EWTN - RADIO CATÓLICA MUNDIAL | https://ewtn-ice.streamguys1.com/spanish-aac
+EWTN CATHOLIC RADIO | https://ewtn-ice.streamguys1.com/english-aac
 EX YU NAXI RADIO | http://naxidigital-exyu128.streaming.rs:8240/
 EX-YU RADIO CAPRIS | http://stream02.exit.si:8000/EXYU
 EXCLUSIVELY ELTON JOHN | https://streaming.exclusive.radio/er/eltonjohn/icecast.audio
@@ -443,6 +444,7 @@ KCCKJAZZ2 | http://stream.kcck.org/kcckjazz2
 KFJC | http://netcast.kfjc.org/kfjc-128k-mp3
 KFM 94.5 | https://playerservices.streamtheworld.com/api/livestream-redirect/KFM.mp3
 KISS 92 | http://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92AAC.aac?tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6IjIxMDY0IiwiaWF0IjoxNTgxNTE0MTQ4LCJ0ZC1yZWciOmZhbHNlfQ.k8L5xHd8S01FJ9a9QVxd8A48Eli9O_V9N89aiKkli48
+KISS PROTON | http://icecast1.play.cz/kissproton128.mp3
 KLASSIK RADIO - LOUNGE | https://stream.klassikradio.de/lounge/mp3-192/surfmusik
 KLASSIK RADIO JMJ | http://stream.klassikradio.de/jmjarre/mp3-192/stream.klassikradio.de/
 KMNO 91.7 FM MANA'O RADIO MAUI | http://tektite.streamguys1.com:5250/live
@@ -511,7 +513,6 @@ NAXI RADIO - CAFE RADIO | http://naxidigital-clubbing128.streaming.rs:8090/;stre
 NAXI RADIO - CLASSICAL | http://naxidigital-classic128.streaming.rs:8030/;stream.nsv
 NAXI RADIO - DANCE | http://naxidigital-dance128.streaming.rs:8110/;stream.nsv
 NAXI RADIO - FRESH | http://naxidigital-fresh128.streaming.rs:8210/;stream.nsv
-NAXI RADIO - GOLD | http://naxidigital-gold128.streaming.rs:8060/;stream.nsv
 NAXI RADIO - HOUSE | http://naxidigital-house128.streaming.rs:8000/;stream.nsv
 NAXI RADIO - JAZZ | http://naxidigital-jazz128.streaming.rs:8170/;stream.nsv
 NAXI RADIO - LOVE | http://naxidigital-love128.streaming.rs:8100/;stream.nsv
@@ -574,7 +575,6 @@ RADIO 10 90'S HITS | https://playerservices.streamtheworld.com/api/livestream-re
 RADIO 10 DISCO CLASSICS | https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR23.mp3?dist=tunein
 RADIO 10 LOVE SONGS | https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR04.mp3?dist=tunein
 RADIO 31 2000S | http://2000er.stream.laut.fm/2000er?t302=2018-03-11_09-46-13&uuid=4aedf967-8bec-4e7f-9eff-f44434694924
-RADIO 66 | http://ice3.abradio.cz/route128.mp3
 RADIO 404 | http://www.radioking.com/play/radio404
 RADIO 538 | http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538AAC.aac
 RADIO - MELODIE | https://radiomelodie.schlagerparadies.de/radiomelodie
@@ -688,17 +688,17 @@ RADIO REGENBOGEN - JUST BLACK | http://streams.regenbogen.de/rr-justblack-64-aac
 RADIO REGENBOGEN - KINDERLIEDER | http://streams.regenbogen.de/rr-kinderlieder-64-aac
 RADIO REGENBOGEN - KONFETTI PARTY | http://streams.regenbogen.de/rr-konfettiparty-128-mp3
 RADIO REGENBOGEN - METAL | http://streams.regenbogen.de/rr-metal-128-mp3
-RADIO REGENBOGEN - METALLICA | http://streams.regenbogen.de/rr-metallica-128-mp3
+RADIO REGENBOGEN - METALLICA | http://streams.regenbogen.de/rr-metallica-64-aac
 RADIO REGENBOGEN - MODERN ROCK | http://streams.regenbogen.de/rr-modernrock-128-mp3
 RADIO REGENBOGEN - MUSICAL UND FILMHITS | http://streams.regenbogen.de/rr-musical-128-mp3
 RADIO REGENBOGEN - OLDIES | http://streams.regenbogen.de/rr-oldies-64-aac
-RADIO REGENBOGEN - SALSA PARTY | http://streams.regenbogen.de/rr-latin-64-aac
-RADIO REGENBOGEN - SCHLAGER | http://streams.regenbogen.de/rr-schlager-64-aac
+RADIO REGENBOGEN - SALSA PARTY | http://streams.regenbogen.de/rr-latin-128-mp3
+RADIO REGENBOGEN - SCHLAGER | http://streams.regenbogen.de/rr-schlager-128-mp3
 RADIO REGENBOGEN - SOFT UND LAZY | http://streams.regenbogen.de/rr-lounge-64-aac
 RADIO REGENBOGEN - TOP40 | http://streams.regenbogen.de/rr-top40-64-aac
 RADIO REGENBOGEN - UNPLUGGED | http://streams.regenbogen.de/rr-unplugged-64-aac
 RADIO REGENBOGEN - WORKOUT | http://streams.regenbogen.de/rr-workout-64-aac
-RADIO REGENBOGEN IN THE MIX | http://streams.regenbogen.de/rr-inthemix-64-aac
+RADIO REGENBOGEN IN THE MIX | http://streams.regenbogen.de/rr-inthemix-128-mp3
 RADIO ROCIANA | http://streaming.radiorociana.com:8000/;stream.mp3
 RADIO RUR | http://stream.lokalradio.nrw/444z7wm
 RADIO RUSSKIJ BERLIN | http://rb-stream.de:8000/rrb_64.mp3
@@ -788,9 +788,9 @@ RPR1.COUNTRY | http://streams.rpr1.de/rpr-country-128-mp3
 RPR1.DEUTSCH-POP | http://streams.rpr1.de/rpr-deutschpop-128-mp3
 RPR1.HEAVY METAL | http://streams.rpr1.de/rpr-metal-128-mp3
 RPR1.KINDERLIEDER | http://streams.rpr1.de/rpr-kinder-128-mp3
-RPR1.NEUE DEUTSCHE WELLE | http://streams.rpr1.de/rpr-ndw-128-mp3
+RPR1.NEUE DEUTSCHE WELLE | http://streams.rpr1.de/rpr-ndw-64-aac
 RPR1.OLD SCHOOL HIP-HOP | http://streams.rpr1.de/rpr-hiphop-64-aac
-RPR1.OLDIES | http://streams.rpr1.de/rpr-oldies-64-aac
+RPR1.OLDIES | http://streams.rpr1.de/rpr-oldies-128-mp3
 RPR1.PAPPNASEN-PLAYLIST | http://streams.rpr1.de/rpr-pappnasen-128-mp3
 RPR1.SCHLAGERHITS | http://streams.rpr1.de/rpr-schlagerhits-128-mp3
 RPR1.SOMMERHITS | http://streams.rpr1.de/rpr-summerfeeling-128-mp3
@@ -800,7 +800,7 @@ RPSFM2 | https://www.radioking.com/play/rpsfm
 RSA-SACHSEN | http://streams.rsa-sachsen.de/rsa-live/mp3-192/mediaplayerrsa
 RSH LIVE | http://streams.rsh.de/rsh-live/mp3-128/streams.rsh.de
 RTL - DEUTSCHLANDS HIT-RADIO | http://stream.rtlradio.de/rtl-de-national/aac-64
-RTL - DEUTSCHLANDS HIT-RADIO / REGIONAL | http://stream.rtlradio.de/rtl-de-ukw/aac-64
+RTL - DEUTSCHLANDS HIT-RADIO / REGIONAL | http://stream.rtlradio.de/rtl-de-ukw/mp3-192
 RTL RADIO LËTZEBUERG | http://sc-rtllive.newmedia.lu/;stream.nvs
 RUSRADIO | https://rusradio.hostingradio.ru/rusradio96.aacp?0.11717062738654982
 RUWORSHIP | https://s.ruworship.ru:8005/radio
@@ -856,7 +856,6 @@ SPREE | https://stream.spreeradio.de/spree-live/mp3-128/konsole/?context=fHA6LTE
 SPRINGSTEENFM | http://stream.springsteenfm.com/springsteenfm.mp3
 SR3 - SCHLAGERWELT | http://liveradio.sr.de/sr/sr3c1/mp3/128/stream.mp3?aggregator=custom1
 SR 1 | https://liveradio.sr.de/sr/sr1/mp3/128/stream.mp3?aggregator=surfmusik-de
-SR P1 | https://live1.sr.se/p1-mp3-96
 STALGA | http://stream.laut.fm/d-j-w
 STARPOINTRADIO | http://starpoint-tx.hippynet.co.uk:8084/stream.mp3
 STREFADOBREJMUZY | http://4stream.pl:18226/;
@@ -880,6 +879,7 @@ THE WAVE - RELAXING RADIO | http://stream.thewaveradio.de/wave-live/mp3-192
 TIMES RADIO | https://timesradio.wireless.radio/stream
 TOK-FM | http://poznan5-4.radio.pionier.net.pl:8000/tuba10-1.mp3
 TOP FM BASE | http://live.topfm.hu:8000/base.mp3
+TOP FM OLDIES | http://live.topfm.hu:8000/oldies.mp3
 TOP FM RÁDIÓ | http://live.topfm.hu:8000/radio
 TREFFPUNKT EVERGREEN | http://stream.laut.fm/treffpunkt-evergreen
 UCB IRELAND | https://stream.btsstream.com:8022/ucbireland

@@ -42,6 +42,8 @@ GREAT LIGHT RADIO | https://stream.zeno.fm/n7dcphg4i0quv
 GREEN RADIO UGANDA | https://servidor17-1.brlogic.com:7940/live?source=12124
 HASKE FM 106.9 | https://eu8.fastcast4u.com/proxy/haskefm?mp=%2F1
 HIT FM | https://stream2.voltsradio.com/listen/hit_95.9fm/radio.mp3
+HOD RADIO | https://servidor21.brlogic.com:7766/live
+HOPE RADIO | https://fm.imediaport.com/theark
 IMPACT BUSINESS RADIO | https://radio.ibr925fm.com:8030/radio.mp3
 INFORM ME RADIO | http://stream.zeno.fm/ta1fke6sz1zuv
 INNWORD REVIVAL NOW RADIO | https://edge.mixlr.com/channel/peweq
@@ -69,6 +71,7 @@ PIDGIN RADIO | https://stream.rcast.net/66702
 PRECES RADIO | https://s4.radio.co/s522dfe16a/listen
 RADIOTIWA | https://stream.zeno.fm/tvqvamkwe5zuv
 RCCG CENTRAL PARISH RADIO | https://s2.radio.co/s82911d13a/low
+RFI HAOUSSA | http://live02.rfi.fr/rfihaoussa-96k.mp3
 RHYTHM 93.7 FM LAGOS | https://rhythmfmlagos-atunwadigital.streamguys1.com/rhythmfmlagos
 SOBI 101.9 FM | https://stream.zeno.fm/si0ecanwsm4vv
 SOFTLIFE AFROFUSION RADIO | https://a10.asurahosting.com:7540/radio.mp3

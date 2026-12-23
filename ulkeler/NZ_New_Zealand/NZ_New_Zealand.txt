@@ -74,7 +74,7 @@ MORE FM WAIKATO | https://mediaworks.streamguys1.com/more-ham-high_icy
 MOREFM | https://mediaworks.streamguys1.com/more_net_icy
 MOUNTAINSIDE FM | http://stream.nrgkits.co.nz:5000/mountainside
 MOUTHFULL RADIO | https://mouthfull-radio.radiocult.fm/stream
-MUSHROOM ESCAPE | http://listen.mushroomfm.com/escape-plain
+MUSHROOM ESCAPE | https://cast3.my-control-panel.com/proxy/jonatha1/escape?1664781783632
 MUSHROOM FM | http://listen.mushroomfm.com/live-plain
 MY DEE JAY RADIO | https://radio.mydeejayradio.com/listen/my_dee_jay_radio/radio.mp3
 NEW ZEALAND CHINESE | https://s26.myradiostream.com/:20274/listen.mp3
@@ -83,6 +83,7 @@ NEWSTALK ZB | https://playerservices.streamtheworld.com/api/livestream-redirect/
 NGA IWI FM | http://apple.irirangi.net:8000/D_Nga_Iwi.aac
 NIU FM - AAC | https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC
 NIU FM - MP3 | https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC
+NOOR AL QURAN NZ | https://nooralquran.org.nz/noor.aac
 NOW! | https://broadcast.airwaven.com/radio/8000/radio.mp3
 NUI FM | https://nuifmjac-gecko.radioca.st/index
 OAMARU HERITAGE RADIO | http://202.9.116.204:8000/ohrweb
@@ -112,7 +113,7 @@ RADIO TE AROHA 88FM | https://c2.radioboss.fm:18440/stream
 RADIO UNIVERSO FM | https://stationplaylist.com:7140/listen.aac
 RADIO WAATEA | http://apple.irirangi.net:8000/I_Waatea.aac
 RADIOACTIVE.FM / 88.6FM | https://radio123-gecko.radioca.st/radioactivefm
-RADIOWAVE NZ | https://stream.radiowavenz.com/stream-aac
+RADIOWAVE NZ | https://stream.radiowavenz.com/stream
 RAG-FM 107.7FM | https://cast6.asurahosting.com/proxy/ragfmcom/stream
 RAGLAN COMMUNTIY RADIO | https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956
 RAUKAWA FM | http://apple.irirangi.net:8000/W_Raukava.aac

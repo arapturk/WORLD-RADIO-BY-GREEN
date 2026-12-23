@@ -1,7 +1,7 @@
 88.3JIA CANTOPOP - BEST OF ALL TIME CANTONESE SONG | https://22253.live.streamtheworld.com/HARRYS_S02.mp3
 938 NOW RADIO | http://playerservices.streamtheworld.com/api/livestream-redirect/938NOWAAC.aac
 973FM BLASTS THAT LAST | http://c16.radioboss.fm:8115/autodj
-987 | https://22393.live.streamtheworld.com/987FM_PREM.aac
+987 | https://playerservices.streamtheworld.com/api/livestream-redirect/987FM_PREM.aac
 AXR MANILA | https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_MANILA.mp3
 AXR SINGAPORE | http://28103.live.streamtheworld.com/AXR_SINGAPORE_SC
 BARAKATH RADIO | https://stream.rcs.revma.com/cy0s94xf268uv
@@ -37,4 +37,4 @@ WARNA | http://playerservices.streamtheworld.com/api/livestream-redirect/WARNA94
 WARNA 942 | https://playerservices.streamtheworld.com/api/livestream-redirect/WARNA942FM_PREM.aac
 XRADIO | https://azura.xradio.zone/listen/xradio/radio.mp3
 XRADIO: THE WORLDWIDE SUPERSTATION | http://xradio.zone:9420/stream.mp3
-YES 933 | https://28393.live.streamtheworld.com/YES933_PREM.aac
+YES 933 | https://playerservices.streamtheworld.com/api/livestream-redirect/YES933_PREM.aac

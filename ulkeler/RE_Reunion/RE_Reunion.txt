@@ -7,7 +7,6 @@
 ANTENNA WEB SAINT-DENIS | https://tinyurl.com/AntennaWebSaint-Denis
 AZOT RADIO | https://azotradio1.ice.infomaniak.ch/azotradio1-128.mp3
 CANAL RADIO JEUNESSE | https://listen.radioking.com/radio/715361/stream/781022
-CAPITAL FM RÉUNION | https://capitalfmreunion.ice.infomaniak.ch/capitalfmreunion.mp3
 CHÉRIE FM RÉUNION | https://streaming.nrjaudio.fm/ouw82wsk6j4d
 EXO FM | https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac
 EXO FM REUNION | https://exofmreunion.ice.infomaniak.ch/exofmreunion-128.aac

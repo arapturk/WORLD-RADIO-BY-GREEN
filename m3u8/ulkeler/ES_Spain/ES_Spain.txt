@@ -105,13 +105,14 @@ ONDA REGIONAL MUSICA (MURCIA) | https://crmlive.redctnet.es/liveedge/orm/ormmusi
 ONDA REGIONAL MÚSICA | https://crmlive.redctnet.es/liveedge/orm/ormmusical/chunklist_w835504041.m3u8
 ONDACERO BADAJO | https://atres-live.ondacero.es/live/delegaciones/oc/badajoz/bitrate_1.m3u8
 ONDACERO CARTAGENA | https://atres-live.ondacero.es/live/delegaciones/oc/cartagena/bitrate_1.m3u8
-ONDACERO CASTELLÓN | https://19993.live.streamtheworld.com/OC_CASTELLONAAC/HLS/playlist.m3u8
+ONDACERO CASTELLÓN | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CASTELLONAAC.m3u8
 ONDACERO GRANADA | https://atres-live.ondacero.es/live/delegaciones/oc/granada/bitrate_1.m3u8
 ONDACERO MALLORCA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALLORCAAAC.m3u8
 ONDACERO MURCIA | https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MURCIAAAC.m3u8
 PP | https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/media_0.m3u8
 RADIO5 MELILLA | https://rnelivestream.rtve.es/rne5/mel/master.m3u8
 RADIO 5 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main.m3u8
+RADIO EDUNEU 1: ELECRRICCIRCUS | https://radio.eduneu.eu/hls/radio1/live.m3u8
 RADIO GALEGA | https://crtvg-radiogalega-hls.flumotion.cloud/playlist.m3u8
 RADIO GALEGA MÚSICA | https://crtvg-radiogalega-musica-hls.flumotion.cloud/playlist.m3u8
 RADIO MARBELLA | https://streaming.rtvmarbella.tv/hls/streamingradio.m3u8
@@ -128,7 +129,6 @@ RNE RADIO NACIONAL | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8
 RNE RÀDIO 4 | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main_dvr.m3u8?hdnts=exp=1782392866~hmac=8ebec3f5f9443fbf60b0b65e094ee9e561e3dc720b976e24a3000d0a68687b14&idasset=1712438
 ROCK FM (ESPAÑA) | http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8
 ROCK FM BARCELONA | https://rockfm-barcelona.flumotion.com/playlist.m3u8
-RTVCE | https://5924d3ad0efcf.streamlock.net/ceutaradio/ceutaradiolive/playlist.m3u8
 RÀDIO 4 RNE | https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main.m3u8
 SON GALICIA RADIO | https://crtvg-songalicia-hls.flumotion.cloud/chunklist_b300000.m3u8
 TVLEGANÉS | https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8

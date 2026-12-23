@@ -43,9 +43,8 @@ CK BLEU | https://mixmyday.ice.infomaniak.ch/bleu128.mp3
 CK DEEJAY | https://radio-pub.be/CKDJ/ckdjmix.mp3
 CK RADIO | https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
 CK RADIO BELGIQUE | https://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
-CLASS. 21 | https://radios.rtbf.be/classic21-128.mp3
 CLASSIC21 | http://radios.rtbf.be/classic21-128.mp3
-CLASSIC 21 80'S NEW WAVE | https://radio.rtbf.be/c21-80nw/mp3-128/me
+CLASSIC 21 80'S NEW WAVE | https://redbeemedia.streamabc.net/redbm-c2180snw-mp3-128-2391383?sABC=65084369%230%232qqpnss01895rqr0s8oq129o03s183o0%23zr&aw_0_1st.playerid=me&amsparams=playerid:me;skey:1695040361
 CLASSIC 21 80’S HITS | https://radio.rtbf.be/c21-80s/mp3-128/me
 CLASSIC 21 BLUES | https://radios.rtbf.be/wr-c21-blues-128.mp3
 CLASSIC 21 METAL | http://radio.rtbf.be/c21-metal/aac-128/fl
@@ -71,7 +70,7 @@ ENJOY | https://flux.radioflow.fr/enjoyradio/stream?t=1793895586668
 EQUINOXE, LA RADIO DÉCOUVERTE | https://stream.equinoxenamur.be/Equinoxe.mp3
 EVENTBE RADIO | https://eventbe.radioca.st/stream
 EXTRAFM | https://cast5.my-control-panel.com/proxy/marcel/stream
-FAMILIE RADIO ENJOY FM | http://live.radiostudio.be/enjoyfm
+FAMILIE RADIO ENJOY FM | https://live.radiostudio.be/enjoyfm
 FAMILY RADIO (BELGIË/BELGIQUE/BELGIEN) | http://www.clubfmserver.be:8000/family.mp3
 FG-XTRA | https://stream.rcs.revma.com/w33p2cfap98uv
 FG.BE - VLAANDEREN | http://radiofg.impek.com/fga
@@ -88,7 +87,7 @@ GALAXIE BELGIUM | https://listen.radioking.com/radio/583019/stream/643364
 GAVEROMROEP | http://s43.myradiostream.com:18192/
 GEEL FM | http://geelfm.nsupdate.info:8080/geelfm.mp3
 GOEIEDAG RADIO | https://stream.goeiedagradio.be/
-GOLD FM | http://stream.goldfm.be:1061/station.mp3
+GOLD FM | https://onair.goldfm.be:8000/stream
 GOLDEN COUNTRY SONGS | https://goldencountry-radiohosting.radioca.st/stream
 GOLDIES RADIO | http://goldiesradio.radioca.st:8565/stream
 GOODIES | https://goodies.stream.laut.fm/goodies
@@ -149,6 +148,7 @@ LIBELLE RADIO | https://stream.libelle.be/libelle_livestream.aac?FLID=5
 LN RADIO | http://stream.rcs.revma.com/th89pet3pzzuv
 LOKALE RADIO LANAKEN | http://s2.ssl-stream.com:8070/1;
 LOUÏZ | https://louizradio.ice.infomaniak.ch/louizradio-128.aac
+LRM MAASEIK | https://stream.intronic.nl/lrmradio
 M789 | https://listen.radioking.com/radio/407248/stream/459655
 MAGIC RADIO HERENTALS | http://shoutcast.movemedia.eu/pdgfm
 MAX FM | https://direct.maxfm.be:8000/maxfm
@@ -162,7 +162,6 @@ MENT55 | https://stream.rcs.revma.com/84srhsh3axcwv
 MENTPOPRADIO | https://stream.rcs.revma.com/uus43hh3axcwv
 MIG | https://cast1.torontocast.com:2645/stream
 MINT RADIO | https://mint.ice.infomaniak.ch/mint-mp3-128.mp3
-MIXX FM CHARLEROI | https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3
 MNM | http://icecast.vrtcdn.be/mnm-high.mp3
 MNM HITS | http://icecast.vrtcdn.be/mnm_hits-high.mp3
 MOOI RADIO 106.6 FM MECHELEN,BE | http://mooiradio.live-streams.nl/
@@ -248,7 +247,7 @@ RADIO BONHEUR | http://163.172.96.134:8172/
 RADIO BONHEUR (BE) | https://france1.coollabel-productions.com/proxy/radiobonheur317/stream
 RADIO BOO | https://stream03.level27.be/;stream.mp3https://stream03.level27.be/;stream.mp3
 RADIO CAMPUS | http://streamer.radiocampus.be/stream.mp3
-RADIO CAMPUS BXL 92.1 [AAC+] | https://streamer.radiocampus.be/stream.aacplus
+RADIO CAMPUS BXL 92.1 [AAC+] | https://www.radiocampus.be/stream/stream.aacplus
 RADIO CENTRAAL | http://streams.movemedia.eu/centraal
 RADIO CENTRAAL 106.7FM | http://streams.movemedia.eu:8530/
 RADIO CHEVAUCOIR | https://radio10.pro-fhi.net/flux-nqjpklks/stream
@@ -327,6 +326,7 @@ RADIO QUARTZ | http://manager2.streaming-ingenierie.fr:8026/;stream.mp3
 RADIO QUI CHIFEL | http://5.39.80.55:8000/
 RADIO RAND | http://s44.myradiostream.com:8612/listen.m4a
 RADIO REFLEX | http://shoutcast2.wirelessbelgie.be:8510/
+RADIO REVERS | https://www.radioking.com/play/radio-revers
 RADIO RGR 2 | https://media1.hostin.cc/rgr2.mp3
 RADIO RGR CLASSIC HITS ROTSELAAR, BE | https://stream1.rgrfm.be/
 RADIO RGR DANCE ROTSELAAR, BE | https://stream2.rgrfm.be/
@@ -339,10 +339,12 @@ RADIO STAD | https://shoutcast2.wirelessantwerpen.be/stad/live
 RADIO STAD LEGENDS | https://stream.rcs.revma.com/6d377vw1ps3vv
 RADIO STAR | https://stream.radiostar.be/
 RADIO STARS 98.5 FM | http://ks393340.kimsufi.com:8000/RadioStars-Ant
-RADIO STARS 98.5 FM & DAB+ (BELGIUM) | http://stream.radiostars.be:8000/RadioStars.mka
+RADIO STARS 98.5 FM & DAB+ (BELGIUM) | http://stream.radiostars.be:9850/RadioStars.mka
+RADIO STARS FM & DAB+ | https://proxy.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
 RADIO SUD | https://streaming.domainepublic.net/radiosud.mp3
 RADIO SUNSHINE 97,5 OSTBELGIEN | https://stream.radio-sunshine.info/live
 RADIO SUPERSTAR BELGIUM | http://95.216.112.183:8000/stream
+RADIO SUPERSTAR CLASSICS | https://masterdomains.be:8443/stream/2/
 RADIO TAMARA | http://audiostreamen.nl:8006/
 RADIO TEQUILA - DEINZE 105.1 FM | http://s5.myradiostream.com:43942/stream
 RADIO TRL | http://stream.radiotrl.be:8000/RadioTRL
@@ -351,6 +353,7 @@ RADIO UNISSONS© | https://listen.radioking.com/radio/407869/stream/460312
 RADIO UTOPIA BAAL, BE | http://radioutopia.beheerstream.nl:8030/stream
 RADIO VALENCIA 105 FM - MEER, BE | https://stream.radiovalencia.be/
 RADIO VIBRATION | https://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high.mp3
+RADIO VICTORIA | https://streamer1.radiovictoria.be/
 RADIO VINTAGE PLUS | https://radio2.pro-fhi.net/radio/9039/stream.mp3
 RADIO VIVANTE FM | https://radio.pro-fhi.net:19361/stream
 RADIO VRW | http://mediaserv38.live-streams.nl:8009/stream.nsv
@@ -385,7 +388,7 @@ ROCKFM ONLINE | http://streams.movemedia.eu:8440/
 ROWYNA MUSIC (NS) | http://server7.radio-streams.net:8157/stream
 ROWYNA MUSIC (NW.STRM) | https://server7.radio-streams.net/proxy/rowynamu/stream
 RTBF - MUSIQ3 BAROQUE | https://radios.rtbf.be/wr-m3-baroque-128.mp3
-RTBF CLASSIC 21 | https://radios.rtbf.be/classic21-64.aac
+RTBF CLASSIC 21 | https://radios.rtbf.be/classic21-128.mp3
 RTBF CLASSIC 21 - 60'S | https://radios.rtbf.be/wr-c21-60-128.mp3
 RTBF CLASSIC 21 - 80'S | https://radios.rtbf.be/wr-c21-80-128.mp3
 RTBF CLASSIC 21 - 90'S | https://radios.rtbf.be/wr-c21-90-128.mp3
@@ -444,7 +447,7 @@ TOP 2 | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZI
 TOP (BAM) | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPBAM.mp3
 TOP RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3
 TOP RADIO DANCE | http://str.topradio.be/topradio.mp3
-TOP RETRO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETRO.mp3
+TOP RETRO | https://str.topradio.be/topradioretroarena.mp3
 TOP TECHNO | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSPINNING.mp3
 TOPHITRADIO | https://stream.laut.fm/tophitradio
 TOPRADIO TOPRETROARENA | https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aac

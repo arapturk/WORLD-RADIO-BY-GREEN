@@ -1,9 +1,13 @@
+ADIO HERETI FM 102.8 / ᲠᲐᲓᲘᲝ ᲰᲔᲠᲔᲗᲘ | http://stream.iis.ge:8000/hereti.mp3
 HERETI FM | http://iis.ge:8000/hereti.mp3
+JUKEBOX 94.3 | https://stream.radiojukebox.ge/stream.ogg
 KSPX SPARKX RADIO NETWORK | https://stream.zeno.fm/ydlthtqj9fkvv
 LF RADIO | https://rtn.cdnstream1.com/2582_96.aac
 MUTANT RADIO | https://listen.radioking.com/radio/282820/stream/328621
 RADIO AMRA | https://streamer.radio.co/s34b5469e0/listen
+RADIO CITRUS FM 97.3 / ᲠᲐᲓᲘᲝ ᲪᲘᲢᲠᲣᲡᲘ | http://stream.iis.ge:8000/CitrusFm.mp3
 RADIO PUNJAB | https://stream.zeno.fm/c30rk1318s5tv
+RELAX WEB RADIO | http://stream.iis.ge:8000/relax.mp3
 SOOTHING JAZZ | http://213.238.180.199:8020/soothingjazz
 SOUTH 93.5 | https://ais-sa1.streamon.fm/7081_24k.aac
 VIKENTIS RADIO | https://servidor33-3.brlogic.com:7210/live

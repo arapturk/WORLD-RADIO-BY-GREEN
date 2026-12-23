@@ -56,9 +56,11 @@ FAMA RÁDIO | https://eu10.fastcast4u.com/famaradio/stream/1/
 FOQO | http://185.32.188.17:8003/stream
 FUTURA - RÁDIO DE AUTOR | https://s4.radio.co/s7e7b6c165/listen
 GEICE FM | https://ec2.yesstreaming.net:3275/stream
+GO ALGARVE RADIO | https://eu4.fastcast4u.com/proxy/goalgarveradio1/stream
 GOLOFM | https://sp0.redeaudio.com/8154/stream
 GONGAS RADIO | https://a6.asurahosting.com:7930/radio.mp3
 HAPPYHARDCORE | https://audio-edge-5bkfj.fra.h.radiomast.io/0cef93cd-5974-43b1-868e-c739e81f4f2b
+HIP HOP RÁDIO | https://hiphopradio.pt/stream/index.php
 HIPER FM | http://195.23.85.126:9500/;
 IRIS FM | https://radios3.justweb.pt/8002/stream
 JOCAVI RADIO | https://sp0.redeaudio.com/9930/stream
@@ -162,7 +164,6 @@ RADIO METAL ON: TOXIC | https://radiometalon.com/listen/radio_metal_on_toxic/rad
 RADIO MUNDIAL FM | https://sp0.redeaudio.com/8164/stream
 RADIO MUSICA DO CORAÇAO | https://server.vendaslotus.pt/8014/stream
 RADIO NOVA ANTENA | https://radios2.justweb.pt:8068/stream?type=http&nocache=82
-RADIO NOVA ERA | https://centova.radio.com.pt/proxy/478?mp=/stream
 RADIO NOVA PORTO 98.9FM | http://centova.radios.pt:9528/stream
 RADIO ONBOUGE | https://onbouge.eu/flux/onbouge.mp3
 RADIO ONDA VIVA | http://centova.radios.pt:9524/stream/
@@ -192,7 +193,6 @@ RADIO VIDIGUEIRA | http://centova.radios.pt:8567/stream/
 RADIO VISEU | https://s2.radio.co/sf5c3ab01d/listen
 RADIO VOZ DE ALENQUER | https://ec2.yesstreaming.net:3735/stream
 RADIO VOZ DO MARAO | https://radios.justweb.pt/8016/stream
-RADIO XL FM | https://radios.justweb.pt:7000/
 RADIO ZARCO | https://audio.serv.pt/8014/stream.mp3?_=4
 RADIO_BRB_MATOSINHOS | https://stream.zeno.fm/xg1npstvz08uv/
 RADIOFUTURA.PT | https://s4.radio.co/s7e7b6c165/low
@@ -230,9 +230,9 @@ RFM OCEANO PACIFICO | https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac
 RFM ROCKS | https://25583.live.streamtheworld.com/RFMONTHEROCKAAC.aac
 RIO – RÁDIO INTERNACIONAL ODEMIRA | https://hts02.brascast.com:10476/stream
 ROXX 2 METAL | https://myradio24.org/6359
-RTP - RADIO ZIGZAG | https://radiocast.rtp.pt/zigzag80a.mp3
 RTP ANTENA 3 | https://radiocast.rtp.pt/antena380a.mp3
 RTP ANTENA 3 MADEIRA | https://radiocast.rtp.pt/antena3madeira80a.mp3
+RTP- ZIG ZAG | http://radiocast.rtp.pt/zigzag80a.mp3
 RUA FM - RÁDIO UNIVERSITÁRIA DO ALGARVE | https://centova.radio.com.pt/proxy/037?mp=/stream
 RUC RÁDIO UNIVERSIDADE DE COIMBRA | http://stream.ruc.pt/high
 RUDE PARTY WEB | http://176.9.43.216:8346/stream
@@ -324,7 +324,7 @@ RÁDIO JM | https://radios3.justweb.pt/8014/stream
 RÁDIO JORNAL DE SETÚBAL 88.6 | https://centova.radio.com.pt/proxy/421?mp=/stream
 RÁDIO JORNAL DO CENTRO | https://sp0.redeaudio.com:9120//stream
 RÁDIO LAFÕES FM | https://sp0.redeaudio.com/9304/stream
-RÁDIO LIMITE | http://centova.radios.pt:9408/stream
+RÁDIO LIMITE | http://centova.radio.com.pt:9408/;
 RÁDIO LISBOA | http://radiolisboa.ddns.net:8080/stream/1/
 RÁDIO MAIORCA | https://nl.digitalrm.pt:8182/stream
 RÁDIO MARCOENSE | http://137.74.160.250:8000/stream
@@ -346,6 +346,7 @@ RÁDIO NEPTUNO | http://85.25.185.202:8801/autodj
 RÁDIO NOAR | https://radios.justweb.pt/8034/stream
 RÁDIO NOSTALGIA ELVAS | http://stm1.brstream.com.br:6699/stream
 RÁDIO NOVA | http://centova.radio.com.pt:9528/
+RÁDIO NOVA ERA | http://centova.radio.com.pt:9478/
 RÁDIO NOVE3CINCO | http://centova.radio.com.pt:9522/;
 RÁDIO OBSERVADOR | http://195.23.85.126:8455/stream
 RÁDIO ONBOUGE PORTUGUÊS | https://onbouge.eu/flux/onbouge-pt.mp3
@@ -402,10 +403,10 @@ RÁDIO VIDA FM 97.1 | http://centova.radio.com.pt:9482/;
 RÁDIO VIDA TERRA RICA | https://stm1.voxhd.com.br:7706/
 RÁDIO VIRIATO | https://smartmedia.stmxp.net:8066/stream
 RÁDIO VIZELA | https://proxy-audio.ptisp.com:8100/stream
-RÁDIO VOZ DA PLANÍCIE 104.5 | https://rs2.ptservidor.com/proxy/vozdapla/stream
 RÁDIO VOZ DA RAIA 87.7 | https://centova.radio.com.pt/proxy/557?mp=/stream
 RÁDIO VOZ DA RIA 90.2 | https://centova.radio.com.pt/proxy/541?mp=/stream
 RÁDIO VOZ DE TAROUCA | https://stream.zeno.fm/jeaj1r9drchvv
+RÁDIO XL FM | https://radios.justweb.pt/8002/stream
 RÁDIO ZARCO MADEIRA (89.6 FM) | https://audio.serv.pt/8014/stream.mp3
 SEMPRE NOAR | https://stream.zeno.fm/x6s194sq4ehvv
 SESIMBRA FM 103.9 | https://centova.radio.com.pt/proxy/444?mp=/stream

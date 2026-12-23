@@ -16,7 +16,7 @@ BOZRADIO | http://streaming.live365.com/a80252
 CLUBALICIOUS | https://listen.radioking.com/radio/319832/stream/524243
 COUNTRY ROCKS RADIO | http://stream.dbmedia.se/crr96
 DAGNYS JUKEBOX | https://stream.dagnysjukebox.se/dagny
-DAGNYS MUSIKCAFE | https://ice.nordblommedia.se/dagny.mp3
+DAGNYS MUSIKCAFE | https://ssl-streaming.nordblommedia.se/dagny.mp3
 DANSBANDSKANALEN | https://fm09-ice.stream.khz.se/fm09_mp3
 DANSBANDSKANALEN.SE* | https://stream.dbmedia.se/dbkMP3
 DANSBANDSRADIO.SE | https://sc.dansbandsradio.se/dbr96.aac
@@ -46,7 +46,7 @@ JULKANALEN | http://fm10-ice.stream.khz.se/fm10_mp3
 JÄRFÄLLA | http://www.jfasandare.se:8000/test.mp3/
 LEONFM | https://leonfmlive.stream.laut.fm/leonfmlive
 LINKÖPINGS NÄRRADIO | https://stream.linkopingsnarradio.se:8005/radioprogram
-LITE FM | http://live.litefm.se:8000/stream_mp3
+LITE FM | https://streaming.943.se/litefm
 LJUNGBYKANALEN | http://lyssna.ljungbykanalen.se/lkweb
 LUGNA FAVORITER STOCKHOLM | http://fm03-ice.stream.khz.se/fm03_mp3?
 LÓRIEN | https://play.radiorivendell.com/radio/8020/radio.mp3
@@ -89,9 +89,9 @@ RADIO 88 PARTILLE - GOLDEN HITS | https://streaming.943.se/radio88dans
 RADIO 94,3 | https://stream.radio943.se/stream
 RADIO ACTIVE | http://stream.nsp.se:8000/radioactive48
 RADIO AMERIGANO | https://radio-amerigano.fablesh.com/radio.mp3
-RADIO BOHUSLAN | https://rb.enson.se/rb1
 RADIO BUBB.LA | http://live.radio.bubb.la/stream.mp3
 RADIO BÅSTAD | https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
+RADIO EDSBYN 99.4 | http://s16.myradiostream.com:5302/listen.mp3
 RADIO EUVROPA | https://radio-euvropa.fablesh.com/radio.mp3
 RADIO FABLESH | https://radio.mediarosenqvist.com/listen/radio-fablesh/radio.mp3
 RADIO FACEIT FM | https://stream.zeno.fm/c6ufpty9w1ctv
@@ -111,6 +111,7 @@ RADIO HOPE CLASSIC | https://s5.radio.co/sf8ef6db2b/listen
 RADIO IBEROAMERICANA | http://radiostreamtwo.mine.nu:9100/
 RADIO KROKOM | http://radiokrokom.ddns.net/
 RADIO LAHOLM | http://stream.zeno.fm/tf8vczzxrg0uv
+RADIO LIDKÖPING | https://radio.fnf.nu/lidkoping.mp3
 RADIO MALMOKANALEN | http://stream.nsp.se:8000/MNR89_AAC_Hi
 RADIO MNF | https://radio.fnf.nu/gnf102.mp3
 RADIO NACKA | http://radiostreamone.mine.nu/9990MHz
@@ -131,6 +132,7 @@ RADIO TREBY | http://streaming.943.se/treby878
 RADIO TRELLEBORG | https://stream.nsp.se/RaTbg_AAC_Hi
 RADIO UPPSALA | https://radio.mediarosenqvist.com/listen/radio-uppsala/radio.mp3
 RADIO VIKING | https://n25-eu.rcs.revma.com/qp6w2wzrruhvv?rj-ttl=5&amp
+RADIO VÄTTERVÅG | https://uk5.internet-radio.com/proxy/radiovattervag?mp=/stream
 RADIO WIX | https://s2.radio.co/s74d4d7992/listen
 RADIO ÖLAND | https://gra16-eu-icy.clrd.net/5c040def?_ic2=1797027187016&fbclid=IwVERFWAWJVOhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUT6ca7DVtQk5sjBNfJw7me7whwvg9HNydGMGYXBwX2lkDzE3Mzg0NzY0MjY3MDM3MAABH2FKkcyh1zPkSDjZ2bte2vJTKZYd0Zq-Q4VxlCSgO2nO3cyehilIFThQ8JoQ_aem_xSsvFkPO4yUa4-UKY66xxw
 RADIO-SCHWEDEN | https://radio-schweden.stream.laut.fm/radio-schweden
@@ -195,6 +197,7 @@ SVERIGES RADIO P4 STOCKHOLM | https://edge1.sr.se/p4sth-aac-320
 SVERIGES RADIO P4 STOCKHOLM (MP3) | https://live1.sr.se/p4sth-mp3-96
 SVERIGES RADIO P4 UPPLAND | https://live1.sr.se/p4uppl-aac-320
 SVERIGES RADIO P4 VÄRMLAND | https://live1.sr.se/p4vrml-mp3-96
+SVERIGES RADIO P4 VÄSTERBOTTEN | https://live1.sr.se/p4vbtn-mp3-96
 SWARM RADIO | https://stream.zeno.fm/d6ozvqgvrvktv
 THE BEAT | https://soundicradio.radioca.st/stream
 THE GREEN DRAGON | https://play.radiorivendell.com/radio/8010/radio.mp3
@@ -206,4 +209,6 @@ TRUE LIFE IN GOD RADIO SWEDISH | https://stream.tligradio.org/listen/swedish/rad
 TYRESÖRADION | https://s5.radio.co/s8ace52d32/listen
 VIBE RADIO | https://streamer.radio.co/s0c62f7351/listen
 VINYLGODIS | https://fwd.autopo.st/runedervall
+VÄSTERÅS NÄRRADIO | https://sstream.ueteknik.se/listen/fmiv/radio.mp3
+VÄXJÖ NÄRRADIO | https://deb.patrikmalmgrenrask.se:8446/;
 WOLF FM | https://sstream.ueteknik.se/listen/wolffm/radio.mp3

@@ -36,7 +36,7 @@
 96.1 THE POINT, KOOLXTRA | https://stream.zeno.fm/mnegt8as54zuv
 96.5 "THE RANCH" OLDS, AB | https://vistaradio.streamb.live/SB00385
 97.1 GO FM | https://vistaradio.streamb.live/SB00393
-097.3 | https://14223.live.streamtheworld.com/CFJO_FM.mp3
+097.3 | https://18213.live.streamtheworld.com/CFJO_FM.mp3
 97.7 HTZ-FM | https://29318.live.streamtheworld.com/CHTZFMAAC.aac?tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=909a491d-9ba0-49d0-f692-b63f1c429553
 97.7 MAX FM | https://bayshore-ais.leanstream.co/CHGBFM
 98.1 CHARLOTTE FM | https://ais-sa1.streamon.fm/7236_128k.aac
@@ -96,7 +96,7 @@ ADDICTIVE-50S | http://quincy.torontocast.com:2920/stream
 ADRENALINE RADIO | https://streamer.radio.co/sa77aa975e/listen
 AFTERHOURS / AH.FM | https://fr.ah.fm/mobile
 AI HUMOUR | https://stream.radio.reorg.dev/listen/humour-en/radio.mp3
-AI METAL RADIO | https://radio.aimetalradio.com/stream.mp3?src=radiobrowser&v=2
+AI METAL RADIO | https://radio.aimetalradio.com/stream.mp3?src=radiobrowser
 AIR | https://goldenwest.leanstream.co/CFITFM-MP3?args=tunein_02
 AIRTIME | https://wdjyfm.out.airtime.pro/wdjyfm_b
 ALAIYOSAI RADIO | https://cast2.asurahosting.com/proxy/ttjcanad/stream
@@ -289,6 +289,7 @@ CFMK 96.3 BIG FM | https://corus.leanstream.co/CFMKFM
 CFMU 93.3 MCMASTER UNIVERSITY RADIO - HAMILTON, ON | http://138.197.136.105:8000/mount.128mp3
 CFMZ 96.3 "THE NEW CLASSICAL FM" | https://live.amperwave.net/direct/mzmedia-cfmzfmmp3-ibc2
 CFNA 99.7 "COUNTRY 99 FM" BONNYVILLE, AB | https://vistaradio.streamb.live/SB00089
+CFND | https://ca.publicssl.net/8002/
 CFNE-FM 93.9 "WASWANIPI COMMUNICATIONS SOCIETY" - MISTISSINI, QC | http://jbccs.streamon.fm:8000/JBCCS-24k.aac
 CFNI 1240 "COAST AM" PORT HARDY, BC | https://vistaradio.streamb.live/SB00083
 CFNJ | https://stream.statsradio.com:8104/stream
@@ -489,7 +490,7 @@ CISO-FM 89.1 "MAX FM" ORILLIA, ON (MP3 STREAM) | http://bayshore-ais.leanstream.
 CISS - KISS FM 105.3 OTTAWA | https://rogers.leanstream.co/rogers/ott1053.stream/icy
 CITA-FM HARVESTERS FM | https://harvestersfm.radioca.st/NB
 CITM-FM MIX 98.5 FM OTTAWA | https://torres-media.streamb.live/SB00377
-CITR 101.9 FM | https://live.citr.ca/live.aac
+CITR 101.9 FM | http://137.82.188.97:8000/live.mp3
 CITR 101.9 UNIVERSITY OF BRITISH COLUMBIA, VANCOUVER, BC | http://live.citr.ca:8000/live.mp3
 CITYNEWS 101.1 OTTAWA | https://rogers-hls.leanstream.co/rogers/ott1011.stream/icy?environment=tunein&args=tunein_01
 CITYNEWS TORONTO | https://rogers-hls.leanstream.co/rogers/tor680.stream/icy?environment=tunein&args=tunein_01
@@ -573,7 +574,7 @@ CJRP-FM - ALIVE FM SAINT JOHN CANADA | https://us9.streamingpulse.com/ssl/Newson
 CJRR-DB RADIO ECHELON | https://streams.radio.co/s803a15fe7/listen
 CJRU 1280 "THE SCOPE" RYERSON UNIVERSITY - TORONTO, ON | http://ryerson.out.airtime.pro:8000/ryerson_a
 CJRV 94.5 "RADIO GASPÉSIE" - GASPÉ, QUEBEC | https://arcq.streamb.live/SB00214
-CJRW 102.1 "SPUD FM" SUMMERSIDE, PE | http://mbsradio.leanstream.co/CJRWFM-MP3
+CJRW 102.1 "SPUD FM" SUMMERSIDE, PE | https://mbsradio.leanstream.co/CJRWFM-MP3
 CJRY 105.9 SHINEFM | https://shinefm.streamguys1.com/cjry
 CJSB 104.5 "CJ104" SWAN RIVER, MB | http://dns4.83north.ca:8000/cjsb.mp3
 CJSD 94.3 "ROCK 94" THUNDER BAY, ON | http://cjsd.streamon.fm/stream/CJSD-32k.aac
@@ -755,7 +756,7 @@ CLASSIC HITS 109 - CLASSIC ROCK 109 | http://listen.classicrock109.com:10042/;
 CLASSIC HITS 109 - COUNTRY HITS | https://broadcast.classichits109.com/country
 CLASSIC HITS 109 - YACHT ROCK / MELLOW GOLD | https://broadcast.classichits109.com/softrock
 CLASSIC HOUSE MUSIC | https://classichousemusic.ca/listen/classic_house_music/radio.mp3
-CLASSICAL HORIZON RADIO | http://c23.radioboss.fm:8170/stream
+CLASSICAL HORIZON RADIO | https://c23.radioboss.fm:8170/stream
 CLASSICHITSONLINE.COM | https://cast1.torontocast.com:1385/stream
 CLAYHOUSE RADIO | https://streaming.live365.com/a07294
 CLEXLEE 103 | https://puma.streemlion.com:2735/stream
@@ -773,7 +774,7 @@ COYOTE NEW COUNTRY 103.3 HD2 | https://arcq.streamb.live/SB00264
 CP24 AUDIO CHANNEL - TORONTO, ON | http://26103.live.streamtheworld.com/TV_CP24AAC_SC
 CP24 TORONTO | https://playerservices.streamtheworld.com/api/livestream-redirect/TV_CP24AAC_SC_SC
 CRIK FM - THE LYNX RETRO 80S | https://80s-lynxradio.radioca.st/
-CRUCIAL VELOCITY RADIO | https://ais-sa2.cdnstream1.com/1369_128
+CRUCIAL VELOCITY RADIO | http://ais-sa2.cdnstream1.com/1369_128
 CRUCIAL VELOCITY RADIO BLOWN | https://ais-sa2.cdnstream1.com/1370_128
 CTUDANCE | https://ams-pioneer02.dedicateware.com:1100/stream
 CTV NEWS AUDIO CHANNEL | http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
@@ -822,6 +823,7 @@ FONTAINBLAU | https://listen.radioking.com/radio/866526/stream/936461
 FOOTLONGRADIO | https://carina.streamerr.co/stream/8210
 FRANCOPHONIE EXPRESS | https://www.radioking.com/play/francophonie-express/63439
 FREECODECAMP CODE RADIO | https://coderadio-admin-v2.freecodecamp.org/listen/coderadio/radio.mp3
+FRONT ROW FM | https://streaming.live365.com/a79517
 FSR:: FULLSPECTRUMRADIO.COM :: DNB.DUBSTEP.BASS | https://fullspectrumradio.com/listen
 FULLSTACC RADIO | https://fullstacc.fun/stream
 FUNK AND CO RADIO | https://cast1.torontocast.com:1440/stream
@@ -952,7 +954,6 @@ LAKE KEOWEE RADIO ONLINE | https://s20.myradiostream.com/:17192/listen.mp3
 LAPFOX RADIO (MP3 320K) | https://radio.lapfoxradio.com/radio/8000/stream-mp3-320.mp3
 LATITUDE ROCK | https://orbit.citrus3.com:8286/stream
 LAWEN MET HOPNINJ RADIO | https://c13.radioboss.fm:18322/stream
-LEBCA | https://lebcaradio.com/live
 LEVEL UP | https://live.tambayan.app/levelup.mp3
 LIFE | https://liferadio.streamb.live/SB00249
 LIGHTHOUSE RADIO | https://radio.lighthouseradio.ca/listen/lighthouseradio/radio.mp3
@@ -968,6 +969,7 @@ MAXIMUMFM.CA DANCE | https://live.maxnow.tv/radio
 MAXIMUMFM.CA HIP HOP | https://live.maxnow.tv/hiphop
 MBC RADIO | https://cjlr.streamon.fm/CJLR-32k.aac?type=
 MCBN RADIO | https://usa5.fastcast4u.com/proxy/mcbnradio?mp=/1
+MELVILLE'S ROCK STATION THE BUZZ | https://playerservices.streamtheworld.com/api/livestream-redirect/SAM01AAC275_SC
 MENTAL HEALTH RADIO | https://stream.casthost.net/listen/mentalhealthradio_/radio.mp3
 MERRY CHRISTMAS RADIO (AAC) | http://radio1.streamserver.link/radio/8090/mcr-aac
 METAL ROCK RADIO | http://kathy.torontocast.com:2820/;?type=http&nocache=1594751889
@@ -1033,7 +1035,6 @@ POWER POP ROCK RADIO | https://cheetah.streemlion.com:3430/stream
 POWERPLANT RADIO | http://eagle.streemlion.com:4013/stream
 POWERPLANT RADIO ORGANISATION | https://eagle.streemlion.com/proxy/powerpla?mp=%2Fstream
 PRAISE FM CAPE BRETON | https://streaming.radio.co/s1a936367b/low
-PROG CORE RADIO | http://193.70.122.141:9011/stream
 PROG FROG | http://eagle.streemlion.com:4040/stream
 PROG PALACE RADIO'S THE ARMORY | https://cheetah.streemlion.com/progpalace64
 PROG PALACE RADIO'S THE COURTYARD | https://puma.streemlion.com:5045/stream
@@ -1065,7 +1066,6 @@ RADIO DIASPORA INTER -RDITV | https://stream.zeno.fm/bzdsx7qcs18uv
 RADIO DOWNTOWN | https://uksoutha.streaming.broadcast.radio/radiodowntownca
 RADIO ELYSIUM | https://elysium320-arcadiagroup.radioca.st/stream
 RADIO EMILY.CA - EMILY CARR UNIVERSITY OF ART & DESIGN - VANCOUVER, BC | https://s3.radio.co/s072f9aefd/listen
-RADIO ENIGMA | https://cast1.torontocast.com:4765/stream
 RADIO EVERGREENS | https://quincy.torontocast.com:4000/stream
 RADIO FARO | https://cast1.torontocast.com:5230/stream?x=1720272389034
 RADIO FARO.NET | https://cast1.torontocast.com:5230/stream
@@ -1163,7 +1163,7 @@ SDA RADIO | https://usa18.fastcast4u.com/proxy/loudcrymedia6?mp=/1
 SEASIDE FM 105.9 - CFEP-FM - EASTERN PASSAGE | https://seasidefm1059.radioca.st/;
 SENSUAL LOUNGE RADIO | https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
 SERREBIRADIO | https://radio.serrebiradio.com/listen/serrebiradio/SerrebiRadio
-SFM | http://eagle.streemlion.com:4313/stream
+SFM | http://eagle.streemlion.com:4313/1
 SHEMROON | https://stream.zeno.fm/1nr41vqw9wquv
 SHER E PUNJAB AM 600 | https://ais-sa1.streamon.fm/7676_48k.aac
 SLOWLY RADIO | http://stream.slowlyradio.com/
@@ -1204,6 +1204,7 @@ THE BEAT | https://playerservices.streamtheworld.com/api/livestream-redirect/CKB
 THE BIG NICK! | https://ec4.yesstreaming.net:2040/
 THE BORDER | https://ais-sa1.streamon.fm/7235_128k.aac
 THE BORDERLINE RADIO | https://satcom.rfchosting.ca:9015/stream
+THE BUZZ | https://playerservices.streamtheworld.com/api/livestream-redirect/SAM04AAC135_SC_SC
 THE COAST 89.7 CKOA-FM | https://s45.myradiostream.com/:15204/listen.mp3/;
 THE FOX | https://live.leanstream.co/CFGXFM-MP3?tunein=
 THE GIANT 101.9 | https://newcap.leanstream.co/CHRKFM

@@ -32,7 +32,7 @@ MAZEIKIAI FM | http://91.211.246.42:8000/Mazeikiai
 MAŽEIKIŲ AIDAS | http://maidas.kli.lt:8000/admin.mp3
 MEGA FM | https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3
 MONSTERS FM | https://stream.zeno.fm/cwnt2qyr2zhvv
-MRPL | https://mrpl.babrai.com/stream
+MRPL | https://mrpl.babrai.com/stream.mp3
 MRPL CLASSICS | https://mrpl.babrai.com/classics.mp3
 NERINGA FM | http://185.11.24.72:8000/neringafm
 NERINGA FM – THE SOUNDTRACK OF ENDLESS HOLIDAYS | https://cast5.my-control-panel.com/proxy/mbadvent/neringafmnew_live
@@ -80,7 +80,7 @@ TAKTAS FM | https://c20.radioboss.fm:8752/stream
 TAU | http://radijas.tau.lt:8000/stream
 TAVO BALSAS LT | https://c18.radioboss.fm:8529/stream
 TOP FM LT | https://radio.topfm.lt/listen/topfm/topfm-320
-TRUCKERS RAVE | https://myradio24.org/eugenijus
+TRUCKERS RAVE | http://live.eugenijus.lt:9000/eugenijus
 UPSO RADIJAS | https://klausyk.upsoradijas.lt/upsas_320
 UTENOS RADIJAS | https://gyvai.ursrv.eu/stream
 VAIKŲ RADIJAS | http://88.119.151.74:8001/vaikuradijas

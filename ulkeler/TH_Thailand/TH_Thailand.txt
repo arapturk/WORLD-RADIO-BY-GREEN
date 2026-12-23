@@ -54,7 +54,7 @@ MCOT RADIO BURIRAM 92.0 FM | http://rstream.mcot.net:9050/
 MCOT RADIO CHIANGMAI | http://rstream.mcot.net:9066/
 MCOT อุดรธานี | http://rstream.mcot.net:9044/;.mp3
 MJURADIO FM 95.50 MHZ | https://hp2.hostpleng.cloud/9000/stream
-MOMMAEMRADIO | https://radio.garden/api/ara/content/listen/JQQSk8M9/channel.mp3?r=1&1722272627481
+MOMMAEMRADIO | http://112.121.150.133:9386/autodj
 MUN FORWARD 103 | https://cdn-th2.livestreaming.in.th/shoutcast/8730
 MUN FORWARD XTRA 88 | https://cdn-th2.livestreaming.in.th/shoutcast/8795
 NORTHEASTENJOYMUSIC | https://radio10.plathong.net/7084/stream.mp3

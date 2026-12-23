@@ -8,7 +8,7 @@
 70S 80S DISCOFUNK MODERNSOUL BOOGIE | http://my.streamingmedia.it:8020/play
 80S REMIX RADIO | https://a10.asurahosting.com:8350/radio.mp3
 105 MIAMI | http://icy.unitedradio.it/105Miami.mp3
-105 STORY | http://icy.unitedradio.it/105Story.mp3
+105 STORY | https://icy.unitedradio.it/105Story.mp3?aw_0_req.userConsentV2=&listenerId=e01becbe77271731a6ab06043a29ef98
 92100 RADIO STATION | http://sr10.inmystream.it:8039/stream
 _ANTENNA WEB ASSISI | https://italiavera.radioca.st/stream?type=http&nocache=296
 ABC MUSIC | https://stream.laut.fm/abcmusic
@@ -22,7 +22,7 @@ ADORO CLASSIC | https://stream.deegay.fm/deegay2.mp3?id=KeCYrcTWRj&FLID=1&aw_0_r
 ADORO POP | https://stream.deegay.fm/deegay1.mp3?id=m7eirxqSZx&FLID=1&aw_0_req.gdpr=true&listenerid=79ac2cc9cb7616aca4d7286d94dd9291&awparams=companionAds%3Atrue
 ADRIATICFM | https://www.myipcast.com/radio/adriatic
 AFN 360 AVIANO | http://27823.live.streamtheworld.com/AFNE_AVN_SC
-AFN 360 NAPLES | http://25503.live.streamtheworld.com/AFNE_NAP_SC
+AFN 360 NAPLES | http://23623.live.streamtheworld.com/AFNE_NAP_SC
 AFN 360 SIGONELLA | http://20103.live.streamtheworld.com/AFNE_SIG_SC
 AFN 360 VICENZA | http://23543.live.streamtheworld.com/AFNE_VIC_SC
 AFRO HOUSE NIGHT | https://stream.zeno.fm/qyetbbtattvtv
@@ -144,7 +144,7 @@ FUNKY DISCO RADIO | https://stream.laut.fm/funkydiscoradio
 FUNKY RADIO | https://funkyradio.streamingmedia.it/play.mp3
 FUNKY RADIO - CLASSIC FUNK ONLY | https://my.streamingmedia.it/listen/discofunk/play
 GAMMA RADIO - GOLDEN HITS | https://rn2.fluidstream.eu/gammaradio.mp3?FLID=1&type=.mp3
-GARGANO FM | https://onlineradiobox.com/json/it/gargano/play?platform=web
+GARGANO FM | https://stream1.xdevel.com/audio0s975759-322/stream/icecast.audio
 GIORNALE RADIO | https://gr.fluidstream.eu/gr1.mp3
 GIORNALE RADIO PIEMONTE MELODY | http://onair15.xdevel.com:8226/
 GLOBO VINTAGE | https://m100.newradio.it/m100-64
@@ -157,7 +157,7 @@ GROOVE BACK RADIO | https://onair7.xdevel.com/proxy/xautocloud_hktn_2456?mp=/;st
 GRS - GRUPPO RADIO SPERONE | https://onair7.xdevel.com/proxy/xautocloud_luge_1982?mp=/;1/
 GTT DIGITAL RADIO | https://nr5.newradio.it/proxy/oparad00?mp=/stream?ext=.mp3
 HAPPY STATION | https://rtr99.fluidstream.eu/rtr99_happy_hq.aac
-HEY DJ RADIO | https://nr3.newradio.it:18303/stream?ver=777128
+HEY DJ RADIO | http://nr2.newradio.it:8003/stream
 HOLY FAMILY | https://mercury.reliastream.com/proxy/fratel?mp=/stream
 HOT BLOCK RADIO | https://stream.mandragola.com/hotblockradio
 HOUSE NETWORK | https://housenetwork.stream.laut.fm/housenetwork
@@ -458,7 +458,6 @@ RADIO BARI | http://s6.mediastreaming.it:9062/;
 RADIO BAROCCO | https://radio.uiclecce.it/listen/radiobarocco/radio.mp3
 RADIO BASE CATANIA | http://stream.radio-base.it:8184/;
 RADIO BASE VENEZIA | https://sr11.inmystream.it/proxy/radiobase?mp=/stream
-RADIO BATTIKUORE | http://nr6.newradio.it:9124/;
 RADIO BAU & CO. | http://icy.unitedradio.it/RadioBAU.mp3
 RADIO BCS | https://ice13.fluidstream.net/bcs.mp3
 RADIO BECKWITH - RBE | https://stream.rcs.revma.com/4dh2uqk7sg3vv
@@ -498,7 +497,7 @@ RADIO CANELLI MONFERRATO | http://nr5.newradio.it:8533/;stream.mp3
 RADIO CANTÙ | https://sr2.inmystream.it/proxy/radiocantu?mp=/stream
 RADIO CAOS ITALIA | https://sr14.inmystream.it/stream/radiocaos
 RADIO CAPITAL | https://nmcdn-4c4b867c89244861ac216426883d1ad0.msvdn.net/icecastRelay/S27527655/PgDUwbWSoFKn/icecast
-RADIO CAPRI | http://onair15.xdevel.com:9242/;
+RADIO CAPRI | http://onair15.xdevel.com:9242/;stream.mp3
 RADIO CARPI | https://stream.laut.fm/radiocarpi
 RADIO CASSINO STEREO | https://radiocassino.radioca.st/;
 RADIO CASTELL'UMBERTO | https://eu1.fastcast4u.com/proxy/discorin?mp=/
@@ -522,7 +521,7 @@ RADIO CIAO | http://onair11.xdevel.com:9988/;stream.mp3
 RADIO CICCIO RICCIO | https://stream5.xdevel.com/audio0s975942-758/stream/icecast.audio
 RADIO CIRCUITO 29 | https://sr11.inmystream.it/proxy/radiocircuito29?mp=%2Fstream
 RADIO CIRCUITO SOLARE | http://5.135.39.189:8012/;
-RADIO CIROMA | https://blimp.streampunk.cc/_stream/ciroma.mp3
+RADIO CIROMA | https://s.streampunk.cc/ciroma.mp3
 RADIO CITTADELLA | https://nr14.newradio.it:8960/stream?ext=.mp3
 RADIO CITTÀ 105 | https://asvradiostream.asvstudios.it/radio/8020/auto.aac
 RADIO CITTÀ ANNI 80 WEB RADIO | https://artemis.streamerr.co/listen/lucianodj/stream
@@ -620,7 +619,7 @@ RADIO EFFE ITALIA | https://nr11.newradio.it/proxy/sbfsuper?mp=/stream
 RADIO ELETTRICA | https://nr8.newradio.it/proxy/apselett?mp=/stream
 RADIO ELLEUNO | https://stream.radioelleuno.it/radio/8030/web.mp3
 RADIO EMME 2 | http://nr8.newradio.it:9602/stream
-RADIO EMOTIONS | https://sr13.inmystream.it/proxy/radioemotions?mp=/stream
+RADIO EMOTIONS | https://sr13.inmystream.it/proxy/radioemotions
 RADIO EMPIRE | http://onair11.xdevel.com:9996/;stream.mp3
 RADIO ENERGY WEB | https://mira.streamerr.co/listen/radio_energy_web/radio.mp3
 RADIO ENJOY PUGLIA | https://s1.forstream.it:8030/enjoyHQ
@@ -743,7 +742,7 @@ RADIO ITALIANISSIMA | http://onair15.xdevel.com:9100/
 RADIO ITALYSONGS | https://radio.rsi-tv.eu/listen/radio_italysongs/radio.mp3
 RADIO ITALYSONGS INTERNATIONAL | https://radio.rsi-tv.eu/listen/radio_italysongs_international/radio.mp3
 RADIO JAMBOREE - BLUES – COUNTRY – ROCKABILLY – ROCK & ROLL – SOUL | https://s5.radio.co/s6ceee59fd/listen
-RADIO JAZEEN JAZZ | https://nr15.newradio.it:9168/stream
+RADIO JAZEEN JAZZ | https://sf2.streamfacil.es:9024/stream
 RADIO JUKEBOX | https://radio.celodex.com/stream/jukebox.mp3
 RADIO JUKEBOX PIEMONTE | http://stream15.top-ix.org/radiojukebox
 RADIO K55 | http://nr9.newradio.it:9211/stream
@@ -958,6 +957,7 @@ RADIO POTENZA CENTRALE | http://shoutcast.streamingmedia.it:7158/stream
 RADIO POWER WEB | https://radiopowerweb.radioca.st/stream
 RADIO PRECISA I PIÙ TRASMESSI DAL 1975 AD OGGI | https://rprecisa.radioca.st/radioprecisa
 RADIO PRET A PORTER | https://onair7.xdevel.com/proxy/xautocloud_ammg_1275?mp=/;1/
+RADIO PRIMARETESTEREO | http://167.86.86.4:8540/stream
 RADIO PRL | http://distorzi.radioca.st:8144/stream
 RADIO PROPOSTA | http://s3.mediastreaming.it:7034/;
 RADIO PROPOSTA AOSTA | https://ssl1.mediastreaming.it:9068/
@@ -990,7 +990,7 @@ RADIO RIDERS ITALIA | https://nrf1.newradio.it:10050/stream
 RADIO RISPOSTA WEB | http://radiorispostaweb.ice.infomaniak.ch/radiorispostaweb-96.mp3
 RADIO ROBERTO | https://stream.laut.fm/radioroberto
 RADIO ROCCELLA | https://nr11.newradio.it/proxy/asscult1?mp=%2Fstream
-RADIO ROCK | https://onlineradiobox.com/json/it/radiorock/play?platform=web
+RADIO ROCK | https://rrock.fluidstream.eu/radiorock.aac
 RADIO ROCK CAFÈ | http://nr6.newradio.it:9363/stream
 RADIO ROCK ROMA | http://rrock.fluidstream.eu/radiorock.mp3
 RADIO ROMA | http://nr9.newradio.it:9371/stream
@@ -1104,7 +1104,7 @@ RADIO SUNBEAT | https://stream.rcs.revma.com/5tbxc6f39yuvv
 RADIO SUNSHINE | http://195.201.227.227:18011/
 RADIO SUNSHINE (AAC 64KB) | https://live.sunshine.it/shoutcast
 RADIO SUPER LA LEONESSA | https://audio.streamshow.it/proxy/supertv?mp=/stream
-RADIO SUPERSOUND | http://51.254.76.66:8010/;stream.mp3
+RADIO SUPERSOUND | https://ssl2.azotosolutions.com:1010/1.mp3
 RADIO SURACE | https://stream.zeno.fm/xmwpdpyrks8uv
 RADIO SYSTEM NETWORK | http://178.32.139.184:8110/stream
 RADIO TALENTO ITALIA | https://stream.laut.fm/radiotalentoitalia
@@ -1145,7 +1145,7 @@ RADIO VANDOBO | https://vandobo.tail761e81.ts.net/listen/radio_vandobo/radio.mp3
 RADIO VANESSA | http://sr3.inmystream.info:8002/stream
 RADIO VEGA | http://195.201.166.244:8011/;stream.mp3
 RADIO VELA | http://onair11.xdevel.com:8170/;stream.mp3
-RADIO VENERE | http://5.135.39.189:8060/;
+RADIO VENERE | http://ssl1.azotosolutions.com:8060/;
 RADIO VENEZIA | https://audio.streamshow.it/proxy/rveradiocheballa?mp
 RADIO VENEZIA - LA RADIO CHE BALLA | http://audio.streamshow.it:8012/stream
 RADIO VENEZIA SOUND | https://cast4.my-control-panel.com/proxy/radiodif/stream
@@ -1252,7 +1252,7 @@ RETE 94 | http://dreamsiteradiocp3.com:8110/stream
 RETE KAPPA TOP 100 | http://94.23.67.172:9375/stream
 RETE RADIO AZZURRA | https://reteradioazzurra.radioca.st/stream
 RETE RADIO NETWORK | https://s4.shoutitaly.com/listen/acicastelloonline/radio.mp3
-RETE TOSCANA CLASSICA | https://nr12.newradio.it/stream/8744
+RETE TOSCANA CLASSICA | http://nr12.newradio.it:8744/stream
 RETESPORT (ITALIA) | https://icecast.ithost.it/retesport.ogg
 RETEUNONETWORK | https://dreamsiteradiocp3.com/proxy/reteunonetwork?mp=/stream
 RETRO FM MILANO | https://stream.laut.fm/retrofm
@@ -1303,6 +1303,7 @@ RMC SPORT NETWORK | http://stream17.tmwradio.com/tmw.mp3
 RMC SUMMER | http://edge.radiomontecarlo.net/rmcweb024
 RMC VIP LOUNGE | http://edge.radiomontecarlo.net/rmcweb020
 RMC VOYAGE VOYAGE | http://edge.radiomontecarlo.net/rmcweb022
+RMC- MUSICA DI GRAN CLASSE | http://icy.unitedradio.it/RMC.mp3
 RMR RADIO | https://stream.rmrlive.com/radio.mp3
 RN 1575 STREAMING | https://usa21.fastcast4u.com:2920/stream
 ROCKET RADIO 1 | https://stream.radiojar.com/nvvyes7gud5tv
@@ -1348,7 +1349,6 @@ SOLO CANZONI NAPOLETANE | https://my.streamingmedia.it/radio/8170/canzoninapolet
 SOLOANNI80 | https://stream.laut.fm/soloanni80
 SORRISO | https://klasse1.fluidstream.eu/sorriso?FLID=1&type=.aac
 SOUL RADIO | https://listen.soulradio.it/it
-SOUL-O RADIO | https://listen.lucidaconsole.com/radio.mp3
 SOULCITY THE BEAT | https://soulcitythebeat.stream.laut.fm/soulcitythebeat
 SOUND ITALIA | https://stream10.xdevel.com/audio3s975559-2094/stream/icecast.audio
 SPAZIO RADIO | http://s3.mediastreaming.it:7190/;stream.mp3
@@ -1385,7 +1385,7 @@ TELE RADIO STEREO | http://trsw.inmystream.info:8068/;stream.mp3
 TELE RADIO VALLE CAMONICA | http://onair20.xdevel.com:8320/stream
 TELE RADIO VENETA | http://onair18.xdevel.com:8428/;stream.mp3
 TELEA1 | http://nr8.newradio.it:9165/stream
-TELERADIO1 | http://stream.laut.fm/teleradio1
+TELERADIO1 | https://stream.laut.fm/teleradio1
 TELERADIO SANVITO | https://nrf1.newradio.it:10376/stream
 TEMPORADIO | https://solid33.streamupsolutions.com/proxy/ecssfrka/stream
 THE SPACE CINEMA RADIO | http://stream.radiopersonalizzata.it/6e0rteguc7duv

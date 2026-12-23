@@ -5,6 +5,7 @@ ASIAFM 亞洲電台 | https://n13.rcs.revma.com/xpgtqc74hv8uv
 BCC COUNTRY NETWORK | https://stream.rcs.revma.com/k6q5h6yy2tzuv
 BOSS ONLINE RADIO | https://stream.radiojar.com/ehzvurp9tv8uv
 CANCHEERS | https://us3.internet-radio.com/proxy/cancheers?mp=/stream
+CLASSICAL 古典音樂台 FM 97.7 | http://test.taiwan-radio.tw:8000/TC.FM97.7
 FM 90.5 大樹下電台 | http://60.250.148.112:8000/live
 I LIKE RADIO | https://n02-eu1.rcs.revma.com/s1zttsg3qtzuv
 IC之音竹科廣播 | http://n01a-eu.rcs.revma.com/7mnq8rt7k5zuv
@@ -24,7 +25,6 @@ SUPREME MASTER TV | https://radio.suprememastertv.com/128K
 天南AM999 | http://43.254.16.40:8000/TP.AM999
 天聲AM1215 | http://test.taiwan-radio.tw:8000/ML.AM1215
 天聲AM1314 | http://test.taiwan-radio.tw:8000/ML.AM1314
-好家庭廣播電台（CLASSICAL 台中古典音樂台） | http://test.taiwan-radio.tw:8000/TC.FM97.7
 屏東之聲廣播電台FM92.5 | http://59.120.255.169:8081/
 幸福廣播電台TR RADIO FM102.5 | http://61.218.61.251:8080/
 彰化國聲廣播AM810 | http://test.taiwan-radio.tw:8000/CH.AM810

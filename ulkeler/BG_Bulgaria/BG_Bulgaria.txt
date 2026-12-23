@@ -155,10 +155,10 @@ RADIO GAMMA | http://g5.turbohost.eu:8003/gama128
 RADIO GLOBE | http://79.98.108.170:8019/autodj
 RADIO HASHOVE | http://79.98.108.173:8006/radioxashove
 RADIO HELIKON | http://radio.helikon.bg:9000/live_128
-RADIO HORO | http://g5.turbohost.eu:8020/stream256
 RADIO HUSHOVE | http://79.98.108.173:8006/radioxaschove
 RADIO JEGA | http://g5.turbohost.eu:8004/stream
 RADIO JUGOMANIA | https://s8.yesstreaming.net:17051/autodj
+RADIO KESAREVO | https://ssl22.radyotelekom.com/8136/stream
 RADIO LAGOSHEVTSI | https://radio.vidinlan.com/mp3
 RADIO MAIA | https://radio.rn-tv.com:8000/stream/1/
 RADIO MAXX FM BULGARIA | http://play.radiomaxxfm.com:8000/maxx-high?ver=583633

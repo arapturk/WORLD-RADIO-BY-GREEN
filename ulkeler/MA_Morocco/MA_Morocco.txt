@@ -1,4 +1,3 @@
-ACHKID FM | https://stream.zeno.fm/7nqu31p6xg0uv
 ADWAAFM | http://stream.zeno.fm/5bxh2nh0x1zuv?1681882617017
 ANTENNA WEB RABAT | https://tinyurl.com/AntennaWebRabat
 ASWAT FM | http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3
@@ -45,10 +44,10 @@ RADIO MARRAKECH | https://listen.radioking.com/radio/654328/stream/717928
 RADIO MARS | https://radiomars.ice.infomaniak.ch/radiomars-128.mp3
 RADIO NADOR | https://stream.zeno.fm/cfuk22ssv4zuv
 RADIO PLENITUDES VIE | https://listen.radioking.com/radio/443582/stream/497990
-RADIO PLUS | https://hosting.studioradiomedia.fr:3040/stream
 RADIO PLUS AGADIR FM 92.4 | https://stream-158.zeno.fm/bqdbb6hd0neuv
 RADIO SAWT ALAMAL | https://stream.zeno.fm/qgw73bqh5qruv
 RADIO STAR MAROC FM | https://a2.asurahosting.com:6100/radio.mp3
+RADIO YAN PLUS | https://stream.zeno.fm/7nqu31p6xg0uv
 RADIOSTARMAROC1 | https://hq2.stationhq.io/11/stream?_ic2=1
 RAP LBELDI MAROC - HIP HOP MUSIC FROM MOROCCO FR AR | https://stream.zeno.fm/ivdufrl7q0quv
 RIM | https://streaming.rimradio.ma/live

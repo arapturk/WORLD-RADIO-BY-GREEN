@@ -4,5 +4,6 @@ HOTT FM | https://iic.streamguys1.com/HOTT?starttime=1586769753
 IRIE 98 FM | https://usa19.fastcast4u.com:7430/;?type=http&nocache=1711133099
 IRIE FM | https://usa19.fastcast4u.com:7430/
 MAGIC 102.7 FM | https://iic.streamguys1.com/MAGIC
+SLOW RADIO | http://stream1.slowradio.com/
 VIBE 103 FM | https://cp11.serverse.com/proxy/fwincknq/stream
 VOGUE PLAY / BERMUDA | https://stream.zeno.fm/gtvdg7xqc18uv

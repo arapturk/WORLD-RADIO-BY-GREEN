@@ -1,6 +1,6 @@
 ARIRANG RADIO | http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8
 CBS JOY4U | https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
-CBS 음악 FM | https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
+CBS 음악 FM | https://m-aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8
 CPBC | https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc5NDA5NTAsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiJjYmI2ODczYS0yNjljLTRkMDUtODQ0Zi00MGY4MDE4MzdkZjIiLCJpYXQiOjE3OTc4OTc3NTB9.lItteyo6tveE_hRbySHlQ-83RYBrmS87dGSD5I0TFLc
 EBS FM 104.5 | http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8
 FEBC SEOUL 106.9 FM (서울극동방송) | http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
@@ -17,7 +17,7 @@ KBS CLASSIC FM | https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lb
 KBS COOL FM | https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwNDE2NzJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=UsmvBUr7BcMx2FwruSMfxJgZWOUR1AyTYHuQBXNqgKiS4FejoXVlD1WHubx9MbhCuXIsY1CWizTyBhaLzqp09xKt6oFV1HlugeeTRE-Tqh6JrbLcPE206puJ8uib1EGy0~0jhbi07JQSoQrc-1Im3cT2sLyEProQ809aWlDpTtQkppKVZJVWRQAM16MFO44-krgxdgnwwxqZcCLW6WK50iiKYps9HuH4N4LyzbOD47tSErAMa4nI5KpOpLneW0loH8WzNvGbIGsQqsl2TPqS0GKxvid4hKmuxP4wrAD0FMfWHnIv~UJEIfDRqWoZZeWJPcDmkB4pBW-V5cW1qqgejQ__
 KBS_KOR | https://1radio-bora.gscdn.kbs.co.kr/1radio-bora-01/1radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMXJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODA1ODQ5MX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TgfEhB6ar~rUYFRlMAiSSh-qBuk81wqrJg1NJZG2U5IvCxAm1tYfRltmWHoU6eOx0pYkOzDnBkUpb6wITljXCaMQe3HKkcpC2iHhTycrV1Px8AU571W0Y-U~WO3DVRbWjsoPZp5O7vSATZrC4YKHgC0aF71Cv27hOaXpZz0ncE1sXkguIqWWWg6j~gZhRGljX1HN3~r2WnlA8zUM1g0k4XpOy~LV~vJm7a9vfO556Z-3nU5QnJGBbPqBldQ2rB8BvSqP2aK3fzmg1I0VYwXK~ktBJJo4tWLGd0-tZskFMuJ5uytvPFmItDinUxnluTcz8a76q52RJlYmuU~XpkqHcg__
 KBS해피FM | https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODA3MjgzMH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=WnLTcLiH9DZ8Jzgflq4dAWUyP076YuNGlb4svqnQ0w6Ru7EZzAEOM1WSewITiCM8w5Paj1sDgzutUgpdndBvl8~AT3VyuIK2ZBhmhJlyke25HU7GEB7718ToI7qIuDfA~1XA5rWFygCivaUvJmTGIrPzrbWpMWUlnsygIhazcucXRq1u8PoZA5FBZh2rql4g1dLfMXxikLaAftXqrA-SGy9dDCzAePiPan-TOb-DJuddUtQ7nNn7qWgbtKy4e1XFa4WyucomsqYk0zcS7m8VKgnv-TA~Ah85XVayw0hcYBRkKqoxMWBwsTSFDXXVQbEfwfAcQmOksdoyMzCj5l2O-A__
-MBC FM4U | http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8
+MBC FM4U | https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
 MBC MUNHWA BANGSONG FM 4U | http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8
 MBC 표준FM | http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
 OBS 라디오 | https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
