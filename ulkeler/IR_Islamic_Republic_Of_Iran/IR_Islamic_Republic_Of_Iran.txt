@@ -2,7 +2,7 @@ CALTEXMUSIC | http://n13.radiojar.com/cp13r2cpn3quv?rj-ttl=5&rj-tok=AAABeB5OHJQA
 ENATIONFM | http://dal4.ir.enationfm.stream:8308/;
 FAZ | http://www.radiofaaz.com:8000/radiofaaz
 GO | https://stream.zeno.fm/v5kxmagseg0uv
-HAMSAFAR | http://n02.radiojar.com/pyea7q9h5ehvv
+HAMSAFAR | http://n0a.radiojar.com/pyea7q9h5ehvv
 IRAN INTERNATIONAL (HTTPS STREAM) | https://stream.radiojar.com/iintl_c
 IRAN INTL (IRAN INTERNATIONAL) | https://radio.iraninternational.app/iintl_c
 IRAN ON AIR | http://ice41.securenetsystems.net/KIRN

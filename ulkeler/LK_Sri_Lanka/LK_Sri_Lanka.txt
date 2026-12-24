@@ -16,6 +16,7 @@ ISAI FM TAMIL | https://stream.tamilocean.com/isailive/
 ISIRA TNL | http://124.43.10.122:8080/live
 JOTHI FM | https://radio-station.hadawatha.lk/listen/jothi-fm/radio.mp3
 KANDURATA SEVAYA KANDY | http://220.247.227.20:8000/kandystream
+KINGFMTAMIL | https://stream-175.surfernetwork.com/c3t0zfhxrkxvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjM3QwemZoeHJreHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJGb3FWbDdKb1JmaUdUUnM1VWFHSVl3IiwiaWF0IjoxNzk4MDQzODE4LCJleHAiOjE3OTgwNDM4Nzh9.bqyIyZNdLD6gk6D9Cw0mhGLxgJds2v9qT4OcnKD7h2g
 KISS FM SRI LANKA | https://srv02.onlineradio.voaplus.com/kissfm
 KOTHMALE FM | https://s11.myradiostream.com:25116/listen.mp3
 LAKHANDA | https://cp12.serverse.com/proxy/itnfm?mp=/stream&1707017036
@@ -49,6 +50,7 @@ SLBC -CITY FM | http://220.247.227.20:8000/citystream
 SLBC -RADIO SRI LANKA | http://220.247.227.20:8000/RSLstream
 SLBC -SWADESHIYA SEWAYA | http://220.247.227.6:8000/Snsstream
 SLBC -WELANDA SEWAYA | http://220.247.227.6:8000/Scomstream
+SLBC CIR | http://220.247.234.207:8000/cirstream
 SLBC PIRAI FM | http://220.247.234.207:8000/piraistream
 SLBC TAMIL NATIONAL SERVICE | https://stream-32.zeno.fm/xekhrn4zetzuv?zs=KXT1gTNYSemcxyslV6-vdA
 SLBC THENDRAL FM | http://220.247.227.20:8000/Threndralstream

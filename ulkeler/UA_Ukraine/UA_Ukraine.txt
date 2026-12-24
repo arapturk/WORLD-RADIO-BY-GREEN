@@ -56,7 +56,7 @@ KMUSIC RADIO | https://stream.zeno.fm/z9x8zy7747zuv
 KYIV 98 FM | https://cdn.vsnw.net:8943/kyiv_fm_128k
 LIQUI RADIO | http://stream.zeno.fm/ug59eq099yzuv
 LIVE.DY CHAT SOUND | https://www.myinstants.com/media/sounds/live-dy-chat-sound.mp3
-LOUNGE FM | https://cast.mediaonline.net.ua/chillout320
+LOUNGE FM | https://cast.mediaonline.net.ua/loungefm320
 LOUNGE FM ACOUSTIC | https://cast.mediaonline.net.ua/acoustic320
 LOUNGE FM CHILL OUT | https://cast.mediaonline.net.ua/chillout
 LOUNGE FM TERRACE | https://cast.mediaonline.net.ua/terrace320

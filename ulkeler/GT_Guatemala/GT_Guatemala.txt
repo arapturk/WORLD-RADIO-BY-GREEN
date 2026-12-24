@@ -4,10 +4,9 @@ AGNUS DEI RADIO | https://stream.zeno.fm/9w9ruku604zuv
 AIRES RADIO MUSICA XELA | http://uk3freenew.listen2myradio.com:24629/;
 ASTRO RADIO | https://sonicpanel.streamsolutions.us:10945/stream
 ATMÓSFERA 96.5 | https://stream.zenolive.com/wbqp37gm8ueuv
-AZÚCAR FM 99.9 | https://radiostreamingaac.com:8570/azucarjutiapa
+AZÚCAR 96.7 FM | https://radiostreamingaac.com:8568/azucarzacapa
 BUZZER RADIO | https://stream.zeno.fm/adktyczn7aguv
 CARACOL RADIO 105.1 FM | https://stream.zeno.fm/u844q3w08mwtv
-CARIBEAN FM 105.1 | https://sh4.radioonlinehd.com:8547/stream
 CLÁSICA 102.5 GUATEMALA | https://playerservices.streamtheworld.com/api/livestream-redirect/CLASICA_1065AAC.aac
 CLÁSICA HITS | https://r1.comcities.com/proxy/ipowqfpm/stream
 COMPUTER FORENSIC RADIO | https://radio.forensedigital.gt:8020/stream
@@ -18,7 +17,7 @@ EMISORAS UNIDAS 91.1 FM | https://stream.zenolive.com/z96sq8tndseuv
 ESTÉREO ALEGRE 101.5 FM | https://stream.zeno.fm/597dgr66e2zuv
 ESTÉREO IMPACTO | https://stream.zeno.fm/5km20ad7e2zuv
 ESTÉREO SANTA SION | https://radio015.gt.gt/radio/8000/live.mp3
-ESTÉREO SOLAR 89.5 FM | https://radiostreamingaac.com:8560/solarchiquimula
+ESTÉREO SOLAR 89.5 FM | https://radiostreamingaac.com:8566/solarpeten
 EVENTOS CATOLICOS RADIO 940 AM | https://stream.zeno.fm/1g9cduy10bruv
 EXA FM GUATEMALA | https://stream.zeno.fm/czdkk32qduhvv
 FELICIDAD STEREO | http://radio.produccionescasaverde.com:8720/stream

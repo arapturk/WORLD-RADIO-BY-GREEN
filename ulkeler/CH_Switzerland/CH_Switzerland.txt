@@ -264,6 +264,7 @@ PODKAST.FM | https://podkastfm.ice.infomaniak.ch/podkastfm-128.aac
 POP RADIO ONE | https://listen.radioking.com/radio/388453/stream/439981
 POP / RADIO SWISS | https://stream.srg-ssr.ch/m/rsp/mp3_128
 POWER UP RADIO | https://powerupradio.ice.infomaniak.ch/powerupradio-192.mp3
+PROVODA.CH LEGACY MP3 | https://station.waveradio.org/provodach.mp3?irqlzgjdlfohjixsouex
 PSYTRANCELICIOUS | https://stream.laut.fm/psytrancelicious
 PSYTRANCERADIO | http://laut.fm/psytrancelicious
 PUBLIC DOMAIN CLASSICAL | http://relay.publicdomainradio.org/classical.mp3
@@ -339,6 +340,7 @@ RADIO CENTRAL SCHLAGER PARTY | https://stream.streambase.ch/schlagerp/mp3-192/
 RADIO CENTRAL ÄLPLERCHILBI | https://stream.streambase.ch/alpler/mp3-192/
 RADIO CHABLAIS | http://radiochablais.ice.infomaniak.ch/radiochablais-high.mp3
 RADIO CHABLAIS ROCK´N BLUES | https://chablaisrocknblues.ice.infomaniak.ch/chablaisrocknblues-128.mp3
+RADIO CHÄTSCHGI | https://radio.chaetschgi.ch/psy_fullon.mp3
 RADIO CITÉ - FM 92.2 | https://radiocite.ice.infomaniak.ch/radiocite128.mp3
 RADIO DEEP | https://s2.radio.co/s098f4886e/listen
 RADIO DISCOUNT | https://stream.zeno.fm/xn0pf8cr9mruv
@@ -348,7 +350,7 @@ RADIO ENZIAN | https://stream.laut.fm/radioenzian
 RADIO EVIVA | https://stream.streambase.ch/reviva/mp3-192/direct/
 RADIO FEBBRE | https://c2.radioboss.fm/stream/1149
 RADIO FESTNOZ | https://srv.webradiomanager.fr:1595/stream
-RADIO FM1 | https://stream.streambase.ch/radiofm1/mp3-192/chmedia-radio-web/1781426097046_90149623?metaid=1781426094456_98706427
+RADIO FM1 | https://chmedia.streamabc.net/79-fm1-mp3-192-7523806?sABC=6499o8o6%230%230016or1p1r381r4485n244q3016qs660%23qverpg&aw_0_1st.playerid=direct&amsparams=playerid:direct;skey:1687795894
 RADIO FREIBURG | https://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
 RADIO FREUNDESDIENST SCHWEIZ | http://radiofdch.ice.infomaniak.ch/radiofdch.mp3
 RADIO GAIA | https://strm112.1.fm/radiogaia_128
@@ -366,11 +368,11 @@ RADIO LITORAL | https://litoral-fm.lat/listen/radio_litoral/radio.mp3
 RADIO LORA | https://livestream.lora.ch/lora.mp3
 RADIO LOZÄRN | https://edge18.streamonkey.net/radioluzern-live
 RADIO MARIA | https://digris.streamabc.net/108-9qbw7nzx-mp3-320-7520859
-RADIO MARIA SWITZERLAND | http://dreamsiteradiocp.com:8020/stream
+RADIO MARIA SWITZERLAND | http://dreamsiteradiocp2.com:8106/stream
 RADIO MAXXIMA | https://maxxima.mine.nu/maxxima.aac
 RADIO MELODY | https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374
 RADIO MELODY SCHWEIZ | https://stream.streambase.ch/rm/mp3-192/mytuner/
-RADIO MUNOT | https://radio-munot.api.radiosphere.io/channels/channel-demo/stream.mp3?quality=4
+RADIO MUNOT | https://munot.ch-central-4.streaming.deliver.media/munot_mp3_128
 RADIO NEUE HOFFNUNG (RNH) | https://s5.radio.co/seeece1f6b/listen
 RADIO NIESEN | http://server31677.streamplus.de:10074/stream.mp3
 RADIO NORD VAUDOIS | https://rnvradionordvaudois.ice.infomaniak.ch/rnvradionordvaudois-128.mp3
@@ -418,7 +420,7 @@ RADIO SRF 2 KULTUR | https://stream.srg-ssr.ch/m/drs2/aacp_32
 RADIO SRF 2 KULTUR (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf2/aac/192
 RADIO SRF 3 | http://stream.srg-ssr.ch/m/drs3/mp3_128
 RADIO SRF 3 (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf3/aac/192
-RADIO SRF 4 NEWS | http://stream.srg-ssr.ch/srgssr/srf4news/aac/96
+RADIO SRF 4 NEWS | https://stream.srg-ssr.ch/m/drs4news/aacp_32
 RADIO SRF 4 NEWS (AAC 192) | https://stream.srg-ssr.ch/srgssr/srf4news/aac/192
 RADIO SRF MUSIKWELLE | http://stream.srg-ssr.ch/m/drsmw/aacp_96
 RADIO SRF VIRUS - INDIE ROCK | http://streaming.swisstxt.ch/m/drsvirus/mp3_128
@@ -558,7 +560,7 @@ TRAXX FM - RNB | http://traxx007.ice.infomaniak.ch/traxx007-low.mp3
 TRAXX FM - ROCK | http://traxx019.ice.infomaniak.ch/traxx019-low.mp3
 TRAXX FM - SOUL | http://traxx006.ice.infomaniak.ch/traxx006-low.mp3
 TRAXX FM - TECH MINIMAL | http://traxx020.ice.infomaniak.ch/traxx020-low.mp3
-TRUE HOUSE CHILL | https://stream.truehouse.net:8443/chill
+TRUE HOUSE CHILL | http://stream.truehouse.net:8000/chill
 TRUE HOUSE RADIO | https://stream.truehouse.net:8443/house
 URBN RADIO | https://dr2101.ice.infomaniak.ch/dr2103.mp3
 UZIC.CH :: TECHNO - MINIMAL :: BEST OF ELECTRONIC WITH TECHNO MINIMAL ELECTRO HOUSE AND PROGRESSIVE | https://uzic.ice.infomaniak.ch/uzic-128.aac

@@ -35,7 +35,7 @@ ACTIVA FM VALENCIA | https://stream.emisorasmusicales.net/radio/8000/activafm.mp
 ACTIVATE FM | https://streaming12.elitecomunicacion.es:8085/stream
 ACTUALITYFM | https://streaming0103.sonicpanelradio.com/8248/stream
 ADAGIO RADIO HD | https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3
-AFN 360 ROTA | http://27863.live.streamtheworld.com/AFNE_RTA_SC
+AFN 360 ROTA | http://25603.live.streamtheworld.com/AFNE_RTA_SC
 AGNIUSA FM | https://stream.zeno.fm/xg24amve4qzuv
 AGRO RADIO 103.0 | https://sonicpanel.streamsolutions.us/8038/stream
 AIRMAXFM | https://streaming2.elitecomunicacion.es:8014/stream
@@ -66,7 +66,7 @@ ARCOFM | https://hisparadio.duckdns.org/stream/1/stream.mp3
 ASTRA FM | https://listen.astra.fm/listen/riot/radio.mp3
 ASÓN FM 96.4 | http://ns100.emisionlocal.com:8064/stream
 ATARIA IRRATIA | https://server8.emitironline.com:18444/stream
-ATLÁNTICO RADIO 88.3 FM | https://streaming.atlanticoradio.es/atlanticoradio
+ATLÁNTICO RADIO | https://streaming.atlanticoradio.es/atlanticoradio
 AURA RADIO | https://radio.auraradio.es/listen/aura_radio/radio.mp3
 AURORAFM | https://stream.zeno.fm/fr2oqqujakivv
 AYRE2RADIO | https://stream.zeno.fm/zsaq47hrvy8uv
@@ -130,7 +130,7 @@ CADENA SER + GRANADA | https://playerservices.streamtheworld.com/api/livestream-
 CADENA SER + HUESCA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_HUESCA.mp3
 CADENA SER + JEREZ | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_JEREZ.mp3
 CADENA SER + MADRID | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3
-CADENA SER + MURCIA | http://23603.live.streamtheworld.com/SER_MURCIA_SC
+CADENA SER + MURCIA | http://19993.live.streamtheworld.com/SER_MURCIA_SC
 CADENA SER + ONTIYENT | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_ASO_ONTIYENT.mp3
 CADENA SER + PAMPLONA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_PAMPLONA.mp3
 CADENA SER + RIOJA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_RIOJA.mp3
@@ -161,18 +161,18 @@ CADENA SER GUADIX | https://playerservices.streamtheworld.com/api/livestream-red
 CADENA SER HARO RIOJA ALTA RADIO HARO | http://streaming.capsulaimposible.com:8000/radioharo.mp3
 CADENA SER JAÉN | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_JAEN.mp3
 CADENA SER MADRID SUR | https://25453.live.streamtheworld.com/SER_MAS_MADRID_SC
-CADENA SER MALLORCA | http://25443.live.streamtheworld.com/SER_MALLORCA_SC
+CADENA SER MALLORCA | http://25633.live.streamtheworld.com/SER_MALLORCA_SC
 CADENA SER MÁLAGA | http://playerservices.streamtheworld.com/api/livestream-redirect/SER_MALAGA.mp3
 CADENA SER PALENCIA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PALENCIA.mp3
 CADENA SER PONTEVEDRA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_PONTEVEDRA.mp3
 CADENA SER RADIO FERROL | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_FERROL.mp3
-CADENA SER RADIO GALICIA | http://25703.live.streamtheworld.com/SER_GALICIA_SC
+CADENA SER RADIO GALICIA | http://23543.live.streamtheworld.com/SER_GALICIA_SC
 CADENA SER RADIO MENORCA | http://server10.emitironline.com:8040/
 CADENA SER RADIO NORDES | https://25483.live.streamtheworld.com/SER_ASO_CEE.mp3
 CADENA SER RADIO SAN SEBASTIÁN | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SAN_SEBASTIAN.mp3
 CADENA SER SANTANDER | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_SANTANDER.mp3
 CADENA SER SEVILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_SEVILLA.mp3
-CADENA SER: NOTICIAS Y RADIO ONLINE | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CALATAYUD.mp3
+CADENA SER: NOTICIAS Y RADIO ONLINE | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ARCO_NORTE.mp3
 CADENA ÉLITE | https://streaming.elitecomunicacion.es:8000/stream
 CAFE DEL MAR CALM | https://streamer.radio.co/sb748f24ad/listen
 CAFE DEL MAR CHANNEL 2 | https://s4.radio.co/seeae9c220/listen
@@ -222,6 +222,7 @@ CINEMA RADIO | https://server5.mediasector.es:8090/cinemaradio
 CLASSIC OLD TIME RADIO | https://stream.zeno.fm/b6v6nu8uhnruv
 CLASSIC ROCK GRANADA | https://streaming2.elitecomunicacion.es:8054/stream
 CLOSTA BLANCA RADIO | http://stream.costablancaradio.nl/costablancaradio
+CLÁSICAROCK | https://clasicarock.streamradio.live/listen/clasicarock/radio.AAC
 COAST FM TENERIFE SPAIN | https://securestreams.autopo.st:1209/tenerife?_=303402
 COAST FM TENERIFE, CANARY ISLANDS | https://securestreams.autopo.st:1209/tenerife?_=872308
 COAST IBIZA | https://coastibiza.com/kost/stream
@@ -239,7 +240,7 @@ COOL COFFEE | https://listen.openstream.co/6781/audio
 COOLTURA FM | https://server9.emitironline.com:19244/
 COPE + ZAMORA | https://wecast-bl02.flumotion.com/copesedes/zamora.mp3
 COPE A CORUÑA | https://wecast-bl01.flumotion.com/copesedes/lacoruna.mp3
-COPE ALBACETE | https://wecast03-o-cloud.flumotion.com/copesedes/albacete.mp3
+COPE ALBACETE | https://wecast-bl02.flumotion.com/copesedes/albacete.mp3
 COPE ALCOY | https://server8.emitironline.com:10876/;
 COPE ALICANTE | https://wecast-bl01.flumotion.com/copesedes/alicante.mp3
 COPE ALMERÍA | https://wecast-bl01.flumotion.com/copesedes/almeria.mp3
@@ -288,7 +289,7 @@ COPE MARBELLA | https://sonic.sistemahost.es/8236/stream
 COPE MENORCA | https://wecast-bl01.flumotion.com/copesedes/menorca.mp3
 COPE MOTRIL | https://wecast-bl01.flumotion.com/copesedes/motril.mp3
 COPE MURCIA | https://wecast-bl01.flumotion.com/copesedes/murcia.mp3
-COPE MÁLAGA | http://flucast05-h-cloud.flumotion.com/cope/net1.mp3
+COPE MÁLAGA | http://flucast-rb02-03.flumotion.com/cope/net1.mp3
 COPE MÁS SANTANDER | https://wecast-bl01.flumotion.com/copesedes/santander-mas.mp3
 COPE MÉRIDA | https://wecast-bl01.flumotion.com/copesedes/merida.mp3
 COPE ONDA NARANJA | https://str1.mediatelekom.net:8100/stream
@@ -310,12 +311,12 @@ COPE SEVILLA | http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
 COPE SIERRA NORTE | https://eu1.lhdserver.es:8011/stream
 COPE SORIA | https://wecast-bl01.flumotion.com/copesedes/soria.mp3
 COPE TARRAGONA | https://wecast-bl01.flumotion.com/copesedes/tarragona.mp3
-COPE TENERIFE | https://wecast04-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3
+COPE TENERIFE | https://wecast07-o-cloud.flumotion.com/copesedes/tenerife-mas.mp3
 COPE TERUEL | https://wecast-bl01.flumotion.com/copesedes/teruel.mp3
 COPE TIERRA ESTELLA | https://server8.emitironline.com:9866/radio
 COPE TOLEDO | https://wecast-bl01.flumotion.com/copesedes/toledo.mp3
 COPE TUDELA | https://wecast-bl01.flumotion.com/copesedes/tudela.mp3
-COPE VALENCIA | https://wecast10-o-cloud.flumotion.com/copesedes/valencia-mas.mp3
+COPE VALENCIA | https://wecast-bl02.flumotion.com/copesedes/valencia-mas.mp3
 COPE VIGO | https://wecast-bl01.flumotion.com/copesedes/vigo.mp3
 COPE VINARÒS | https://wecast-bl01.flumotion.com/copesedes/vinaroz.mp3
 COPE VITORIA | https://wecast-bl01.flumotion.com/copesedes/vitoria.mp3
@@ -727,7 +728,7 @@ MDT RADIO POP STARS | https://mdtradio.emitironline.com/PopStarsFm
 MEDEA FM ASTURIAS | https://sonic.mediatelekom.net/8562/;
 MEDITERRANI FM BARCELONA | https://listen1.myradio24.com/37511
 MEGA ST☆R SPAIN | http://stream.zeno.fm/04uk5f3aqs8uv
-MEGASTARFM | http://flucast09-o-cloud.flumotion.com/cope/megastar.mp3
+MEGASTARFM | http://flucast25-h-cloud.flumotion.com/cope/megastar.mp3
 MELODIA PARA DOS | https://sp.totalstreaming.net:8170/stream
 METAL BROTHERS | https://azuracast.javidai.uk/listen/metalmeria/radio.mp3
 METROFMFERROL | https://metrofm01.arsenet.com/stream
@@ -739,7 +740,7 @@ MITCH.FM | https://s31.myradiostream.com/64442/listen.mp3
 MIX80RADIO | https://stream.tunerplay.com/radio/8040/radio.mp3
 MIXIA FM ESPAÑA (MP3) | https://www.mixiafm.com/_api/radio/mp3?ed=es
 MONTSERRAT RÀDIO | https://enacast.com/radioabadiademontserrat/streams/HD
-MORTAL FM | http://server6.20comunicacion.com:8044/;
+MORTAL FM | https://server10.emitironline.com:8044/;
 MOTIVA FM | https://stream.guadigo.es/listen/motiva/motiva.mp3
 MOTIVAHIT | https://play.lallans.media/listen/motivahit/radio.mp3
 MOZOILO IRRATIA | https://a10.asurahosting.com:9060/radio.mp3
@@ -769,6 +770,7 @@ OLIMPICA | http://eu1.lhdserver.es:3080/stream
 OLIMPICA STEREO - BURGOS | https://sonic2.sistemahost.es:7036/stream
 OLIMPICA STEREO ALICANTE | https://eu1.lhdserver.es:3083/stream
 OLIMPICA STEREO ZARAGOZA | https://eu1.lhdserver.es:3081/stream
+OLÍMPICA VALENCIA | https://sonicpanel.zonaradio.net/8320/stream
 OMC RADIO | https://radio.radiobot.org/listen/omc/directo.mp3
 ONA 92 FM | https://ona92fm.es/radio
 ONA CAT RÀDIO | https://server8.emitironline.com:10824/
@@ -844,7 +846,6 @@ PERFECT KIZOMBA | https://stream.radiojar.com/2fhqye2ez2hvv
 PERFECT RADIO COFFEEMUSIC | https://stream.radiojar.com/1uqnt5zp1v8uv.mp3
 PERFECT SOFTROCK | https://stream.radiojar.com/eq8txpg1b5zuv
 PINNACLE NEXUS RADIO | https://icecast.gocast.fm/stream/pinnacle-nexus-radio
-PLAY RADIO VALENCIA | https://radio1.serviciosderadio.com/listen/playradio/web.mp3
 PLAY TRANCE RADIO MAIN CHANNEL (HIGH QUALITY) | https://streaming.playtrance.com/playtrance-main-high
 PLAY TRANCE RADIO UPLIFTING ONLY CHANNEL (HIGH QUALITY) | https://streaming.playtrance.com/playtrance-uplifting-high
 PLAYFM | https://radioplaneta.emitironline.com:9000/radio
@@ -900,7 +901,6 @@ RADIO ABARAN | https://streaming2.elitecomunicacion.es:8064/stream
 RADIO ADVENTISTA ALICANTE | https://stream.radiojar.com/6m7v99btq3bwv
 RADIO AGALARIA | http://stream.zeno.fm/u7u1gx32608uv
 RADIO AGUEDA | http://str1.mediatelekom.net:8736/live
-RADIO AGUILAR | https://pr1cen101.emisionlocal.com/proxy/radioaguilar?mp=/stream
 RADIO ALBOLOTE | https://streaming2.elitecomunicacion.es:8144/stream
 RADIO ALHAMA (I) | http://stream.alhama.com/live
 RADIO ALHENDÍN FM | https://streaming2.elitecomunicacion.es:8002/stream?type=.mp3
@@ -1030,15 +1030,16 @@ RADIO MARCA CORUÑA | https://27873.live.streamtheworld.com/RADIOMARCA_CORUNA.mp
 RADIO MARCA DONOSTIA | https://marca-sansebastian.streaming-pro.com:6101/live
 RADIO MARCA HUELVA | https://sonic.mediatelekom.net/8524/stream
 RADIO MARCA MADRID | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC
-RADIO MARCA MÁLAGA | http://malagafm.streaming-pro.com:8130/malagafmmobile
+RADIO MARCA MALAGA | https://malagafm.streaming-pro.com:8131/malagafmmobile
 RADIO MARCA ZARAGOZA | https://c6.auracast.net/radio/8020/radio.mp3
-RADIO MARCA, ESCUCHA LA RADIO QUE HACE AFICIÓN | https://streaming.enacast.com/radiomarcavigoHD.mp3
+RADIO MARCA, ESCUCHA LA RADIO QUE HACE AFICIÓN | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_SEVILLA.mp3
 RADIO MARIA SPAIN ESPANA | http://dreamsiteradiocp.com:8060/;stream.mp3
 RADIO MARICEL | https://radioserver.radiomaricel.cat/proxy/radio_maricel?mp=/stream
 RADIO MARINA BLANES | https://streaming.enacast.com/radiomarina128.mp3
 RADIO MARÍA ESPAÑA | http://dreamsiteradiocp2.com:8006/stream
 RADIO MAST SPANISH | https://streams.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
 RADIO MATORRAL | https://topradio.uno/proxy/radiomatorral/stream
+RADIO MERINDAD DE CAMPOO | https://server8.emitironline.com:18774/stream
 RADIO MERUELO | https://ns100.emisionlocal.com/proxy/radiomeruelo?mp=/stream
 RADIO MI AMIGO INTERNATIONAL | http://142.4.219.8:8350/stream
 RADIO MOLINS | https://enacast.com/radiomolinsderei/streams/HD
@@ -1080,7 +1081,7 @@ RADIO PONIENTE | http://broadcast.radioponiente.org:8036/;
 RADIO POPULAR | https://stream.mediasector.es/listen/radio_popular/radiopopular.mp3
 RADIO POPULAR HERRI IRRATIA - BILBAO | http://79.137.33.224/radiopopular2
 RADIO PORCUNA 80 | https://canalretrohits.online:8443/stream
-RADIO PUEBLA | http://server10.emitironline.com:9321/radio
+RADIO PUEBLA | https://server10.emitironline.com:9321/
 RADIO PUERTO | https://enacast.com/radiopuerto/streams/HD
 RADIO QK | http://138.68.82.118:8000/radioqk_master.mp3
 RADIO RADIO - CSO LA ROSA | https://az.csolarosa.net/listen/radio_radio/radio.mp3
@@ -1096,6 +1097,7 @@ RADIO RIBAGORZA | http://85.25.217.22:8210/stream
 RADIO RIPOLL | https://eu1.lhdserver.es:3065/stream
 RADIO ROCIANA DEL CONDADO | https://streaming.radiorociana.com/;stream.mp3
 RADIO ROMANUL | http://streaming.radioromanul.es:55556/web
+RADIO RONDA | http://94.23.87.98:9150/stream
 RADIO RYTMICA | https://streamingtumusicaonline.ispgestion.com/listen/rytmica/radio.mp3
 RADIO SALOBREÑA | https://streaming2.elitecomunicacion.es:8078/stream
 RADIO SALUT CATALUNYA | https://51.38.57.199:9001/stream
@@ -1108,7 +1110,6 @@ RADIO SANTVI 107.4FM | https://dhits.frilab.com:8443/santvi
 RADIO SENTMENAT 96 | http://streaming.enantena.com:8000/radiosentmenat96.mp3
 RADIO SERRANÍA | https://stream-59.zeno.fm/suyydyfgwf9uv?zs=a0anzakwTviNz0Aqn6C0xg
 RADIO SEVILLANAS | http://radio.wesped.com:8000/stream
-RADIO SIERRA DE ARACENA | https://server10.emitironline.com:10044/radio.mp3
 RADIO SIERRA FM | https://srv7031.dns-lcinternet.com/8050/stream
 RADIO SIERRA NORTE COPE | https://sonic.mediatelekom.net/8096/stream
 RADIO SILA | https://radio.chrisoft.io/directo
@@ -1158,7 +1159,7 @@ RADIOCABLE | https://radio.radiobot.org/listen/radiocable/radio.mp3
 RADIOFUSION | https://srv7031.dns-lcinternet.com/8032/stream
 RADIOGOLEX | https://streaming12.elitecomunicacion.es:8218/stream
 RADIOLE (ESPAÑA) | https://20043.live.streamtheworld.com/RADIOLE.mp3
-RADIOLÉ | http://28023.live.streamtheworld.com/RADIOLEAAC_SC
+RADIOLÉ | http://25493.live.streamtheworld.com/RADIOLEAAC_SC
 RADIOLÉ ALMERÍA | https://streaming.indalteco.net/proxy/radiole?mp=/radiole.mp3
 RADIOLÉ COSTA DE LA LUZ | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOLE_ASO_COSTA_LUZ.mp3
 RADIOM7 | http://stream.zeno.fm/fqsakp8f0d0vv
@@ -1187,12 +1188,13 @@ REMEMBER THE MUSIC FM 96.6 | https://eu1.lhdserver.es:9041/stream
 REMEMBER VIP RADIO | http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417
 REMEMBER VIP TECHNO | https://stream-153.zeno.fm/xilwjn4t17qvv
 REPLAY NEWS - ESPAÑOL LA RADIO DE INFORMACIÓN CADA 5 MINUTOS | https://replaynewses.ice.infomaniak.ch/replaynewses-128.mp3
-REVIVE FM | https://radio.revivefm.es/stream
 RFC RADIO | http://lyra.shoutca.st:8151/rfcmp3
 RIBA-ROJA RADIO BY XOPO | https://streaming.enacast.com/radioribarroja128.mp3
 RIPOLLET RÀDIO | https://directe.ripolletradio.cat/live?mp3
 RM BCN | https://radiomarcabcnmedia.dns-lcinternet.com:9000/stream
 RNE 1 - ZARAGOZA | https://dispatcher.rndfnk.com/crtve/rne5/zgz/mp3/high?idasset=3894741
+RNE 1 MÁLAGA | https://dispatcher.rndfnk.com/crtve/rne1/mal/mp3/high
+RNE 5 MÁLAGA | https://dispatcher.rndfnk.com/crtve/rne5/mal/mp3/high
 RNE - R1 --> MADRID | https://d121.rndfnk.com/star/crtve/rne1/mad/mp3/128/stream.mp3?cid=01GEM7S23A9B744SKFN04XA893&sid=2HgEg5aD71G8EuEf67MKTba5AnL&token=n_qXJorii6EVsZ_IP-RSzQP8sRamUc8gqb1nDnqiNT8&tvf=HHgasgd8KBdkMTIxLnJuZGZuay5jb20
 RNE - R5 --> CYL | https://d131.rndfnk.com/star/crtve/rne5/vll/mp3/128/stream.mp3?cid=01GEPV7WKAZ76GE8RY96MABK2Q&sid=2KOwF9j2zTSpS2d7Vzm2JlIGObT&token=OFo8rpIZ5IV_j9VLJVCWOFNFyzX5dnsD1-yebzJNl7Q&tvf=uIWMDWLROhdkMTMxLnJuZGZuay5jb20
 RNE - R5 --> MADRID | https://d121.rndfnk.com/star/crtve/rne5/mad/mp3/128/stream.mp3?cid=01GEP4QN2TSXQQDS2JQA783NYX&sid=2HgHkKUje0YQl468xMDmJHKhDmz&token=bRjUW1ZmpjTaF8EgRmo3u6OCUep9WTHKjib0rpzUUzw&tvf=FG8P7Wd9KBdkMTIxLnJuZGZuay5jb20
@@ -1211,7 +1213,7 @@ RNE RADIO 5 LAS PALMAS | https://d121.rndfnk.com/star/crtve/rne5/lpa/mp3/128/str
 RNE RADIO 5 VALENCIA | https://d131.rndfnk.com/star/crtve/rne5/vlc/aac/128/stream.aac?cid=01GEP70HQKHM3WJB5GHG662KX3&sid=2MHsjXUN7pFK03vBbXrL08rOPRJ&token=Gu5PoCVPt238lI_sOeSzHZPRNJrKj8eeS4mPRqXzSX4&tvf=AvB-hceGRxdkMTMxLnJuZGZuay5jb20
 RNE RADIO NACIONAL ALMERÍA | https://dispatcher.rndfnk.com/crtve/rne1/alm/mp3/high
 RNE RADIO NACIONAL CANTABRIA | https://dispatcher.rndfnk.com/crtve/rne1/ctb/mp3/high
-ROCK FM | http://flucast28-h-cloud.flumotion.com/cope/rockfm-low.mp3
+ROCK FM | http://flucast09-h-cloud.flumotion.com/cope/rockfm-low.mp3
 ROCK RADIOO | https://a10.asurahosting.com:7570/radio.mp3
 ROCK SPACE RADIO | https://dagstreaming.com:8030/radio.aac
 ROCKSATELITEONE | https://server5.mediasector.es:8050/rocksatelite.mp3
@@ -1246,7 +1248,6 @@ RÀDIO GAVÀ | https://enacast.com/radiogava/streams/SD
 RÀDIO IGUALADA | https://srv7031.dns-lcinternet.com/8024/stream
 RÀDIO L'HOSPITALET DE L'INFANT EN DIRECTE RÀDIO L'HOSPITALET DE L'INFANT | https://streaming.enacast.com/radiohospitalet56.mp3
 RÀDIO L'OM | http://radiolom.es:8800/;stream.mp3
-RÀDIO LA SELVA | https://enacast.com/radiolaselva/streams/SD
 RÀDIO LITORAL | https://stream.serviciospararadios.es/radio/8310/litoralfm.mp3
 RÀDIO LITORAL ORO | https://stream.serviciospararadios.es/listen/litoral_oro/litoral-oro.mp3
 RÀDIO LLANÇÀ | https://relay.stream.enacast-cloud.com:40323/radiollancaHD.mp3
@@ -1254,6 +1255,7 @@ RÀDIO MALVA 104.9FM | http://radiomalva.ddns.net:8000/rmbc.mp3
 RÀDIO MANLLEU | https://enacast.com/radiomanlleu/streams/HD
 RÀDIO MARINA | http://streaming.enantena.com:8000/radiomarina128.mp3
 RÀDIO MOLINS DE REI | http://streaming.enantena.com:8000/radiomolins.mp3
+RÀDIO MOLLET | http://streaming.enantena.com:8000/radiomollet56.mp3
 RÀDIO MONTBLANC | https://relay.stream.enacast-cloud.com:40045/radiomontblanc128.mp3
 RÀDIO MONTORNÈS | https://cast4.my-control-panel.com/proxy/rmonto/stream
 RÀDIO OLOT | http://chrome.frilab.com:8000/radiolot
@@ -1291,7 +1293,7 @@ SER | https://playerservices.streamtheworld.com/api/livestream-redirect/CADENASE
 SER 90 MOTILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_MOTILLA.mp3
 SER - HENARES 20241023 | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_HENARES.mp3
 SER - RADIO PAMPLONA | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_PAMPLONA.mp3
-SER - SEGOVIA 20241023 | http://22183.live.streamtheworld.com/SER_ASO_SEGOVIA_SC
+SER - SEGOVIA 20241023 | http://25483.live.streamtheworld.com/SER_ASO_SEGOVIA_SC
 SER -- CUELLAR | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_CUELLAR.mp3
 SER ALBACETE | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ALBACETE.mp3
 SER ALCÁZAR | https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ALCAZAR.mp3

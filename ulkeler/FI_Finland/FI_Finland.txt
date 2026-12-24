@@ -4,9 +4,9 @@ DOUBLECLAP RADIO | https://s3.radio.co/scfd7273b2/listen
 FIN EST FM | http://212.47.220.188:8000/listen.mp3
 FINNRADIO | https://servidor39-5.brlogic.com:7076/live
 FUGEFM | https://streaming.broadcast.radio/fugefm
+HAMSI FM | http://radyo.hamsi.fm:8050/stream.nsv
 HAULFM | https://stream.haul.fm/haulmpfm.mp3
 HYPR DEMOSCENE RADIO | https://hypr.website/hypr.mp3
-JÄRVIRADIO | https://jarviradio.radiotaajuus.fi:9000/jr
 JÄRVIRADIO PUHE | https://jarviradio.radiotaajuus.fi:9000/jrpuhe
 KAAOS RADIO 24H CHILL | http://stream.kaaosradio.fi:8000/chill
 KAAOS RADIO TECHNO ELECTRO | http://stream.kaaosradio.fi:8000/stream2
@@ -19,6 +19,7 @@ KESÄSEURARADIO | https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b
 KISS | https://stream-redirect.bauermedia.fi/kiss/kiss_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 LBC | http://ice-sov.musicradio.com/LBCLondon
 MOI WEB RADIO | https://everestcast.streams.ovh/MOIWebRadio
+NINJABOX 24/7 | https://djuplink.com/ninjabox.mp3
 NRJ | https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 PRIDE RADIO | https://streaming.radioplay.fi/fi_pride_128.mp3
 RADIO 316 | https://live.radio316.fi/listen/radio316/radio.mp3
@@ -30,7 +31,6 @@ RADIO CITY KIEKKORADIO | https://wr2.downtime.fi/kiekko.mp3
 RADIO CLASSIC | https://streaming.radioplay.fi/fi_classic_128.mp3
 RADIO DEI | http://isojako.radiodei.fi:8000/yleisohjelma
 RADIO DEI HELSINKI | http://isojako.radiodei.fi:8000/helsinki
-RADIO DEI KAJAANI | https://stream.dei.fi:8443/kajaani
 RADIO DEI KEMI | http://isojako.radiodei.fi:8000/tornio
 RADIO DEI KOKKOLA | http://isojako.radiodei.fi:8000/kruunupyy
 RADIO DEI KRISTIINANKAUPUNKI | http://isojako.radiodei.fi:8000/kristiinankaupunki
@@ -41,7 +41,7 @@ RADIO DEI ROVANIEMI | http://isojako.radiodei.fi:8000/rovaniemi
 RADIO DEI TURKU JA EURAJOKI | http://isojako.radiodei.fi:8000/turkueurajoki
 RADIO HEAR | http://hear.fi:8000/hear.mp3
 RADIO HELSINKI | https://stream.radiohelsinki.fi/stream
-RADIO HELSINKI 98,5 MHZ | https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797925622&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
+RADIO HELSINKI 98,5 MHZ | https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798102219&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 RADIO KAAKKO | https://wr2.downtime.fi/kaakko.mp3
 RADIO KEMPELE | https://listen.radioking.com/radio/283663/stream/329548
 RADIO KESKISUOMALAINEN | https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
@@ -84,6 +84,7 @@ YLE KLASSINEN | https://icecast.live.yle.fi/radio/YleKlassinen/icecast.audio
 YLE RADIO 1 HIFI | http://icecast.live.yle.fi/radio/YleRadio1Hifi/icecast.audio
 YLE RADIO SUOMI - PORI | https://icecast.live.yle.fi/radio/YlePori/icecast.audio
 YLE RADIO SUOMI ETELÄ-POHJANMAA | https://icecast.live.yle.fi/radio/YleSeinajoki/icecast.audio
+YLE RADIO SUOMI HELSINKI 2026-12 | https://icecast.live.yle.fi/radio/YleRS/icecast.audio
 YLE RADIO SUOMI HÄMEENLINNA | https://icecast.live.yle.fi/radio/YleHameenlinna/icecast.audio
 YLE RADIO SUOMI POHJANMAA | https://icecast.live.yle.fi/radio/YlePohjanmaa/icecast.audio
 YLE RADIO SUOMI, HELSINKI | http://icecast.live.yle.fi/radio/YleRS/icecast.audio

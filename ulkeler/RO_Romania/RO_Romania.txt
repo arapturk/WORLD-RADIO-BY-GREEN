@@ -1,19 +1,18 @@
 24 HOUSE | https://stream.adradio.ro/24
 90S 3NERGY | https://s11.ssl-stream.com:8807/stream
-149FM | https://azura149fm.duckdns.org/listen/149fm/radio.mp3
+149FM | https://stream.zeno.fm/6vc4ddpr3ehvv
 ACTIV FM | https://stream.clever-host.ro/8008/stream
 ACTIV ROMÂNIA | https://stream.zeno.fm/72xsfrg0bfhvv
 ACUSTIC RADIO | https://stream.zeno.fm/xmgnc6mcwnhvv
-ADE FM | https://stream.zeno.fm/rshamge8mgntv
+ADE FM | https://stream.zeno.fm/nqjp3rems2rvv
 ADJUD FM | https://live.adjudfm.ro:8000/adjudfm.aac
 ADN FM | https://s5.citrus3.com:8828/stream
 ADY PICYU | https://stream.zeno.fm/s5pkvvbd9e9uv
 AGAPE RADIO | https://stream.zeno.fm/s38pdt9h268uv
 AGNUS RÁDIÓ | http://radio2.tirek.hu:8000/agnusradio
 AGNUS RÁDIÓ -CLUJ NAPOCA 88,3 FM | https://agnusradio.ro/radio-stream/
-ALIEN CLUB FANTASY | http://radio.club-fantasy-hub.ro:8000/;
 ALPIMUR | https://ssl.asculta.live/8444/stream
-ALTFEL FM | https://azuralive.streams.ovh/listen/radioaltfel/320.mp3
+ALTFEL FM | http://live.altfelfm.ro/listen/radioaltfel/320.mp3
 ANDREEA VIP RADIO | https://malaimare.eu/listen/andreea/radio.mp3
 ANTENA SATELOR | http://89.238.227.6:8042/
 ANTENNA WEB BUCAREST | https://tinyurl.com/Antenna-Web-Bucarest
@@ -36,6 +35,7 @@ AUTOBAZA RADIO | http://live.smartradio.ro:9128/live
 BACH - RADIO CLASIC | https://live.radioclasic.com/listen/radio_clasic_bach/live.mp3
 BALCAN RADIO MANELE -BRĂILA | https://radio.sonicpanel.ro/8112/stream
 BARAKA RADIO | https://ice.streams.ovh:1165/stream
+BIBLIA AUDIO - RADIO CALEA SPRE CER | https://panel.radiocaleasprecer.com/radio/8010/radio.mp3
 BIGFM DEVA | http://82.208.143.10:8000/;
 BISTRITA FM | https://streams.radiomast.io/66f238bb-8b61-4196-a8c3-28aea07235e8?referer=onlinetingfm
 BISTRIȚA FM -BISTRIȚA 92,6 FM | https://audio-edge-cmc51.fra.h.radiomast.io/66f238bb-8b61-4196-a8c3-28aea07235e8
@@ -270,7 +270,7 @@ ONEȘTI CITY RADIO | https://streamer.airadiohost.com/listen/air/a2
 ORION FM -FETEȘTI 91,7 FM | https://sonic2-rbx.cloud-center.ro/8070/stream
 ORTODOX | https://ortodoxradio.ro:8000/stream64
 OXO RADIO | https://s4.ssl-stream.com/listen/oxo_radio/radio.mp3
-OZONEFM | https://live.ozone.fm:8443/listen
+OZONEFM | http://live.ozone.fm:8123/listen
 PAPRIKA RÁDIÓ | http://stream1.paprikaradio.ro:8000/;stream
 PAPRIKA RÁDIÓ -CLUJ NAPOCA 95,1 FM | http://stream1.paprikaradio.ro:8000/
 PARTY MIX | https://play.discomix.ro/8004/stream
@@ -279,7 +279,7 @@ PLAY 90S - “RITMUL ANILOR TĂI” | http://live.playradio.org:9090/90HD
 PLAY RADIO 91.6 | http://live.playradio.org:9090/FMHD
 PLAY RADIO CAFE | http://live.playradio.org:9090/CafeHD
 PLAY RADIO HIT 90S | https://stream.adradio.ro/8414
-PLAY URBAN | https://live.playradio.org:8443/UrbanHD
+PLAY URBAN | http://live.playradio.org:9090/UrbanHD
 PLAYMUSIC FM | https://free.rcast.net/400
 PLUSZ FM MARGITTA - MARGHITA BH 105,5 FM | https://stream2.radiotransilvania.ro/Margitta
 PLUSZ FM NAGYVÁRAD - ORADEA BH 89,6 FM | https://stream2.radiotransilvania.ro/Nagyvarad
@@ -311,7 +311,7 @@ RADIO ANTENA SIBIULUI | https://stream4.srr.ro:8443/antena-sibiului
 RADIO ANY BEAUTY STYLE | https://radio.anybeautystyle.ro/listen/anybeautystyle/radio.mp3
 RADIO APM ROMANIA | https://radio.sonicpanel.ro/9002/stream
 RADIO AQUILA | https://s10.webradio-hosting.com/proxy/schrteam/stream
-RADIO ARAD | http://radioarad.arad1.ro:8000/radio-arad
+RADIO ARAD -99,1 FM | http://radioarad.arad1.ro:8000/radio-arad
 RADIO ARGEȘ EXPRES FM - CURTEA DE ARGEȘ 94,6 FM | https://stream.expres.sk/128.mp3
 RADIO ARMONIA ROMANIA | http://a1.bisericilive.com/mainradioarmoniaro.mp3
 RADIO AS FM PETRECERE -BUZĂU | https://stream.zeno.fm/ze76t581tm0uv
@@ -348,7 +348,7 @@ RADIO CAPITAL FM ROMANIA | https://ssl.omegahost.ro/8020/stream
 RADIO CARTIER ROMANIA | https://live.radiocartier.eu:8048/stream
 RADIO CHAT ROMANIA | https://sonicssl.namehost.ro/8008/stream
 RADIO CHEF POPULAR | https://radio.sonicpanel.ro:8110/stream
-RADIO CLICK ROMANIA | http://live.radioclick.ro:8008/
+RADIO CLICK ROMANIA | https://live.radioclick.ro:8008/radio.mp3
 RADIO CLUB MIX | http://live.radioclubmix.ro:9999/
 RADIO CLUJ | http://stream4.srr.ro:8008/radio-cluj
 RADIO COLOR | https://radiocolor.radioca.st/stream
@@ -417,7 +417,7 @@ RADIO G.V. MEDIA | http://a13.asurahosting.com:7210/stream
 RADIO GALAȚI | https://stream-galati.radiogalati.ro/
 RADIO GANGSTA | http://asculta.radiogangsta.ro:8800/stream
 RADIO GIURGIU AI | https://a6.asurahosting.com:7030/radio.mp3?rnd=1786626073077
-RADIO GLASUL ORTODOXIEI | https://sonic.xservere.net:10884/stream
+RADIO GLASUL ORTODOXIEI | https://sonic.xservere.net/glasulortodoxiei/
 RADIO GMUSIC DANCE | https://s10.webradio-hosting.com/proxy/rgmdance/stream
 RADIO GMUSIC FUNKY | https://play.webradio-hosting.com:8036/stream
 RADIO GMUSIC RELAX | https://play.webradio-hosting.com:8002/stream
@@ -585,6 +585,7 @@ RADIO TRADITIONAL ROMANIA NEMESIS | https://stream.zeno.fm/jjszouchk0hvv
 RADIO TRANDAFIRUL ROSU -ORADEA | https://stream.zeno.fm/46mdd8ebdchvv
 RADIO TRANSILVANIA (📌 ALEȘD 📡 95,8 FM) | https://stream2.radiotransilvania.ro/Oradea
 RADIO TRANSILVANIA (📌 BECLEAN 📡 91,5 FM) | https://stream2.radiotransilvania.ro/Bistrita
+RADIO TRANSILVANIA - TURDA 89,9 FM | https://stream2.radiotransilvania.ro/Cluj
 RADIO TRIB | https://streams.radio.co/s78f983952/listen
 RADIO TRINITAS | http://81.196.25.70:8000/
 RADIO TUKTUK | https://servidor38-3.brlogic.com:7206/live
@@ -593,7 +594,6 @@ RADIO TÂRGU JIU | https://stream.radiotargujiu.ro/stream
 RADIO UNDERLAND | https://radio.underland.team/listen/radio_underland/radio.mp3
 RADIO UNIQUE | http://listen.radiounique.ro:8106/live
 RADIO VACANTA | http://89.238.227.6:8330/
-RADIO VACANȚA - FRESH | https://stream4.srr.ro:8443/fresh_rv
 RADIO VACANȚA - GOLD | https://stream4.srr.ro:8443/gold_rv
 RADIO VACANȚA NOSTALGIA | https://stream4.srr.ro:8443/nostalgia_rv
 RADIO VALORI ROMÂNEȘTI -CLUJ NAPOCA | https://securestreams6.autopo.st:2250/stream
@@ -732,7 +732,7 @@ SUPER FM BRASOV 93.8 | https://live.superfm.ro/stream.mp3
 SUPER FM MANELE PRAHOVA | https://asculta.superfmradio.ro/9720/stream
 SUPER POPULAR | https://stream.zeno.fm/8epw07pzm7zuv
 SUPER RADIO | http://asculta.muzicaok.de:8046/stream
-SUPERSONIC RADIO | https://radiotrucker.com/en/play/supersonic-radio
+SUPERSONIC RADIO | https://s5.radio.co/s08e5c5875/listen
 SUPERSTAR_VIP | https://asculta.muzicaok.de:8020/stream
 SUPRAVIBE RADIO | https://supraviberadio-radiohosting.radioca.st/stream
 SWEET FM | https://live.gofm.ro:2000/stream/SWEET/stream.mp3
@@ -787,13 +787,11 @@ VALOARE RADIO -MANELE VECHI | https://ssl.omegahost.ro/8000/stream
 VALOARE RADIO -POPULARA | http://live.radiovaloare.ro:7777/stream
 VALORI ROMÂNEȘTI RADIO | https://securestreams6.autopo.st:2250/stream?ver=184457
 VESELIA FOLCLOR | http://asculta.radioveseliafolclor.com:8232/stream
-VIBE FM | https://astreaming.vibefm.ro:8443/vibe_ro64
 VIBE FM (📌 ONEȘTI 📡 91,1 FM) | http://astreaming.virginradio.ro:8000/vibe_ro64
-VIBE FM ROMANIA | https://radiotrucker.com/en/play/vibe-fm-romania
+VIBE FM ROMÂNIA | https://live.radiovibefm.eu/8052/stream
 VIBES ON WAX RADIO | https://stream.zeno.fm/0mcewk7n5a0uv
 VIP ROMÂNIA | https://live1.radiovip.ro:8969/stream
 VIRGIN RADIO ROMANIA | https://astreaming.edi.ro:8443/VirginRadio_aac
-VIRGIN RADIO ROMÂNIA -BUCUREȘTI 100,2 FM | http://astreaming.virginradio.ro:8000/virgin_aacp_64k
 VIS DE TAINĂ | http://89.39.189.44:8000/;
 VIVA FM - VIVA DEEP MUSIC | https://cloud.radiosonicpanel.ro/8024/stream
 VIVA FM -STATIA BOTOȘANI 106.3 FM | https://cloud.radiosonicpanel.ro:8006/stream

@@ -45,6 +45,7 @@ RADIO ACÚSTICA 90.7 | https://stream.zeno.fm/sndmg9nq0wzuv
 RADIO ALTA ENERGIA | https://stream.zeno.fm/z97828369f0uv
 RADIO AMERICAN DJ 99.9 HUANUNI | https://stream.zeno.fm/n2t6qq8cdchvv
 RADIO ANCORAIMES | https://sonic1.transmissaodigital.com/8116/stream
+RADIO ANTENA 2000 | https://cloudstream2032.conectarhosting.com/8202/stream
 RADIO AYMARA | http://stream.zeno.fm/du0x9skxum0uv
 RADIO BETANIA | https://emiteradio.com/proxy/radiobetania?mp=%2Fstream
 RADIO BUENA ONDA 90.3 | https://stream.zeno.fm/tvdgnpfbs8quv
@@ -70,7 +71,6 @@ RADIO EXITO BOLIVIA | https://cast6.my-control-panel.com/proxy/radiostr/;
 RADIO FAMA | https://srvstream.elitteradio.com/fama
 RADIO FAMA VIACHA | https://stream.zeno.fm/e5v894aw4tzuv
 RADIO FELICIDAD FM | https://streaming5.locucionar.com/proxy/felicidaduyuni?mp=%2Fstream
-RADIO FIDES CBBA | http://149.56.175.167:5654/;
 RADIO FIDES COCHABAMBA | https://usa14.fastcast4u.com/proxy/gfloresc?mp=/1
 RADIO FIDES LA PAZ | https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1
 RADIO FIDES TARIJA | https://usa14.fastcast4u.com/proxy/fidestarija?mp=/1
@@ -129,7 +129,7 @@ RED UYUNI: RADIO RECUERDOS | https://emiteradio.com/proxy/uyuni2?mp=/stream
 RETRO 90 MUSIC | https://stream.zeno.fm/5cqwrss3exhvv
 RETRO HITS BOLIVIA | https://sc10.conectarhosting.com/proxy/retrohits3/stream
 SOY BOLIVIA RADIO | https://stream.zeno.fm/jgim8wnr5rqvv
-STEREO 97 | https://stream.consultoradas.com:8340/stream
+STEREO 97 | https://stream.consultoradas.com/8340/stream
 STEREO HITS RADIO | https://live.turadiotv.com/8018/stream
 SUCREMANTA TV | https://stream.zeno.fm/gli54dgn5kwuv
 SUPER CLASICOS HUANUNI | https://stream.zeno.fm/1z7bt08y0nhvv

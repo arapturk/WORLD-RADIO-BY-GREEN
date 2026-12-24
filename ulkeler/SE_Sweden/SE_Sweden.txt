@@ -35,7 +35,7 @@ GULDKANALEN (80-TAL) | https://stream.dbmedia.se/gk80tal96
 GULDKANALEN (90-TAL) | https://stream.dbmedia.se/gk90tal96
 GULDKANALEN HELSINGBORG | http://stream.dbmedia.se/gkhbg96
 GULDKANALEN MALMÖ/LUND | http://stream.dbmedia.se/gk96
-GÖTEBORGS NÄRRADIO 94.9 MHZ | http://lyssna.fnf.nu:8080/gnf103.mp3
+GÖTEBORGS NÄRRADIO 94.9 MHZ | http://lyssna.fnf.nu:8080/gnf102.mp3
 HAMSAFAR RADIO | https://stream.radiojar.com/pyea7q9h5ehvv.m4a
 HELSINBORGS NÄRRADIO | http://deb.patrikmalmgrenrask.se:8010/
 HITCITY | https://stream.hitcity.se/live.mp3
@@ -44,6 +44,7 @@ HITZFM 97,8 SOMMENBYGD | https://s2.stationplaylist.com:7098/listen.mp3
 HÖGANÄS NÄRRADIO | https://deb.patrikmalmgrenrask.se:10443/
 JULKANALEN | http://fm10-ice.stream.khz.se/fm10_mp3
 JÄRFÄLLA | http://www.jfasandare.se:8000/test.mp3/
+K103 | https://stream.k103.se/webradio.mp3
 LEONFM | https://leonfmlive.stream.laut.fm/leonfmlive
 LINKÖPINGS NÄRRADIO | https://stream.linkopingsnarradio.se:8005/radioprogram
 LITE FM | https://streaming.943.se/litefm
@@ -89,6 +90,7 @@ RADIO 88 PARTILLE - GOLDEN HITS | https://streaming.943.se/radio88dans
 RADIO 94,3 | https://stream.radio943.se/stream
 RADIO ACTIVE | http://stream.nsp.se:8000/radioactive48
 RADIO AMERIGANO | https://radio-amerigano.fablesh.com/radio.mp3
+RADIO BOHUSLAN | https://rb.enson.se/rb1
 RADIO BUBB.LA | http://live.radio.bubb.la/stream.mp3
 RADIO BÅSTAD | https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
 RADIO EDSBYN 99.4 | http://s16.myradiostream.com:5302/listen.mp3
@@ -119,6 +121,7 @@ RADIO NATTSUDD | https://listen.radioking.com/radio/405787/stream/458038
 RADIO NORD 98,3 | http://radio.tabyenskilda.se:8050/
 RADIO NOSTALGI | https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
 RADIO NOSTALGI SE | https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
+RADIO NYBRO | http://deb.patrikmalmgrenrask.se:8020/;
 RADIO ORINOCO | https://icecast.radio-orinoco.com/orinoco
 RADIO OSTERAKER | http://lyssna.osteraker.se/live-mp3-128
 RADIO P5 | https://stream.nsp.se/P5
@@ -134,6 +137,7 @@ RADIO UPPSALA | https://radio.mediarosenqvist.com/listen/radio-uppsala/radio.mp3
 RADIO VIKING | https://n25-eu.rcs.revma.com/qp6w2wzrruhvv?rj-ttl=5&amp
 RADIO VÄTTERVÅG | https://uk5.internet-radio.com/proxy/radiovattervag?mp=/stream
 RADIO WIX | https://s2.radio.co/s74d4d7992/listen
+RADIO ÖCKERÖ | https://radio.darub.se/ockero.mp3
 RADIO ÖLAND | https://gra16-eu-icy.clrd.net/5c040def?_ic2=1797027187016&fbclid=IwVERFWAWJVOhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUT6ca7DVtQk5sjBNfJw7me7whwvg9HNydGMGYXBwX2lkDzE3Mzg0NzY0MjY3MDM3MAABH2FKkcyh1zPkSDjZ2bte2vJTKZYd0Zq-Q4VxlCSgO2nO3cyehilIFThQ8JoQ_aem_xSsvFkPO4yUa4-UKY66xxw
 RADIO-SCHWEDEN | https://radio-schweden.stream.laut.fm/radio-schweden
 RADIOAPANS KNATTEKANAL (AAC-320) | https://live1.sr.se/knattekanalen-aac-320
@@ -182,6 +186,7 @@ SVERIGES RADIO - EKOT SÄNDER DIREKT | https://live1.sr.se/ekotdirekt-aac-320
 SVERIGES RADIO - P2 SPRÅK OCH MUSIK | https://live1.sr.se/p2sm-aac-320
 SVERIGES RADIO - P3 DIN GATA | https://live1.sr.se/dingata-aac-320
 SVERIGES RADIO - P4 BLEKINGE | https://live1.sr.se/p4blek-mp3-96
+SVERIGES RADIO - P4 SJUHÄRAD | https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 SVERIGES RADIO - P4 VÄST | https://live1.sr.se/p4vast-mp3-96
 SVERIGES RADIO P1 | https://live1.sr.se/p1-aac-320
 SVERIGES RADIO P2 | https://live1.sr.se/p2-aac-128
@@ -212,3 +217,5 @@ VINYLGODIS | https://fwd.autopo.st/runedervall
 VÄSTERÅS NÄRRADIO | https://sstream.ueteknik.se/listen/fmiv/radio.mp3
 VÄXJÖ NÄRRADIO | https://deb.patrikmalmgrenrask.se:8446/;
 WOLF FM | https://sstream.ueteknik.se/listen/wolffm/radio.mp3
+ÖREBRO NÄRRADIO | http://81.94.165.187:4445/live
+ÖRKELLJUNGA NÄRRADIO | https://deb.patrikmalmgrenrask.se:8445/;

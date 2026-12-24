@@ -29,6 +29,7 @@ BELLA FM 96.9 | https://server6.globalhostla.com:9380/stream
 BIT LATIN RADIO | https://stream.zeno.fm/cfggebjmtu6vv
 BLUE RADIO WEB | https://stream.zeno.fm/m8s8m3oflj8uv
 BOCONESA 107.3 FM | https://boconesa-zikoxweb.radioca.st/stream
+BOLIVARIANA STEREO 104.3 FM | https://streamingned.com:7196/stream//stream
 BRAVAS 99.7 FM | https://stream.zeno.fm/nnzbefxo8cjvv
 BRUMAS-FM | https://stream.zeno.fm/bna93khnn2zuv
 BUENA COMPAÑIA | https://stream.zeno.fm/ekzk93vtmchvv
@@ -80,6 +81,7 @@ COPACABANA STEREO | https://server6.globalhostla.com:9074/stream
 CORDILLERA 104.7 FM | https://stream.zeno.fm/fjjqaatp19wtv
 COSTA DE ORO FM | https://stream.zeno.fm/a07x8r77cm8uv
 COSTERA 102.7 FM | https://streamingned.com:7112/stream
+CRIOLLISIMA YARACUY 104.9 FM | https://radiostream.interven.ca/listen/criollisima/radio.mp3
 CRISTIANARADIO | https://control.voztream.com/8002/stream
 CRISTO VIVE | https://stream.zeno.fm/sptmp43xa0hvv
 CROSSOVERISIMA STEREO | https://stream.zeno.fm/qn4k9d7u0qzuv
@@ -251,6 +253,7 @@ MUNDO RADIO 88.9 FM | https://stream.zeno.fm/5n25hm9xzuhvv
 MUSICA DE BAD BUNNY | https://stream.zeno.fm/njggsicfzvgtv
 MUSICA Y ALGO MAS | https://stream.zeno.fm/01d1vcw9rchvv
 MYKE TOWERS RADIO | https://stream.zeno.fm/sf8le2g2sa4tv
+MÁS NETWORK 92.1FM | https://server6.globalhostla.com:9194/stream
 MÁXIMO CONTROL | https://radiostream2.interven.ca/listen/maximocontrol/radio.mp3
 MÚSICA LATINA | https://stream.zeno.fm/vpjnyrjvmjmtv
 NAREUPA 99.3 FM | https://usa8.fastcast4u.com/proxy/danielradio15?mp=%2F1
@@ -358,7 +361,6 @@ RADIO WMB | https://stream.zeno.fm/xnsxq9438zhvv
 RADIO – CIRCUITO POP FM 105.9 | https://acp2.lorini.net:10120/stream
 RADIOACTIVA | https://stream.zeno.fm/t31pbasum7zuv
 RADIOLANDIA 103.3 FM | https://stream.zeno.fm/jsibres6ypjvv
-RADIORAMA STEREO 103.3 FM | https://acp2.lorini.net:44002/stream
 RANKING | https://server6.globalhostla.com:9260/stream
 RCI. RADIO CRISTO INTERNACIONAL | https://stream.zeno.fm/u5dbg3xq8k0uv
 RDN RADIO | https://rdnradio.stream.laut.fm/rdnradio
@@ -371,7 +373,7 @@ RITMICA 95 FM | https://stream.zeno.fm/py7qb9j6cykvv
 RITMO TU FM | https://a4.asurahosting.com:7800/
 ROCAFM CLASICOS CARACAS | http://protostar.shoutca.st:8370/
 ROSARIO 95.9 FM | https://servers58.com/proxy/radio3comve?mp=%2Fstream
-RUMBA 97.7 FM | https://stream.zeno.fm/omxryu6eennvv
+RUMBA 89.3 FM | https://stream.zeno.fm/udmcrs5joa4tv
 RUMBA 100.1 BARQUISIMETO FM | https://cast10.plugstreaming.com:2020/stream/r1001/;
 RUMBA 104.9 ANZOATEGUI FM | https://cast10.plugstreaming.com:2020/stream/r1049/;
 RUMBERA 98.7 FM | https://stream.zeno.fm/85y72q4wzdfuv
@@ -387,7 +389,7 @@ SAN SEBASTIAN 92.7 SAN CRISTOBAL | https://acp4.lorini.net:15042/stream
 SENSACIONAL STEREO 88.5 FM | https://stream.zeno.fm/vhow837jsvauv
 SENSACIÓN RADIO | https://stream.zeno.fm/uy6h1g43qzzuv
 SENTIR ZULIANO FM | https://stream.zeno.fm/95t8e20t1p8uv
-SIERRA | https://stream.zeno.fm/9m95mfutymruv
+SIERRA | https://stream.zeno.fm/c01wrfutymruv
 SIN FRONTERA STEREO | https://sp1.radiosonline.xyz/8236/stream
 SIRIO RADIO DIGITAL | https://stream.zeno.fm/khmxxbjtlzhuv
 SOBRENATURAL FM | https://stream.zeno.fm/n1fdypxam5zuv

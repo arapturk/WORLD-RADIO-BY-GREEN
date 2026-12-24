@@ -329,6 +329,7 @@ PRANAYAMRADIO | https://stream.zeno.fm/g2zves9gdwzuv
 PSALMSRADIO | https://s2.citrus3.com:8046/stream
 PUDUGAI CITY FM | https://server1.mahamediacast.com/proxy/pudhugaicityfm/stream
 PUDUGAI-ISAI-FM | https://pudhugaisaifm-prabak78.radioca.st/stream
+PUERILE AWAZ 107.8FM | https://icecast.bkwsu.eu/radio-awaz-pune.mp3
 PUNJAB ROCKS RADIO | http://radio.punjabrocks.com:9988/;
 RAD | https://drive.uber.radio/uber/bollywoodlove/icecast.audio
 RADIO90FM | https://ice42.securenetsystems.net/CR90?type=.mp3
@@ -402,6 +403,7 @@ RADIO PUNJABI MEHAK | http://stream.zenolive.com/0xsvm1nr7a5tv
 RADIO PUNJABI VIRSA | https://node-15.zeno.fm/vpak30btzwzuv
 RADIO QUARANTINE KOLKATA | https://stream-173.zeno.fm/krk4kw830tzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrcms0a3c4MzB0enV2IiwiaG9zdCI6InN0cmVhbS0xNzMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ilp1VWk3TFVWVGotNG5sc3Z5QUJmYnciLCJpYXQiOjE3MzgxNTAxOTQsImV4cCI6MTczODE1MDI1NH0.EHVaKuFJc7voIS73qqzYsmhgIJlRQ5ppsygeKYAibPo
 RADIO RAIBAR LIVE | https://cdn1.mediaisyou.com/radioraibar.mp3
+RADIO RAINBOW | https://stream.zeno.fm/m3g97f8eqm0uv
 RADIO RANG | http://stream.zeno.fm/44r9x09cqchvv
 RADIO RETRO BOLLYWOOD | https://stream.zeno.fm/v2zfmxef798uv
 RADIO RETRO BOLLYWOOD 90S | https://stream-143.zeno.fm/fdgs82xkzhhvv
@@ -530,6 +532,7 @@ THENDRAL-FM-RADIO | https://stream.zeno.fm/xzt706p3h2zuv
 THENTAMILRADIO | https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;
 THEOPHONY ENGLISH CHRISTIAN RADIO | https://stream.theophony.com/listen/theophony_gospel_radio/radio.aac
 THEOPHONY TAMIL CHRISTIAN RADIO | https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac
+THIRUDAN FM | https://usa3.fastcast4u.com/proxy/thirudanfm?mp=/1
 THIRUNERIYA THAMIZHOSAI | https://radio.shaivam.org/listen/thiruneriya-thamizhosai/radio.mp3
 TIME-FM | https://neramfm.com:8000/stream
 TORI LIVE RADIO | http://173.203.133.187:9700/;
@@ -545,6 +548,7 @@ UNIVERSAL HEALTH RADIO (தமிழ்) | https://radio.universalhealthradio.or
 V V | http://music2.vvradio.co.in:2802/stream2
 VADIVELU COMEDY | https://stream.zeno.fm/02n962ezyp8uv
 VAGAI-TAMIL-FM | https://vtfm2020-vtfm.radioca.st/stream
+VAIGAI FM | https://centova1.dribbcast.com/proxy/vaigaifm/stream
 VALIPOKAN-FM | https://stream.zeno.fm/dcts7v7sef9uv
 VANAVILFM - ARR RADIO | https://s7.yesstreaming.net:8038/stream
 VANAVILFM - RADIO MAESTRO | https://s7.yesstreaming.net:8092/stream

@@ -64,7 +64,7 @@ RADIO PAKISTAN PESHAWAR MW | https://whmsonic.radio.gov.pk:8072/relay
 RADIO PAKISTAN QUETTA MW | https://whmsonic.radio.gov.pk:8060/relay
 RADIO PAKISTAN WORLD SERVICE | https://whmsonic.radio.gov.pk:7005/stream
 RADIO PAKISTAN WS | https://whmsonic.radio.gov.pk:7005/stream?type=http&nocache=12
-SACHAL SPORT LIVE | http://167.114.131.90:2758/stream
+SACHAL SPORT LIVE | http://167.114.131.90:2758/stream2
 SHOPEN ANIME RADIO | https://s97.radiolize.com:8040/radio.mp3
 SINDH FM | http://167.114.131.90:2758/
 SOUTUL QURAN PBC FM 93.4 ISLAMABAD | https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12

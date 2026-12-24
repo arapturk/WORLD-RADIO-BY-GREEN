@@ -18,7 +18,6 @@ JOJO FM | https://live.netradio.pro/listen/jojofm/radio.mp3
 KASUPE RADIO | https://host2.streamafrica.net/listen/kasupe_radio/radio.mp3
 KUWALA FM | https://host2.streamafrica.net/listen/kuwala_radio/radio.mp3
 KWATHU ONLINE RADIO | https://play.streamafrica.net/kwathu
-LBS RADIO (LOVE BEYOND STATUS RADIO) | https://lbsradio-dexterity.radioca.st/stream
 LILANGUKA RADIO | https://live.netradio.pro/listen/nguka/radio.mp3
 LINGA FM | https://live.netradio.pro/listen/lingfm/radio.mp3
 LOVE FM | https://play.streamafrica.net/love

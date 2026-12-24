@@ -61,6 +61,7 @@ DW NEWS | https://dw.audiostream.io/dw/1027/mp3/64/dw08
 EAST AFRICA RADIO | https://eatv.radioca.st/;
 EJAZZ RADIO | https://eu1.reliastream.com/proxy/ejazzug?mp=/stream
 ENJIRI RADIO (MP3) | http://stream.zeno.fm/xdb8nazajqcvv
+ETOIL AKARAMOJA FM | https://www.radiocomnetu.org/etoilakaramoja-stream
 EXODUS COMFORT RADIO | http://stream.zeno.fm/k2zma0qewtjvv
 FREE SPORTS RADIO | https://stream.zeno.fm/31nnibfpnxktv
 FREEDOM EXPERIENCE RADIO | https://live.ionradios.com:1045/stream
@@ -106,7 +107,7 @@ MYRADIO | http://myradioug.duckdns.org:8000/radio.mp3
 NAKAWA ONLINE RADIO - KAMPALA (MP3) | http://stream.zeno.fm/6hs5suuvqfhvv
 NBS 89.4 FM | https://khodeyo.radioca.st/stream
 NRG RADIO UGANDA | https://dc4.serverse.com/proxy/nrgugstream/stream
-NXT RADIO | https://stream-154.zeno.fm/lbca7zintcnuv?zs=P9UBEqoSSr69riqZniMYMw
+NXT RADIO | https://stream.zeno.fm/lbca7zintcnuv
 OLD CHRISTMAS HIT CHANNEL | http://streams.80s80s.de/christmas/mp3-192/streams.80s80s.de/%20Find%20more%20stations%20in%20app%20:%20https://play.google.com/store/apps/details?id=com.atf.radiogalaxy
 OLDTYMERZ RADIO | https://stream.radio.co/scf650032a/listen
 OPEN GATE FM 103.2 | https://139.162.195.139:8010/radio.mp3?1722393699669

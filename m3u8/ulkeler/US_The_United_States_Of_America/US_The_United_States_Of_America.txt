@@ -23,7 +23,7 @@
 98.7 WINK COUNTRY | https://live.amperwave.net/manifest/saga-winqfmaac-hlsc2.m3u8
 98.7 WMZQ | https://stream.revma.ihrhls.com/zc2513/hls.m3u8
 98.9 K-BAY | https://live.amperwave.net/manifest/saga-kismhd3aac-hlsc.m3u8
-99.1 THE BONE | https://live.amperwave.net/manifest/binnie-wnnhfmaac-hlsc.m3u8/
+99.1 THE BONE | https://live.amperwave.net/manifest/binnie-whxrfmaac-hlsc.m3u8
 99.5 THE APPLE | https://live.amperwave.net/manifest/townsquare-kaplfmaac-hlsc3.m3u8
 99.7 THE FOX - CHARLOTTE'S CLASSIC ROCK WRFX | http://stream.revma.ihrhls.com/zc1613/hls.m3u8
 99.9 KBAT | https://live.amperwave.net/manifest/townsquare-kbatfmaac-hlsc3.m3u8
@@ -108,6 +108,7 @@ GUTSY RADIO | https://broadcast.gutsyradio.org/hls/gutsy_radio/live.m3u8
 HALLOWEEN RADIO | https://stream.revma.ihrhls.com/zc7001/hls.m3u8?streamid=7001
 HITZ 104.9 | https://live.amperwave.net/manifest/southernstone-wloraac-hlsc1.m3u8
 I HEART COUNTDOWN | https://stream.revma.ihrhls.com/zc6455/hls.m3u8
+ICE HOUSE RADIO | https://stream-hls.castr.net/69a87581465ed67ea8a47382/live_a543bb10351911f19e688901000c2909/tracks-a1/index.m3u8
 IHEART50S RADIO | http://stream.revma.ihrhls.com/zc6882/hls.m3u8
 IHEART60S RADIO | http://stream.revma.ihrhls.com/zc6873/hls.m3u8
 IHEART70S RADIO | http://stream.revma.ihrhls.com/zc6843/hls.m3u8
@@ -165,6 +166,7 @@ KJAZZ 88.1 HD2 | https://streaming.live365.com/a45189/playlist.m3u8
 KJAZZ 88.1 KKJZ | https://streaming.live365.com/a49833/playlist.m3u8
 KKDX | https://tu.streamguys1.com/kdxxfm/playlist.m3u8
 KKRH RADIO | https://ais-sa1.streamon.fm/7066_24k.aac/playlist.m3u8
+KKYX | https://cmg.streamguys1.com/san680/san680-encoder.aac/playlist.m3u8
 KLAQ 95.5 EL PASO, TX | https://live.amperwave.net/manifest/townsquare-klaqfmaac-hlsc3.m3u8
 KLAQ HD2 95.5 | https://live.amperwave.net/manifest/townsquare-klaqhd2fmaac-hlsc3.m3u8
 KLT THE ROCK STATION - WKLT | https://live.amperwave.net/manifest/midwestern-wkltfmaac-hlsc1.m3u8

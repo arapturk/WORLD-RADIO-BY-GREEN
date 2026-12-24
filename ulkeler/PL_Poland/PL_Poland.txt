@@ -9,7 +9,7 @@ AKADEMICKIE RADIO LUZ | https://stream.radioluz.pl:8443/luz_hifi.mp3?17443496898
 ALT!NEU | https://s1.slotex.pl:7430/
 ANIOL BESKIDÓW | http://media.aniolbeskidow.pl:22000/aniolbeskidow
 ANTENNA WEB SLESIA | https://tinyurl.com/Antenna-Web-SLESIA
-ANTY RADIO | https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361
+ANTYRADIO | https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
 ANTYRADIO BALLADS | https://28973.live.streamtheworld.com/ANTYRADIO.mp3?dist=myradioonline&ppid=none&gdpr=0&gdpr_consent=none
 ANTYRADIO CLASSIC ROCK | https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01
 ANTYRADIO COVERS | http://an.cdn.eurozet.pl/ANTCOV.mp3
@@ -106,6 +106,7 @@ ESKA TARNÓW | https://ic1.smcdn.pl/2160-1.mp3
 ESKA ZAMOŚĆ 128 | https://ic2.smcdn.pl/2230-1.mp3
 ESKA ŁÓDŹ | http://ic1.smcdn.pl/2380-1.mp3
 EXITORRENT | https://exitorrent.org:8005/mountpoint
+FALA AI - CLEANWHALE RADIO | https://radio.cleanwhale.pl/live.mp3?src=radio-browser
 FITNESS MUSIC | https://s3.slotex.pl:7414/stream
 FMF CLASSIC | https://rs103-krk.rmfstream.pl/rmf_classic_fmf
 FOLK RADIO | https://streaming.g-news.pl:8030/fr1
@@ -183,7 +184,7 @@ MUSIC FAMILY | https://s3.slotex.pl:7216/stream
 MUZYCZNA OAZA | https://s3.slotex.pl:7100/stream
 MUZYCZNE RADIO | http://stream3.technologicznie.net/muzyczne_radio_192.mp3
 MUZYCZNE RADIO POLSKA | https://stream3.technologicznie.net/muzyczne_radio_192.mp3
-MUZYCZNY BEAT FM | http://s3.slotex.pl:7034/stream
+MUZYCZNY BEAT FM | https://s3.slotex.pl/shoutcast/7034/stream
 MUZYKA DWOCH SERC | http://s3.slotex.pl:7272/stream
 MYAISTATION | https://radio.castpol.pl:8340/radio.mp3
 NADZIEJA.FM | https://s5.radio.co/s34fca8455/listen
@@ -214,7 +215,6 @@ POLSKIE RADIO DLA ZAGRANICY | http://stream3.polskieradio.pl:8908/
 POLSKIE RADIO JEDYNKA AAC | http://stream3.polskieradio.pl:8950/;.mp3
 POLSKIE RADIO KATOWICE | http://stream4.nadaje.com:9212/radiokatowice
 POLSKIE RADIO KIEROWCÓW | http://stream3.polskieradio.pl:8918/
-POLSKIE RADIO KOSZALIN | http://stream6.nadaje.com:8502/
 POLSKIE RADIO OLSZTYN | https://rostr1.radioolsztyn.pl:8443/RO
 POLSKIE RADIO POZNAŃ | http://stream4.nadaje.com:8578/poznan
 POLSKIE RADIO PROGRAM 2 | http://stream3.polskieradio.pl:8952/;.mp3
@@ -282,7 +282,7 @@ RADIO DAWNE PRZEBOJE | https://s3.slotex.pl:7052/
 RADIO DHT (KANAŁ DRUGI) | http://maggie.torontocast.com:8100/stream/3/
 RADIO DHT (KANAŁ GŁÓWNY) | https://radiodht.com/stream_main/
 RADIO DHT (PEPIS) | https://radiodht.com/stream_pepis/
-RADIO DIMASH | http://18093.live.streamtheworld.com/SAM02AAC364_SC
+RADIO DIMASH | http://14833.live.streamtheworld.com/SAM02AAC364_SC
 RADIO DIMINET | https://eu4.fastcast4u.com/proxy/bondpley/stream
 RADIO DISCO PARTY - CLUB | https://s3.slotex.pl/shoutcast/7354/stream
 RADIO DISCO PARTY - DISCO IMPREZA | https://s3.slotex.pl/shoutcast/7046/stream
@@ -326,7 +326,7 @@ RADIO FREEE | https://streaming.radio.lublin.pl:8843/radiofreeeacp
 RADIO FTB CLUB | http://play.radioftb.net:8000/stream
 RADIO FTB DISCO POLO | http://play.radioftb.net:8022/
 RADIO FTM | https://s1.slotex.pl:7792/stream
-RADIO GDANSK | http://stream.task.gda.pl:8000/rg1
+RADIO GDAŃSK | https://stream.task.gda.pl:8443/rg1
 RADIO GDAŃSK REGIONY DAB2 | https://stream.task.gda.pl:8443/rg4
 RADIO GLOS | http://87.204.92.180:8000/
 RADIO GNIEZNO | http://stream3.nadaje.com:8012/;
@@ -484,7 +484,7 @@ RADIO REKORD FM | http://stream2.nadaje.com:8108/
 RADIO REKORD KIELCE | http://stream4.nadaje.com:9854/test
 RADIO REPUBLIKA | https://ssl-1.radiotvrepublika.pl:12698/stream
 RADIO RM80 | http://91.232.4.33:9011/stream
-RADIO RMF | http://31.192.216.3/rmf_fm
+RADIO RMF | http://217.74.72.10/rmf_fm
 RADIO RMF24.PL | https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
 RADIO RMF - 2000 | http://31.192.216.7/2000
 RADIO RMF HARD AND HEAVY | http://31.192.216.10/HARDHEAVY
@@ -495,7 +495,6 @@ RADIO RODZINA | http://sluchaj.radiorodzina.pl/RadioRodzinaWroclawLIVE.mp3
 RADIO RSC | https://stream.rcs.revma.com/94fud6a6z72vv
 RADIO RTO TRANCE | http://s3.slotex.pl:7056/
 RADIO RZESZÓW | https://streaming.g-news.pl:8040/rzeszow
-RADIO RÓŻANIEC | http://radio2.rozaniec.info:5696/stream
 RADIO SAFIRA | https://ec1.yesstreaming.net:2340/stream
 RADIO SAR - STUDENCKA AGENCJA RADIOWA | https://stream.radiosar.pl/hdmain.mp3
 RADIO SAVANA | https://s1.slotex.pl/shoutcast/7434/stream
@@ -574,7 +573,6 @@ RADIO ZET NA ROWER -OM | https://zt06.cdn.eurozet.pl/ZETNAR.mp3?t=1709720397160?
 RADIO ZIELONA GÓRA 97,1 FM | http://stream01.zachod.pl:10107/
 RADIO ZIEMI WIELUŃSKIEJ | http://stream2.nadaje.com:8022/;stream
 RADIO ZLOTE PRZEBOJE WROCLAW | https://radiostream.pl/tuba8940-1.mp3
-RADIO ZMYSŁOWE | https://s3.slotex.pl/shoutcast/7166/stream?sid=1
 RADIO ZNIN FM | http://stream4.nadaje.com:8052/
 RADIO ZŁOTE PRZBOJE TARNÓW | https://radiostream.pl/tuba8932-1.mp3
 RADIO ZŁOTE PRZEBOJE | http://radiostream.pl/tuba8928-1.mp3
@@ -618,7 +616,6 @@ RED7 | http://s.red7.pl:8005/stream256
 RED7 - KANAŁ EDM | https://s.red7.pl/edm256
 RED7.PL | https://s.red7.pl/stream256
 REGION | https://s1.slotex.pl:7592/
-REKORD RADIO ŚWIĘTOKRZYSKIE | http://stream4.nadaje.com:8308/ostrowiec
 REPLAY NEWS - POLSKI | https://replaynewspl.ice.infomaniak.ch/replaynewspl-128.mp3
 REVERB RIFF RADIO | https://azuracast.reverbriff.com/listen/reverb_riff_radio/radio.mp3
 RMC - RADIO MUZYKA CZLOWIEK | http://s1.slotex.pl:7030/stream/
@@ -672,9 +669,9 @@ RMF CLASSIC ŚRÓDZIEMIE | https://rs103-krk.rmfstream.pl/rmf_classicplus_srd
 RMF CLASSIC ŚWIAT CZARODZIEJÓW | https://rs103-krk.rmfstream.pl/rmf_classicplus_cza
 RMF CLUB | http://31.192.216.7/CLUB
 RMF CLUB + FAKTY | http://31.192.216.7/CLUBF
-RMF DANCE | http://195.150.20.5/rmf_dance
+RMF DANCE | http://31.192.216.5/rmf_dance
 RMF DANCE + FAKTY | http://195.150.20.7/rmf_dance_f
-RMF DISCO POLO | http://195.150.20.3/rmf_disco_polo
+RMF DISCO POLO | http://217.74.72.12/rmf_disco_polo
 RMF DLA DZIECI | http://195.150.20.8/BABY
 RMF DLA DZIECI + FAKTY | http://195.150.20.8/BABYF
 RMF FITNESS | http://31.192.216.7/FITNESS
@@ -696,14 +693,14 @@ RMF KLASYKA POLSKIEGO HIP HOPU | https://getradio.reconv.pl/rmfon?s=rmf-klasyka-
 RMF KOLEDY | http://31.192.216.7/KOLEDY
 RMF KOLEDY + FAKTY | http://31.192.216.7/KOLEDYF
 RMF LADIES | https://rs103-krk.rmfstream.pl/rmf_ladies
-RMF LATINO | http://31.192.216.3/rmf_latino
+RMF LATINO | http://195.150.20.5/rmf_latino
 RMF LENIWA NIEDZIELA | https://rs103-krk.rmfstream.pl/rmf_leniwa_niedziela
 RMF MAXX BYDGOSZCZ | http://rmfstream1.interia.pl/rmf_maxxx_byd
 RMF MAXX HOP BĘC" | http://195.150.20.244/rmf_hop_bec
 RMF MAXX KIELCE | https://rs6-krk2.rmfstream.pl/rmf_maxxx_kie
 RMF MAXX PODLASIE | https://rs101-krk.rmfstream.pl/rmf_maxxx_lom
 RMF MAXX POZNAŃ | https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
-RMF MAXX WŁOCŁAWEK | http://195.150.20.4/rmf_maxxx_wlc
+RMF MAXX WŁOCŁAWEK | http://31.192.216.4/rmf_maxxx_wlc
 RMF MAXX ŚLĄSK | https://rs202-krk-cyfronet.rmfstream.pl/MAXXXSLK?aw_0_req.gdpr=true&aw_0_req.userConsentV2=CPwKwZzPwKwZzFKACAPLDNCsAP_AAEPAAB5YJitX_H__bW9r8f7_aft0eY1P9_j77uQxBhfJk-4F3LvW-JwX52E5NF36tqoKmR4Eu3LBIUNlHNHUTVmwaokVryHsak2cpTNKJ6BEkHMRM2dYCF5rmxtjeQKY5_p_d3fx2D-t_dv839z3z81Xn3dZf--0-PCdU5-9Dfn9fRfb-9IP9_78v8v8_9_rk2_eT13_79_7_D9-f_87_WCYoBJhqXEAXYEDITaBhFCiBGFYQEUCgAAAEgaICAFwYFOiMAn1gMgBQigCOCAEMAKMiAQAAAQBIRABIEWCAACAQCAAEACAQCAAgYABQAWAgEAAIDoGKYUACgWECRAREKYEJUCQQEtlQglBdIaYQBVlgBQCI2CgARAACKwABAWLgGCJASoSCBLqDaAAAgAQCiVCsQSemgAUEjZagAAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=false
 RMF MAXXX 99.7 POMORZE | https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
 RMF MAXXX HOP BEC | http://31.192.216.10/HOPBEC
@@ -711,22 +708,22 @@ RMF MAXXX HOP BEC + FAKTY | http://31.192.216.10/HOPBECF
 RMF MAXXX KIELCE | http://rs6-krk2.rmfstream.pl/rmf_maxxx_kie
 RMF MAXXX KRAKÓW | https://rs102-krk.rmfstream.pl/MAXXXKRA
 RMF MAXXX KROSNO | http://rs6-krk2.rmfstream.pl/rmf_maxxx_ksn
-RMF MAXXX MAZOWSZE | http://31.192.216.5/rmf_maxxx_cie
+RMF MAXXX MAZOWSZE | http://217.74.72.12/rmf_maxxx_cie
 RMF MAXXX SZCZECIN | http://217.74.72.10/rmf_maxxx_szc
-RMF MUZYKA KLASYCZNA | http://31.192.216.3/rmf_muzyka_klasyczna
-RMF MUZYKA_FILMOWA | http://195.150.20.3/rmf_muzyka_filmowa
+RMF MUZYKA KLASYCZNA | http://31.192.216.5/rmf_muzyka_klasyczna
+RMF MUZYKA_FILMOWA | http://217.74.72.6/rmf_muzyka_filmowa
 RMF NA WIOSNĘ | https://rs103-krk.rmfstream.pl/rmf_top14
-RMF NAJWIEKSZE POLSKIE PRZEBOJE | http://195.150.20.5/npp_rmf_on
+RMF NAJWIEKSZE POLSKIE PRZEBOJE | http://195.150.20.3/npp_rmf_on
 RMF NIEZAPOMNIANE MELODIE | http://31.192.216.10/NIEZAPOMNIANEMELODIE
 RMF NIEZAPOMNIANE MELODIE + FAKTY | http://31.192.216.10/NIEZAPOMNIANEMELODIEF
 RMF PARTY | http://195.150.20.7/PARTY
 RMF PARTY + FAKTY | http://195.150.20.7/PARTYF
-RMF PIOSENKA FILMOWA | http://31.192.216.4/rmf_piosenka_filmowa
+RMF PIOSENKA FILMOWA | http://195.150.20.244/rmf_piosenka_filmowa
 RMF PIOSENKA LITERACKA | http://31.192.216.7/PIOSENKALITERACKA
 RMF PIOSENKA LITERACKA + FAKTY | http://31.192.216.7/PIOSENKALITERACKAF
-RMF POBUDKA | http://195.150.20.246/rmf_pobudka
+RMF POBUDKA | http://195.150.20.244/rmf_pobudka
 RMF POLSKA ALTERNATYWA | http://195.150.20.7/POLSKAALTERNATYWA
-RMF POLSKA PRYWATKA | http://31.192.216.3/rmf_polska_prywatka
+RMF POLSKA PRYWATKA | http://217.74.72.12/rmf_polska_prywatka
 RMF POLSKI HIP HOP | http://217.74.72.10/rmf_trend_sounds
 RMF POLSKI ROCK | http://195.150.20.9/rmf_polski_rock
 RMF POLSKIE PRZEBOJE | http://195.150.20.8/PPRZEBOJE
@@ -746,7 +743,7 @@ RMF SLONECZNE PRZEBOJE | http://195.150.20.8/SPRZEBOJE
 RMF SLONECZNE PRZEBOJE + FAKTY | http://195.150.20.8/SPRZEBOJEF
 RMF SMOOTH JAZZ | http://31.192.216.8/SJAZZ
 RMF SMOOTH JAZZ + FAKTY | http://31.192.216.8/SJAZZF
-RMF STYL | http://31.192.216.3/rmf_styl
+RMF STYL | http://31.192.216.4/rmf_styl
 RMF STYL + FAKTY | http://31.192.216.7/STYLF
 RMF SWIETA | http://195.150.20.7/SWIETA
 RMF SWIETA + FAKTY | http://195.150.20.7/SWIETAF
@@ -765,6 +762,7 @@ RMF W PRACY + FAKTY | http://31.192.216.10/WPRACYF
 RMF ZIOM | https://rs6-krk2.rmfstream.pl/rmf_ziom
 RMFA CLASSIC | http://195.150.20.242:8000/rmf_classic
 ROCK RADIO | https://radiostream.pl/tuba8-1.mp3?cache=1650763965
+ROCK RADIO - KRAKÓW | http://radiostream.pl/tuba9000-1.mp3
 ROCKSERWIS | http://radio.rockserwis.fm/live
 ROCKSERWIS.FM (ACC+) | http://radio.rockserwis.fm/live.aac
 RP | http://s1.radioparty.pl:8000/stream
@@ -794,6 +792,7 @@ SUPERORBITA | https://s1.slotex.pl/shoutcast/7086/stream
 TAIL FM | http://play.ogon.ovh:8810/tail-fm
 TOBIFM | https://s1.slotex.pl/shoutcast/7822/stream
 TOK FM | http://stream30.radiostream.pl/tuba10-1.mp3
+TOK FM POLSKA | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_TOKFM.mp3
 TOKSYNA FM | http://s01.toksyna.fm:8000/
 TOKSYNA FM CHILLOUT & MORE | http://s01.toksyna.fm:8050/
 TOKSYNA FM DJ CHANNEL | http://s01.toksyna.fm:8040/
@@ -802,7 +801,7 @@ TOKSYNA FM NEW ROMANTIC | http://s01.toksyna.fm:8020/
 TOKSYNA FM PSYTRANCE | http://s01.toksyna.fm:8030/
 TOMASZ | https://cast.gossdhosting.com/listen/homilie24/radio.mp3
 TRAP PL | https://getradio.reconv.pl/openfm?s=trap
-TRENDY RADIO | http://stream.trendyradio.pl:8000/h
+TRENDY RADIO ONLINE | http://stream.trendyradio.pl:8000/h
 TRIP RADIO | https://a13.asurahosting.com/listen/trip-radio/radio.mp3
 TUROWSKY RADIO | https://stream.turowsky.com/studio.mp3
 TWOJA POLSKA STACJA | https://sluchaj2.radiopark.biz.pl:8443/tpsapp

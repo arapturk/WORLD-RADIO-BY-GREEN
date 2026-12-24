@@ -36,6 +36,7 @@ RADIOPULS | https://cmr-hosting.com/8312/stream
 REDDROCKRADIO | https://stream.laut.fm/reddrock
 RTL DIE BESTEN HITS ALLER ZEITEN | http://stream.rtlradio.de/rtl-de-beste-hits/aac-64
 RTL GOLD | https://shoutcast.rtl.lu/rtlgold
+RTL RADIO - DEUTSCHLANDS HIT-RADIO | http://stream.rtlradio.de/rtl-de-national/mp3-192/
 RTL RADIO LETZEBUERG | http://sc-rtllive.newmedia.lu/
 RTL SCHLAGERLIEBE | http://stream.rtlradio.de/schlagerliebe/mp3-192/
 RTL TODAY | https://shoutcast.rtl.lu/rtltodayradio

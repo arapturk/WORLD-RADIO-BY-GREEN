@@ -7,6 +7,7 @@ AL KHALEEJIYA 100.9 FM | https://stream.radiojar.com/5wpf9e4erxquv
 ALMAS FM / ألماس إف إم | https://radio.almasfm.com/listen/almasfm/radio.mp3
 ARTURO TOSCANINI - CLASSICAL RADIO | https://drive.uber.radio/uber/crarturotoscanini/icecast.audio
 AVRIL LAVIGNE | https://streaming.exclusive.radio/er/avrillavigne/icecast.audio
+AWWAB QURAN RADIO DUBAI - إذاعة أوّاب - القرآن الكريم - دبي | https://awwabradio.com/dubai
 BARBRA STREISAND | https://streaming.exclusive.radio/er/streisand/icecast.audio
 BARRY MANILOW | http://streaming.exclusive.radio/uber/easybarrymanilow/icecast.audio
 BARRY WHITE | https://live.mystreaming.net/er/barrywhite/icecast.audio
@@ -71,7 +72,7 @@ C.R. - ROYAL CONCERT ORCHESTRA OF NETHERLANDS | http://drive.uber.radio/uber/crr
 C.R. - SCHUBERT | http://drive.uber.radio/uber/crschubert/icecast.audio
 C.R. - SHOSTAKOVICH | http://drive.uber.radio/uber/crshostakovich/icecast.audio
 C.R. - SIBELIUS | http://drive.uber.radio/uber/crsibelius/icecast.audio
-C.R. - SIMON RATTLE | http://drive.uber.radio/uber/crsimonrattle/icecast.audio
+C.R. - SIMON RATTLE | https://drive.uber.radio/uber/crsimonrattle/icecast.audio
 C.R. - STRAUSS | http://drive.uber.radio/uber/crstrauss/icecast.audio
 C.R. - STRAVINSKY | http://drive.uber.radio/uber/crstravinsky/icecast.audio
 C.R. - TCHAIKOVSKY | http://drive.uber.radio/uber/crtchaikovsky/icecast.audio
@@ -612,7 +613,7 @@ STARBOX SOFT ROCK | https://drive.uber.radio/uber/starboxsoftrock/icecast.audio
 STARBOX SOUL | https://drive.uber.radio/uber/starboxsoul/icecast.audio
 STEVIE WONDER | https://streaming.exclusive.radio/er/steviewonder/icecast.audio
 SUNO FM | http://51.255.235.165:5476/
-TAG 91.1 | https://cast4.servcast.net/proxy/v81radioworldwide/live
+TAG 91.1 | https://stream-161.zeno.fm/7neg6f1hbm0uv?zs=uHSY7gmTTQOoLq1o0YC7VQ&zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3bmVnNmYxaGJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNjEuemVuby5mbSIsImp0aSI6InVIU1k3Z21UVFFPb0xxMW8wWUM3VlEiLCJpYXQiOjE3MTI5MjEyMTIsImV4cCI6MTcxMjkyMTI3Mn0.4s2gDD67FdWyVPO9UquxsO-D47TlKQQ8YsWuvda09x0&zttl=5
 TEE RADIO MIDDLE EAST 105.9 FM | https://stream-157.zeno.fm/7neg6f1hbm0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3bmVnNmYxaGJtMHV2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiTHFpUHo5eWdUX3lxMDhvekszZnQzQSIsImlhdCI6MTc1NTY2MTEwMiwiZXhwIjoxNzU1NjYxMTYyfQ.m0dDLoIR-m_nf2YoVPvws4jwJhBxAasUGPk7aiWetiU
 THE GROOVY SMOOTH JAZZ STATION | https://jazz.streeemer.com/listen/jazz/radio.aac
 THE WHO RADIO - ONLY HITS | https://streaming.exclusive.radio/er-app/whohits/icecast.audio

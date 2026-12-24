@@ -5,7 +5,7 @@ ALEGRIA RADIO | https://radio.sistemasandinos.org:10974/stream
 ALPHA STEREO | https://stream.zeno.fm/n3cytpun0d0uv
 ANDINA RADIO | http://panel.innovatestream.pe:7058/;
 ANTENA ROCK | https://stream-176.zeno.fm/nxrzmaij5zouv?zt=
-ANTENA SUR | https://stream.zeno.fm/gha201ba3d0uv
+ANTENA SUR | https://stream.zeno.fm/tu63bf6g31zuv
 ANTENNA WEB AREQUIPA | https://tinyurl.com/Antenna-Web-Arequipa
 APATA RADIO | https://stream.zeno.fm/zwt2afvm11zuv
 ARMONÍA 10 RADIO | https://stream.laut.fm/antenapiura
@@ -68,6 +68,7 @@ JOV RADIO | https://stream.zeno.fm/ssr3g09333duv
 JVM LA ESTACIÓN (CUSCO) | https://stream.laut.fm/jvmlaestacion
 KADENA RADIO | https://cloudstream.oppublicidad.com/8006/stream
 KAIZEN LIVE RADIO | https://radiostreaming.pro/8386/stream
+KARIBEÑA | https://karibena.egostreaming.pe/radio/6898b6e52d9e088a6de159/
 KAROLINA FM, TE LLEVA A TU MEJOR EPOCA | https://radio.livestreamingmundial.com:8016/stream
 KE BRAVA | https://stream.zenolive.com/59947b1wfuquv
 KODAMA STATION | https://cast.kodamastation.com:8000/Rd320.mp3
@@ -238,6 +239,7 @@ RADIO HTR HUAYNO ONLINE | https://stream-288.surfernetwork.com/66xq9u1d2c9uv?zt=
 RADIO HUANCAYO | https://cloud9.ldwebstudios.net:7000/;
 RADIO HURAKAN | https://sp.onliveperu.com/8186/stream
 RADIO IMPERIO SOLAR | https://stream.zeno.fm/vq6u3x2qtbruv
+RADIO INDIA ROMÁNTICA | https://centova.heplayer.com/proxy/pyare?mp=/stream
 RADIO INKAFUEGO EN VIVO | https://mediastreamm.com/8362/stream
 RADIO INTERACTIVA ONLINE | https://radiostreaming.pro:7094/stream/
 RADIO INTERNACIONAL | https://stream.zeno.fm/0qxag89kr18uv
@@ -441,14 +443,13 @@ TACNA RADIO ROCK & POP | https://stream.zeno.fm/yf095xadt18uv
 TELERADIO AMERICA OFICIAL | https://stream.zeno.fm/plmltzzenhvtv
 TENTACIÓN SUREÑA | https://stream.zeno.fm/18sb67xyqzzuv
 TOP LATINO | https://online.radiodifusion.net:8028/stream
+TROPIKANA RADIO | https://radios.cosit.pe/8007/stream.mp3
 TROTAMUNDOS | https://listen.radioking.com/radio/213811/stream/256930
 ULTRA STEREO | https://sonic.globalstream.pro/8022/stream
 VINILO ¡TU RADIO RETRO! 70S, 80S, 90S, 2000 | https://panel.innovatestream.pe:10924/stream
-VIVA FM | https://tupanel.info:8780/stream
 VOX FM | https://panel.innovatestream.pe:10887/stream
 VP RADIO | https://stream.zeno.fm/m8r53ts5cnruv
 WAPED MUSIC | https://stream.zeno.fm/vns9pyhan5zuv
-WIÑAYMARKA RADIO | https://server.streamingradios.net/8184/stream
 XTACION RADIO | https://stream.zeno.fm/emtg49akrqzuv
 YOESUCHO - ROMÁNTICA | https://stream.zeno.fm/mb5l1xfyu7yuv
 Z ROCK & POP | https://radioz.egostreaming.pe/radio/3e4f6a1b2c3d4e567890abcd/

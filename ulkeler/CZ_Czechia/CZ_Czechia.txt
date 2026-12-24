@@ -67,7 +67,7 @@ HIT RÁDIO ORION | http://ice.abradio.cz/orion128.mp3
 HITRADIO CITY ZONA LASKY | http://ice.abradio.cz/cityzl128.mp3
 HITRADIO OLDIES | https://stream.laut.fm/hitradiooldies
 HITRADIO ZLÍN | https://ice.radia.cz/radiozlin128.mp3
-HITRÁDIO CITY 93.7 FM | http://25553.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
+HITRÁDIO CITY 93.7 FM | http://25633.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
 HITRÁDIO CITY BRNO | http://ice.abradio.cz/magicbrno128.mp3
 HITRÁDIO CONTACT | https://ice3.abradio.cz/hitradiocontact128.mp3
 HITRÁDIO DEVADESÁTKA | http://ice.abradio.cz/hit90128.mp3
@@ -114,6 +114,7 @@ RADIA.CZ - BIRDS | https://ice2.radia.cz/relax-morning-birds64.aac
 RADIA.CZ - FIRE | https://ice2.radia.cz/relax-fire64.aac
 RADIA.CZ - SEA | https://ice2.radia.cz/relax-sea64.aac
 RADIA.CZ - TRAIN | https://ice2.radia.cz/relax-train64.aac
+RADIO 66 | https://ice3.abradio.cz/route128.mp3?type=mp3
 RADIO BEAT | http://icecast1.play.cz/beat64.mp3
 RADIO BEAT 128 MP3 | http://icecast2.play.cz/radiobeat128.mp3
 RADIO BEST OF ROCK | https://ice4.abradio.cz/bestofrock128.mp3
@@ -206,7 +207,7 @@ RÁDIO POVÁDKA | https://ice3.radia.cz/povidka128.mp3
 RÁDIO PRAHA | https://rozhlas.stream/radio_dab_praha_high.aac
 RÁDIO PÍSNIČKA | https://stream.slagr-radio.cz/pisnicka
 RÁDIO ROKEC | https://live.topradio.cz:8443/rokec128
-RÁDIO SAMSON | https://icecast2.play.cz/samsonfm128aac
+RÁDIO SAMSON | http://icecast2.play.cz/samsonfm128aac
 RÁDIO SÁZAVA | https://icecast8.play.cz/sazava192.mp3
 RÁDIO TLOSKOV | https://ice3.abradio.cz/tloskov128.mp3
 RÁDIO VRATISLAVICE | https://ice4.abradio.cz/vratislavice128.mp3

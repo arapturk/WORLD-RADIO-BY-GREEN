@@ -4,6 +4,7 @@ ADRAR أدرار | https://webradio1.tda.dz:8001/Adrar_64K.mp3
 ALGÉRIE INTERNATIONALE الجزائر الدولية | https://webradio3.tda.dz:8001/Internationale_64K.mp3
 ANNABA عنابة | https://webradio1.tda.dz:8001/Annaba_64K.mp3
 ANTENNA WEB ALGERI | https://tinyurl.com/AntennaWebAlgeri
+AWWAB QURAN RADIO ALGIERS - إذاعة أوّاب - القرآن الكريم - الجزائر | https://awwabradio.com/algiers
 AÏN DEFLA عين الدفلى | https://webradio2.tda.dz:8001/AinDefla_64K.mp3
 AÏN TÉMOUCHENT عين تموشنت | https://webradio1.tda.dz:8001/AinTimouchent_64K.mp3
 BATNA باتنة | https://webradio2.tda.dz:8001/Batna_64K.mp3
@@ -86,6 +87,7 @@ SKYROCK ALGER | https://icecast.skyrock.net/s/alger_aac_64k
 SOUK AHRAS سوق أهراس | https://webradio2.tda.dz:8001/SoukAhras_64K.mp3
 TAMANRASSET تمنراست | https://webradio1.tda.dz:8001/Tamanrasset_64K.mp3
 TEBESSA تبسة | https://webradio2.tda.dz:8001/Tebessa_64K.mp3
+THE ROAD CLASSIC HITS, DEEP CUTS & MORE | https://cast5.asurahosting.com/proxy/theroad/stream
 TIARET تيارت | https://webradio2.tda.dz:8001/Tiaret_64K.mp3
 TINDOUF تندوف | https://webradio2.tda.dz:8001/Tindouf_64K.mp3
 TIPAZA تيبازة | https://webradio2.tda.dz:8001/Tipaza_64K.mp3

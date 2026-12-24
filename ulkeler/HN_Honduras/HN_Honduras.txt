@@ -34,6 +34,7 @@ HRN 670 KHZ | https://securestreams7.autopo.st/?uri=http://216.152.154.134/HRN?=
 HRVC RADIO | https://stream.playerlive.info:8021/HRVC.aac
 INEDITAL | https://stream.laut.fm/inedital
 KAIROS FM | https://c7.radioboss.fm:18255/KAIROSFM
+LA BUENISIMA 91.7 FM | https://icecasthd.net/proxy/buenisima/stream
 LA MEGA | https://stream.zeno.fm/jvzrqahonfbtv
 LA RADIO GLOBAL | https://sonicpanel.us/8022/stream
 LA TOP 102.9 FM - SAN PEDRO SULA, HONDURAS | https://us9.maindigitalstream.com/ssl/latop102
@@ -48,7 +49,7 @@ PLANES RADIO GETSEMANI | https://panel.yupistream.com/proxy/ysplanes/stream
 POWER FM | https://stream-04.surfernetwork.com/q2bkey2937zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxMmJrZXkyOTM3enV2IiwiaG9zdCI6InN0cmVhbS0wNC5zdXJmZXJuZXR3b3JrLmNvbSIsInJ0dGwiOjUsImp0aSI6Ijd3Q0JSdW1sUzZTck1TcEdaWFY2ZUEiLCJpYXQiOjE3OTU2NDExNDAsImV4cCI6MTc5NTY0MTIwMH0.v2fNEAP2YLgIWT3Lng0bfOPaXeHmEEnqLhJK5rtSkMc
 POWER FM HONDURAS | https://stream.zeno.fm/0eacaa8937zuv
 RADIO 504 HN | https://sonicpanel.us/8054/stream
-RADIO AMERICA 94.7 TEGUCIGALPA | http://24273.live.streamtheworld.com/AMERICA_SC
+RADIO AMERICA 94.7 TEGUCIGALPA | http://26653.live.streamtheworld.com/AMERICA_SC
 RADIO AMISTAD | https://stream.zeno.fm/552m7c6schruv
 RADIO AMÉRICA | https://playerservices.streamtheworld.com/api/livestream-redirect/AMERICAAAC.aac
 RADIO BIG JR | https://stream.zeno.fm/zt4vnetf3p8uv
@@ -87,7 +88,7 @@ RADIO SOLO EXITOS | https://stream.zeno.fm/r25f4dpagkeuv
 RADIO SOLO EXITOS HN | https://stream.zeno.fm/r51vdhet3bruv
 RADIO TE AMO | https://uk2.internet-radio.com/proxy/radioteamomamahilda?mp=%2Fstream%3B
 RADIO UNIDAD EVANGELICA | https://stream.zeno.fm/sumb3b8r91zuv
-RADIO VALLE | https://playerservices.streamtheworld.com/api/livestream-redirect/VALLEAAC.aac
+RADIO VALLE | https://playerservices.streamtheworld.com/api/livestream-redirect/VALLEAAC_SC
 RADIO VISIÓN DE DIOS | https://stream.zeno.fm/7148d6xdvg0uv
 RADIO W105 | https://sonicpanel.us/8140/stream
 RADIO X HN | https://stream.zeno.fm/1a44k95bdd0uv
@@ -103,16 +104,17 @@ ROCK N' POP | https://ice42.securenetsystems.net/ROCKNPOP
 ROCK ON ONLINE RADIO | https://stream.zenolive.com/55vpetz081zuv.aac
 SB STEREO | https://stream.playerlive.info:8285/sb.aac
 STEREO AZUL 97.7FM | https://stereoazul.net/stream
-STEREO CEIBA 99.9 - LA CEIBA | http://27573.live.streamtheworld.com/RADIO_CEIBAAAC_SC
+STEREO CEIBA 99.9 - LA CEIBA | http://26563.live.streamtheworld.com/RADIO_CEIBAAAC_SC
 STEREO EXITOS 88.1 FM | https://ice42.securenetsystems.net/EXITOS
 STEREO EXITOS 88.1 TEGUCIGALPA | http://ice42.securenetsystems.net/EXITOS
 STEREO HITS | https://laradio.stream/proxy/stereohits/stream
 STEREO MASS - 98.5FM | https://radio.fiberstreams.com:2000/stream/8432
 SUAVE FM 102.5 TEGUCIGALPA | http://ice42.securenetsystems.net/SUAVE
-SUPER 100 | https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER100AAC.aac
-SUPER 100 TEGUCIGALPA 100.1 | http://26653.live.streamtheworld.com/SUPER100_SC
+SUPER 100 | https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER100AAC_SC
+SUPER 100 TEGUCIGALPA 100.1 | http://27403.live.streamtheworld.com/SUPER100_SC
 SUPER CLASICA 2 | https://stream.zeno.fm/66z3zu1ahhruv
 SUPER RADIO HN | https://stream.zeno.fm/vb8s7crfv0quv
+TIC TAC ESTEREO | https://icecasthd.net/proxy/tictac/stream
 ULTRA FM HN | https://playerservices.streamtheworld.com/api/livestream-redirect/ULTRAAAC_SC
 ULTRAFM | https://playerservices.streamtheworld.com/api/livestream-redirect/ULTRA.mp3
 VISION MISIONERA HN FM | https://stream.zeno.fm/nya98qsfrd0uv

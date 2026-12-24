@@ -1,5 +1,5 @@
 96.7 RADIO REBELDE FM | https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F
-AFN 360 GUANTANAMO BAY | http://20103.live.streamtheworld.com/AFNE_GMO_SC
+AFN 360 GUANTANAMO BAY | http://25633.live.streamtheworld.com/AFNE_GMO_SC
 ANTENNA WEB HAVANA | https://cuba.radioantennaweb.com/havana
 CMBF – RADIO MUSICAL NACIONAL | https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/Nbtz7HT3
 CUBANFLOW RADIO | http://nap.casthost.net:9194/stream.mp3
@@ -18,6 +18,7 @@ RADIO CAMPESINA CUBANA | https://stream.laut.fm/radiocampesinacubana
 RADIO CARIBE 101.7 MHZ | https://theonestopradio.com/stream?url=https://icecast.teveo.cu/dXhtHs4P
 RADIO CASTER | https://stream.laut.fm/canalradio
 RADIO CRISTIANA CUBA | https://stream.zeno.fm/f2fzx88xcfhvv
+RADIO HABANA CUBA 102.5 MHZ | https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs
 RADIO MARÍA DE LA CARIDAD | https://usa6.fastcast4u.com/proxy/aserranog/stream
 RADIO PROGRESO 90.3 FM | https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/XjfW7qWN
 RADIO RDMG LINE | https://stream1.svrdedicado.org:7175/

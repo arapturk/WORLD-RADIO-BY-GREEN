@@ -1,7 +1,7 @@
 ALERTA BOGOTÁ 104.4 FM | http://179.1.139.84:8000/play/a041/index.m3u8
 AZUL TRICOLROCK | https://cast.tricolrock.com/hls/azul_tricolrock/live.m3u8
 DEPORTES RCN | https://co-e7-p-e-cl2-audio.cdn.mdstrm.com/live-audio-aw/69a9e92dcc2b7cec9dcad2c3/playlist.m3u8?listeningSessionID=6af767bd08503c46_455043_7g7Aohj6_Y28tZTctcC1lLWNsMi1hdWRpby5jZG4ubWRzdHJtLmNvbTo4MDAw_00000004Oui&downloadSessionID=0&aid=6271a4d5d206c3172f3c9a9c&dnt=true&dual_render=1&uid=Tuk5ozWGTVJrh0s9fZ2S2vvWmaI7BoTn&sid=ak5CzfNcPPWc55FnLroPVR829wZ3Bs5D&pid=PUgUTOwyrPhPFXh5kXE2NJm9MyWUSa9t&ref=www.rcnradio.com&ext_pb=0&CMCD=cid%3D%2269a9e92dcc2b7cec9dcad2c3%22%2Cmtp%3D6900%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22PUgUTOwyrPhPFXh5kXE2NJm9MyWUSa9t%22&es=co-e7-p-e-cl2-audio.cdn.mdstrm.com&ote=1795140288148&ot=c-sh0eoxdmUhJkxE5LLCoQ&proto=https&pz=us&cP=129000&awCollectionId=6271a4d5d206c3172f3c9a9c&aw_0_1st.playerId=player-audio-ott-rcn&liveId=69a9e92dcc2b7cec9dcad2c3&referer=https%3A%2F%2Fwww.rcnradio.com%2F&propertyName=player-audio-ott-rcn&propertyType=web-app&propertyVersion=v1.0.123&listenerId=Tuk5ozWGTVJrh0s9fZ2S2vvWmaI7BoTn
-EL SOL CALI | https://mdstrm.com/audio/632cb6ecaa9ace684913bf19/live.m3u8
+EL SOL CALI | https://mdstrm.com/audio/632c9b89aa9ace684913b815/live.m3u8
 EMISORA ATLÁNTICO 1070 AM | https://master.letio.com/io/?gs=9104&type=live.m3u8
 LA CARIÑOSA | https://mdstrm.com/audio/627c1c39637d89088290f64d/live.m3u8
 LA FM | https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio/6271a4d5d206c3172f3c9a9c/632c9b23d1dcd7027f32f7fe/chunks.m3u8

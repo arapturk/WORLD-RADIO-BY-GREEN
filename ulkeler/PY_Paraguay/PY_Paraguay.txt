@@ -2,7 +2,7 @@
 24HORASMUSICA | https://streaming01.radiosenlinea.com.ar/9048/stream
 94.3 FM DEL ESTE | http://radio.cdehosting.net:8040/;
 100% REGGAETON RADIO | https://stream.zeno.fm/8wup8yd9dm0uv
-ABC CARDINAL 730AM | https://ny1.radio.primcast.com/8342/stream
+ABC CARDINAL 730AM | http://sc.abc.com.py:8000/stream
 ADULT CONTEMPORARY MUSIC RELAXING | https://stream.zeno.fm/7evvcp3u0p8uv
 AMABMAY FM 100.5 | http://cp9.serverse.com:7221/amambayfm
 AMAMBAY FM | http://cp9.serverse.com:7221/stream
@@ -12,6 +12,7 @@ CUMBIA GRUPERAS EXITOS INMORTALES RADIO | https://stream.zeno.fm/thzq84ehbpquv
 CUMBIA PARA RECORDAR CON MONCHI BOGARIN | https://stream.zeno.fm/hc09xmcym18uv
 CUMBIA VILLERA (LA VIEJA ESCUELA) RADIO | https://stream.zeno.fm/0f4cs2u1krruv
 EDUCACIÓN FM 99.7 | https://proxy01.servidorenlinea.net/cdehosting/8050/;
+ELECTROLEVEL RADIOMIX | http://212.84.160.3:6265/
 ESTACION 105 105.1 FM | http://radio.host.com.py:9460/;
 ESTO ES KCHAK CON MONCHI BOGARIN RADIO | https://stream.zeno.fm/kd0p50swchruv
 FANANPY RADIO | https://stream.zeno.fm/8p9ypyq537zuv

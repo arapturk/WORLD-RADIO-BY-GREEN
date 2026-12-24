@@ -35,20 +35,19 @@ DR NYHEDER | http://live-icy.dr.dk/A/A02L.mp3
 DR P1 | http://live-icy.gss.dr.dk/A/A03H.mp3
 DR P2 | http://live-icy.gss.dr.dk/A/A04H.mp3
 DR P3 | http://live-icy.dr.dk/A/A05H.mp3
-DR P4 BORNHOLM | http://live-icy.dr.dk/A/A06H.mp3
+DR P4 BORNHOLM | http://live-icy.gss.dr.dk/A/A06H.mp3
 DR P4 ESBJERG | http://live-icy.gss.dr.dk/A/A15H.mp3
 DR P4 FYN | http://live-icy.dr.dk/A/A07H.mp3
-DR P4 KØBENHAVN | http://live-icy.gss.dr.dk/A/A08H.mp3
-DR P4 KØBENHAVN (MP3) | http://live-icy.dr.dk/A/A08H.mp3
-DR P4 MIDT & VEST | http://live-icy.dr.dk/A/A09H.mp3
+DR P4 KØBENHAVN | http://live-icy.dr.dk/A/A08H.mp3
+DR P4 MIDT & VEST | http://live-icy.gss.dr.dk/A/A09H.mp3
 DR P4 NORDJYLLAND | http://live-icy.dr.dk/A/A10H.mp3
 DR P4 SJÆLLAND | http://live-icy.dr.dk/A/A11H.mp3
 DR P4 SYD | http://live-icy.dr.dk/A/A12H.mp3
 DR P4 ØSTJYLLANDS RADIO | http://live-icy.dr.dk/A/A14H.mp3
-DR P5 | http://live-icy.dr.dk/A/A25H.mp3
 DR P5 BORNHOLM | https://live-icy.dr.dk/A/A30H.mp3
 DR P5 ESBJERG | https://live-icy.dr.dk/A/A26H.mp3
 DR P5 FYN | https://live-icy.dr.dk/A/A02H.mp3
+DR P5 KØBENHAVN | http://live-icy.dr.dk/A/A25H.mp3
 DR P5 MIDT/VEST | https://live-icy.dr.dk/A/A17H.mp3
 DR P5 SJÆLLAND | http://live-icy.dr.dk/A19H_master2.mp3
 DR P5 TREKANTEN | http://live-icy.dr.dk/A/A23H.mp3

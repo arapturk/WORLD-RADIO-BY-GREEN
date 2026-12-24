@@ -3,7 +3,6 @@ EMISORAS PARAGUAY 106.1 | https://rds3.desdeparaguay.net/movemisoras/movemisoras
 EXCLUSIVA FM 103.7 FM | https://rds3.desdeparaguay.net/movexclusiva/movexclusiva.stream/playlist.m3u8
 MONUMENTAL AM | https://mdstrm.com/audio/62d81ca6a459e4082203c95b/live.m3u8
 RADIO AMOR 95.9FM | https://copaco.desdeparaguay.net/movamor/movamor.stream/playlist.m3u8
-RADIO ASPEN 102.7 FM | https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
 RADIO ASPEN PARAGUAY | https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557
 RADIO CANAL 100.1 FM | https://rds3.desdeparaguay.net/movcanal100/movcanal100.stream/playlist.m3u8
 RADIO CHACHO BOREAL | https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/chunklist_w1397196983.m3u8

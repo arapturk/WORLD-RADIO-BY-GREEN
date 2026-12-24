@@ -21,6 +21,7 @@
 90.1 MAS QUE RADIO (AGUASCALIENTES) - 90.1 FM - XHPEFD-FM - COMUNICACIÓN INTEGRAL PARA LA FAMILIA, A.C. - AGUASCALIENTES, AGUASCALIENTES | https://streaming.servicioswebmx.com:8014/stream
 90.1 MATCH (PUEBLA) - 90.1 FM - XHRS-FM - GRUPO ACIR - PUEBLA, PUEBLA | https://playerservices.streamtheworld.com/api/livestream-redirect/XHRSFMAAC.aac
 90.5 ESTÉREO MAR | https://streaming.servicioswebmx.com/8036/stream
+90.5 ESTÉREO VIDA (ZIHUATANEJO) - 90.5 FM - XHZIH-FM - RADIORAMA - ZIHUATANEJO, GUERRERO | https://secure.radiorama.mx:2073/
 90.5 UVA (AGUASCALIENTES) - 90.5 FM - XHUVA-FM - RADIOGRUPO - AGUASCALIENTES, AGUASCALIENTES | http://201.159.48.106:1407/
 90.9 91 DAT (QUERÉTARO) - 90.9 FM - XHQRT-FM - RESPUESTA RADIOFÓNICA - QUERÉTARO, QUERÉTARO | https://secure.radiorama.mx:2122/
 90.9 BELLA MÚSICA (VERACRUZ) - 90.9 FM - XHVER-FM - VALANCI MEDIA GROUP - BOCA DEL RÍO, VERACRUZ | https://stream.zeno.fm/reqz9p23gd0uv
@@ -55,7 +56,6 @@
 93.9 MATCH (MORELIA) - 93.9 FM - XHMO-FM - GRUPO ACIR - MORELIA, MICHOACÁN | https://playerservices.streamtheworld.com/api/livestream-redirect/XHMOFMAAC.aac
 94.1 LA FIERA (VERACRUZ) - 94.1 FM - XHHV-FM - GRUPO PAZOS - VERACRUZ, VERACRUZ | https://sg.centrocibernetico.com/lafiera
 94.3 LA KEBUENA (APATZINGÁN) - 94.3 FM - XHCJ-FM - CADENA RASA - APATZINGÁN, MICHOACÁN | https://stream.zeno.fm/s1ay1szrzv8uv
-94.5 EXA FM (CIUDAD VICTORIA) - 94.5 FM - XHBJ-FM - ORT RADIO - CIUDAD VICTORIA, TAMAULIPAS | https://cast1.my-control-panel.com/proxy/exavictoria/stream/
 94.5 OPUS 94 (CDMX) - 94.5 FM - XHIMER-FM - IMER - CIUDAD DE MÉXICO | https://securestreams7.autopo.st/?uri=https://s2.mexside.net/8016/stream
 94.5 RADIO UNIVERSIDAD UAA UNIVERSIDAD AUTONOMA DE AGUASCALIENTES | https://streamingcwsradio30.com/8148/stream
 94.9 FM LA LUPE TAMPICO | https://27063.live.streamtheworld.com/XHTW_FM_TMP.mp3?dist=MMRadio
@@ -112,6 +112,7 @@
 100.3 EL HERALDO RADIO (GDL) - 100.3 FM - XHAV-FM - HERALDO MEDIA GROUP - GUADALAJARA, JALISCO | http://stream.radiojar.com/21h1m4cch8nwv
 100.3 STEREO UNO (MAZATLÁN) - 100.3 FM - XHZS-FM - LUZ NETWORK - MAZATLÁN, SINALOA | http://audiostreaming.luz.network/stream/13/
 100.7 ESTÉREO ROMANCE (LA PAZ) - 100.7 FM - XHZPL-FM - PROMOMEDIOS CALIFORNIA - LA PAZ, BAJA CALIFORNIA | http://stream.zeno.fm/rkh7xul6uf8vv
+100.7 LA PODEROSA (TONALÁ) - 100.7 FM - XHCCAJ-FM - GRUPO RADIO COMUNICACIÓN - TONALÁ, CHIAPAS | https://stream.freepi.io:8100/stream
 100.9 BEAT (CDMX) - 100.9 FM - XHSON-FM - NRM COMUNICACIONES - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/XHSONFMAAC.aac
 101.1 ESTÉREO SOL (ENSENADA) - 101.1 FM - XHAT-FM - RADIO CADENA ENCISO (RCE) - ENSENADA, BAJA CALIFORNIA | https://edge.mixlr.com/channel/gdjut
 101.3 CALVILLO FM (CALVILLO) - 101.3 FM - XHSCCH-FM - COMUNICAR PARA AYUDAR, A.C. - CALVILLO, AGUASCALIENTES | https://stream.zeno.fm/af12yk53ud0uv
@@ -122,7 +123,7 @@
 101.7 MAGIA 101 (AGUASCALIENTES) - 101.7 FM - XHUNO-FM - RADIOGRUPO - AGUASCALIENTES, AGUASCALIENTES | http://201.159.48.107:8080/
 102.5 ANTENA (CHIHUAHUA) - 102.5 FM - XHES-FM - GRD MULTIMEDIA - CHIHUAHUA, CHIHUAHUA | https://streamingcwsradio30.com:7093/stream
 102.5 COAHUILA HOY RADIO (SALTILLO) - 102.5 FM - XHSHT-FM - GRUPO M RADIO - SALTILLO, COAHUILA | https://cast1.asurahosting.com/proxy/coahuilasaltillo/stream
-102.5 OREJA FM | https://stream.zeno.fm/caoj3upfqzctv
+102.5 OREJA FM | https://stream.zeno.fm/3agiabarewutv
 102.9 BUENAVISTA RADIO (CIUDAD VALLES) - 102.9 FM - XHCSBY-FM - MEDIOS DIGITALES CULTURALES DE LA HUASTECA, A.C. - CIUDAD VALLES, SAN LUIS POTOSÍ | https://cast1.asurahosting.com/proxy/bnavista/stream
 102.9 EXA FM (TEHUACÁN) - 102.9 FM - XHWJ-FM - RADIO TH COMUNICACIÓN - TEHUACÁN, PUEBLA | https://playerservices.streamtheworld.com/api/livestream-redirect/XHWJ_EXAAAC.aac
 102.9 YA! FM (VERACRUZ) - 102.9 FM - XHTS-FM - GRUPO PAZOS - VERACRUZ, VERACRUZ | https://sgaudio.centrocibernetico.com/yafmveracruz
@@ -283,7 +284,7 @@ ARROBA FM (TAMPICO) - 93.5 FM - XHPP-FM - RADIORAMA TAMAULIPAS - TAMPICO, TAMAUL
 ARYA 88.5 (MÉRIDA) - 88.5 FM - XHRRF-FM - PENÍNSULA STUDIOS - MÉRIDA, YUCATÁN | https://securestreams7.autopo.st/?uri=https://s1.voscast.com:10271/stream
 ASI LO DICE PUEBLA | https://tv.radiohosting.online:9004/stream
 ASIAN WORLD RADIO LATINA | http://stream.zeno.fm/37hmxgfgzs8uv
-AZTLÁN RADIO 100.3 (TEPIC) - 100.3 FM - XHTNY-FM - SISTEMA DE RADIO Y TELEVISIÓN DE NAYARIT - TEPIC, NAYARIT | https://stream.zeno.fm/0zqsdz9xoamuv
+AZTLÁN RADIO 100.3 (TEPIC) - 100.3 FM - XHTNY-FM - SISTEMA DE RADIO Y TELEVISIÓN DE NAYARIT - TEPIC, NAYARIT | http://stream.zeno.fm/0zqsdz9xoamuv
 AZUL 89 (IHEART RADIO) - ONLINE - ACIR ONLINE / IHEART RADIO - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR24_s01AAC.aac
 AZUL RADIO | https://miradiost.com/listen/azulradio/radio.mp3
 B-B-T | https://stream.zeno.fm/6rxz6uc0dtzuv
@@ -306,7 +307,7 @@ BFM 99.5 (HERMOSILLO) - 99.5 FM - XHFEM-FM - BURA MULTIMEDIA - HERMOSILLO, SONOR
 BIBRA FM LOS MOCHIS | https://sp3.servidorrprivado.com:10828/stream
 BLUES IN TIME | https://stream.zeno.fm/8q9wak26s8quv
 BOLLOCKS ROCK & METAL RADIO | https://s44.myradiostream.com/6588/;?type=http&nocache=1571393528?0.9592127816686777
-BONANZA TU RADIO Y TELEVISIÓN | http://n0f.radiojar.com/c1ywcfhv08nwv
+BONANZA TU RADIO Y TELEVISIÓN | http://n10.radiojar.com/c1ywcfhv08nwv
 BONITA 91.1 (CIUDAD MANTE) - 91.1 FM - XHECM-FM - ORT RADIO - CIUDAD MANTE, TAMAULIPAS | https://cast1.my-control-panel.com/proxy/bonita/stream/
 BONITA FM 95.1 | https://stream.zeno.fm/05g7pygka3quv
 BOOM FM (TAMPICO) - 104.7 FM - XHERP-FM - GRUPO AS - TAMPICO, TAMAULIPAS | https://stream.zeno.fm/mgypyrbf5ottv
@@ -319,11 +320,11 @@ BUENISIIMA 850 (MEXICALI) - 850 AM - XEZF-AM - GRUPO AUDIORAMA COMUNICACIONES - 
 BUENISIIMA 1530 Y 1590 (CDMX) - 1590 AM - XEVOZ-AM - GRUPO AUDIORAMA COMUNICACIONES - CIUDAD DE MÉXICO | http://s1.audiorama.mx:6648/stream
 BUENISIIMA (ACAPULCO) - 103.9 FM - XHPO-FM - GRUPO AUDIORAMA COMUNICACIONES - ACAPULCO, GR | https://ss1.audiorama.com.mx:6606/
 BUENISIIMA (CIUDAD DE MÉXICO) - 1530 AM - XEUR-AM - GRUPO AUDIORAMA COMUNICACIONES / RADIORAMA - CIUDAD DE MÉXICO | https://ss1.audiorama.com.mx:6678/stream
-BUENISIIMA (MEXICALI) - 850 AM - XEZF-AM - GRUPO AUDIORAMA COMUNICACIONES - MEXICALI, BC | https://ss1.audiorama.com.mx:6594/
+BUENISIIMA (MEXICALI) - 850 AM - XEZF-AM - GRUPO AUDIORAMA COMUNICACIONES - MEXICALI, BC | https://ss1.audiorama.com.mx:6594/;
 CABO MIL - 96.3 FM - XHSJS-FM - SAN JOSÉ DEL CABO, BAJA CALIFORNIA | https://streamingcwsradio30.com:7070/stream
 CADENA AZUL (ATLACOMULCO) - 95.7 FM - XHATF-FM - GRUPO ROTATIVO - ATLACOMULCO, ESTADO DE MÉXICO | https://01.solumedia.com.ar:10023/stream
 CAFE RADIO PACAYAL | https://stream.zeno.fm/c6ivk9nkbabtv
-CAFÉ ROMÁNTICO | https://panel.retrolandigital.com:8110/listen
+CAFÉ ROMÁNTICO | https://panel.retrolandigital.com/listen/cafe_romantico_radio/listen
 CAFÉ ROMÁNTICO RADIO (MONTERREY) - ONLINE - WWW.CAFEROMANTICORADIO.COM - GRUPO DIGITAL RADIOLAND - MONTERREY, NUEVO LEÓN | https://panel.retrolandigital.com/radio/8110/listen
 CANDELA 92.7 (VALLADOLID) - 92.7 FM - XHUM-FM - CADENA RASA - VALLADOLID, YUCATÁN | https://stream.zeno.fm/nv2zf1kc4p8uv
 CANDELA 94.1 (SAN LUIS POTOSÍ) - 94.1 FM - XHRASA-FM - CADENA RASA - SAN LUIS POTOSÍ, SAN LUIS POTOSÍ | https://stream.zeno.fm/q8mt825e0chvv
@@ -409,7 +410,7 @@ EL CHARLYSKILLO RADIO | https://stream.zeno.fm/8ev1huwmxk8uv
 EL FONÓGRAFO - 690 AM - XEN-AM - GRUPO RADIO CENTRO - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AMAAC.aac
 EL FONÓGRAFO, MÚSICA LAS 24 HORAS (ELFONOGRAFO.MX) - ONLINE - GRUPO RADIO CENTRO - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AM_SC
 EL FONÓGRAFO: MÚSICA LAS 24 HORAS | https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AMAAC.aac
-EL FONÓGRAFO: MÚSICA LIGADA A TU RECUERDO | http://17563.live.streamtheworld.com/XEN_AMAAC_SC
+EL FONÓGRAFO: MÚSICA LIGADA A TU RECUERDO | http://26353.live.streamtheworld.com/XEN_AMAAC_SC
 EL HERALDO RADIO 94.1 (ACAPULCO) - 94.1 FM - XHCSAB-FM - HERALDO MEDIA GROUP - ACAPULCO, GUERRERO | https://stream.radiojar.com/4xsen8k61gpwv
 EL HERALDO RADIO (MÉRIDA) - 96.9 FM - XHUL-FM - HERALDO MEDIA GROUP - MÉRIDA, YUCATÁN | https://stream.zeno.fm/44t6wqmc4p8uv
 EL HERALDO RADIO HD2 98.5 (CDMX) - 98.5 HD2 - XHDL-FM - HERALDO MEDIA GROUP - CIUDAD DE MÉXICO 🆕 | https://stream.radiojar.com/rsa7zx3bh8nwv
@@ -462,6 +463,7 @@ EXA FM 91.5 (CIUDAD ACUÑA) - 91.5 FM - XHDH-FM - GRUPO REGIÓN - CIUDAD ACUÑA,
 EXA FM 91.5 (MEXICALI) - 91.5 FM - XHJC-FM - MVS RADIO - MEXICALI, BAJA CALIFORNIA | https://playerservices.streamtheworld.com/api/livestream-redirect/XHJCFMAAC.aac
 EXA FM 91.7 (TIJUANA) - 91.7 FM - XHGLX-FM - MVS RADIO - TIJUANA, BAJA CALIFORNIA | https://playerservices.streamtheworld.com/api/livestream-redirect/XHGLXAAC.aac
 EXA FM 91.9 (CIUDAD MANTE) - 91.9 FM - XHRLM-FM - ORT RADIO - CIUDAD MANTE, TAMAULIPAS | https://cast1.my-control-panel.com/proxy/examante/stream/;stream.mp3
+EXA FM 94.5 (CIUDAD VICTORIA) - 94.5 FM - XHBJ-FM - ORT RADIO - CIUDAD VICTORIA, TAMAULIPAS | https://cast1.my-control-panel.com/proxy/exavictoria/stream/;stream.mp3
 EXA FM 95.5 (QUERÉTARO) - 95.5 FM - XHOE-FM - MULTIMUNDO RADIO - QUERÉTARO, QUERÉTARO | https://playerservices.streamtheworld.com/api/livestream-redirect/XHOEAAC.aac
 EXA FM 95.7 (CUERNAVACA) - 95.7 FM - XHCT-FM - MVS RADIO - CUERNAVACA, MORELOS | https://playerservices.streamtheworld.com/api/livestream-redirect/XHCTAAC.aac
 EXA FM 97.3 (MTY) - 97.3 FM - XHSR-FM - MVS RADIO - MONTERREY, NUEVO LEÓN | https://playerservices.streamtheworld.com/api/livestream-redirect/XHRSMTYFMAAC.aac
@@ -501,7 +503,7 @@ EXA FM TORREÓN - 95.5 FM - XHMP-FM - GRUPO RADIO ESTÉREO MAYRAN - TORREÓN, CO
 EXA FM TUXTEPEC - 101.3 FM - XHPTUX-FM - GRUPO ROJAZ - TUXTEPEC, OA | https://stream5.mexiserver.com:1007/stream
 EXA FM VERACRUZ - 93.3 FM - XHPS-FM - MVS RADIO - VERACRUZ, VE | https://playerservices.streamtheworld.com/api/livestream-redirect/XHPSFM_SC.aac
 EXA FM: POPMUSIK PÅ ENGELSKA OCH SPANSKA | https://playerservices.streamtheworld.com/api/livestream-redirect/XHPSFMAAC.aac
-EXITOS 88.2 | https://stream.zeno.fm/3gdc4vyvutzuv
+EXITOS 88.2 | https://stream9.mexiserver.com/8420/stream
 EXOSFERA RADIO | https://servidor33-4.brlogic.com:7176/live
 EXPONENTE RADIO | https://exponente.radioca.st/stream
 EXPRESIÓN RADIO 88.3 (ARIO DE ROSALES) - 88.3 FM - XHDCP-FM - DE CORAZÓN PURÉPECHA, A.C. - ARIO DE ROSALES, MICHOACÁN | http://streaming.servicioswebmx.com/8118/;
@@ -631,6 +633,7 @@ KYCLOPS RADIO | https://stream.zeno.fm/xfwqn4tk6eruv
 KÉ BUENA - 97.5 FM - KBNA-FM - GRUPO RADIO CENTRO - EL PASO, TEXAS / CIUDAD JUÁREZ, CHIHUAHUA | https://playerservices.streamtheworld.com/api/livestream-redirect/KBNA975_FMAAC.aac
 LA 99 FM CUERNAVACA | https://stream20.usastreams.com/8054/stream
 LA 103 LOS MOCHIS 103.9 FM | https://streaming.soyradioinc.com/la103/stream
+LA ACERERA (MONCLOVA) - 88.1 FM / 560 AM - XHGIK-FM / XEGIK-AM - GRUPO KAMAR - MONCLOVA, CO | https://tv.radiohosting.online:8480/stream
 LA BESTIA (CDMX) - 540 AM - XEWF-AM - GRUPO AUDIORAMA COMUNICACIONES - CIUDAD DE MÉXICO | https://cdn1.onstream.audio/proxy/xewf/stream
 LA BESTIA (TOLUCA) - 103.7 FM - XHQY-FM - TOLUCA, ESTADO DE MÉXICO | http://s1.audiorama.mx:6660/
 LA BESTIA GRUPERA 92.3 (MEXICALI) - 92.3 FM - XHMMF-FM - GRUPO AUDIORAMA COMUNICACIONES - MEXICALI, BAJA CALIFORNIA | https://ss1.audiorama.com.mx:6592/stream
@@ -749,7 +752,6 @@ LA KE BUENA MÉRIDA - 90.9 FM - XHMQM-FM - CADENA RASA - MÉRIDA, YU | https://s
 LA KE BUENA PUEBLA - 89.7 FM - XHEPA-FM - PUEBLA, PUEBLA | http://kebuena1010.com.mx:8001/live
 LA KE BUENA SAN LUIS POTOSÍ - 105.7 FM - XHBM-FM - GLOBALMEDIA - SAN LUIS POTOSÍ, SL | https://kebuenaslp.b-cdn.net/stream
 LA KE BUENA TLALTENANGO ZACATECAS 90.1 FM | https://streaming.servicioswebmx.com:8304/stream/1/
-LA KEBUENA 88.9 (GUASAVE) - 88.9 FM - XHPGVS-FM - GPM (GRUPO PROMOMEDIOS) - GUASAVE, SINALOA | https://radioweb.stream/sinaloa.guasave/xhpgvs.aac/icecast.audio
 LA KEBUENA 89.3 (VILLAHERMOSA) - 89.3 FM - XHQQQ-FM - RADIO NÚCLEO - VILLAHERMOSA, TABASCO | https://stream.freepi.io:8328/live
 LA KEBUENA 90.9 (MÉRIDA) - 90.9 FM - XHMQM-FM - CADENA RASA - MÉRIDA, YUCATÁN | https://stream.zeno.fm/2pz1hwmc4p8uv
 LA KEBUENA 92.3 (CADEREYTA) - 92.3 FM - XHPCMQ-FM - GRUPO EDIKAM - CADEREYTA, QUERÉTARO | https://laradiossl.online:10567/;
@@ -817,7 +819,7 @@ LA MEJOR PUERTO VALLARTA - 99.9 FM - XHCJX-FM - MVS RADIO - PUERTO VALLARTA, JC 
 LA MEJOR TAMPICO - 100.1 FM - XHJT-FM - MVS RADIO - TAMPICO, TM | https://playerservices.streamtheworld.com/api/livestream-redirect/XHJT_SC
 LA MEJOR TIJUANA - 90.7 FM - XHTIM-FM - MVS RADIO - TIJUANA, BC | https://playerservices.streamtheworld.com/api/livestream-redirect/XHTIMAAC.aac
 LA MEJOR TORREÓN (ESTÉREO GALLITO) - 97.1 FM - XHPE-FM - GRUPO RADIO ESTÉREO MAYRAN - TORREÓN, CO | https://playerservices.streamtheworld.com/api/livestream-redirect/XHPE_SC
-LA MEJOR VERACRUZ - 100.5 FM - XHVE-FM - MVS RADIO - BOCA DEL RÍO, VERACRUZ | https://playerservices.streamtheworld.com/api/livestream-redirect/XHVEFMAAC.aac
+LA MEJOR VERACRUZ - 100.5 FM - XHVE-FM - MVS RADIO - BOCA DEL RÍO, VERACRUZ | http://playerservices.streamtheworld.com/api/livestream-redirect/XHVEFMAAC.aac
 LA MERA DE LOS POTOSINOS | https://stream.zeno.fm/yx2192aybg0uv
 LA MERA JEFA 93.7 FM GUASAVE | https://a6.asurahosting.com:7990/radio.mp3
 LA MEXICANA 92.3 FM CULIACÁN | https://a6.asurahosting.com:7900/radio.mp3
@@ -1014,7 +1016,7 @@ LOS40 TAXCO - 92.9 FM - XHTXO-FM - RADIO CAÑON | https://streaming.serviciosweb
 LOS40 TUXTLA 96.1 | https://stream.freepi.io/8308/live
 LOS40 URUAPAN - 93.7 FM - XHENI-FM - GRUPO AS COMUNICACIÓN - URUAPAN, MICHOACÁN | https://stream-153.zeno.fm/he3k1e4ar8cuv
 LOS40 ZAMORA - 88.1 FM - XHZN-FM - GRUPO RADIO ZAMORA - ZAMORA, MI | https://stream.zeno.fm/071em957am8uv
-LOS 40 PRINCIPALES MÉXICO | http://14843.live.streamtheworld.com/LOS40_MEXICO_SC
+LOS 40 PRINCIPALES MÉXICO | http://26183.live.streamtheworld.com/LOS40_MEXICO_SC
 LOS 40 TEHUACÁN | https://stream.zeno.fm/5gghqqtn0xquv
 LOS OCHENTAS Y NOVENTAS: ÉXITOS POP ESPAÑOL DE LOS 80S Y 90S | https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR29_S01AAC.aac
 LOUD! METAL RADIO (IHEART RADIO) - ONLINE - ACIR ONLINE / IHEART RADIO - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR37_s01AAC.aac
@@ -1173,7 +1175,7 @@ PURAS RACHERAS RADIO | https://stream.zeno.fm/h9c8tc8urfhvv
 QUE VIVA MÉXICO! (MTY) - ONLINE - WWW.QUEVIVAMEXICO.COM - GRUPO DIGITAL RETROLAND - MONTERREY, NUEVO LEÓN | https://panel.retrolandigital.com/listen/que_viva_mexico/listen
 RA, LA ESTACIÓN DE JOVEL 760 (SAN CRISTÓBAL DE LAS CASAS) - 760 AM - XERA-AM - SISTEMA CHIAPANECO DE RADIO, TELEVISIÓN Y CINEMATOGRAFÍA - SAN CRISTÓBAL DE LAS CASAS, CHIAPAS | http://streamingcwsradio10.com:9338/stream
 RACOON RADIO | https://listen.radioking.com/radio/317696/stream/365201
-RADAR 88.9 (LEÓN) - 88.9 FM - XHXV-FM - GRUPO RADAR - LEÓN, GUANAJUATO | https://radios.radiohd.com.mx/8382/leon
+RADAR 88.9 (LEÓN) - 88.9 FM - XHXV-FM - GRUPO RADAR - LEÓN, GUANAJUATO | https://radios.radiohd.com.mx/8382/stream
 RADAR 94.3 (IRAPUATO) - 94.3 FM - XHJTA-FM - GRUPO RADAR - IRAPUATO, GUANAJUATO | https://radios.radiohd.com.mx/8118/stream
 RADAR 107.5 (QUERÉTARO) - 107.5 FM - XHQRO-FM - GRUPO RADAR - QUERÉTARO, QUERÉTARO | https://radios.radiohd.com.mx/8268/stream
 RADIANTE 98.3 FM PUERTO VALLARTA | https://streamingcwsradio30.com:7034/;
@@ -1254,7 +1256,7 @@ RADIO FÓRMULA 106.9 (AGUASCALIENTES) - 106.9 FM - XHAC-FM - RADIO UNIVERSAL - A
 RADIO FÓRMULA 590 (DURANGO) - 590 AM - XEE-AM - GRUPO FÓRMULA - DURANGO, DURANGO | https://stream.radiojar.com/z6tstbtg4p8uv
 RADIO FÓRMULA 950 (TIJUANA) - 950 AM - XEKAM-AM - GRUPO FÓRMULA - TIJUANA, BAJA CALIFORNIA | https://stream.radiojar.com/nce1peen3p8uv
 RADIO FÓRMULA (AGUASCALIENTES) - 106.9 FM - XHAC-FM - RADIO UNIVERSAL - AGUASCALIENTES, AG | http://tunein.gvstream.net:9282/;
-RADIO FÓRMULA (BAJÍO) - 107.1 FM [LEÓN, GUANAJUATO] | https://stream.radiojar.com/9f04hpdn3p8uv
+RADIO FÓRMULA (BAJÍO) - 101.1 FM [LEÓN, GUANAJUATO] | https://stream.radiojar.com/x1fttddn3p8uv
 RADIO FÓRMULA (CAMPECHE) - 97.3 FM - XHRAC-FM - NCS (NÚCLEO COMUNICACIÓN DEL SURESTE) - CAMPECHE, CAMPECHE | https://sp2.servidorrprivado.com:10886/;
 RADIO FÓRMULA (CHIHUAHUA) - 101.7 FM [CHIHUAHUA, CHIHUAHUA] | https://stream.radiojar.com/bsu9493n3p8uv
 RADIO FÓRMULA (CULIACÁN) - 88.7 FM - XHEX-FM - GRUPO FÓRMULA - CULIACÁN, SI | http://stream.radiojar.com/bne9eazp2p8uv
@@ -1273,7 +1275,7 @@ RADIO FÓRMULA (TABASCO) - 94.1 FM - XHHGR-FM - GRUPO FÓRMULA - VILLAHERMOSA, T
 RADIO FÓRMULA (TABASCO) - 94.1 FM [VILLAHERMOSA, TABASCO] | https://stream.radiojar.com/ft4qrfff3p8uv
 RADIO FÓRMULA (TAMPICO) - 103.9 FM - XHMTS-FM - GRUPO FÓRMULA - TAMPICO, TAMAULIPAS | https://stream.radiojar.com/ympb8vef3p8uv
 RADIO FÓRMULA (TORREÓN) - 105.9 FM [TORREÓN, COAHUILA] | https://stream.radiojar.com/bfews6ef3p8uv
-RADIO FÓRMULA (VERACRUZ) - 89.1 FM [BOCA DEL RÍO VERACRUZ] | https://stream.radiojar.com/a5qpu2en3p8uv
+RADIO FÓRMULA (VERACRUZ) - 89.1 FM [BOCA DEL RÍO VERACRUZ] | https://stream.radiojar.com/u9zvqwen3p8uv
 RADIO FÓRMULA GUERRERO 96.1 ACAPULCO | https://stream.radiojar.com/13ptp3cn3p8uv
 RADIO GALLITO 760 (GDL) - 760 AM - XEZZ-AM - RADIÓPOLIS - GUADALAJARA, JALISCO | https://playerservices.streamtheworld.com/api/livestream-redirect/GALLITO_GDLAAC.aac
 RADIO GALLITO GUADALAJARA JALISCO | https://18863.live.streamtheworld.com/GALLITO_GDL.mp3
@@ -1445,6 +1447,7 @@ ROMÁNTICA (DELICIAS) - 102.1 FM - XHJK-FM - SIGMA RADIO - DELICIAS, CH | http:/
 ROMÁNTICA CIUDAD VICTORIA 96.1 FM | https://stream.zeno.fm/g1uslmxk9j4vv
 RONDALLAS Y ROMANCE | https://stream.zeno.fm/k44eghkkmtzuv
 RRR 89.5 FM | https://live.zuperdns.net/8950/stream/;stream.mp3?nochache=0.7584312150692858
+RTG ACAPULCO | https://streamingcwsradio30.com/8276/stream
 SABROSITA 590 AM: LA MÁS CALIENTE | http://playerservices.streamtheworld.com/api/livestream-redirect/XEPHAMAAC.aac
 SALSA CLÁSICA | https://stream.zeno.fm/jepsiojbklltv
 SALSA MÉXICO | https://a8.asurahosting.com/listen/salsamexico/radio.mp3
@@ -1488,7 +1491,7 @@ STEREO 100 99.9 (MORELIA) - 99.9 FM - XHSCHP-FM - FH COMUNICADORES DE MICHOACÁN
 STEREO 100.3 (HERMOSILLO) - 100.3 FM - XHSD-FM - HERMOSILLO, SONORA | https://streamingcwsradio30.com:7026/
 STEREO 100.3 (HERMOSILLO) - 100.3 FM - XHSD-FM - UNIRADIO - HERMOSILLO, SONORA | https://streamingcwsradio30.com:7026/stream
 STEREO BEAM | https://a13.asurahosting.com/listen/stereo_beam/radio.mp3
-STEREO CIEN | http://18853.live.streamtheworld.com/XHMMFMAAC_SC
+STEREO CIEN | http://29321.live.streamtheworld.com/XHMMFMAAC_SC
 STEREO CIEN 100.1 FM: SIEMPRE CONTIGO | http://playerservices.streamtheworld.com/api/livestream-redirect/XHMMFMAAC.aac
 STEREO CIEN 1000 (CDMX) - 1000 AM - XEOY-AM - NRM COMUNICACIONES - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/XHMMFMAAC.aac
 STEREO CRISTAL 101.1 (QUERÉTARO) - 101.1 FM - XHJHS-FM - GRUPO RADAR - QUERÉTARO, QUERÉTARO | https://radios.radiohd.com.mx:8274/stream
@@ -1513,8 +1516,8 @@ STUDIO (CHIHUAHUA) - 96.5 FM / 580 AM - XHFI-FM / XEFI-AM - RADIORAMA - CHIHUAHU
 STUDIO (CIUDAD JUÁREZ) - 105.1 FM - XHIM-FM - RADIORAMA - CIUDAD JUÁREZ, CHIHUAHUA | https://stream.zeno.fm/d6gk9k15dkhvv
 SUAVE | https://app.sonicpanelradio.com/8526/stream
 SUPER 89.9 (MEXICALI) - 89.9 FM - XHSOL-FM - GRUPO AUDIORAMA COMUNICACIONES - MEXICALI, BAJA CALIFORNIA | https://ss1.audiorama.com.mx:6590/stream
-SUPER (ACAPULCO) - 94.5 FM - XHNU-FM - GRUPO AUDIORAMA COMUNICACIONES - ACAPULCO, GR | https://ss1.audiorama.com.mx:6608/super
-SUPER (CHILPANCINGO) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - GRUPO AUDIORAMA COMUNICACIONES - CHILPANCINGO, GR | https://ss1.audiorama.com.mx:6616/super
+SUPER (ACAPULCO) - 94.5 FM - XHNU-FM - GRUPO AUDIORAMA COMUNICACIONES - ACAPULCO, GR | https://ss1.audiorama.com.mx:6608/
+SUPER (CHILPANCINGO) - 102.7 FM / 680 AM - XHCHG-FM / XECHG-AM - GRUPO AUDIORAMA COMUNICACIONES - CHILPANCINGO, GR | https://ss1.audiorama.com.mx:6616/
 SUPER (COLIMA) - 98.9 FM - XHERL-FM - RADIORAMA - COLIMA, COLIMA | https://ss1.audiorama.com.mx:6644/stream
 SUPER (MEXICALI) - 89.9 FM - XHSOL-FM - GRUPO AUDIORAMA COMUNICACIONES - MEXICALI, BC | https://ss1.audiorama.com.mx:6590/super
 SUPER (PUERTO PEÑASCO) - 93.5 FM - XHPPO-FM - GRUPO AUDIORAMA COMUNICACIONES - PUERTO PEÑASCO, SO | https://ss1.audiorama.com.mx:6662/
@@ -1578,11 +1581,13 @@ UABC RADIO 104.1 (MEXICALI) - 104.1 FM - XHBA-FM - UNIVERSIDAD AUTÓNOMA DE BAJA
 UAM RADIO 94.1 (CDMX) - 94.1 FM - XHUAM-FM - UAM (UNIVERSIDAD AUTÓNOMA METROPOLITANA) - CIUDAD DE MÉXICO | https://stream5.mexiserver.com:1124/
 UDG RADIO | https://stream.zeno.fm/6mm85mmh6ehvv
 ULTRA 101.3 (TOLUCA) - 101.3 FM - XHZA-FM - GRUPO ULTRA - TOLUCA, ESTADO DE MÉXICO | https://icecastultra.duckdns.org/livetol
+ULTRA (PUEBLA) - 92.5 FM - XHZM-FM - GRUPO ULTRA - PUEBLA, PUEBLA | https://icecastultra.duckdns.org/livepue
 ULTRA (TULANCINGO) - 102.9 FM - XHTNO-FM - GRUPO ULTRA - TULANCINGO, HIDALGO | https://icecastultra.duckdns.org/livetul
 ULTRA FM | https://stream.zeno.fm/pbe651t0ra0uv
 ULTRA GYM & FITNESS (MEXICALI) - ONLINE - EL TOQUE FM - MEXICALI, BAJA CALIFORNIA | http://us10a.serverse.com:8183/
 UNCIÓN Y GRACIA RADIO | https://stream.zeno.fm/4c5zxa9ttzzuv
 UNICACH RADIO | https://radiounicach.dynns.com:9000/
+UNIRADIO 99.7 | http://148.215.1.59:9000/UniRadio99.7FM
 UNIVERSAL 88.1 XHRED MEXICO CITY OFFICIAL | https://playerservices.streamtheworld.com/api/livestream-redirect/XHRED_FMAAC_SC
 UNIVERSAL CIUDAD DE MÉXICO - 88.1 FM - XHRED-FM - GRUPO RADIO CENTRO - CIUDAD DE MÉXICO | https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac
 UNIVERSAL GUADALAJARA - 700 AM - XEDKR-AM - GRUPO RADIO CENTRO - GUADALAJARA, JC | https://playerservices.streamtheworld.com/api/livestream-redirect/XEDKR_AMAAC.aac
@@ -1650,7 +1655,7 @@ W RADIO 940 (MEXICALI) - 940 AM - XEMMM-AM - GRUPO RADIO CAÑÓN - MEXICALI, BAJ
 W RADIO 1000 (TAPACHULA) - 1000 AM - XETAC-AM - GRUPO RADIO CAÑÓN - TAPACHULA, CHIAPAS | https://streaming.servicioswebmx.com/8248/stream
 W RADIO ACAPULCO 101.5 | https://streaming.servicioswebmx.com/8302/stream
 W RADIO CIUDAD DE MEXICO 96.9 FM (STREAM ALTERNATIVO) | https://streaming.servicioswebmx.com/8226/stream
-W RADIO CIUDAD DE MÉXICO (XEW-AM 900 KHZ, XEW-FM 96.9 MHZ) TELEVISA RADIO | http://15693.live.streamtheworld.com/W_RADIOAAC_SC
+W RADIO CIUDAD DE MÉXICO (XEW-AM 900 KHZ, XEW-FM 96.9 MHZ) TELEVISA RADIO | http://17563.live.streamtheworld.com/W_RADIOAAC_SC
 W RADIO GUADALAJARA - 101.5 FM - XHWK-FM - RADIÓPOLIS - GUADALAJARA, JALISCO | http://playerservices.streamtheworld.com/api/livestream-redirect/WRADIO_GDLAAC.aac
 W RADIO MONTERREY 90.9 FM | https://streaming.servicioswebmx.com/8214/stream
 W RADIO: SI ES RADIO, ES W | https://playerservices.streamtheworld.com/api/livestream-redirect/W_RADIO_SC
@@ -1658,57 +1663,58 @@ WONDER 80'S FLASHBACK | https://80.streeemer.com/listen/80s/radio.aac
 WORLD HITS MEXICO | https://stream.zeno.fm/1ww80q7qmnruv
 WRADIO FRESNILLO 94.3 FM | https://streaming.servicioswebmx.com/8234/stream
 XEB LA B GRANDE DE MEXICO 1220 AM / 94.5 HD2 "CON LA MÚSICA DE MÉXICO" IMER | https://s2.mexside.net/8024/stream
-XEBA "KE BUENA" 97.1 FM GUADALAJARA, JA | http://14123.live.streamtheworld.com/KEBUENA_GDLAAC_SC
+XEBA "KE BUENA" 97.1 FM GUADALAJARA, JA | http://18493.live.streamtheworld.com/KEBUENA_GDLAAC_SC
 XEDK -1250 AM | https://sp2.servidorrprivado.com:10947/;
 XEH 1420 - ANTOLOGIA VALLENATA | https://playerservices.streamtheworld.com/api/livestream-redirect/XEH_AMAAC.aac
 XEH 1420 AM | https://playerservices.streamtheworld.com/api/livestream-redirect/XEH_AMAAC_SC
-XEH-AM 1420 "LA H" MONTERREY, NL | http://27063.live.streamtheworld.com/XEH_AMAAC_SC
+XEH-AM 1420 "LA H" MONTERREY, NL | http://29306.live.streamtheworld.com/XEH_AMAAC_SC
 XEHIT-AM 1310 "RADIO FELICIDAD" PUEBLA, PU | http://18443.live.streamtheworld.com/XEHITAAC_SC
 XEJ REPORTERO 970 | https://playerservices.streamtheworld.com/api/livestream-redirect/XEJ_AMAAC_SC
-XEJP-FM "JOYA 93.7" MEXICO CITY, DF | http://26223.live.streamtheworld.com/XEJP_FMAAC_SC
+XEJP-FM "JOYA 93.7" MEXICO CITY, DF | http://15313.live.streamtheworld.com/XEJP_FMAAC_SC
 XEL-AM 1260 "LA COMADRE" MEXICO CITY, DF | http://18193.live.streamtheworld.com/XELAMAAC_SC
-XEMIA-AM 850 SAN PEDRO TLAQUEPAQUE, JA | http://18533.live.streamtheworld.com/XEMIAAAC_SC
+XEMIA-AM 850 SAN PEDRO TLAQUEPAQUE, JA | http://14623.live.streamtheworld.com/XEMIAAAC_SC
 XEQR "RADIO CENTRO" 1030 AM MEXICO CITY, DF | http://26283.live.streamtheworld.com/XEQR_AMAAC_SC
 XERC-FM 97.7 "RADIO CENTRO" MEXICO CITY, DF | http://29306.live.streamtheworld.com/XERC_FMAAC_SC
-XERED "RADIO RED" 1110 AM MEXICO CITY, DF | http://26283.live.streamtheworld.com/XERED_AMAAC_SC
+XERED "RADIO RED" 1110 AM MEXICO CITY, DF | http://27063.live.streamtheworld.com/XERED_AMAAC_SC
 XEU 98.1 (VERACRUZ) - 98.1 FM - XHU-FM - GRUPO PAZOS RADIO - VERACRUZ, VERACRUZ | http://sgaudio.centrocibernetico.com/xeu
 XEU (VERACRUZ) - 98.1 FM - XHU-FM - GRUPO PAZOS RADIO - VERACRUZ, VE | https://sgaudio.centrocibernetico.com/xeu
 XEU LA "U" DE VERACRUZ - 98.1 FM - XHU-FM - GRUPO PAZOS - VERACRUZ, VE | https://xeu.centrocibernetico.com/
 XEVA 91.7 (VILLAHERMOSA) - 91.7 FM - XHVA-FM - GRUPO PAZOS - VILLAHERMOSA, TABASCO | https://sg.centrocibernetico.com/xevavillahermosa
 XEVT 104.1 FM - XHVT, TELEREPORTAJE, FM 104.1, VILLAHERMOSA, TABASCO, MEXICO | https://radio.golsystems.com.mx/8054/stream
-XEWK "W RADIO" 1190 AM GUADALAJARA, JA | http://26143.live.streamtheworld.com/WRADIO_GDLAAC_SC
-XEX 730 "W DEPORTES" MEXICO CITY, DF | http://18513.live.streamtheworld.com/TDW730AMAAC_SC
+XEWK "W RADIO" 1190 AM GUADALAJARA, JA | http://15723.live.streamtheworld.com/WRADIO_GDLAAC_SC
+XEX 730 "W DEPORTES" MEXICO CITY, DF | http://14543.live.streamtheworld.com/TDW730AMAAC_SC
 XHCDU-FM "SUPER ESTELAR 92.9" CIUDAD ACUNA, CO | http://18533.live.streamtheworld.com/XHCDUFMAAC_SC
-XHCLI-FM "LA COMADRE 98.5" CULIACAN, SI | http://14623.live.streamtheworld.com/XHCLIFMAAC_SC
-XHCNA-FM 100.1 "RADIO DISNEY" CULIACAN, SI | http://14623.live.streamtheworld.com/XHCNAFMAAC_SC
-XHCP-FM "SUPER ESTELAR 107.9" PIEDRAS NEGRAS, CO | http://14623.live.streamtheworld.com/XHPCFMAAC_SC
-XHENO-FM "MIX 90.1" TOLUCA, MX | http://15053.live.streamtheworld.com/XHENOFMAAC_SC
+XHCLI-FM "LA COMADRE 98.5" CULIACAN, SI | http://18533.live.streamtheworld.com/XHCLIFMAAC_SC
+XHCNA-FM 100.1 "RADIO DISNEY" CULIACAN, SI | http://17643.live.streamtheworld.com/XHCNAFMAAC_SC
+XHCP-FM "SUPER ESTELAR 107.9" PIEDRAS NEGRAS, CO | http://17643.live.streamtheworld.com/XHPCFMAAC_SC
+XHENO-FM "MIX 90.1" TOLUCA, MX | http://14133.live.streamtheworld.com/XHENOFMAAC_SC
 XHENR | https://stream.zeno.fm/temlrqbzt0vvv
-XHEXA "EXA FM" 104.9 FM MEXICO CITY, DF | http://26313.live.streamtheworld.com/XHEXA_SC
-XHFO "RADIO RED" 92.1 FM MEXICO CITY, DF | http://27063.live.streamtheworld.com/XHFO_FMAAC_SC
-XHGLX "EXA FM" 91.7 FM TIJUANA, BN | http://18213.live.streamtheworld.com/XHGLX_SC
-XHIDO-FM "SUPER STEREO 100.5" TULA, HG | http://29308.live.streamtheworld.com/XHIDOFMGAVCAAC_SC
+XHEXA "EXA FM" 104.9 FM MEXICO CITY, DF | http://18303.live.streamtheworld.com/XHEXA_SC
+XHFO "RADIO RED" 92.1 FM MEXICO CITY, DF | http://29306.live.streamtheworld.com/XHFO_FMAAC_SC
+XHGLX "EXA FM" 91.7 FM TIJUANA, BN | http://26313.live.streamtheworld.com/XHGLX_SC
+XHIDO-FM "SUPER STEREO 100.5" TULA, HG | http://18853.live.streamtheworld.com/XHIDOFMGAVCAAC_SC
 XHME-FM 89.5 "RADIO DISNEY" PUERTO VALLARTA, JA | http://26423.live.streamtheworld.com/XHMEFMAAC_SC
-XHMO-FM 93.9 "RADIO DISNEY" MORELIA, MC | http://14623.live.streamtheworld.com/XHMOFMAAC_SC
+XHMO-FM 93.9 "RADIO DISNEY" MORELIA, MC | http://17643.live.streamtheworld.com/XHMOFMAAC_SC
 XHNOE | http://216.251.65.74:8000/
 XHPI-FM "AMOR 93.1" GUADALAJARA, JA | http://29308.live.streamtheworld.com/XHPIFMAAC_SC
 XHPNS-FM 107.1 "AMOR 107" PIEDRAS NEGRAS, CO | http://18363.live.streamtheworld.com/XHPNSFMAAC_SC
 XHPOP-FM 99.3 "RADIO DISNEY" MEXICO CITY, DF | http://16603.live.streamtheworld.com/XHPOPFMAAC_SC
 XHPQ-FM 97.5 "RADIO DISNEY" LEON, GJ | http://17643.live.streamtheworld.com/XHPQFMAAC_SC
-XHRC-FM "MIX 91.7" PUEBLA, PU | http://15053.live.streamtheworld.com/XHRCFMAAC_SC
-XHRH-FM "AMOR 103.3" PUEBLA, PU | http://18253.live.streamtheworld.com/XHRHFMAAC_SC
+XHRC-FM "MIX 91.7" PUEBLA, PU | http://24153.live.streamtheworld.com/XHRCFMAAC_SC
+XHRH-FM "AMOR 103.3" PUEBLA, PU | http://14943.live.streamtheworld.com/XHRHFMAAC_SC
 XHRJ-FM "AMOR 92.5" TOLUCA, MX | http://18363.live.streamtheworld.com/XHRJFMAAC_SC
 XHRS-FM 90.1 "RADIO DISNEY" PUEBLA, PU | http://18193.live.streamtheworld.com/XHRSFMAAC_SC
 XHSH-FM "AMOR 95.3" MEXICO CITY, DF | http://16643.live.streamtheworld.com/XHSHFMAAC_SC
 XHSJ 103.3 FM | https://radio.rcg.com.mx/8004/stream
-XHSON "BEAT" 100.9 FM MEXICO CITY, DF | http://14223.live.streamtheworld.com/XHSONFM_SC
+XHSON "BEAT" 100.9 FM MEXICO CITY, DF | http://18303.live.streamtheworld.com/XHSONFM_SC
 XHTA-FM "DINAMICA 94.5" PIEDRAS NEGRAS, CO | http://15053.live.streamtheworld.com/XHTAFMAAC_SC
-XHTIM "LA MEJOR" 90.7 FM TIJUANA, BN | http://18303.live.streamtheworld.com/XHTIM_SC
+XHTIM "LA MEJOR" 90.7 FM TIJUANA, BN | http://26313.live.streamtheworld.com/XHTIM_SC
 XHUIA-FM IBERO 90.9.1 (90.9 MHZ FM, CIUDAD DE MÉXICO) UNIVERSIDAD IBEROAMERICANA | http://noasrv.caster.fm:10182/live
 XHVAY-FM "AMOR 92.7" PUERTO VALLARTA, JA | http://18493.live.streamtheworld.com/XHVAYFMAAC_SC
 YA! FM (VILLAHERMOSA) - 95.7 FM - XHTAB-FM - GRUPO PAZOS - VILLAHERMOSA, TABASCO | https://sg.centrocibernetico.com/yafmvillahermosa
 YUCATÁN FM | https://s2.mexside.net/8054/stream
+ZERO MIEDO RADIO | https://radio.zeromiedoradio.com/listen/radio_zero_miedo/radio.mp3
 ZONA GRUPERA | https://az11.yesstreaming.net:8500/;
-ZONA URBANA 101.9 FM | https://stream.zeno.fm/9bs4fcs77gruv
+ZONA URBANA 101.9 FM | https://stream.zeno.fm/58uyett1v2quv
 ÉXTASIS DIGITAL (LEÓN) - 95.9 FM / 590 AM - XHGTO-FM / XEGTO-AM - RADIORAMA BAJÍO - LEÓN, GUANAJUATO | https://stream.zeno.fm/gcdxabxx5rhvv
 ÉXTASIS DIGITAL (PARRAL) - 94.9 FM - XHSB-FM - RADIORAMA - PARRAL, CHIHUAHUA | https://stream.zeno.fm/3c5ctyyv538uv

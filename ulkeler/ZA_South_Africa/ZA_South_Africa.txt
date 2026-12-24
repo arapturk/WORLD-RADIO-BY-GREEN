@@ -1,9 +1,9 @@
 5FM | https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac
-94.7 | http://20043.live.streamtheworld.com/FM947AAC_SC
+94.7 | http://29103.live.streamtheworld.com/FM947AAC_SC
 94.7 HIGHVELD STEREO | https://playerservices.streamtheworld.com/api/livestream-redirect/FM947_SC
-702 JOHANNESBURG | http://22733.live.streamtheworld.com/FM702_SC
+702 JOHANNESBURG | http://23543.live.streamtheworld.com/FM702_SC
 919 | https://edge.iono.fm/xice/112_low.aac
-947 | http://27753.live.streamtheworld.com/FM947_SC
+947 | http://20133.live.streamtheworld.com/FM947_SC
 AFRICAN PRAISE RADIO | https://usa3.fastcast4u.com/proxy/africanpraiserad?mp=/1
 AFROBEAT N1 FM | https://streamer.radio.co/s919e54210/listen
 AFROBEATS FM | https://audio.afrobeatsfm.com:8443/;
@@ -18,12 +18,12 @@ BAYFM | https://zas7.ndx.co.za:8032/stream
 BIGODE GROSSO | https://cp-1.owh.radio.br/listen/owh_s35468/radio-mp3
 BOK RADIO | https://bokradio.highquality.radiostream.co.za/
 BOSVELD STEREO | http://capeant.antfarm.co.za:8000/Bosveld
-BOX CHILLWAVE | https://boxradio-edge-00.streamafrica.net/chillwave
+BOX CHILLWAVE | https://play.streamafrica.net/chillwave
 BURGSTUDIO | https://radio.burgstudio.co.za:8000/radio.mp3
 BUSH RADIO | https://zas4.ndx.co.za:9100/stream
 BY THE GRACE | http://s7.voscast.com:9580/
 CAPE COAST RADIO | https://stream.capecoastradio.co.za/listen/cape_coast_radio/radio.mp3?
-CAPE TALK | http://20043.live.streamtheworld.com/CAPE_TALK_SC
+CAPE TALK | http://25643.live.streamtheworld.com/CAPE_TALK_SC
 CAPE TALK 567 | https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk
 CAPE WINELANDS FM | https://stream.zeno.fm/x265y658k0quv
 CAPITAL RADIO 604 | https://streaming.galaxywebsolutions.com/proxy/capitalradio604?mp=/stream
@@ -69,6 +69,7 @@ KALEIDOSCOPE ONLINE | https://superagent-269bfe30.base44.app/functions/kaleidosc
 KARIEGA ONLINE RADIO | https://stream.zeno.fm/uoscm48onclvv
 KASIE FM | https://s44.myradiostream.com/9128/listen.mp3
 KAYA FM | https://edge.iono.fm/xice/82_medium.aac
+KFM | https://27793.live.streamtheworld.com/KFM.mp3
 KM RADIO | https://centova.hostingelectrica.net/proxy/kmradio?mp=/stream&1704296313782
 KWAZULU-NATAL - 104.4 FM SAFM | https://playerservices.streamtheworld.com/api/livestream-redirect/SAFMAAC.aac
 LEBOMBO RADIO CHANNEL | https://tinyurl.com/Lebombo-radio
@@ -185,7 +186,6 @@ VICTORS RADIO | https://a13.asurahosting.com/listen/victors_radio_/radio.mp3
 VIPER-OCEANIA SOUND REVOLUTION | https://vipersoundrevolution.radioca.st/viper-oceania-sound-revolution.fm
 VIVA NATION RADIO | https://servidor34-3.brlogic.com:7056/live?source=website
 VUMA FM | https://edge.iono.fm/xice/77_medium.aac
-WATERBERG STEREO | http://116.202.241.212:8048/stream?type=http&nocache=6887
 WILD COAST FM 98.6 | http://116.202.241.212:8090/
 WORCESTER FM1 | https://zas1.ndx.co.za:9917/stream
 WORLD GOSPEL RADIO | https://www.dn-radio.co.za/listen/world_gospel_radio/radio.mp3

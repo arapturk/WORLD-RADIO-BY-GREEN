@@ -1,6 +1,5 @@
 CABORADIO | https://listen.radioking.com/radio/281506/stream/327253
 CIDADE FM CABO VERDE | https://hts02.brascast.com:9288/stream
-CRIOULA FM | https://nl.digitalrm.pt:8098/stream
 CULTURA MUSICAL CV | https://stream.zeno.fm/y5caardr1v8uv
 PRAIA FM | https://mpc1.mediacp.eu:8030/stream
 RADIO ALFA - CV | http://uk6freenew.listen2myradio.com:10110/stream

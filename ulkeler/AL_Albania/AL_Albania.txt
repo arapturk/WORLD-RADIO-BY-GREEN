@@ -36,6 +36,7 @@ PLAY MIX | http://stream.radiojar.com/ev2tqttc49bwv
 PRI RADIO | https://a1.asurahosting.com:8780/radio.mp3
 PRIME GOLD | https://play.primeradio.al/primegold
 PRIME RADIO | https://play.primeradio.al/prime
+PRIME SHQIP | https://play.primeradio.al/primeshqip
 RADIO 4+ | https://play.4plusmedia.tv/radio.mp3
 RADIO 7 | https://rpn.bozztv.com/radio/Med7-RadioTirana/icecast.audio
 RADIO AKSA | https://fire.doscast.com:8064/stream
@@ -88,6 +89,7 @@ RADIO VICIANA | http://radioviciana.org:8000/;?.mp3
 RADIO VICIANA FOLKLOR | http://radioviciana.org:8020/;?.mp3
 RADIO ZEMRA | https://live.radio-zemra.eu/stream
 RADIO-ALBA.COM | http://streaming.jusahost.com:9222/;stream.mp3
+RADIODEQANI | https://mars.streamerr.co/8052/stream
 RADIONATYRA | https://mars.streamerr.co/8266/stream
 RTSH RADIO TIRANA INTERNATIONAL | http://79.106.48.2:8000/rti
 SOPHIE CAFFE RADIO | https://sophiecafferadio.live/sophie.mp3

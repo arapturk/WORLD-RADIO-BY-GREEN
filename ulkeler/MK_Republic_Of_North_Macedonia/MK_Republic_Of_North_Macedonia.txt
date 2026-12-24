@@ -5,9 +5,9 @@ ANTENNA 5 | https://fms.off.net.mk:8000/antenna5.stream
 BUM KUMANOVO | http://iandonov.radioca.st/;stream/1
 CITY RADIO 94.7 FM | https://fms.off.net.mk:8000/city.stream
 CLUB FM MACEDONIA | http://176.9.117.123:9996/;
+CLUB RADIO - SKOPJE, MACEDONIA | https://stream.clubradio.mk/club.mp3
 HITS SKY RADIO 102.5 FM MACEDONIA (MP3 128 KBPS) | https://s1.skyradio.com.mk/hits.mp3
 JAZZ FM | https://radio.jazzfm.mk/listen/jazzfm/live
-JON RADIO | https://fms.off.net.mk:8000/jon.stream
 JUST MUSIC RADIO | https://radiostream.neotel.mk/justmusicradio
 LIDER FM 107,4 | https://liderfm.ipradio.mk/
 LIFE RADIO | https://worldradio.online/proxy/?q=http://liferadio.ddns.net:8000/stream&plugin_id=13399&site_id=14630760

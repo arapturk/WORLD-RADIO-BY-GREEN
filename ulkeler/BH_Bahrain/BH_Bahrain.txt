@@ -1,7 +1,8 @@
 .BEAUTIFUL RECITATION | https://qurango.net/radio/salma
-AFN 360 BAHRAIN | http://27913.live.streamtheworld.com/AFNE_BHN_SC
+AFN 360 BAHRAIN | http://25603.live.streamtheworld.com/AFNE_BHN_SC
 AFN GO BAHRAIN | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_BHNAAC.aac
 ANTENNA WEB BAHREIN | https://tinyurl.com/AntennaWebBahrein
+AWWAB QURAN RADIO MANAMA - إذاعة أوّاب - القرآن الكريم - المنامة | https://awwabradio.com/manama
 BFBS BAHRAIN | https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs9.aac
 LIVE FM | https://stream.aiir.com/dbv0rxpwp6ytv
 MANAMA ONLAYN | https://stream1.svrdedicado.org/8370/stream

@@ -26,7 +26,6 @@ Radyo Renk | http://yayin1.yayindakiler.com:3016/renk
 Radyo Tatlıses | http://37.247.100.118:80/stream/68/
 Radyo Vatan | http://95.0.173.195:9002/vatan
 Radyo Viva | http://46.20.3.231:80/;?type=mp3
-Radyo Romantik Türk | http://radyo.yayin.com.tr:6042/;?type=mp3
 Show Radyo | http://46.20.3.229:80/;?type=mp3
 Radyo Can | http://yayin1.yayindakiler.com:3124
 Trabzon Kuzey Radyo | http://yayin1.yayindakiler.com:3028/;?type=mp3
@@ -78,6 +77,7 @@ Adıyaman Radyo Tek | http://yayin1.yayindakiler.com:3102/;?type=mp3
 Can Radyo | http://yayin1.yayindakiler.com:3124/;?type=mp3
 Diyarbakır Can Radyo | http://yayin.yayindakiler.com:2028/;?type=mp3*.mp3
 DİYARBAKIR DOĞAN 21 FM | http://yayin1.yayindakiler.com:3024/;?type=mp3
+Hamsi FM | http://radyo.hamsi.fm:8050/;?type=mp3
 Hatay Akdeniz FM | http://yayin.netyayin.net:7077/;?type=mp3
 Iğdır FM | http://yayin2.yayindakiler.com:4158/;?type=mp3
 Keskin FM | http://yayin1.canliyayin.org:8286/;?type=mp3
@@ -100,6 +100,7 @@ Radyo Gelişim | http://yayin.yayindakiler.com:4008/;?type=mp3
 Adana Süper FM | http://yayin2.yayindakiler.com:4002/stream/;?type=mp3
 Adiyaman Asr FM | http://yayin2.yayindakiler.com:4072/;?type=mp3
 Alternatif Radyo | http://alternatifradyo.radyotvyayini.com:9150/;?type=mp3
+Doğuş Radyo | http://yayin.netyayin.net:9833/;?type=mp3
 İstanbul'un Sesi Radyosu | http://shoutcast.gostream.nl:8110/;?type=mp3
 Kastamonu Radyo 37 | http://yayin1.yayindakiler.com:3192/;?type=mp3
 Lokum FM | http://37.247.98.9:80/stream/493/
@@ -120,6 +121,8 @@ Aşk FM | http://yayin.asymedya.com:8020/;?type=mp3?
 Radyo 08 | http://yayin.netyayin.net:8008/;?type=mp3?
 Radyo 13 | http://yayin1.yayindakiler.com:3050/;?type=mp3?
 Sancak FM | http://yayin.turkhosted.com:6032/;?type=mp3?
+Radyo Neşe	99.5 | http://yayin1.yayindakiler.com:2042/;?type=mp3?
+Doğuş Radyo | http://yayin.netyayin.net:9833/;?type=mp3?
 DİYARBAKIR DOĞAN 21 FM | http://yayin1.yayindakiler.com:3024/;?type=mp3?
 Radyo Mola | http://yayin1.yayindakiler.com:2018/;?type=mp3?
 Radyo 2000 | http://stream.taksimbilisim.com:8004/;?type=mp3?
@@ -161,7 +164,6 @@ Baba Radyo | http://37.247.98.7:80/;?type=mp3?
 Arabeskin Sesi FM | http://arabeskinsesi.net:9958/;?type=mp3?
 ABUZER FM | http://live.radyotvonline.com:9030/;?type=mp3?
 Alem FM | http://scturkmedya.radyotvonline.com/stream/80/;?type=mp3?
-Radyo Romantik Türk | http://radyo.yayin.com.tr:6042/;?type=mp3?
 Can Radyo | http://yayin1.yayindakiler.com:3124/;?type=mp3?
 Radyo İzmir FM | http://usa4.fastcast4u.com:5414/mp3stream/;?type=mp3??hash=0.1920135512543366
 Kastamonu Radyo 37 | http://yayin1.yayindakiler.com:3192/;?type=mp3?
@@ -183,6 +185,7 @@ Ezgi FM | http://yayin.yayindakiler.com:3044/;?type=mp3?
 Sivas FM | http://yayin1.canliyayin.org:8180/;?type=mp3?
 Tokat Özlem FM | http://yayin.turkiletisim.com.tr:1080/;?type=mp3?
 Trabzon Kuzey Radyo | http://yayin1.yayindakiler.com:3028/;?type=mp3?
+Sorgun FM	92.5 | http://radyovetv.com:8001/;?type=mp3?
 Oğuz FM	99.9 | http://radyo.yayin.com.tr:5892/;?type=mp3?
 Demokrat FM | http://yayin1.yayindakiler.com:3122/;?type=mp3?
 Keskin FM | http://yayin1.canliyayin.org:8286/;?type=mp3?

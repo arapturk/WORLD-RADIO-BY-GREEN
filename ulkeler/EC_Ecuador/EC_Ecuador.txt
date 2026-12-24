@@ -91,7 +91,6 @@ MASS MEDIOS RADIO | https://audiohdstreaming.ovh/listen/mass/radio
 MEGA ST☆R | http://stream.zeno.fm/4xcrps37zs8uv
 MEGA ST☆R ECUADOR | http://stream.zeno.fm/kc5hfz4aqs8uv
 MEGA-RADIO | https://cast2.my-control-panel.com/proxy/megapcma/stream
-MELODIAFM | https://rr5100.globalhost1.com/8260/stream
 MIRADOR SAN ANTONIO RADIO ONLINE | https://sonicpanel.zonaradio.net/8140/stream
 MIXES 360 EN PROCESO MESCLAS MUSICALES LIVE | https://stream.zeno.fm/u2gdnqcwr3ktv
 MIXIA FM LATINOAMÉRICA (MP3) | https://www.mixiafm.com/_api/radio/mp3?ed=ec
@@ -121,10 +120,10 @@ RADIO11Q 104.9 FM | https://streamingecuador.net:8012/stream
 RADIO 27 ELECTRO | https://cast1.prosandoval.com/listen/radio_27_network/radio.mp3
 RADIO 593NYC | https://us10a.serverse.com/proxy/593nyc/stream
 RADIO ACTIVA | https://dattavolt.com/8394/stream
-RADIO ALEGRIA | https://rr5100.globalhost1.com:8156/stream
 RADIO AMIGA | http://190.57.161.179:8000/stream
 RADIO AMÉRICA 104.5 FM | https://streamingecuador.com:7030/stream?1657848016283
 RADIO ANDINA | https://grupomundodigital.com:8580/stream
+RADIO ANTENA SUR 89.5FM (LA SEÑAL DE ORO DESDE PONCE ENRIQUEZ( | https://grupomundodigital.com:8504/antenashd
 RADIO ARMONÍA 100.1 FM | https://radiohdstreaming.com/radio/8040/armonia
 RADIO ATENAS | http://stream.zeno.fm/63feuw9ezs8uv
 RADIO AUDIORAMA 105.9 LA INOLVIDABLE | https://stream.zeno.fm/kaa9ryu4tm0uv
@@ -142,7 +141,6 @@ RADIO CANELA IMBABURA 92.7 FM | https://canelaradio.makrodigital.com/stream/cane
 RADIO CANELA MANABÍ 102.5 FM | https://canelaradio.makrodigital.com/stream/canelaradiomanabi
 RADIO CANELA MORONA SANTIAGO 91.7 FM | https://canelaradio.makrodigital.com/stream/canelaradiomacas
 RADIO CANELA PICHINCHA | https://canelaradio.makrodigital.com/stream/canelaradioquito
-RADIO CARACOL AMBATO 91.3 FM | https://rr5100.globalhost1.com:8122/stream
 RADIO CARAVANA 750 AM GUAYAQUIL | https://streamingecuador.net:9006/stream
 RADIO CARISMA | https://aacplus.rstreaminghd.com:7081/live
 RADIO CATEDRAL | https://c19.radioboss.fm:8035/live
@@ -222,6 +220,7 @@ RADIO RECUERDOS PLUS | https://stream.zeno.fm/fvlnsbhe0zitv
 RADIO RELOJ | https://radio.kapchosting.com/8018/stream
 RADIO RUMBA | https://streamingecuador.net:8078/RadioRumba
 RADIO SAMANTHA 89.3 FM | http://5.135.183.124:8153/stream
+RADIO SELVA | https://radio.kapchosting.com/8034/stream
 RADIO SEMILLAS DE AMOR | https://stream.zeno.fm/vkn46n2u4f0uv
 RADIO SIN FRONTERAS | https://cast5.my-control-panel.com/proxy/rsf/stream
 RADIO SON DE MANTA 93.3 FM | http://grupomundodigital.com:8649/live

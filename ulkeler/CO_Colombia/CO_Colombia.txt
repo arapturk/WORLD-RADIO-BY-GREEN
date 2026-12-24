@@ -8,6 +8,7 @@
 1220 VALLENATO PURO | https://streaming.radiosenlinea.com.ar:10388/stream
 ((LA REINA PUTUMAYO 106.3 FM)) | https://radio25.virtualtronics.com/proxy/reinaputumayo?mp=/stream
 A LA F STEREO | https://stream.zeno.fm/jnthum7puwiuv
+ABACO LIBROS Y CAFE JAZZ RADIO | http://195.154.79.204:8638/stream
 ABACO LIBROS Y CAFÉ RADIO | http://radio30.virtualtronics.com:8638/;
 ABC LA EMISORA DEL PUEBLO 1250AM | https://mars.streamerr.co/8022/stream
 ABEJORRAL ESTÉREO | https://icecasthd.net/proxy/abejorral/live
@@ -65,9 +66,9 @@ ARMONÍAS DEL CAQUETÁ 970 AM | https://broadcasting.enlacestic.com/radio/8020/r
 ARO RADIO | http://62.210.38.137:8132/stream
 AS RADIO 690 AM | https://26643.live.streamtheworld.com/AS_COLAAC.aac
 ASOACPOMEDELLIN | https://sonic.paulatina.co/8120/stream
+ASUNCIÓN STEREO | https://emisora.ansangue.com:8030/radio.mp3
 ATALAYA EN CRISTO | https://stream.zeno.fm/trh17y4utxhvv
 AUTÉNTICA RADIO 97.1 EL COPEY CESAR | https://radio35.virtualtronics.com/proxy/autenticaradio?mp=/stream
-AVANCE ESTEREO 99.2 FM | https://a.tunzilla.com/http://uk19freenew.listen2myradio.com:16308/;
 AVIVA2 | https://stream.avivamientoradio.net/radio/8000/radio.mp3
 AYOMBE RADIO | https://stream.zeno.fm/ufy167c6gv8uv
 AZÚCAR STEREO | https://stream.zeno.fm/z7xzagaqhmyvv
@@ -97,7 +98,6 @@ BENDECIDO.COM.CO | https://radiohd.streaminghd.co:9302/live
 BENDICION RADIO | https://sonicpanel1.vpsempresa.com:8006/stream
 BENDICIÓN ESTÉREO | https://stream.zeno.fm/4m0v3pg4hg8uv
 BESAME RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC_SC
-BETULIA RADIO | https://stream.zeno.fm/900gp9b92mruv
 BETULIANA STEREO 107.2 FM | https://stream.zeno.fm/u1rp10yuis1vv
 BEVERLY HILLS RADIO | https://stream.zeno.fm/2x459c9upuhvv
 BIG HITS | https://stream.zeno.fm/zp360ufmzhhvv
@@ -107,7 +107,7 @@ BLU RADIO - MUSICA | https://playerservices.streamtheworld.com/api/livestream-re
 BLU RADIO BARRANQUILLA / CARIBE | https://26643.live.streamtheworld.com/BLU_BARRANQUILLA_ADP.aac?dist=%2520blu_web
 BLU RADIO BOGOTÁ | https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO.mp3
 BLU RADIO CALI 91.5 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_CALI_ADP_SC
-BLU RADIO, SEÑAL NACIONAL (HJCK, 89.9 MHZ FM, BOGOTÁ / HJN42, 96.3 MHZ, SAN MARTÍN, META / HJH87, 103.1 MHZ, PAIPA, BOYACÁ / HJOM, 1090 KHZ, CARTAGENA DE INDIAS / HJM47 103.1 MHZ, ALGECIRAS, HUILA / HJQ43, 94.1 MHZ, BUGALAGRANDE, VALLE DEL CAUCA) | http://27383.live.streamtheworld.com/BLURADIO_SC
+BLU RADIO, SEÑAL NACIONAL (HJCK, 89.9 MHZ FM, BOGOTÁ / HJN42, 96.3 MHZ, SAN MARTÍN, META / HJH87, 103.1 MHZ, PAIPA, BOYACÁ / HJOM, 1090 KHZ, CARTAGENA DE INDIAS / HJM47 103.1 MHZ, ALGECIRAS, HUILA / HJQ43, 94.1 MHZ, BUGALAGRANDE, VALLE DEL CAUCA) | http://24453.live.streamtheworld.com/BLURADIO_SC
 BMOR MEDELLÍN EN VIVO 91.9 | https://streamingmediaradio.live/8086/stream/1/
 BOHEMIA RAVEL | https://stream.zeno.fm/qypbs4hv9p2tv
 BOLCHE RADIO | http://stream.zeno.fm/hn61akk9up8uv
@@ -148,9 +148,9 @@ CAMPAMENTO STEREO | https://icecasthd.net/proxy/campamento/live?type=.mp3&172924
 CAMPO SERRANO RADIO 96.7 AGUACHICA | https://virtual5.emisorasvirtuales.com:8150/live
 CANDELA CASANARE 94.7 FM | https://cloudoledgo.com:8026/stream
 CANDELA ESTÉREO | https://playerservices.streamtheworld.com/api/livestream-redirect/CANDELAESTEREO_SC
-CANDELA ESTÉREO BOGOTÁ (HJPU 101.9) | http://24483.live.streamtheworld.com/CANDELAESTEREO_SC
+CANDELA ESTÉREO BOGOTÁ (HJPU 101.9) | http://24493.live.streamtheworld.com/CANDELAESTEREO_SC
 CANDELA ESTÉREO CALI EN VIVO | https://playerservices.streamtheworld.com/api/livestream-redirect/CANDELA_CALI_SC
-CANDELA ESTÉREO FM (BOGOTÁ) | https://24403.live.streamtheworld.com/CANDELAESTEREO_SC
+CANDELA ESTÉREO FM (BOGOTÁ) | https://24503.live.streamtheworld.com/CANDELAESTEREO_SC
 CANDELA STEREO 104.7 IPIALES | https://radiohd.streaminghd.co:7652/stream?ver=781755
 CANDELA STEREO BOGOTA | https://stream.zeno.fm/fg4sk0s7exquv
 CANELA ESTEREO 99.4 FM | https://sv2.globalhostlive.com/proxy/canela/stream
@@ -164,7 +164,7 @@ CAPITAL RADIO | https://radiolatina.info/9322/stream
 CAPITAL SALSA | https://stream.integracionvirtual.com/proxy/capitalsalsa?mp=/stream
 CARACOL RADIO (BOGOTÁ) - 100.9 FM / 810 AM - HJGL / HJCY - PRISA RADIO - BOGOTÁ, COLOMBIA | https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac
 CARACOL RADIO BARRANQUILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/CR_BARRANQ.mp3
-CARACOL RADIO COLOMBIA (HJGL 100.9 / HJCY 810 AM, BOGOTÁ) [AAC] | http://24273.live.streamtheworld.com/CARACOL_RADIOAAC_SC
+CARACOL RADIO COLOMBIA (HJGL 100.9 / HJCY 810 AM, BOGOTÁ) [AAC] | http://26523.live.streamtheworld.com/CARACOL_RADIOAAC_SC
 CARACOL RADIO EN VIVO | https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC_SC
 CARACOL RADIO SEVILLA 1530 AM | https://panel1.intermediahost.co:8050/stream
 CARDENAL STEREO 91.7 RIOHACHA | https://usest-sp1.golivestream.net/8006/stream
@@ -386,7 +386,7 @@ FRONTERA STEREO 89.1 FM | https://stream.zeno.fm/kgbucu5a0tzuv
 FUEGO AM | https://radio35.virtualtronics.com:20017/stream
 FUEGO CELESTIAL RADIO | https://stream.zeno.fm/ksuw0ttfma0uv
 FUEGO STEREO 101.9 SANTA MARTA | https://fuegostereo.com/stream
-FUEGO Y SABOR RADIO | https://radiohd3.streaminghd.co:8090/
+FUEGO Y SABOR RADIO | https://stream.zeno.fm/zjufeg9fhgptv
 FUERTE PREGÓN RADIO COLOMBIA | https://radiohd.streaminghd.co:7098/stream
 FULL 80S RADIO | https://stream.zeno.fm/n98eu0853c9uv
 FULL FM CALI | https://stream.integracionvirtual.com/proxy/fullfmcali?mp=%2Fstream
@@ -462,8 +462,9 @@ KOOL RADIO ONLINE | https://stream.zeno.fm/8u1ag6548qruv
 KORRALEJA.CO | https://s1-ssl.vpsradio.com/radio/8120/radio.acc
 KURRAMBERA STEREO 93.5 FM | https://streaming.radiosenlinea.com.ar/8256/stream
 LA 99.5 FM EL PODER QUE NOS UNE CALI | https://stream.zeno.fm/w64tomzkthyuv?t=1791206466029
-LA 1070 DE RADIO SANTA FE (Q'HUBO RADIO, HJCG, 1070 KHZ, BOGOTÁ) | http://26583.live.streamtheworld.com/QHUBO_BOGOTAAAC_SC
+LA 1070 DE RADIO SANTA FE (Q'HUBO RADIO, HJCG, 1070 KHZ, BOGOTÁ) | http://24373.live.streamtheworld.com/QHUBO_BOGOTAAAC_SC
 LA AGROPECUARIA STÈREO ‐ BELTAMAR ONLINE | https://stream.zeno.fm/q99k1k6evp8uv
+LA BARRA ROCK | https://streaming01.shockmedia.com.ar/8530/stream
 LA BEBETA | https://play10.tikast.com/proxy/zlabebeta?mp=%2Fstream
 LA CABRILLA | https://server2.ejeserver.com:8646/stream
 LA CALEÑA STEREO | https://stream.integracionvirtual.com/proxy/lacalenastereo?mp=%2Fstream
@@ -517,7 +518,7 @@ LA JEFA 90.8 | https://radiohd.streaminghd.co:7661/stream
 LA JEFA 90.8 FM LA CELIA | https://stream.zeno.fm/wx7guyut8druv
 LA JEFA 1300 AM | https://sonic.paulatina.co/7046/stream
 LA JEFA LLANOS ORIENTALES | https://stream.zeno.fm/laig88avevmuv
-LA KALLE | http://24493.live.streamtheworld.com/LA_KALLE_SC
+LA KALLE | http://24273.live.streamtheworld.com/LA_KALLE_SC
 LA KONSENTIDA MONIQUIRA | https://radiohd3.streaminghd.co:8088/stream
 LA KZ RADIO | https://stream.zeno.fm/m0akrrs4qzzuv
 LA MAMONUA DE TENERIFE | https://stream.zeno.fm/bn799cp7yy8uv
@@ -531,7 +532,7 @@ LA MIA LA TUYA LA NUESTRA | https://stream.zeno.fm/n9whwqboxz6uv
 LA MÁS BUENA 100.1 AGUADAS CALDAS | https://streaming.asilivehd.com/8118/stream
 LA MÁS ZONADA | https://radiohd.streaminghd.co:9316/stream
 LA MÁXIMA 89.1 FM | https://streamming.dobitsoluciones.com:7032/live
-LA MÍA | https://stream.zeno.fm/xku3eezv1a0uv
+LA MÍA | https://cp.sonicpanel.stream/8248/stream
 LA MÍA 104.4 DABEIBA ANTIOQUIA | https://cp.sonicpanel.stream:7124/stream
 LA MÍA STEREO 103.4 GUAMAL MAGDALENA | https://streaming.radiosenlinea.com.ar/9208//stream
 LA MÍA USME LINK ALTERNO | https://tunercloud.online/stream/la-mia
@@ -544,7 +545,7 @@ LA OCHENTERA MEDELLIN COLOMBIA | https://tupanel.info/stream/emisora919fm
 LA PACHANGUERA FM | https://stream.zeno.fm/cc6vqgx4kv8uv
 LA PALMITEÑA STEREO 101.1 FM | https://virtual4.emisorasvirtuales.com:8240/live
 LA PICOTERA | https://stream.zeno.fm/ra6ytp5prg8uv
-LA PODEROSA | https://samuel.i-radio.co:8001/araunastereo
+LA PODEROSA | https://samuel.i-radio.co:8000/araunastereo
 LA PODEROSA DEL HUILA | https://radiohd.streaminghd.co:7229/stream
 LA PODEROSA RADIO BOLEROS COLOMBIA | https://lapoderosaradiocpanel.com/listen/boleros/mp3
 LA PREFERIDA STEREO | https://stream.zeno.fm/9qpxrtdjwzuvv
@@ -562,7 +563,7 @@ LA RADIO INTERNACIONAL | https://radio25.virtualtronics.com:20009/
 LA RADIOLA | https://stream.zeno.fm/a57ncan25mruv
 LA RECUERDO RADIO | https://play10.tikast.com/proxy/larecuerdoradio?mp=%2Fstream
 LA REINA | https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_BARRANQUILLA_SC
-LA REINA BARRANQUILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_BARRANQUILLAAAC.aac?dist=oro_web
+LA REINA BARRANQUILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_BARRANQUILLAAAC.aac
 LA REINA CARTAGENA 95.5 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_CARTAGENAAAC.aac
 LA RETRO RADIO | https://radio35.virtualtronics.com/proxy/laretro?mp=%2Fstream
 LA ROCA ESTACIÓN DEL CIELO | https://stream.zeno.fm/1mahk948xzzuv
@@ -644,6 +645,7 @@ LAS BAILABLES DE SIEMPRE | https://stream.zeno.fm/qvghr21zfm0uv
 LATIN HITS | https://stream.zeno.fm/e5ogseh5mdlvv
 LATIN RADIO CALI | https://stream.zeno.fm/b5w78mg9tqzuv
 LATIN RADIO CROSSOVER | https://stream.zeno.fm/u3myeng9tqzuv
+LATINA ESTEREO 91.3FM | https://radiohd.streaminghd.co:7646/stream
 LATINA STEREO | http://stream.latinastereo.com:8000/stream/1/
 LATINA STEREO 107.1 CICUCO BOLIVAR | https://stream.zeno.fm/2y8ebb4x6hhvv
 LATINA STEREO MÁLAGA | https://radiohd.streaminghd.co:7445/stream
@@ -776,6 +778,7 @@ ONDAMBIENTAL STEREO | https://panel.virtualtecnologe.com:8000/radio.mp3
 ONDAS DE IBAGUÉ 1470 AM | https://stream.zeno.fm/3cng9cx5eeruv
 ONDAS DEL CAMPO RADIO | https://stream.zeno.fm/ehn52e1a7nhvv
 ONDAS DEL CARIBE | https://stream.zeno.fm/an41uaccf2zuv
+ONDAS DEL META | https://server1.intermediacolombia.com/8040/stream
 ONDAS DEL TONUSCO | https://server2.ejeserver.com:8444/stream
 ORIENTAL STEREO | https://virtual3.emisorasvirtuales.com:8070/live
 ORIENTAL STEREO 105.6 FM (SANTO TOMAS) | https://stream.zenolive.com/4fp466sp46duv
@@ -790,7 +793,6 @@ PAMPLONA BEER RADIO | https://stream.zeno.fm/8xmfe1wrkkhvv
 PANORAMA RADIO | https://stream.zeno.fm/w7xgvrpes8quv
 PAPIALPA ESTEREO | https://radiohd.streaminghd.co:7283/live
 PARAISO STEREO PALMIRA | https://stream.zeno.fm/umn1vhn0nqzuv
-PARRANDA ESTEREO | http://real2.streaming-co.com:8026/stream
 PARRANDA VALLENATA | https://stream.zeno.fm/yvkdptxuo5ivv
 PASEITORADIO | https://stream.zeno.fm/pdtq1ksbcnruv
 PASION CARIBEÑA | https://sc10.conectarhosting.com/proxy/pasioncaribena/stream
@@ -831,7 +833,7 @@ PURO MERENGUE | https://stream.zeno.fm/zmys90n2gm0uv
 Q HUBO RADIO | https://playerservices.streamtheworld.com/api/livestream-redirect/QHUBO_BOGOTA_SC
 QBACANA RADIO | https://c11.radioboss.fm:8440/stream
 QRADIO LA OTRA ALTERNATIVA | https://virtual5.emisorasvirtuales.com:8160/live
-QUE BUENA | http://radio40.virtualtronics.com:8224/
+QUE BUENA | https://radiohd.streaminghd.co:7436/live
 QUILLERA RADIO | https://streaming.radiosenlinea.com.ar:10238/
 QUIMBAYA ESTÉREO | https://play14.tikast.com:22037/stream
 QUINCHÍA STEREO | https://sonic.paulatina.co/7326/stream
@@ -879,6 +881,7 @@ RADIO CON SABOR LATINO | https://vivo.miradio.in/8028/stream
 RADIO CRISTIANA COLOMBIA | https://stream.zeno.fm/a3y646rxcfhvv
 RADIO CRISTIANO BÍBLICO | https://stream.zeno.fm/jth8it4lbfmuv
 RADIO CÓNDOR | https://radiolatina.info/8162/stream
+RADIO DE LUZ STEREO | https://radiohd.streaminghd.co:7622/stream
 RADIO DELFÍN 1060 AM RIOHACHA | https://virtualtronics.net/proxy/vcertain?mp=/;
 RADIO DJ COLLEGE | https://app.sonicpanelradio.com/8196/stream
 RADIO ECO CALI | https://stream.zeno.fm/5gdds772w2quv
@@ -986,7 +989,7 @@ RADIO SURCOLOMBIANA NEIVA | https://usa4.fastcast4u.com/proxy/fundacio?mp=%2F1
 RADIO SUROESTE 1280 AM CONCORDIA ANTIOQUIA | https://radio06.cehis.net:9014/stream
 RADIO TANGO | https://stream.zeno.fm/uxxf2xaxdzzuv
 RADIO TANGO.CO | https://stream.zeno.fm/g20s371e508uv
-RADIO TIEMPO | https://playerservices.streamtheworld.com/api/livestream-redirect/RT_CARTAGENAAAC.aac?1715700626
+RADIO TIEMPO | https://playerservices.streamtheworld.com/api/livestream-redirect/RT_MEDELLINAAC_SC
 RADIO TIEMPO 97.3 SINCELEJO | https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SINCELEJOAAC_SC?dist=RtSinWeb
 RADIO TIEMPO BARRANQUILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/RT_BARRANQUILLAAAC_SC
 RADIO TIEMPO CALI 89.5 FM | https://26583.live.streamtheworld.com/RT_CALIAAC_SC
@@ -1018,7 +1021,7 @@ RADIO XTREMA | https://server2.ejeserver.com:8064/live
 RADIOACKTIVA 97.9 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVA.mp3
 RADIOACKTIVA (BOGOTÁ) - 97.9 FM - HJJK - PRISA RADIO - BOGOTÁ, COLOMBIA | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVAAAC.aac
 RADIOACKTIVA (MEDELLÍN) 102.3 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOACKTIVA_MEDAAC.aac
-RADIOACTIVA 97.9FM. EL PLANETA ROCK | http://14073.live.streamtheworld.com/RADIO_ACTIVAAAC_SC
+RADIOACTIVA 97.9FM. EL PLANETA ROCK | http://24363.live.streamtheworld.com/RADIO_ACTIVAAAC_SC
 RADIOAKTIVA | http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVA.mp3
 RADIOESCOM ONLINE | https://emisorasdigitales2.com:7002/stream
 RADIOPARALLEVAR | https://laradio.stream/proxy/rumbafm/stream
@@ -1067,7 +1070,6 @@ SABOR BORICUA RADIO | http://usa19.fastcast4u.com:6170/live
 SABOR STEREO | https://sc10.conectarhosting.com/proxy/saborstereo?mp=%2Fstream
 SALMISTAS RADIO | https://servers58.com/proxy/salmista?mp=/stream
 SALSA A 220 | https://stream.zeno.fm/w9bzcz4vawzuv
-SALSA CON ESTILO | http://real2.streaming-co.com:8302/stream
 SALSA CRISTIANA | https://stream.zeno.fm/131byu0uvmzuv
 SALSA DE ORO | https://stream.zeno.fm/dqb76awoj0itv
 SALSA FESTIVAL | https://cloud11.vsgtech.co/proxy/salsafestival/stream
@@ -1155,7 +1157,7 @@ TROPICALIDAD STEREO | https://stream.zeno.fm/869y7v3kwzzuv
 TROPICALISIMA FM TUNJA | http://stream.zeno.fm/vp6ab0schg8uv
 TROPICANA (MEDELLÍN) 98.9 FM | https://playerservices.streamtheworld.com/api/livestream-redirect/TR_MEDELLINAAC.aac
 TROPICANA BARRANQUILLA | https://playerservices.streamtheworld.com/api/livestream-redirect/TR_BARRANQUILLA_SC
-TROPICANA BOGOTÁ (HJRX 102.9) CARACOL RADIO | http://26503.live.streamtheworld.com/TROPICANA_SC
+TROPICANA BOGOTÁ (HJRX 102.9) CARACOL RADIO | http://27583.live.streamtheworld.com/TROPICANA_SC
 TROPICANA BUGA | https://stream.zeno.fm/2ysbfo58lg0tv
 TROPICANA CALI 93.1 FM | http://playerservices.streamtheworld.com/api/livestream-redirect/TR_CALI.mp3
 TROPICANA CASANARE | https://virtual1.emisorasvirtuales.com:8060/live
@@ -1206,7 +1208,7 @@ VERDAD Y VIDA RADIO 100.1 FM | https://stream.zeno.fm/vvon5xkmvhwvv
 VERDAD Y VIDA RADIO AM 870 EN VIVO MEDELLÍN | https://stream.zeno.fm/zznllllp06cuv
 VERDADES ETERNAS RADIO | https://live.voltajedigital.com/listen/verdades_eternas_radio/radio.mp3
 VERTICAL RADIO | https://stream.zeno.fm/650r0aa6e2zuv
-VIBRA BOGOTÁ 104.9 FM | http://24443.live.streamtheworld.com/VIBRAAAC_SC
+VIBRA BOGOTÁ 104.9 FM | http://27573.live.streamtheworld.com/VIBRAAAC_SC
 VIBRA FM | https://radio35.virtualtronics.com:20152/;?type=http&nocache=107036
 VIDA | https://playerservices.streamtheworld.com/api/livestream-redirect/VIDA_BOGOTA_SC
 VIDA ABUNDANTE MOMPOX 90.5 | https://sonicpremium.us:8132/stream

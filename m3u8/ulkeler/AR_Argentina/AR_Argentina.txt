@@ -3,10 +3,12 @@ CIUDADANO NEWS | https://jireh-1-hls-audio-us-isp.dps.live/hls-audio/4e252a65837
 CN RADIO ROSARIO 88.1 FM | https://stmv7.voxtvhd.com.br/elsignofish/elsignofish/playlist.m3u8
 FM HORIZONTE (REVIVAL 101.9) | https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
 FUTUROCK FM | https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8
+GOOD RADIO 101.1 FM | https://streamyes.alsolnet.com/goodradio/live/chunklist_w1834119375.m3u8
 MIXIA FM ARGENTINA | https://mixiafm.floot.app/_cdn/senal/mixia-fm-ar.m3u8
 PALACIO LIBERTAD (RADIO ONLINE) | https://radio-ar1.cdnrad.com/hls/ministerio-de-cultura/aac.m3u8
 POP RADIO 101.5 | https://popradio.stweb.tv/popradio/live/chunks.m3u8
 POP RADIO. FM 101.5. CIUDAD DE BS. AS. VERSION 3 | https://popradio.stweb.tv/popradio/live/playlist.m3u8
+RADIO 10 | https://radio10.stweb.tv/radio10/live/playlist.m3u8
 RADIO CASILDA FM 91.1 | https://tecnica.nuevomundotv.com.ar:446/hls/radiocasilda_720p1900kbs/index.m3u8
 RADIO CITY FM 107.1 | https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/playlist.m3u8
 RADIO CITY JUY | https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/chunklist_w1831978817.m3u8

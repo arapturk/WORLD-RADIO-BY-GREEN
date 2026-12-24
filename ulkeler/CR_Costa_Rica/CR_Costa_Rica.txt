@@ -39,7 +39,7 @@ RADIO MARÍA COSTA RICA - 100.7 FM | http://dreamsiteradiocp2.com:8044/stream
 RADIO MIL RECUERDOS STEREO | https://sechin.grupocentroserver.com/radio/8060/radio.mp3
 RADIO MUSICAL 97.5 | https://live.turadio.stream:7005/stream?type=http&nocache=596
 RADIO NOSARA | https://sonicpanel.zonaradio.net/8038/stream
-RADIO OMEGA 105.1 FM | https://centova.hostingtico.com:7008/;
+RADIO OMEGA 105.1 FM | http://rtvhd.net:9932/stream
 RADIO PULSO DE FE 24/7 | https://pulsodefe.org/api/radio/stream
 RADIO SINFONOLA | https://live.turadio.stream:7006/
 SEÑAL RADIO ELITE | https://stream20.usastreams.com/8008/;

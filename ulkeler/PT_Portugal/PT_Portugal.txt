@@ -87,7 +87,7 @@ M80 RÁDIO – PORTUGAL | https://stream-icy.bauermedia.pt/m80nacional.aac
 M80 RÁDIO – ROCK | https://stream-icy.rayo.pt/m80rock.aac
 M80 RÁDIO – SOUL | https://stream-icy.bauermedia.pt/m80soul.aac
 M80 RÁDIO – TOP ONE | https://stream-icy.rayo.pt/m80topone.aac
-MEGA HITS | http://25243.live.streamtheworld.com/MEGA_HITS_SC
+MEGA HITS | http://25553.live.streamtheworld.com/MEGA_HITS_SC
 MEGA HITS - LISBOA | http://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITS_SC
 MEHEFIL RADIO | https://stream.mehefil.com/mehefil
 METALON - THE HEAVY | https://radiometalon.com/radio/8000/radio.mp3
@@ -99,8 +99,9 @@ NITFM | https://sp0.redeaudio.com/8028/stream/
 NOITE FM | https://servidor.noite.pt:9002/stream
 NOVECINCO3CINCO | https://centova.radio.com.pt/proxy/522?mp=/stream&1715267171
 NTR - NETWORK RADIO | https://is.ntradio.pt/ntr
-NWOBHM RADIO | http://stream.zeno.fm/admqxb7de2zuv
+NWOBHM RADIO | https://stream.zeno.fm/admqxb7de2zuv
 ONDA LIVRE | https://centova.radio.com.pt/proxy/572?mp=/stream
+ORBITAL RÁDIO | http://centova.radios.pt:8401/;
 PAIVENSE FM 99.5 | https://paivense.no-ip.info:8080/;stream/1
 PALAVRA ANTIGA KIDS | https://radio.palavraantiga.org/listen/kids/radio.mp3
 PORTUGAL STAR | http://185.118.112.12:8028/live
@@ -131,7 +132,6 @@ RADIO CLUBE DE GRANDOLA - RCG | https://centova.radios.com.pt/proxy/474?mp=%2Fst
 RADIO COMERCIAL PORTUGAL | https://stream-icy.bauermedia.pt/rctuga.aac
 RADIO COMERCIAL ROCK | https://stream-icy.bauermedia.pt/rcrock.aac
 RADIO COMMERCIAL | https://stream-icy.bauermedia.pt/comercial.mp3
-RADIO CONDESTAVEL | https://centova.radio.com.pt/proxy/427?mp=%2Fstream
 RADIO DESPERTAR | https://stream.zeno.fm/fx5n4m0xkwzuv
 RADIO ECHO PORTUGAL | https://stream.zeno.fm/s9bwyczq6tzuv
 RADIO ENTERMEDIA | http://radio.radioentermedia.com/listen/entermedia/radio.mp3
@@ -167,9 +167,7 @@ RADIO NOVA ANTENA | https://radios2.justweb.pt:8068/stream?type=http&nocache=82
 RADIO NOVA PORTO 98.9FM | http://centova.radios.pt:9528/stream
 RADIO ONBOUGE | https://onbouge.eu/flux/onbouge.mp3
 RADIO ONDA VIVA | http://centova.radios.pt:9524/stream/
-RADIO ORBITAL | https://centova.radio.com.pt/proxy/401?mp=/stream
 RADIO POPULAR | https://audio.serv.pt/8008/stream.mp3?_=5
-RADIO POPULAR AFIFENSE | http://centova.radios.pt:8471/stream/
 RADIO PORTUGAL MAIS | https://sv15.hdradios.net:7432/stream
 RADIO PORTUGUESA DO VAR | https://sonic.servsonic.com:7003/;
 RADIO PROFISSIONAIS | https://ascella.streamerr.co/radio/8050/radio.mp3
@@ -193,6 +191,7 @@ RADIO VIDIGUEIRA | http://centova.radios.pt:8567/stream/
 RADIO VISEU | https://s2.radio.co/sf5c3ab01d/listen
 RADIO VOZ DE ALENQUER | https://ec2.yesstreaming.net:3735/stream
 RADIO VOZ DO MARAO | https://radios.justweb.pt/8016/stream
+RADIO XL FM | https://radios.justweb.pt:7000/
 RADIO ZARCO | https://audio.serv.pt/8014/stream.mp3?_=4
 RADIO_BRB_MATOSINHOS | https://stream.zeno.fm/xg1npstvz08uv/
 RADIOFUTURA.PT | https://s4.radio.co/s7e7b6c165/low
@@ -230,9 +229,9 @@ RFM OCEANO PACIFICO | https://23543.live.streamtheworld.com/OCEANPACIFICAAC.aac
 RFM ROCKS | https://25583.live.streamtheworld.com/RFMONTHEROCKAAC.aac
 RIO – RÁDIO INTERNACIONAL ODEMIRA | https://hts02.brascast.com:10476/stream
 ROXX 2 METAL | https://myradio24.org/6359
+RTP - RADIO ZIGZAG | https://radiocast.rtp.pt/zigzag80a.mp3
 RTP ANTENA 3 | https://radiocast.rtp.pt/antena380a.mp3
 RTP ANTENA 3 MADEIRA | https://radiocast.rtp.pt/antena3madeira80a.mp3
-RTP- ZIG ZAG | http://radiocast.rtp.pt/zigzag80a.mp3
 RUA FM - RÁDIO UNIVERSITÁRIA DO ALGARVE | https://centova.radio.com.pt/proxy/037?mp=/stream
 RUC RÁDIO UNIVERSIDADE DE COIMBRA | http://stream.ruc.pt/high
 RUDE PARTY WEB | http://176.9.43.216:8346/stream
@@ -290,6 +289,7 @@ RÁDIO COMERCIAL KIDS | https://stream-icy.bauermedia.pt/rckids.aac
 RÁDIO COMERCIAL NATAL | https://stream-icy.bauermedia.pt/rcxmas.aac
 RÁDIO COMERCIAL ONE HIT WONDERS | https://stream-icy.rayo.pt/rchit.aac
 RÁDIO COMERCIAL SANTOS POPULARES | https://stream-icy.rayo.pt/rcsantos.aac
+RÁDIO CONDESTÁVEL | http://centova.radio.com.pt:8427/;
 RÁDIO CORVAL ALENTEJO | https://centova.radio.com.pt/proxy/184?mp=%2Fstream
 RÁDIO COVA DA BEIRA | https://centova.radios.pt/proxy/467?mp=/stream/;
 RÁDIO CÁVADO 102.4 | https://stream.azfm.com/radiocavado
@@ -299,6 +299,7 @@ RÁDIO DO FOLCLORE PORTUGUÊS | https://sonic.servsonic.com:8012/stream/;?triton
 RÁDIO DOM BOSCO FM | https://stream.streamaudio.de:8000/radio-dom-bosco-fm
 RÁDIO DOM FUAS 100.1 | https://radiodomfuas.net/stream
 RÁDIO DOURO NACIONAL | https://sp0.redeaudio.com/9796/stream
+RÁDIO DRAFT | https://eu8.fastcast4u.com/proxy/radiodraft/stream
 RÁDIO ELMO | http://centova.radio.com.pt:8463/;
 RÁDIO ELVAS | https://radios2.justweb.pt:8066/stream?type=http&nocache=297
 RÁDIO ESCURO | https://nl.digitalrm.pt:8116/stream
@@ -349,7 +350,6 @@ RÁDIO NOVA | http://centova.radio.com.pt:9528/
 RÁDIO NOVA ERA | http://centova.radio.com.pt:9478/
 RÁDIO NOVE3CINCO | http://centova.radio.com.pt:9522/;
 RÁDIO OBSERVADOR | http://195.23.85.126:8455/stream
-RÁDIO ONBOUGE PORTUGUÊS | https://onbouge.eu/flux/onbouge-pt.mp3
 RÁDIO ONDA AZUL | https://ecmanager4.pro-fhi.net:1540/stream
 RÁDIO ONDAS DO LIMA | http://centova.radio.com.pt:8407/;
 RÁDIO OVOS MOLES | https://sp0.redeaudio.com/9330/;
@@ -362,6 +362,7 @@ RÁDIO PERLÉPIA | https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3
 RÁDIO PICO | http://centova.radios.pt:9420/stream
 RÁDIO PLANÍCIE 92.8 | https://rs2.ptservidor.com/proxy/sebsoced?mp=/stream
 RÁDIO POPULAR 101.0 FM (MADEIRA) | https://audio.serv.pt/8008/stream.mp3
+RÁDIO POPULAR AFIFENSE | http://centova.radio.com.pt:8471/;
 RÁDIO POPULAR DE SOURCE | https://nl.digitalrm.pt:8072/stream?1671016403075=
 RÁDIO PORTALEGRE | http://centova.radio.com.pt:9492/;
 RÁDIO PORTIMÃO | https://sp0.redeaudio.com/9440/stream
@@ -375,8 +376,8 @@ RÁDIO REGIONAL - BRAGANÇA | https://play.radioregional.pt/stream/5/
 RÁDIO REGIONAL - CHAVES | https://play.radioregional.pt/stream/4/
 RÁDIO REGIONAL - PORTUGAL | https://play.radioregional.pt/stream/1/
 RÁDIO REGIONAL - VILA REAL | https://play.radioregional.pt/stream/3/
-RÁDIO REGIONAL DO CENTRO | https://nl.digitalrm.pt:8030/stream?1795975790529
-RÁDIO RENASCENÇA | http://20103.live.streamtheworld.com/RADIO_RENASCENCA_SC
+RÁDIO REGIONAL DO CENTRO | https://nl.digitalrm.pt:8030/stream?1671017145140=
+RÁDIO RENASCENÇA | http://27793.live.streamtheworld.com/RADIO_RENASCENCA_SC
 RÁDIO RIBA-TÁVORA | http://centova.radio.com.pt:9542/;
 RÁDIO SANTIAGO | http://eu6.fastcast4u.com:5002/stream
 RÁDIO SAUDADE | https://nl.digitalrm.pt:8068/stream
@@ -403,10 +404,10 @@ RÁDIO VIDA FM 97.1 | http://centova.radio.com.pt:9482/;
 RÁDIO VIDA TERRA RICA | https://stm1.voxhd.com.br:7706/
 RÁDIO VIRIATO | https://smartmedia.stmxp.net:8066/stream
 RÁDIO VIZELA | https://proxy-audio.ptisp.com:8100/stream
+RÁDIO VOZ DA PLANÍCIE 104.5 | https://rs2.ptservidor.com/proxy/vozdapla/stream
 RÁDIO VOZ DA RAIA 87.7 | https://centova.radio.com.pt/proxy/557?mp=/stream
 RÁDIO VOZ DA RIA 90.2 | https://centova.radio.com.pt/proxy/541?mp=/stream
 RÁDIO VOZ DE TAROUCA | https://stream.zeno.fm/jeaj1r9drchvv
-RÁDIO XL FM | https://radios.justweb.pt/8002/stream
 RÁDIO ZARCO MADEIRA (89.6 FM) | https://audio.serv.pt/8014/stream.mp3
 SEMPRE NOAR | https://stream.zeno.fm/x6s194sq4ehvv
 SESIMBRA FM 103.9 | https://centova.radio.com.pt/proxy/444?mp=/stream

@@ -1,2 +1,3 @@
 FAHADA FM | https://fahada-tv.aktharcrash.workers.dev/fahada-fm.m3u8
+FAHADA FM SINHALA | https://fahada-tv.aktharcrash.workers.dev/fahada-fm-sinhala.m3u8
 LAKSARA | https://5a1178b42cc03.streamlock.net/laksara/laksara/chunklist_w1617919055.m3u8

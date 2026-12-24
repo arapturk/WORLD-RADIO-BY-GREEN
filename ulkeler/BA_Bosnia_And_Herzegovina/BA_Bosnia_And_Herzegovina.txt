@@ -5,11 +5,6 @@ ANTENA RADIO, JELAH TEŠANJ | https://radio.tnt.ba/radio/8020/live?1616060583
 ANTENA SARAJEVO | https://stream.rsgmedia.ba/listen/antena_sarajevo/radio.mp3
 AVAZ RADIO | http://51.254.61.148:8222/
 BALKAN HIP-HOP RADIO | http://centova.dukahosting.com:2022/stream
-BIG 3 | http://big3.bigportal.ba:8100/big3?1548653014620
-BIG : | http://big2.bigportal.ba:8100/big2
-BIG RADIO 1 BANJA LUKA | http://big1.bigportal.ba:8100/big1
-BIG RADIO 2 BANJA LUKA | https://big2.bigportal.ba:8080/big2
-BIG RADIO 4 DOMAĆICA | http://domacica.bigportal.ba:8100/domacica
 DAS EXTRA RADIO BIJELJINA | http://158.69.119.6:8085/&type=mp3
 DAY DEE EURODANCE RADIO | http://daydeeeurodance.stream.laut.fm/daydeeeurodance
 ESOTERICA RADIO S1 | https://esoterica.servemp3.com:444/listen/bigroom_electrohouse/radio.mp3
@@ -56,7 +51,7 @@ RADIO BN | http://stream.rtvbn.com:8522/;.mp3
 RADIO BOBAR | https://stream.radios.rs:9082/stream
 RADIO BOBOVAC | https://sonicpanel.vmakerhost.com/8027/stream
 RADIO BOSANSKI BROD | https://zpilipov-geckohost.radioca.st/stream
-RADIO BOSNA | https://host2.streamafrica.net/listen/radio_bossna/radio.mp3
+RADIO BOSNA | https://stream-162.zeno.fm/qggihjl4mgcvv
 RADIO BREZA | https://sonicpanel.vmakerhost.com/8192/stream
 RADIO BUGOJNO | https://s3.free-shoutcast.com/stream/18156
 RADIO BUSOVAČA | https://ec2s.crolive.com.hr:1515/stream

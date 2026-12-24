@@ -15,6 +15,7 @@ NOON FM 103.1 | https://radionoon.radioca.st/;
 PLAY 99.5 FM | https://play995.radioca.st//stream
 RABEE AL QLOUB | http://radio-ssl.com:8006/stream
 RADIO AL-BALAD 92.5 راديو البلد | http://s3.voscast.com:8964/stream
+RADIO DAHAB | https://dahab.ice.infomaniak.ch/dahab-192.mp3
 RADIO FANN FM 104.2 | http://45.63.116.205:8000/stream2
 RADIO HALA | https://hala-alrayamedia.radioca.st/;
 ROTANA RADIO 99.9 FM JORDAN | http://45.63.116.205:8000/stream

@@ -5,7 +5,7 @@ AFRA RADYO | https://radyo.yayin.com.tr:5714/stream
 AKTİF FM | https://radyo.yayindakiler.com:3164/stream
 ALTERNATİF RADYO | http://alternatifradyo.radyotvyayini.com:9150/;?type=mp3
 ALTIN SARKILAR | http://37.247.98.8/stream/25/;
-ARABESK FM | http://arabeskturkiye.xyz:9312/stream
+ARABESK FM | https://yayin.radyodurak.com/8016/stream
 ARABESK VADİSİ | https://arabeskv.80.yayin.com.tr/
 ARABESKİN MERKEZİ FM | https://canli.arabeskinmerkezi.com/9180/stream
 ARABESKİN SESİ FM | http://arabeskinsesi.net:9958/;?type=mp3
@@ -16,6 +16,7 @@ AXA ROJAVA | https://stream.zeno.fm/h6mn2c8ha8zuv
 AZADİ FM | https://amed.ozelip.com/8040/;
 BABA RADYO | http://officialbabaradyo.radyotvonline.net/babaofficial
 BATI RADYO | https://sslyayin.netyayin.net:10902/
+BAU RADYO | https://ssl120.radyotelekom.com.tr/8106/stream.mp4
 BAYRAM FM | https://sslyayin.netyayin.net:10962/320.mp3
 BEST SLOW | https://hepsibest.radyotvonline.net/bestslow
 BİBER FM | https://radyo1.radyo-dinle.tc/8142/stream
@@ -53,6 +54,7 @@ DOLUNAY FM | http://yayin1.canliyayin.org:8318/;?type=mp3
 DOST FM | http://yayin1.yayindakiler.com:3156/
 DOĞAN 21 | https://radyo.yayindakiler.com:3024/
 DOĞAN 22 | http://yayin1.yayindakiler.com:3024/;
+DOĞUŞ RADYO | http://yayin.netyayin.net:9833/;?type=mp3
 DT NOSTALJİ | https://canli.dtnostalji.com.tr/9999/stream
 DWG RADIO | https://server23644.streamplus.de/
 DÜNYADAN SESLER RADIO | https://stream.dodo.radio/dunyadansesler
@@ -86,6 +88,7 @@ HAYATMİX | http://hayatmix.net/yayin.mp3/
 HEDGEHOG RADIO | https://stream.hedgehogradio.com/radio.mp3
 HEMDEM RADYO | http://yayin.hemdemradyo.com/
 HER AN KUR'AN HER AN MUTLULUK | https://radio.mihr.com/radio/8050/radio.mp3
+HIT RADYO | https://yayin.radyomadyo.com/hitradyo
 HOŞ MIX | http://178.32.4.127:8046/stream
 ISRA FM | http://yayin1.canliyayin.org:8210/
 İMAJ POP 100.5 | https://stream.netradyom.com/listen/imajpop/radio.mp3
@@ -137,6 +140,7 @@ PAL DOĞA | http://shoutcast.radyogrup.com:1040/;*.mp3
 PAL FM | http://shoutcast.radyogrup.com:1030/stream
 PARK FM | http://yayin.netradyom.com:8050/PARKFM/
 PASHPASH | https://hits.pashpashradio.com:7000/stream.nsv
+POP TIME | https://yayin.radyomadyo.com/poptime
 RADIO 2019 | http://31.210.157.103/stream/494/;stream.mp3
 RADIO APEX | https://radio.cast.click/radio/8000/radioapex.flac
 RADIO AVA TURKİYE | http://play.markaradyo.com:8002/stream
@@ -144,6 +148,7 @@ RADIO CLUBBIN | https://radioclu.80.yayin.com.tr/stream.nsv
 RADIO FURY FUSİON | https://radyo.turcloud.com.tr/listen/radio_fury_fusion/radio.mp3
 RADIO LIGHT | http://yayin.radiolight.net:8005/live
 RADIO LINE | https://online.radioline.fm:8443/stream
+RADIO MIX | https://yayin.radyomadyo.com/radiomix
 RADIO WANDERLUST | http://radyo.yayin.com.tr:5898/
 RADİO-RUBY | https://technoplayerserver.net/8078/stream
 RADYO1959 | https://radyo1.radyo-dinle.tc/8108/stream
@@ -223,13 +228,12 @@ RADYO MOOD | https://radyo.yayin.com.tr:5862/;
 RADYO MORİ | https://amed.ozelip.com/8040/stream
 RADYO NEBİ | https://anadolu.liderhost.com.tr/9006/stream
 RADYO NET | https://sslyayin.netyayin.net:8068/
-RADYO NEŞE | https://radyo.yayindakiler.com:2042/
+RADYO NEŞE 99.5 | https://radyo.yayindakiler.com:2042/
 RADYO PAUSE | https://radyopause.ozelip.com.tr:8040/
 RADYO PAŞA - DİNLE PAŞAM! | https://live.radyositesihazir.com/8054/stream
 RADYO POP MIX | https://anadolu.liderhost.com.tr:6010/
 RADYO RAP | https://radyo1.radyo-dinle.tc:7123/stream
 RADYO RENK | http://yayin1.yayindakiler.com:3016/renk
-RADYO ROMANTİK TÜRK | http://radyo.yayin.com.tr:6042/
 RADYO S | http://icecast.netmedya.net/radyos
 RADYO SAHİL | https://radyo1.radyo-dinle.tc/8056/stream
 RADYO SEVTEK | https://sevtekfm.ozelip.com/8020/stream

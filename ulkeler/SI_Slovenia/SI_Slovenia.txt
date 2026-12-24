@@ -60,6 +60,7 @@ RADIO CITY MB | http://82.149.22.34:8000/CityMp3128.mp3
 RADIO EKSPRES SI | http://145.14.14.93:8016/stream/1/
 RADIO EXPRES | http://stream2.radioekspres.si:8016/stream?type=http&nocache=138
 RADIO FANTASY | https://live.radio.si/Fantasy
+RADIO FOX VELENJE (SLOVENIJA) | https://a7.asurahosting.com/listen/radio_fox_velenje/radio.mp3
 RADIO GORENC | http://stream.radiogorenc.si:8000/radiogorenc.mp3
 RADIO JUGOSLAVIJA | https://s5.radio.co/s5f6124412/listen
 RADIO KLOPOTEC | https://listen.radioking.com/radio/284119/stream/330022
@@ -89,10 +90,12 @@ RADIO ROŠKA | http://stream.zeno.fm/q7300aptbwzuv
 RADIO SALOMON | http://84.52.138.44/Salomon
 RADIO SI | https://mp3.rtvslo.si/rsi
 RADIO SI - RADIO SLOVENIJA INTERNATIONAL | http://mp3.rtvslo.si/rsi
+RADIO SLOVEN'C | http://89.142.192.172/live
 RADIO SLOVENIJA 1 | https://mp3.rtvslo.si/prvi
 RADIO SORA | http://radio-sora.si:8000/radio-sora.mp3
 RADIO SRAKA | http://193.105.67.24:8006/
 RADIO STUDENT | http://kruljo.radiostudent.si:8000/hiq
+RADIO TERMINAL | https://air.radioterminal.si/live
 RADIO TOMI | http://93.103.130.12:8080/tomi.mp3
 RADIO TRIGLAV | http://live.radiotriglav.si/Triglav
 RADIO VESELJAK | http://195.95.158.131:9060/
@@ -101,10 +104,10 @@ RADIO ZELENI | https://jurepeterka.radioca.st/
 RADIO ZICA | http://live.1chi.si/zica
 RADIO ŠTAJERSKI VAL | https://stream.stajerskival.si:8443/live
 RETRO RADIO | https://zvok.ragla.si/gr
-ROCK MARIBOR | http://live.rockmaribor.si/RockMB
+ROCK MARIBOR | https://live.radio.si/RockMB?t=1732114443550
 ROCK RADIO | http://stream3.radiocenter.si:9032/;
 ROCK RADIO BEST BALLADS SLO | https://stream.nextmedia.si/proxy/rocks_1?mp=/stream
-ROCK RADIO CLASSICS | https://stream.nextmedia.si/proxy/rocks_3
+ROCK RADIO CLASSICS | https://stream.nextmedia.si/proxy/rocks_3?mp=/rock?uid=rrweb
 ROCK RADIO CLASSICS SLO | https://stream.nextmedia.si/proxy/rocks_3?mp=/stream
 ROCK RADIO HARD & HEAVY SLO | https://stream.nextmedia.si/proxy/rocks_2?mp=/stream
 ROCK RADIO SI | http://stream.rockradio.si:9034/;

@@ -7,8 +7,8 @@ ASIAFM亚洲音乐台（HLS） | https://ls-hw.qtfm.cn/live/4581.m3u8
 AUTO FM汽车联播网（HLS） | https://ls-hw.qtfm.cn/live/15318569/64k.m3u8
 BEIJING ART（HLS） | https://ls-hw.qtfm.cn/live/333.m3u8
 BIG BIG MIX – 乐享音乐 标清（HLS） | https://ls-hw.qtfm.cn/live/4913.m3u8
-BRTV京津冀之声 | https://brtv-radiolive.rbc.cn/alive/fm974.m3u8
-BTV科教伴音 | https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=audio
+BRTV京津冀之声 | https://brtv-radiolive.rbc.cn/alive/fm876.m3u8
+BTV生活伴音 | https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv7_1/index.m3u8?adapt=0&BR=audio
 CANTON TRAFFIC RADIO | http://ls.qingting.fm/live/4955.m3u8
 CAS美国经典艺术展播 | https://classicarts.akamaized.net/hls/live/1024257/CAS/master_480p30.m3u8
 CCTV1 | https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
@@ -52,8 +52,8 @@ CNR-15 中国交通广播 | https://ngcdn002.cnr.cn/live/gsgljtgb/index.m3u8
 CNR-16 中国乡村之声 | http://satellitepull.cnr.cn/live/wxxczs/playlist.m3u8?wsSession=91f6d734b85656e7f586e4ea-174708860424584&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 CNR-17 قازاقشا راديو | http://satellitepull.cnr.cn/live/wxhygb/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174726561703025&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
 CRI HIT FM 广州（停播） | http://satellitepull.cnr.cn/live/wxhitfm/playlist.m3u8?wsSession=5047841c34cc76f1a161d1fe-174718013932472&wsIPSercert=29f90b67755e3a4646651f7aa8eb5fd6
-CRI世界华声 | http://sk.cri.cn/hxfh.m3u8
 CRI中文环球广播·CRI CHINESE SERVICE | http://sk.cri.cn/hyhq.m3u8
+CRI南海之声 | http://sk.cri.cn/nhzs.m3u8
 DLR-5 大连少儿广播（HLS） | https://ls-hw.qtfm.cn/live/5022506/64k.m3u8?format=aac
 FENGHUANG | http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
 FM93（HLS） | https://ls-hw.qtfm.cn/live/4522.m3u8
@@ -72,6 +72,7 @@ HEBEI RURAL（HLS） | https://ls-hw.qtfm.cn/live/1650.m3u8
 HEBEI TRAFFIC（HLS） | https://ls-hw.qtfm.cn/live/1646.m3u8
 HIT FM台北之音 | https://breezeradio.com.cn/proxy/audio?url=https%3A%2F%2Fhitoradio-ott2b2.cdn.hinet.net%2Fott2b2-hitoradio%2Fn1077%2Fplaylist.m3u8
 HK | https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
+HKI | http://player4.juyun.tv/camera/158562106.m3u8
 HONG KONG RADIO COMMUNITY | https://stream.hkcr.live/audio/stream.m3u8
 HOTSE MUSIC RADIO | http://live.hznet.tv:1935/live/live918/32K/tzwj_video.m3u8
 HOTSE NEWS RADIO | http://live.hznet.tv:1935/live/live875/32K/tzwj_video.m3u8
@@ -155,24 +156,23 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 嘉兴综合广播 FN104.1（HLS） | https://ls-hw.qtfm.cn/live/1154.m3u8
 大连长海之声FM91.7 | https://live.ximalaya.com/radio-first-page-app/live/2882/64.m3u8?transcode=ts
 天籁之音 - HI-FI RADIO | http://play-radio-stream3.hndt.com/now/JxkyN5mR/chunklist.m3u8
-安溪FM946茶频率（HLS） | https://ls-hw.qtfm.cn/live/5022135/64k.m3u8
+安溪FM946茶频率（HLS） | https://ls-hw.qtfm.cn/live/5022135/64k.m3u8?format=aac
 宜春交通音乐广播 FM87.9 | https://liveds-yc.newsyc.com/fmb/sd/live.m3u8
 宜春新闻综合广播 FM101.1 | https://liveds-yc.newsyc.com/fmmf/sd/live.m3u8
 嵊州综合广播 FM100.3 | https://l.cztvcloud.com/channels/lantian/SXshengzhouaud/128k.m3u8
-左云县摩天102（HLS） | https://ls-hw.qtfm.cn/live/20212394/64k.m3u8?format=aac
+左云县摩天102（HLS） | https://ls-hw.qtfm.cn/live/20212394/64k.m3u8
 常熟市融媒体中心综合广播 声动1008（HLS） | https://ls-hw.qtfm.cn/live/2792.m3u8
 平潭综合广播FM98.5音乐艺术调频 | http://live.ximalaya.com/radio-first-page-app/live/2828/64.m3u8
-幸福105 徐州农村广播 | http://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
 广德综合广播 FM89.3 | https://live.gdtv.ah.cn/live/FM893.m3u8
 广西教育广播 私家车930（HLS） | https://ls-hw.qtfm.cn/live/1756.m3u8
 广西文艺广播 FM950广西音乐台（HLS） | https://ls-hw.qtfm.cn/live/4875.m3u8
 广西经济广播 970女主播电台（HLS） | https://ls-hw.qtfm.cn/live/1754.m3u8
 开平电台 飞扬956（HLS） | https://ls-hw.qtfm.cn/live/5037.m3u8
-张家口986音乐广播（HLS） | https://ls-hw.qtfm.cn/live/5021801/64k.m3u8
+张家口986音乐广播（HLS） | https://ls-hw.qtfm.cn/live/5021801/64k.m3u8?format=aac
 德兴新闻综合广播 FM98.0 | http://218.64.164.152:5021/live_hls/1/playlist.m3u8
 怀集音乐之声(AAC) | https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac
-新安县乐享1007（HLS） | https://ls-hw.qtfm.cn/live/20500141/64k.m3u8
-无锡新闻综合广播AM1161（HLS） | https://ls-hw.qtfm.cn/live/2776/64k.m3u8?format=aac
+新安县乐享1007（HLS） | https://ls-hw.qtfm.cn/live/20500141/64k.m3u8?format=aac
+无锡新闻综合广播AM1161（HLS） | https://ls-hw.qtfm.cn/live/2776/64k.m3u8
 无锡新闻综合广播FM93.7（HLS） | https://ls-hw.qtfm.cn/live/2777/64k.m3u8
 日照交通生活广播 RZBC-2（HLS） | https://ls-hw.qtfm.cn/live/4005.m3u8
 昌黎广播 FM97.8 | https://jwcdnqx.hebyun.com.cn/live/clxrmtzxzhgb/1500k/tzwj_video.m3u8
@@ -188,17 +188,17 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 海口综合广播 FM101.8 | https://live2.hkbtv.cn/live/fm1018.m3u8
 海口音乐广播 WHIZRADIO | https://live2.hkbtv.cn/live/fm916.m3u8
 涞水县怀旧音乐广播895（HLS） | https://ls-hw.qtfm.cn/live/20211619/64k.m3u8?format=aac
-涿州综合广播年代音乐959（HLS） | https://ls-hw.qtfm.cn/live/5021381/64k.m3u8
+涿州综合广播年代音乐959（HLS） | https://ls-hw.qtfm.cn/live/5021381/64k.m3u8?format=aac
 淄博综合广播（FM89）（HLS） | https://ls-hw.qtfm.cn/live/1678.m3u8
 湖北之声（调频版）（2）（HLS） | https://ls-hw.qtfm.cn/live/1303.m3u8
 湖南金鹰955/HUNAN | https://rscdn.ajmide.com/r_1700/nglive_1700.m3u8
 湖南音乐之声广播 芒果音乐台（HLS） | https://ls-hw.qtfm.cn/live/1259/64k.m3u8?format=aac
-潍坊市潍城区 FM100.8城市之声（HLS） | https://ls-hw.qtfm.cn/live/20211696/64k.m3u8?format=aac
+潍坊市潍城区 FM100.8城市之声（HLS） | https://ls-hw.qtfm.cn/live/20211696/64k.m3u8
 澎湃907 江阴人民广播电台（HLS） | https://ls-hw.qtfm.cn/live/2789.m3u8
 百色综合广播 FM105.2 | https://vod.bsyjrb.cn/live/9cb859019bb6.m3u8
 百色音乐广播 FM87.6 | https://vod.bsyjrb.cn/live/82c95bdd98f2.m3u8
 盐城农村广播·经典882（HLS） | https://ls-hw.qtfm.cn/live/20332/64k.m3u8
-监利电台JIANLI NATIONAL RADIO（HLS） | https://ls-hw.qtfm.cn/live/15318507/64k.m3u8
+监利电台JIANLI NATIONAL RADIO（HLS） | https://ls-hw.qtfm.cn/live/15318507/64k.m3u8?format=aac
 盘山电台FM93.9 | http://live.ximalaya.com/radio-first-page-app/live/1069/64.m3u8
 祥符广播919（HLS） | https://ls-hw.qtfm.cn/live/20500156/64k.m3u8?format=aac
 禹州人民广播电台 调频FM93.4 | http://live.ximalaya.com/radio-first-page-app/live/2866/24.m3u8
@@ -211,9 +211,9 @@ ZHEJIANG MUSIC（HLS） | https://ls-hw.qtfm.cn/live/4866.m3u8
 都江堰935爱旅游（HLS） | https://ls-hw.qtfm.cn/live/20207773/64k.m3u8
 鄞州区1052LOVERADIO（HLS） | https://ls-hw.qtfm.cn/live/5022061/64k.m3u8
 酒泉综合广播 FM101.5 | https://play.kankanlive.com/live/1743389402991299.m3u8
-长兴人民广播电台·UP RADIO FM97.3太湖之声（HLS） | https://ls-hw.qtfm.cn/live/5022311/64k.m3u8
+长兴人民广播电台·UP RADIO FM97.3太湖之声（HLS） | https://ls-hw.qtfm.cn/live/5022311/64k.m3u8?format=aac
 陕西青少广播好听1055（经典流行金曲）（HLS） | https://ls-hw.qtfm.cn/live/4885/64k.m3u8
-青岛FM9.26（HLS） | https://ls-hw.qtfm.cn/live/20176/64k.m3u8
+青岛FM9.26（HLS） | https://ls-hw.qtfm.cn/live/20176/64k.m3u8?format=aac
 青岛FM96.4 CGTN RADIO | https://rscdn.ajmide.com/r_49/nglive_49.m3u8
 青岛FM105.8 | http://video10.qtv.com.cn/zhibo875/manifest.m3u8
 高平综合广播 FM88.5 | https://live.gprmt.cn/aac_FM885/playlist.m3u8

@@ -11,7 +11,6 @@ FIDELITY 95.7 FM PR | https://server7.servistreaming.com/proxy/fidelity?mp=%2Fst
 FUZED CLUB RADIO | https://radio.fuzedclubradio.com/listen/fuzed_club_radio/stream
 HOT 102 | https://server7.servistreaming.com/proxy/hot?mp=%2Fstream%3Ftype%3D.mp3&_=1
 ISLA ROCK | https://listen.radioking.com/radio/418162/stream/471250?n=1
-JTC MINISTRY | https://artemis.streamerr.co/listen/jtc_ministry/radio.mp3
 LA NUEVA 94 (WODA FM) | https://liveaudio.lamusica.com/PR_WODA_icy
 LA ONDA CARIBE JAZZ | http://panel.laondatropikal.com/listen/la_onda_caribe_jazz/radio.mp3
 LA X | https://stream.eleden.com:8230/lax.aac
@@ -20,7 +19,6 @@ NOVA WAVE RADIO | https://stream.zeno.fm/aqsp8qfxry8vv.aac
 OLDIVILLE | https://radio.wowzahosting.com/listen/my_oldies_station_today/radio.mp3
 PR MAGIC 97.3 | https://a4.asurahosting.com:6760/radio.mp3
 PR RADIO ORO | https://streams.proftsc.com/listen/woro/woro.mp3
-RADIO CASA PUEBLO | http://s1.voscast.com:9906/;stream1523840050300/1
 RADIO COSTA | https://radio.archipielago.uno/radiocosta
 RADIO CRISTIANA PUERTO RICO | https://stream.zeno.fm/6rx8zn6xcfhvv
 RADIO ISLA 1320 AM (WSKN 1320 AM) | https://server7.servistreaming.com/proxy/radioisla?mp=/stream?type=.mp3&_=1

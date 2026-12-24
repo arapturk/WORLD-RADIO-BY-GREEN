@@ -15,6 +15,7 @@ BANOVINA TURBO | https://audio.radio-banovina.hr:7010/stream
 BIJELO PLAVI RADIO | http://s8.iqstreaming.com:8028/stream
 BRANITELJSKI RADIO "NEPOKORENI GRAD" - OSIJEK | http://s3.radio.co/se83499ee0/listen
 BRAVO | http://c5.hostingcentar.com:8059/stream?4960
+BRAVO ICONS (CHRISTMAS) | https://relay1.social3.hr/radio/8330/radio.mp3
 BRAVO! BALADE | http://c5.hostingcentar.com:8360/stream?1510
 BRAVO! KIDS | https://audio.social3.hr/listen/bravo_kids/stream?3367
 BRAVO! POP | http://c5.hostingcentar.com:8354/stream?2340
@@ -24,7 +25,7 @@ CITY-RADIO 88.6 | http://s8.iqstreaming.com:8058/stream
 CLUB MUSIC RADIO - 70'S 80'S 90'S | http://cmr-hosting.com:8030/stream?type=http&nocache=773949
 CLUB MUSIC RADIO - CRO HITS | http://cmr-hosting.com:8060/stream?type=http&nocache=823456
 CLUB MUSIC RADIO - DANCE | https://cmr-hosting.com:7002/;stream/1
-CLUB MUSIC RADIO - FOLK | http://cmr-hosting.com:8010/stream?type=http&nocache=401572
+CLUB MUSIC RADIO - FOLK | https://cmr-hosting.com:7001/;stream/1
 CLUB MUSIC RADIO - ITALO DISCO | https://cmr-hosting.com:7005/;stream/1
 CLUB MUSIC RADIO - LOVE SONG | https://cmr-hosting.com:7004/;stream/1
 CLUB MUSIC RADIO TAMBURA | http://cmr-hosting.com:8070/stream?type=http&nocache=646624
@@ -58,30 +59,31 @@ HAPPY FM KLAPE | http://c5.hostingcentar.com:8384/
 HAPPY FM LEGENDA | http://c5.hostingcentar.com:8396/stream?8550
 HAPPY FM PARTY | http://c5.hostingcentar.com:8390/stream?4606
 HAPPY FM TAMBURA | http://c5.hostingcentar.com:8378/stream?3238
-HIT RADIO | http://s8.iqstreaming.com:8012/stream
+HIT RADIO | http://s8.iqstreaming.com:8012/;stream.mp3
 HKR | http://stream.hkr.hr:8000/hkr.mp3
+HR HRVATSKI RADIO - BOŽIĆ | https://29053.live.streamtheworld.com/HR_CHRISTMASAAC.aac?dist=bozic-program&tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&gdpr=0&burst-time=15&sbmid=4b5fd00b-9cbc-4d84-9a18-520e9212fd47
 HRT - HR1 | https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3
 HRT - HR3 | https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
 HRT DRUGI PROGRAM | https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
-HRT GLAS HRVATSKE | http://25693.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
-HRT HR 1 - PRVI PROGRAM | http://27823.live.streamtheworld.com/PROGRAM1AAC_SC
+HRT GLAS HRVATSKE | http://27793.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
+HRT HR 1 - PRVI PROGRAM | http://25693.live.streamtheworld.com/PROGRAM1AAC_SC
 HRT HR 2 | https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
-HRT HR 2 - DRUGI PROGRAM | http://27783.live.streamtheworld.com/PROGRAM2AAC_SC
-HRT HR 3 - TREĆI PROGRAM | http://29103.live.streamtheworld.com/PROGRAM3AAC_SC
-HRT RADIO DUBROVNIK | http://23613.live.streamtheworld.com/DUBROVNIKAAC_SC
-HRT RADIO KNIN | http://25603.live.streamtheworld.com/KNINAAC_SC
-HRT RADIO OSIJEK | http://20043.live.streamtheworld.com/OSIJEKAAC_SC
-HRT RADIO PULA | http://20103.live.streamtheworld.com/PULAAAC_SC
-HRT RADIO RIJEKA | http://25643.live.streamtheworld.com/RIJEKAAAC_SC
-HRT RADIO SLJEME | http://25633.live.streamtheworld.com/SLJEMEAAC_SC
+HRT HR 2 - DRUGI PROGRAM | http://25633.live.streamtheworld.com/PROGRAM2AAC_SC
+HRT HR 3 - TREĆI PROGRAM | http://25603.live.streamtheworld.com/PROGRAM3AAC_SC
+HRT RADIO DUBROVNIK | http://25683.live.streamtheworld.com/DUBROVNIKAAC_SC
+HRT RADIO KNIN | http://23543.live.streamtheworld.com/KNINAAC_SC
+HRT RADIO OSIJEK | http://25503.live.streamtheworld.com/OSIJEKAAC_SC
+HRT RADIO PULA | http://25683.live.streamtheworld.com/PULAAAC_SC
+HRT RADIO RIJEKA | http://25603.live.streamtheworld.com/RIJEKAAAC_SC
+HRT RADIO SLJEME | http://25643.live.streamtheworld.com/SLJEMEAAC_SC
 HRT RADIO SLJEME (MP3) | https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
-HRT RADIO SPLIT | http://27783.live.streamtheworld.com/SPLITAAC_SC
-HRT RADIO ZADAR | http://25553.live.streamtheworld.com/ZADARAAC_SC
+HRT RADIO SPLIT | http://27943.live.streamtheworld.com/SPLITAAC_SC
+HRT RADIO ZADAR | http://27913.live.streamtheworld.com/ZADARAAC_SC
 HRVATSKI KATOLICKI RADIO | https://stream.hkr.hr/hkr.mp3
-HRVATSKI RADIO - KLASIK | http://20103.live.streamtheworld.com/HR_CLASSICS_SC
-HRVATSKI RADIO - KLASIK (HRT) | http://20043.live.streamtheworld.com/HR_CLASSICSAAC_SC
+HRVATSKI RADIO - KLASIK | http://25633.live.streamtheworld.com/HR_CLASSICS_SC
+HRVATSKI RADIO - KLASIK (HRT) | http://19983.live.streamtheworld.com/HR_CLASSICSAAC_SC
 HRVATSKI RADIO - POP GLAZBA | http://25633.live.streamtheworld.com/HR_POP_SC
-HRVATSKI RADIO - ROCK | http://23613.live.streamtheworld.com/HR_ROCK_SC
+HRVATSKI RADIO - ROCK | http://27873.live.streamtheworld.com/HR_ROCK_SC
 HRVATSKI RADIO KARLOVAC | http://s8.iqstreaming.com:8002/
 HRVATSKI RADIO OTOČAC | http://s8.iqstreaming.com:8024/stream
 HRVATSKI RADIO VALPOVŠTINA | http://s8.iqstreaming.com:8068/stream
@@ -109,7 +111,7 @@ NARODNI RADIO GOGA | https://cmr-hosting.com:7013/;
 NAXI HOUSE | http://naxidigital-house128.streaming.rs:8000/
 NOVI RADIO ZADAR | http://s8.iqstreaming.com:8022/stream
 OBITELJSKI RADIO IVANIĆ | http://s8.iqstreaming.com:8080/stream
-OTVORENI FITNESS | https://stream.otvoreni.hr/fitness
+OTVORENI FITNESS | http://stream2.otvoreni.hr/fitness
 OTVORENI LIVE | http://stream2.otvoreni.hr/otvoreni
 OTVORENI LOVE | https://stream2.otvoreni.hr/love
 OTVORENI RADIO - HOT | https://stream.otvoreni.hr/hot
@@ -203,7 +205,7 @@ RADIO SLAVONIJA | http://s8.iqstreaming.com:8026/;
 RADIO SLUNJ | http://s8.iqstreaming.com:8070/
 RADIO SOVA | http://evcast.mediacp.eu:1960/stream
 RADIO STUBICA | http://radiostubica.hc.hr:7006/stream
-RADIO STUDENT 100.5 | http://161.53.122.184:8000/AAC128.aac
+RADIO STUDENT | http://161.53.122.184:8000/AAC128.aac
 RADIO SUNCE | http://shoutcast.pondi.hr:8002/;*.mp3
 RADIO SVIRAJKA | https://stream.zeno.fm/29c91ysennruv
 RADIO TECHNO DANCE KNEGINEC | http://stream.zeno.fm/8d2pyzm5wp8uv

@@ -1,1 +1,2 @@
+HR HRVATSKI RADIO - TAMBURE | https://playerservices.streamtheworld.com/api/livestream-redirect/HR_ETNOAAC.m3u8?rp_source=1
 RADIO ROJC | https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8

@@ -2,7 +2,7 @@
 101.6 VERTHI GLOBAL - SEOUL ENGLISH NEWS & INDIE | https://radio.verthi.me/stream/en-news.aac
 104.2 베르디 라디오 - VERTHI INDIE & CITY-POP SEOUL | https://radio.verthi.me/stream/kr-music.aac
 AFN DAEGU | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC
-AFN GO HUMPHREYS THE EAGLE | http://14623.live.streamtheworld.com/AFNP_OSNAAC_SC
+AFN GO HUMPHREYS THE EAGLE | http://17643.live.streamtheworld.com/AFNP_OSNAAC_SC
 AFN HUMPHREYS | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
 AFN KUNSAN | https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC
 AKAL SOUND SANCTUARY RADIO (432HZ) | https://listen.nobexradio.com/station_akalsoundsanctuary?ref=radiobrowser

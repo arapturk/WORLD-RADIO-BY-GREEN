@@ -1,5 +1,5 @@
 2000 COMERCIAL ONLINE LISBOA PORTUGAL | https://stream-hls.bauermedia.pt/rcbest2000.aac/playlist.m3u8
-ANTENA 1 (PORTUGAL) | http://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8
+ANTENA 1 (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8?DVR
 ANTENA 1 AÇORES (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
 ANTENA 1 MADEIRA (PORTUGAL) | https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
 ANTENA 2 (AAC) | http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR

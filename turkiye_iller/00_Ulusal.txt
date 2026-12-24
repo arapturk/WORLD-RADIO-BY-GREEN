@@ -2,7 +2,7 @@ ADANA SÜPER FM | http://yayin2.yayindakiler.com:4002/stream/;?type=mp3
 ALEM FM | https://turkmedya.radyotvonline.net/alemfmaac
 BEST FM | http://46.20.7.126:80/;?type=mp3
 BLOOMBERG HT RADYO | https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
-BORUSAN KLASİK | http://29053.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
+BORUSAN KLASİK | http://27793.live.streamtheworld.com/BORUSAN_KLASIKAAC_SC
 DREAM TÜRK | https://radyo.duhnet.tv/dreamturk
 EFKAR | https://playerservices.streamtheworld.com/api/livestream-redirect/EFKAR.mp3
 GREATEST HITS OF ALL TIME | https://playerservices.streamtheworld.com/api/livestream-redirect/SC030_SO1AAC.aac
@@ -22,7 +22,7 @@ KRAL TÜRK FM | https://live.radyositesihazir.com/8032/stream
 LALEGÜL FM | https://icecast.netmedya.net/lalegulfm
 LİG RADYO | https://ligradyo.radyotvonline.net/ligradyo
 LİTERAL | https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac
-METRO FM | http://22193.live.streamtheworld.com/METRO_FMAAC_SC
+METRO FM | http://25643.live.streamtheworld.com/METRO_FMAAC_SC
 MORAL FM | https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwY2ZpcXdka29iYXZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik1kcEtfTUtQUm5xS3N4Mk8yXzl5YnciLCJpYXQiOjE3MzEyNzQ1ODIsImV4cCI6MTczMTI3NDY0Mn0.0eDtTzJb2qydtHkWls4Op4nmAZvg_Q9AyObMw0XOy50
 MYDONOSE TÜRK | https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3
 NTV RADYO | http://ntvrdwmp.radyotvonline.com/
@@ -32,7 +32,6 @@ PAL STATION | http://shoutcast.radyogrup.com:1020/
 POWER DANCE | https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio
 POWER FM | https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio
 POWERTÜRK SLOW | https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio
-RADIO MYDONOSE | https://29083.live.streamtheworld.com/RADIO_MYDONOSE128AAC.aac?/;stream.mp3
 RADYO 7 | http://46.20.3.250/;stream
 RADYO 7 FANTAZİ | http://37.247.98.8/stream/19/
 RADYO 7 KUR'AN MEALİ | http://37.247.98.8/stream/33/?/;?type=mp3
@@ -50,6 +49,7 @@ RADYO FENOMEN | https://live.radyofenomen.com/fenomen/128/icecast.audio
 RADYO FENOMEN CLUBBIN | https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio
 RADYO GOL | https://edge1.radyotvonline.net/shoutcast/play/radyogol
 RADYO KOÇ | https://stores.powerapp.com.tr/kocschool/mpeg/icecast.audio
+RADYO MYDONOSE | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MYDONOSE128AAC.aac?/;stream.mp3
 RADYO POP 90 | http://25443.live.streamtheworld.com/POP90128AAC_SC
 RADYO SEYMEN | https://yayin.radyoseymen.com.tr:1070/stream
 RADYO TRAFİK | http://46.20.4.2:8000/;?type=mp3
@@ -68,6 +68,6 @@ TRT FM | https://trt.radyotvonline.net/trtfm
 TRT HABER RADYO | https://trt.radyotvonline.net/trthaber
 TRT RADYO 1 | https://trt.radyotvonline.net/trt1
 TÜM ZAMANLARIN EN İYİLERİ | https://playerservices.streamtheworld.com/api/livestream-redirect/GHOAT_TR128AAC.aac
-VIRGIN RADIO TÜRKİYE | http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC
+VIRGIN RADIO TÜRKİYE | http://25443.live.streamtheworld.com/VIRGIN_RADIO_SC
 YENİ POP | https://playerservices.streamtheworld.com/api/livestream-redirect/SC006_SO1AAC.aac
 YOL ARKADAŞIM | https://playerservices.streamtheworld.com/api/livestream-redirect/YOL_ARKADASIM128AAC_SC

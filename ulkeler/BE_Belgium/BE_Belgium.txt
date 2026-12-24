@@ -5,7 +5,7 @@
 100'5 DAS HITRADIO | https://stream.dashitradio.de/dashitradio/mp3-128/
 100,5 | http://stream.dashitradio.de/dashitradio/aac-48/stream.mp3
 10584 | http://s1.voscast.com:10584/stream
-"NAME": "'UNDEFINED' -> 'AFN 360 BENELUX'", | http://25583.live.streamtheworld.com/AFNE_BLX_SC
+"NAME": "'UNDEFINED' -> 'AFN 360 BENELUX'", | http://27913.live.streamtheworld.com/AFNE_BLX_SC
 AFRIKANA RADIO – LIVE AFRICAN | https://radio.afrikanabestsounds.com/listen/live_african/radio.mp3
 AJOIN MUSIC | https://play.ajoinmusic.be/ajoinmusic.mp3
 ANTENNA WEB BRUXELLES | https://tinyurl.com/Antenna-Web-Bruxelles
@@ -49,7 +49,6 @@ CLASSIC 21 80’S HITS | https://radio.rtbf.be/c21-80s/mp3-128/me
 CLASSIC 21 BLUES | https://radios.rtbf.be/wr-c21-blues-128.mp3
 CLASSIC 21 METAL | http://radio.rtbf.be/c21-metal/aac-128/fl
 CLUB FM | https://www.clubfmserver.be/radioclubfm.mp3
-CLUB MISTIEK RADIO | https://streamrepeater.com/radio/ws-fnctqh1s/radiostation
 CLUBFM OOST-VLAANDEREN | http://www.clubfmserver.be:8000/radioclubfm.mp3
 CONFESTMAG RADIO | https://listen.radioking.com/radio/641473/stream/704497
 CONTACT MAX | https://contactmax.ice.infomaniak.ch/contactmax-192.mp3
@@ -162,6 +161,7 @@ MENT55 | https://stream.rcs.revma.com/84srhsh3axcwv
 MENTPOPRADIO | https://stream.rcs.revma.com/uus43hh3axcwv
 MIG | https://cast1.torontocast.com:2645/stream
 MINT RADIO | https://mint.ice.infomaniak.ch/mint-mp3-128.mp3
+MIXX FM CHARLEROI | https://mixxfm.ice.infomaniak.ch/mixxfm-192.mp3
 MNM | http://icecast.vrtcdn.be/mnm-high.mp3
 MNM HITS | http://icecast.vrtcdn.be/mnm_hits-high.mp3
 MOOI RADIO 106.6 FM MECHELEN,BE | http://mooiradio.live-streams.nl/
@@ -321,7 +321,7 @@ RADIO PLUS | https://radio2.pro-fhi.net:19073/stream
 RADIO PLUS GENT | http://live.radiostudio.be/plus
 RADIO PRIMA | https://live.radioprima.be:8000/web.mp3
 RADIO PSJC | https://listen.radioking.com/radio/41725/stream/78286
-RADIO PURE MUSIC | https://stream.zeno.fm/ndf785ewftzuv
+RADIO PURE MUSIC | https://stream-52.zeno.fm/ndf785ewftzuv
 RADIO QUARTZ | http://manager2.streaming-ingenierie.fr:8026/;stream.mp3
 RADIO QUI CHIFEL | http://5.39.80.55:8000/
 RADIO RAND | http://s44.myradiostream.com:8612/listen.m4a
@@ -339,7 +339,7 @@ RADIO STAD | https://shoutcast2.wirelessantwerpen.be/stad/live
 RADIO STAD LEGENDS | https://stream.rcs.revma.com/6d377vw1ps3vv
 RADIO STAR | https://stream.radiostar.be/
 RADIO STARS 98.5 FM | http://ks393340.kimsufi.com:8000/RadioStars-Ant
-RADIO STARS 98.5 FM & DAB+ (BELGIUM) | http://stream.radiostars.be:9850/RadioStars.mka
+RADIO STARS 98.5 FM & DAB+ (BELGIUM) | http://stream.radiostars.be:8000/RadioStars.mka
 RADIO STARS FM & DAB+ | https://proxy.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
 RADIO SUD | https://streaming.domainepublic.net/radiosud.mp3
 RADIO SUNSHINE 97,5 OSTBELGIEN | https://stream.radio-sunshine.info/live
@@ -456,7 +456,7 @@ TOTAL DJ RADIO BELGIQUE | https://stream.zeno.fm/45cpsfuwpv8uv
 TRADCAN | https://dc1.serverse.com/proxy/wiupfvnu?mp=/TradCan
 TRENDY FM | http://stream.trendyfm.be/
 TROSFM | http://s16.myradiostream.com:9362/listen.mp3
-TRUDOFM | https://mediaserv68.live-streams.nl:18073/stream
+TRUDOFM | http://45.85.191.114:8073/stream
 TSF RADIO ALLROUND | http://ec5.yesstreaming.net:3430/stream
 TURKUAZ FM 107.8 SERAING, BE | http://stream.lfmradio.be/turkuaz
 ULTRASON | http://broadcast.infomaniak.ch/ultrason-high.mp3
@@ -473,7 +473,7 @@ VLAAMSE WONDERJAREN | https://cast1.torontocast.com:3305/stream
 VRT - NWS | http://progressive-audio.vrtcdn.be/content/fixed/11_11niws-snip_hi.mp3
 VRT - RADIO 2 (ANTWERPEN) | http://icecast.vrtcdn.be/ra2ant-high.mp3
 VRT - RADIO 2 (LIMBURG) | http://icecast.vrtcdn.be/ra2lim-high.mp3
-VRT - RADIO 2 (VLAAMS-BRABANT) | http://icecast.vrtcdn.be/ra2vlb.aac
+VRT - RADIO 2 (VLAAMS-BRABANT) | http://icecast.vrtcdn.be/ra2vlb-high.mp3
 VRT KLARA | https://icecast.vrtcdn.be/klara.aac
 VRT KLARA CONTINUO | https://vrt.streamabc.net/vrt-klaracontinuo-mp3-128-6851541?sABC=6ns30rr3%230%236o7o9721r626s2oq7s0rq59121rp27p1%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1794313955
 VRT MNM | https://icecast.vrtcdn.be/mnm.aac
@@ -506,7 +506,7 @@ XBEAT | https://radio.xbeat.org/stream1
 YOLO - LIFE IS LIKE A DANCE | https://streamingv2.shoutcast.com/yolo-life-is-like-a-dance
 YOUFM | https://youfm.ice.infomaniak.ch/youfm-96.aac
 YOUFM 106.9 MONS, BE | http://youfm.ice.infomaniak.ch/youfm-96
-ZEN GARDEN (MYNOISE RADIO) | https://zengarden-mynoise.radioca.st/stream
+ZEN GARDEN (MYNOISE RADIO) | http://zengarden.radio.mynoise.net/
 ZENFM | http://str.topradio.be/zenfm.mp3
 ZOE.RADIO | https://stream.zoe.radio/
 ZZROCK | https://axtran.radioca.st/stream

@@ -157,7 +157,7 @@ LIFE RADIO 80ER | https://stream.liferadio.at/80er/mp3-192/stream.liferadio.at/
 LIFE RADIO 90ER | http://stream3.liferadio.at/;
 LIFE RADIO CHILL OUT | https://stream8.liferadio.at/
 LIFE RADIO CHILL OUT HITS | https://stream.liferadio.at/chillout/mp3-192/stream.liferadio.at/
-LIFE RADIO CLASSICROCK | https://stream.liferadio.at/clrock/mp3-192/stream.liferadio.at/
+LIFE RADIO CLASSICROCK | https://stream11.liferadio.at/
 LIFE RADIO GREATEST HITS | https://stream.liferadio.at/greatest-hits/mp3-192/stream.liferadio.at/
 LIFE RADIO OBERÖSTERREICH | https://stream1.liferadio.at/
 LIFE RADIO SOMMERSONGS | https://stream.liferadio.at/sommer/mp3-192/stream.liferadio.at/
@@ -337,6 +337,7 @@ SCHWENDERMARKT | https://laut.fm/schwendermarkt
 SERVUS RADIO | https://stream.servusradio.at/listen/servusradio/live128.mp3
 SIGNALCHAIN RADIO | https://stream.dbloops.com/stream
 SINFONIA RADIO - SINFONIA TECHNICA | https://sinfonia.ruthner.at/radio
+SINFONIA TECHNICA – REWIRING CLASSICS RADIO | https://sinfonia-technica.com/radio
 SINNFUNK | https://radio.sinnfunk.live/listen/sinnfunk/radio.mp3
 SKYCHARTS | https://stream.laut.fm/skycharts
 SLONERAP | https://slonerap.stream.laut.fm/slonerap
@@ -348,13 +349,13 @@ SOUNDPORTAL (MP3, 128 KBIT) | http://rs8.stream24.net/radio-soundportal.mp3
 SOUNDWEAVE REVISITED | https://sndwvr.site/love.mp3
 SPIRIT LIVE RADIO | http://server7606.streamplus.de/;
 STADTRADIO 1 | http://stream.stadtradio.at:8000/live
-STYRIALOUNGE | https://styrialounge.out.airtime.pro/styrialounge_a
+STYRIALOUNGE | http://styrialounge.out.airtime.pro:8000/styrialounge_a
 SUNBEATSRADIO | https://sunbeatsradio.stream.laut.fm/sunbeatsradio
 SUPERFLY RADIO | https://web.stream.superfly.fm/superfly-live?aggregator=Website
 SUPERFLY WEBRADIO EASY | https://edge81.stream.superfly.fm/superfly-easy
 SUPERFLY WEBRADIO PURE | https://edge81.stream.superfly.fm/superfly-pure
 SWITCHON | https://stream.laut.fm/switchon
-TECHNIKUM CITY | https://stream.radiotechnikum.at/TECHCITY
+TECHNIKUM CITY | http://technikumsmoothjazz.macjingle.at:8206/;stream/1
 TECHNIKUM GOLD | https://stream.radiotechnikum.at/TECHGOLD
 TECHNIKUM ONE | https://stream.radiotechnikum.at/TECHONE
 TECHNIKUM ROCK | https://stream.radiotechnikum.at/TECHROCK
@@ -383,11 +384,11 @@ WELLE 1 - SALZBURG - HQ | https://live.welle1.at:18256/stream
 WELLE 1 WIEN & DAB+ – WELLE 1 | https://live.welle1.at:19000/live
 WELLEFM | https://wellefm.stream.laut.fm/wellefm
 WIENERPOWERRADIO | https://stream.laut.fm/1wienerpowerradio
-WILLY'S STATION | https://willysstation.stream.laut.fm/willy_s_station
+WILLY S STATION | https://stream.laut.fm/willy_s_station
 XXXLUTZ RADIO | https://liferadio.streamabc.net/lfr_w97ylbvwcps_45m7-mp3-192-1637662?sABC=6n48o2p1%230%234s3p7qo16pq27op446q453s9s431o7q7%23jrofrvgr&1783149421175=&aw_0_1st.playerid=webseite&amsparams=playerid:webseite
 YAHWEH'S RADIO | https://hello.citrus3.com:2020/stream/yahweh039sradio
 YU RADIO | https://stream.radiotechnikum.at:80/YURADIO
 Ö1 | https://orf-live.ors-shoutcast.at/oe1-q1a
 Ö1 / ORF | http://orf-live.ors-shoutcast.at/oe1-q1a
 Ö1 / ORF / HQ | http://orf-live.ors-shoutcast.at/oe1-q2a
-ÖSTERREICH RADIO | https://laut.fm/oesterreichradio
+ÖSTERREICH RADIO | https://oesterreichradio.stream.laut.fm/oesterreichradio

@@ -55,6 +55,7 @@ RADIO BOA | https://stream.radios.bzh/hls/boa/aac_hifi.m3u8
 RADIO-FRANCE-LA BAROQUE | https://stream.radiofrance.fr/francemusiquebaroque/francemusiquebaroque.m3u8?id=radiofranceBose
 RFM - 100% NEW WAVE | http://stream.rfm.fr/rfm-wr12.aac/playlist.m3u8
 RMC | https://hls-rmc.nextradiotv.com/no_ssai/128k/media.m3u8
+RMC FRANCE | https://hls-rmc.nextradiotv.com/ssai/master.m3u8
 RMC GOLD | https://hls-rmcgold.nextradiotv.com/ssai/192k/media.m3u8
 RTL 100% FRANCE | https://live.m6radio.quortex.io/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl100pc80/130/audio-64000/index.m3u8
 RTL 100% HITS | https://live.m6radio.quortex.io/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl/201/audio-64000/index.m3u8

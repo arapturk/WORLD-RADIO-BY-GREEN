@@ -105,7 +105,7 @@ RADIO FERRYMEAD 1413 AM | https://s2.stationplaylist.com:9440/listen.aac?1780841
 RADIO HAURAKI | https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_04AAC_SC
 RADIO ONE 91 FM | https://play.r1.co.nz/live
 RADIO PANJABI | https://s20.reliastream.com/stream/8134
-RADIO ROBOTIC | https://stream.zeno.fm/x4hneey2vwzuv
+RADIO ROBOTIC | https://stream.zeno.fm/rhscse2a41zuv
 RADIO SAMOA 1593AM | http://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k
 RADIO SANGEET MASTI | https://servidor19-4.brlogic.com:7304/live?source=website
 RADIO SPICE (AUCKLAND, NEW ZEALAND) | http://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
@@ -143,10 +143,9 @@ SUB FM | https://fmsub.radioca.st/stream?type=http&nocache=140
 SWITCH FM GISBORNE | http://s8.myradiostream.com:56886/listen.m4a
 TAHU FM | https://icast1.streamcom.net/TahuFM
 TAMIL PANPALAI ANZ | https://tamilpanpalai.radioca.st/stream
-TAUTOKO FM | https://icast1.streamcom.net/J_Tautoko.aac
 THE BREEZE 93.4 | https://mediaworks.streamguys1.com/breeze-akl-high_icy
 THE CHEESE | https://station.thecheese.co.nz/listen/the_cheese/128.mp3
-THE GENERATOR | https://s1.myradiostream.com/:14268/;?type=http&nocache=1608640718?0.7458407789862892
+THE GENERATOR | https://s1.myradiostream.com/14268/stream/1/
 THE HAWK NZ | https://cast5.asurahosting.com/proxy/thehawkf/stream
 THE HEAT | http://apple2.irirangi.net:8000/The_Heat.aac
 THE MOST FM | http://gordon.mostfm.com:8000/high

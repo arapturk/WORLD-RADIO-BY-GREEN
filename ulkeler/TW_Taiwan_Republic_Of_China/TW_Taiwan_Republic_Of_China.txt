@@ -28,7 +28,6 @@ SUPREME MASTER TV | https://radio.suprememastertv.com/128K
 屏東之聲廣播電台FM92.5 | http://59.120.255.169:8081/
 幸福廣播電台TR RADIO FM102.5 | http://61.218.61.251:8080/
 彰化國聲廣播AM810 | http://test.taiwan-radio.tw:8000/CH.AM810
-彰化國聲廣播AM1179 | http://test.taiwan-radio.tw:8000/CH.AM1179
 彰化靉友廣播電台 FM97.3 | http://43.254.16.40:8000/CH.FM97.3
 文翼復興 (WENYI · COFFEE RADIO) | http://72.62.196.139/listen/wenyi-fuxing/radio.mp3
 新聲廣播FM99.3 | http://test.taiwan-radio.tw:8000/HC.FM99.3

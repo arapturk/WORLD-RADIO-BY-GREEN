@@ -126,7 +126,6 @@ RADIO 1 ROCK | http://play.global.audio/radio1rockhi.aac
 RADIO 1 ROCK (AAC 128) | https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1_ROCKAAC_H.aac
 RADIO 1 РАДИО 1 КЛАСИЧЕСКИТЕ ХИТОВЕ | http://stream.radioreklama.bg/radio164
 RADIO 3:16 | https://stream.3-16.bg:8010/radio.mp3
-RADIO 865 | http://94.26.60.47:3690/live
 RADIO 999 | http://62.204.158.5:8081/live
 RADIO ATLANTIC | https://c32.radioboss.fm:8853/stream
 RADIO AXE PROJECT | http://79.98.108.170:8004/autodj
@@ -141,7 +140,7 @@ RADIO DOBRUDJA | http://5.104.174.128:8000/radiodobrudja
 RADIO DOLCE VITA | https://streamer2.atlantis.bg:8443/dolcevita
 RADIO EL SHADA | https://stream-40.zeno.fm/hku46gxdexquv?zs=d8gnzJrzS0GpfjuXp_Lx_Q
 RADIO EL SHADAI | https://stream.zeno.fm/hku46gxdexquv
-RADIO ENERGY | https://29103.live.streamtheworld.com/RADIO_ENERGYAAC_H.aac
+RADIO ENERGY | https://play.global.audio/nrj.aac
 RADIO EURONEWS BULGARIA | https://play.euronews.bg/euronews-high
 RADIO EVANGELIE | http://79.98.108.170:8078/autodj
 RADIO FAMILY | http://a1.virtualradio.eu:8000/family.mp3
